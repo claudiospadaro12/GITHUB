@@ -1,0 +1,20 @@
+##### TUTTE LE 90 PARTENZE (le partenze tardive hanno meno tempo: troncate dal 13/11/2026)
+PROP  oro+Dow+GoldJack                       n=90 | completate  0 (  0%) | giorni totali: mediana -, 10-90% -, min - max - | Fase 1 mediana - | esiti {'F2_open': 29, 'F1_open': 61}
+PROP  oro+Dow                                n=90 | completate  0 (  0%) | giorni totali: mediana -, 10-90% -, min - max - | Fase 1 mediana - | esiti {'F2_open': 27, 'F1_open': 63}
+MEDIO oro+Dow+GoldJack                       n=90 | completate 49 ( 54%) | giorni totali: mediana 391, 10-90% 270-457, min 211 max 477 | Fase 1 mediana 200 | esiti {'ok': 49, 'F2_open': 10, 'F1_open': 31}
+MEDIO oro+Dow                                n=90 | completate 49 ( 54%) | giorni totali: mediana 445, 10-90% 373-506, min 301 max 589 | Fase 1 mediana 245 | esiti {'ok': 49, 'F2_open': 11, 'F1_open': 30}
+ALTO  oro+Dow+GoldJack                       n=90 | completate 22 ( 24%) | giorni totali: mediana 178, 10-90% 125-293, min 119 max 308 | Fase 1 mediana 135 | esiti {'F1_daily': 42, 'ok': 22, 'F2_daily': 4, 'F2_open': 13, 'F1_open': 9}
+ALTO  oro+Dow                                n=90 | completate 18 ( 20%) | giorni totali: mediana 164, 10-90% 116-280, min 105 max 292 | Fase 1 mediana 122 | esiti {'F1_daily': 42, 'ok': 18, 'F2_daily': 9, 'F2_open': 19, 'F1_open': 2}
+MIX oroALTO+DowMEDIO+JackALTO                n=90 | completate 49 ( 54%) | giorni totali: mediana 238, 10-90% 185-310, min 162 max 344 | Fase 1 mediana 127 | esiti {'ok': 49, 'F2_open': 15, 'F1_open': 26}
+MIX oroALTO+DowMEDIO+JackMEDIO               n=90 | completate 49 ( 54%) | giorni totali: mediana 253, 10-90% 181-352, min 161 max 386 | Fase 1 mediana 169 | esiti {'ok': 49, 'F2_open': 15, 'F1_open': 26}
+MIX oroMEDIO+DowMEDIO+JackALTO               n=90 | completate 45 ( 50%) | giorni totali: mediana 330, 10-90% 209-446, min 176 max 477 | Fase 1 mediana 155 | esiti {'ok': 45, 'F2_open': 11, 'F1_open': 34}
+##### SOLO PARTENZE FINO AL 31/03/2025 (almeno 590 giorni di dati: 27 partenze)
+PROP  oro+Dow+GoldJack                       n=27 | completate  0 (  0%) | giorni totali: mediana -, 10-90% -, min - max - | Fase 1 mediana - | esiti {'F2_open': 27}
+PROP  oro+Dow                                n=27 | completate  0 (  0%) | giorni totali: mediana -, 10-90% -, min - max - | Fase 1 mediana - | esiti {'F2_open': 26, 'F1_open': 1}
+MEDIO oro+Dow+GoldJack                       n=27 | completate 27 (100%) | giorni totali: mediana 328, 10-90% 241-407, min 211 max 475 | Fase 1 mediana 252 | esiti {'ok': 27}
+MEDIO oro+Dow                                n=27 | completate 27 (100%) | giorni totali: mediana 452, 10-90% 355-513, min 322 max 589 | Fase 1 mediana 288 | esiti {'ok': 27}
+ALTO  oro+Dow+GoldJack                       n=27 | completate  0 (  0%) | giorni totali: mediana -, 10-90% -, min - max - | Fase 1 mediana - | esiti {'F1_daily': 27}
+ALTO  oro+Dow                                n=27 | completate  0 (  0%) | giorni totali: mediana -, 10-90% -, min - max - | Fase 1 mediana - | esiti {'F1_daily': 27}
+MIX oroALTO+DowMEDIO+JackALTO                n=27 | completate 27 (100%) | giorni totali: mediana 252, 10-90% 193-324, min 175 max 344 | Fase 1 mediana 131 | esiti {'ok': 27}
+MIX oroALTO+DowMEDIO+JackMEDIO               n=27 | completate 27 (100%) | giorni totali: mediana 295, 10-90% 197-367, min 176 max 386 | Fase 1 mediana 252 | esiti {'ok': 27}
+MIX oroMEDIO+DowMEDIO+JackALTO               n=27 | completate 27 (100%) | giorni totali: mediana 267, 10-90% 197-343, min 176 max 379 | Fase 1 mediana 132 | esiti {'ok': 27}
