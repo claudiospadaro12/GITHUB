@@ -1,0 +1,26 @@
+segnali 855
+Dow trade 127 netto a 0,1 lotti 306.05 primo 2024-09-30 14:45:00 ultimo 2026-11-12 14:20:31
+GoldJack trade 31 netto a 0,1 StartLots 363.7 ultimo 2026-10-30 13:54:35
+partenze 90
+
+===== FASE 1 (+10%)
+PROP   oro+Dow+GoldJack            32% passate (29/90) | giorni: mediana 420, 10%-90% 341-502 | fallite giornaliera 0, totale 0 | non concluse 61
+PROP   oro+Dow (senza GoldJack)    30% passate (27/90) | giorni: mediana 629, 10%-90% 530-682 | fallite giornaliera 0, totale 0 | non concluse 63
+MEDIO  oro+Dow+GoldJack            66% passate (59/90) | giorni: mediana 210, 10%-90% 145-336 | fallite giornaliera 0, totale 0 | non concluse 31
+MEDIO  oro+Dow (senza GoldJack)    67% passate (60/90) | giorni: mediana 267, 10%-90% 139-344 | fallite giornaliera 0, totale 0 | non concluse 30
+ALTO   oro+Dow+GoldJack            43% passate (39/90) | giorni: mediana 141, 10%-90% 66-189 | fallite giornaliera 42, totale 0 | non concluse 9
+ALTO   oro+Dow (senza GoldJack)    51% passate (46/90) | giorni: mediana 154, 10%-90% 64-226 | fallite giornaliera 42, totale 0 | non concluse 2
+MIX    oroALTO+DowMEDIO+JackALTO   71% passate (64/90) | giorni: mediana 139, 10%-90% 75-262 | fallite giornaliera 0, totale 0 | non concluse 26
+MIX    oroALTO+DowMEDIO+JackMEDIO  71% passate (64/90) | giorni: mediana 179, 10%-90% 79-321 | fallite giornaliera 0, totale 0 | non concluse 26
+SOLO   oroMEDIO+JackMEDIO (no Dow)  54% passate (49/90) | giorni: mediana 267, 10%-90% 182-392 | fallite giornaliera 0, totale 0 | non concluse 41
+
+===== FASE 2 (+5%)
+PROP   oro+Dow+GoldJack            67% passate (60/90) | giorni: mediana 210, 10%-90% 125-322 | fallite giornaliera 0, totale 0 | non concluse 30
+PROP   oro+Dow (senza GoldJack)    67% passate (60/90) | giorni: mediana 256, 10%-90% 112-343 | fallite giornaliera 0, totale 0 | non concluse 30
+MEDIO  oro+Dow+GoldJack            97% passate (87/90) | giorni: mediana 112, 10%-90% 40-241 | fallite giornaliera 0, totale 0 | non concluse 3
+MEDIO  oro+Dow (senza GoldJack)   100% passate (90/90) | giorni: mediana 146, 10%-90% 47-288 | fallite giornaliera 0, totale 0 | non concluse 0
+ALTO   oro+Dow+GoldJack            88% passate (79/90) | giorni: mediana 67, 10%-90% 20-158 | fallite giornaliera 11, totale 0 | non concluse 0
+ALTO   oro+Dow (senza GoldJack)    60% passate (54/90) | giorni: mediana 77, 10%-90% 21-159 | fallite giornaliera 36, totale 0 | non concluse 0
+MIX    oroALTO+DowMEDIO+JackALTO   91% passate (82/90) | giorni: mediana 81, 10%-90% 28-146 | fallite giornaliera 0, totale 0 | non concluse 8
+MIX    oroALTO+DowMEDIO+JackMEDIO  94% passate (85/90) | giorni: mediana 91, 10%-90% 27-168 | fallite giornaliera 0, totale 0 | non concluse 5
+SOLO   oroMEDIO+JackMEDIO (no Dow)  72% passate (65/90) | giorni: mediana 124, 10%-90% 51-210 | fallite giornaliera 0, totale 0 | non concluse 25
