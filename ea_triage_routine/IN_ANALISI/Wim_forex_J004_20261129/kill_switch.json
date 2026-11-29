@@ -1,0 +1,75 @@
+{
+ "esito": "BASELINE_OK",
+ "motivo": "PF IS 2.06 >= 1.25 e PF OOS 1.45 >= 1.15 con 224 trade: l'EA non ha bisogno di recupero. Va al verdetto (plateau, anni positivi, DD prop), non si ottimizza.",
+ "baseline_pf": 1.7765510261814732,
+ "baseline_oos_pf": 1.4493353988890503,
+ "n_leve_testate": 6,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long [NON scelta su IS: solo informativa]",
+   "n_is": 73,
+   "pf_is": 1.8881810033671662,
+   "n_oos": 40,
+   "pf_oos": 0.8981945154147505,
+   "lordo_medio_R": 0.4459860595120337,
+   "costo_medio_R": 0.06228400465785789,
+   "passa": false
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short",
+   "n_is": 61,
+   "pf_is": 2.339065529274913,
+   "n_oos": 50,
+   "pf_oos": 2.00600409448277,
+   "lordo_medio_R": 0.7513926395291141,
+   "costo_medio_R": 0.011691848328514708,
+   "passa": false
+  },
+  {
+   "leva": "segmento:2005-12",
+   "descrizione": "solo segmento 2005-12",
+   "n_is": 78,
+   "pf_is": 3.1444298591056272,
+   "n_oos": 0,
+   "pf_oos": NaN,
+   "lordo_medio_R": 1.0495149196759803,
+   "costo_medio_R": 0.038319488633315586,
+   "passa": false
+  },
+  {
+   "leva": "segmento:2013-19",
+   "descrizione": "solo segmento 2013-19 [NON scelta su IS: solo informativa]",
+   "n_is": 56,
+   "pf_is": 1.2581193917436073,
+   "n_oos": 16,
+   "pf_oos": 2.1905514180395693,
+   "lordo_medio_R": 0.36297529687356,
+   "costo_medio_R": 0.043756955018824116,
+   "passa": false
+  },
+  {
+   "leva": "segmento:2020-26",
+   "descrizione": "solo segmento 2020-26 [NON scelta su IS: solo informativa]",
+   "n_is": 0,
+   "pf_is": NaN,
+   "n_oos": 74,
+   "pf_oos": 1.3541779340183886,
+   "lordo_medio_R": 0.3487111162563334,
+   "costo_medio_R": 0.02968198400066383,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [8, 9, 10, 11] (server, scelta su IS)",
+   "n_is": 105,
+   "pf_is": 2.3840508499383195,
+   "n_oos": 68,
+   "pf_oos": 1.0705173745173744,
+   "lordo_medio_R": 0.5559709414794359,
+   "costo_medio_R": 0.037850870529805854,
+   "passa": false
+  }
+ ]
+}

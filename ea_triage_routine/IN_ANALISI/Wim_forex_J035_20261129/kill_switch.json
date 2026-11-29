@@ -1,0 +1,75 @@
+{
+ "esito": "SCARTA",
+ "motivo": "nessuna leva porta il PF OOS a >= 1.05 con almeno 100 trade OOS",
+ "baseline_pf": 2.697512644534553,
+ "baseline_oos_pf": 2.4537211326330266,
+ "n_leve_testate": 6,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long [NON scelta su IS: solo informativa]",
+   "n_is": 26,
+   "pf_is": 2.6768586256487215,
+   "n_oos": 25,
+   "pf_oos": 3.3776371308016877,
+   "lordo_medio_R": 0.7623299080665191,
+   "costo_medio_R": -0.017811589275936252,
+   "passa": false
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short",
+   "n_is": 56,
+   "pf_is": 2.9158489852731426,
+   "n_oos": 29,
+   "pf_oos": 1.804926787252368,
+   "lordo_medio_R": 0.6920616219311654,
+   "costo_medio_R": 0.0738046239804432,
+   "passa": false
+  },
+  {
+   "leva": "segmento:2005-12",
+   "descrizione": "solo segmento 2005-12",
+   "n_is": 53,
+   "pf_is": 1.7522264350586367,
+   "n_oos": 0,
+   "pf_oos": NaN,
+   "lordo_medio_R": 0.4152585991382479,
+   "costo_medio_R": 0.03889648681637035,
+   "passa": false
+  },
+  {
+   "leva": "segmento:2013-19",
+   "descrizione": "solo segmento 2013-19 [NON scelta su IS: solo informativa]",
+   "n_is": 29,
+   "pf_is": 6.147923914516786,
+   "n_oos": 12,
+   "pf_oos": 3.024487804878049,
+   "lordo_medio_R": 1.3482484654996105,
+   "costo_medio_R": 0.0680359435173299,
+   "passa": false
+  },
+  {
+   "leva": "segmento:2020-26",
+   "descrizione": "solo segmento 2020-26 [NON scelta su IS: solo informativa]",
+   "n_is": 0,
+   "pf_is": NaN,
+   "n_oos": 42,
+   "pf_oos": 2.304313405010598,
+   "lordo_medio_R": 0.4861231032316751,
+   "costo_medio_R": 0.01223844047111352,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [0, 1, 22, 23] (server, scelta su IS)",
+   "n_is": 69,
+   "pf_is": 3.8410634907321977,
+   "n_oos": 50,
+   "pf_oos": 2.547748182956017,
+   "lordo_medio_R": 0.8297338435087273,
+   "costo_medio_R": 0.04425552812557504,
+   "passa": false
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "esito": "BASELINE_OK",
+ "motivo": "PF IS 1.81 >= 1.25 e PF OOS 2.24 >= 1.15 con 407 trade: l'EA non ha bisogno di recupero. Va al verdetto (plateau, anni positivi, DD prop), non si ottimizza.",
+ "baseline_pf": 1.9436410816641578,
+ "baseline_oos_pf": 2.2383570978788745,
+ "n_leve_testate": 7,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long [NON scelta su IS: solo informativa]",
+   "n_is": 153,
+   "pf_is": 1.6886875800660093,
+   "n_oos": 95,
+   "pf_oos": 2.1460703389229208,
+   "lordo_medio_R": 0.3946870228282063,
+   "costo_medio_R": -0.04152901856538357,
+   "passa": false
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short",
+   "n_is": 91,
+   "pf_is": 2.013683702014357,
+   "n_oos": 68,
+   "pf_oos": 2.3498262153025755,
+   "lordo_medio_R": 0.7388621891843108,
+   "costo_medio_R": 0.1359824062163738,
+   "passa": false
+  },
+  {
+   "leva": "segmento:2005-12",
+   "descrizione": "solo segmento 2005-12 [NON scelta su IS: solo informativa]",
+   "n_is": 172,
+   "pf_is": 1.5470327287824157,
+   "n_oos": 0,
+   "pf_oos": NaN,
+   "lordo_medio_R": 0.3956576681607165,
+   "costo_medio_R": 0.026451668506449595,
+   "passa": false
+  },
+  {
+   "leva": "segmento:2013-19",
+   "descrizione": "solo segmento 2013-19",
+   "n_is": 72,
+   "pf_is": 2.7687915906855958,
+   "n_oos": 34,
+   "pf_oos": 3.5702295793197845,
+   "lordo_medio_R": 0.8347043763385475,
+   "costo_medio_R": 0.035402651604656395,
+   "passa": false
+  },
+  {
+   "leva": "segmento:2020-26",
+   "descrizione": "solo segmento 2020-26 [NON scelta su IS: solo informativa]",
+   "n_is": 0,
+   "pf_is": NaN,
+   "n_oos": 94,
+   "pf_oos": 2.7214186258946227,
+   "lordo_medio_R": 0.6408209090788497,
+   "costo_medio_R": 0.026506097549525945,
+   "passa": false
+  },
+  {
+   "leva": "segmento:tick2025-26",
+   "descrizione": "solo segmento tick2025-26 [NON scelta su IS: solo informativa]",
+   "n_is": 0,
+   "pf_is": NaN,
+   "n_oos": 35,
+   "pf_oos": 0.919057453532061,
+   "lordo_medio_R": -0.04021367220687379,
+   "costo_medio_R": 0.015087564609427399,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [17, 18, 19, 20] (server, scelta su IS)",
+   "n_is": 212,
+   "pf_is": 2.133599809060699,
+   "n_oos": 145,
+   "pf_oos": 2.3297569283170767,
+   "lordo_medio_R": 0.6045384221461937,
+   "costo_medio_R": 0.02963762691711048,
+   "passa": true
+  }
+ ]
+}

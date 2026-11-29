@@ -1,0 +1,86 @@
+{
+ "esito": "SCARTA",
+ "motivo": "nessuna leva porta il PF OOS a >= 1.05 con almeno 100 trade OOS",
+ "baseline_pf": 2.6946826635360157,
+ "baseline_oos_pf": 2.4462688074320913,
+ "n_leve_testate": 7,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long [NON scelta su IS: solo informativa]",
+   "n_is": 26,
+   "pf_is": 2.676858625648721,
+   "n_oos": 25,
+   "pf_oos": 3.365233132736435,
+   "lordo_medio_R": 0.760824073954025,
+   "costo_medio_R": -0.017797456209726562,
+   "passa": false
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short",
+   "n_is": 56,
+   "pf_is": 2.915848985273143,
+   "n_oos": 29,
+   "pf_oos": 1.8002820195350115,
+   "lordo_medio_R": 0.6910818671749058,
+   "costo_medio_R": 0.07374606179258125,
+   "passa": false
+  },
+  {
+   "leva": "segmento:2005-12",
+   "descrizione": "solo segmento 2005-12",
+   "n_is": 53,
+   "pf_is": 1.7522264350586367,
+   "n_oos": 0,
+   "pf_oos": NaN,
+   "lordo_medio_R": 0.41492910146205275,
+   "costo_medio_R": 0.038865623392844016,
+   "passa": false
+  },
+  {
+   "leva": "segmento:2013-19",
+   "descrizione": "solo segmento 2013-19 [NON scelta su IS: solo informativa]",
+   "n_is": 29,
+   "pf_is": 6.147923914516785,
+   "n_oos": 12,
+   "pf_oos": 3.024487804878049,
+   "lordo_medio_R": 1.3471786628820661,
+   "costo_medio_R": 0.06798195863818897,
+   "passa": false
+  },
+  {
+   "leva": "segmento:2020-26",
+   "descrizione": "solo segmento 2020-26 [NON scelta su IS: solo informativa]",
+   "n_is": 0,
+   "pf_is": NaN,
+   "n_oos": 28,
+   "pf_oos": 2.9498101676081117,
+   "lordo_medio_R": 0.6031248360044922,
+   "costo_medio_R": 0.017480871563966112,
+   "passa": false
+  },
+  {
+   "leva": "segmento:tick2025-26",
+   "descrizione": "solo segmento tick2025-26 [NON scelta su IS: solo informativa]",
+   "n_is": 0,
+   "pf_is": NaN,
+   "n_oos": 14,
+   "pf_oos": 1.4952170713760118,
+   "lordo_medio_R": 0.24506596555307156,
+   "costo_medio_R": 0.0017244455639871096,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [0, 1, 22, 23] (server, scelta su IS)",
+   "n_is": 69,
+   "pf_is": 3.8410634907321985,
+   "n_oos": 50,
+   "pf_oos": 2.539442265986112,
+   "lordo_medio_R": 0.8283817648725789,
+   "costo_medio_R": 0.04422041243210973,
+   "passa": false
+  }
+ ]
+}
