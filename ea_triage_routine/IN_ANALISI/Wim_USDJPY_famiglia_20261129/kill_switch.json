@@ -1,0 +1,174 @@
+{
+ "esito": "BASELINE_OK",
+ "motivo": "PF IS 1.83 >= 1.25 e PF OOS 1.60 >= 1.15 con 2907 trade: l'EA non ha bisogno di recupero. Va al verdetto (plateau, anni positivi, DD prop), non si ottimizza.",
+ "baseline_pf": 1.7436917477794083,
+ "baseline_oos_pf": 1.60293134836199,
+ "n_leve_testate": 15,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long",
+   "n_is": 874,
+   "pf_is": 2.3114519858769067,
+   "n_oos": 730,
+   "pf_oos": 1.7573564621300302,
+   "lordo_medio_R": 0.4615665647077081,
+   "costo_medio_R": -0.0020444557970062493,
+   "passa": true
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short [NON scelta su IS: solo informativa]",
+   "n_is": 870,
+   "pf_is": 1.4579507231343998,
+   "n_oos": 433,
+   "pf_oos": 1.3919280874669844,
+   "lordo_medio_R": 0.32177298935540166,
+   "costo_medio_R": 0.08088161078617848,
+   "passa": false
+  },
+  {
+   "leva": "segmento:J027",
+   "descrizione": "solo segmento J027 [NON scelta su IS: solo informativa]",
+   "n_is": 336,
+   "pf_is": 1.4058610698441176,
+   "n_oos": 217,
+   "pf_oos": 1.6086257412383551,
+   "lordo_medio_R": 0.24956396391486751,
+   "costo_medio_R": 0.02110629763552755,
+   "passa": false
+  },
+  {
+   "leva": "segmento:J024",
+   "descrizione": "solo segmento J024 [NON scelta su IS: solo informativa]",
+   "n_is": 160,
+   "pf_is": 1.7340066045044698,
+   "n_oos": 103,
+   "pf_oos": 1.5590291015376794,
+   "lordo_medio_R": 0.31269467312127397,
+   "costo_medio_R": 0.02668856006720795,
+   "passa": false
+  },
+  {
+   "leva": "segmento:J025",
+   "descrizione": "solo segmento J025 [NON scelta su IS: solo informativa]",
+   "n_is": 160,
+   "pf_is": 1.9888689709259988,
+   "n_oos": 103,
+   "pf_oos": 1.4798465685258138,
+   "lordo_medio_R": 0.30481314345457444,
+   "costo_medio_R": 0.01983180399901008,
+   "passa": false
+  },
+  {
+   "leva": "segmento:J028",
+   "descrizione": "solo segmento J028 [NON scelta su IS: solo informativa]",
+   "n_is": 157,
+   "pf_is": 1.9887595722687061,
+   "n_oos": 105,
+   "pf_oos": 1.8481014616810958,
+   "lordo_medio_R": 0.4249234614439829,
+   "costo_medio_R": 0.040697975544890595,
+   "passa": false
+  },
+  {
+   "leva": "segmento:J029",
+   "descrizione": "solo segmento J029 [NON scelta su IS: solo informativa]",
+   "n_is": 73,
+   "pf_is": 1.3536595489289993,
+   "n_oos": 58,
+   "pf_oos": 2.4805930540747405,
+   "lordo_medio_R": 0.45742430613872287,
+   "costo_medio_R": 0.019971455371038546,
+   "passa": false
+  },
+  {
+   "leva": "segmento:J026",
+   "descrizione": "solo segmento J026 [NON scelta su IS: solo informativa]",
+   "n_is": 264,
+   "pf_is": 1.3871057439381254,
+   "n_oos": 184,
+   "pf_oos": 1.3468816012879983,
+   "lordo_medio_R": 0.2573152506137001,
+   "costo_medio_R": 0.03388532365094105,
+   "passa": false
+  },
+  {
+   "leva": "segmento:J036",
+   "descrizione": "solo segmento J036 [NON scelta su IS: solo informativa]",
+   "n_is": 137,
+   "pf_is": 3.15221494329168,
+   "n_oos": 98,
+   "pf_oos": 1.6447809660598873,
+   "lordo_medio_R": 0.7474048368096201,
+   "costo_medio_R": 0.03376399750293348,
+   "passa": false
+  },
+  {
+   "leva": "segmento:J033",
+   "descrizione": "solo segmento J033 [NON scelta su IS: solo informativa]",
+   "n_is": 202,
+   "pf_is": 2.0636216738423667,
+   "n_oos": 126,
+   "pf_oos": 1.4065769459691815,
+   "lordo_medio_R": 0.5609105076193303,
+   "costo_medio_R": 0.09544760907814866,
+   "passa": false
+  },
+  {
+   "leva": "segmento:J032",
+   "descrizione": "solo segmento J032 [NON scelta su IS: solo informativa]",
+   "n_is": 65,
+   "pf_is": 1.950879766425325,
+   "n_oos": 41,
+   "pf_oos": 1.524218488091337,
+   "lordo_medio_R": 0.28108892353986153,
+   "costo_medio_R": 0.01688979830332724,
+   "passa": false
+  },
+  {
+   "leva": "segmento:J035",
+   "descrizione": "solo segmento J035",
+   "n_is": 51,
+   "pf_is": 4.992799013563501,
+   "n_oos": 32,
+   "pf_oos": 1.769764440141981,
+   "lordo_medio_R": 1.0363924268502578,
+   "costo_medio_R": 0.0452301204819277,
+   "passa": false
+  },
+  {
+   "leva": "segmento:J030",
+   "descrizione": "solo segmento J030 [NON scelta su IS: solo informativa]",
+   "n_is": 58,
+   "pf_is": 2.0639782536174476,
+   "n_oos": 38,
+   "pf_oos": 1.9444804303353973,
+   "lordo_medio_R": 0.3363699317371021,
+   "costo_medio_R": 0.012834025109769484,
+   "passa": false
+  },
+  {
+   "leva": "segmento:J034",
+   "descrizione": "solo segmento J034 [NON scelta su IS: solo informativa]",
+   "n_is": 81,
+   "pf_is": 1.5792139067101012,
+   "n_oos": 58,
+   "pf_oos": 1.8801204974381425,
+   "lordo_medio_R": 0.46729129438481287,
+   "costo_medio_R": 0.026799985256322188,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [0, 1, 2] (server, scelta su IS)",
+   "n_is": 1414,
+   "pf_is": 1.9595241682107865,
+   "n_oos": 923,
+   "pf_oos": 1.46405136390098,
+   "lordo_medio_R": 0.40852286761749046,
+   "costo_medio_R": 0.0371076118551977,
+   "passa": false
+  }
+ ]
+}
