@@ -4,7 +4,7 @@ from universal_scalper_all import load_m1
 d=load_m1(['/tmp/claude-0/dati_ftmo*/ABTG_M1_XAUUSD_*.csv'],';')
 if 'tickvol' in d: d=d[~((d.index.hour==0)&(d.index.minute==0)&(d.tickvol>2000))]
 O=d['open'].values;H=d['high'].values;L=d['low'].values;C=d['close'].values;ix=d.index
-day=ix.normalize(); ud,first=np.unique(day.values,return_index=True); nd=len(ud); last=np.r_[first[1:],len(d)]
+day=ix.normalize(); ud,first=np.unique(day.values,return_index=True); UD=ud; nd=len(ud); last=np.r_[first[1:],len(d)]
 dh=np.array([H[first[i]:last[i]].max() for i in range(nd)]);dl=np.array([L[first[i]:last[i]].min() for i in range(nd)]);dc=np.array([C[last[i]-1] for i in range(nd)])
 pc=np.r_[dc[0],dc[:-1]]; tr=np.maximum(dh-dl,np.maximum(abs(dh-pc),abs(dl-pc))); atr=pd.Series(tr).rolling(14).mean().values; rng_=dh-dl
 yr=pd.DatetimeIndex(ud).year.values; wd=pd.DatetimeIndex(ud).day_of_week.values
@@ -57,8 +57,8 @@ def cell(kind,filt,k,m,be,null=None):
             if a1<=a2 and a1<10**9: ex=slp
             elif a2<a1: ex=tpp
             else: ex=C[endi-1]
-        out.append((yr[i],side,entry_min,(side*(ex-px)-COST)/sl))
-    return pd.DataFrame(out,columns=["y","side","t","R"])
+        out.append((yr[i],side,entry_min,UD[i],(side*(ex-px)-COST)/sl))
+    return pd.DataFrame(out,columns=["y","side","t","d","R"])
 COST=0.35
 GAPFIX=False
 def pf(x): w=x[x>0].sum();l=-x[x<0].sum(); return w/l if l>0 else np.nan
