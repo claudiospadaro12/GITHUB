@@ -1,6 +1,6 @@
 //+------------------------------------------------------------------+
-//|                                            ABTG_BreakoutComp.mq5 |
-//|  Breakout giornaliero NOSTRO sull'oro (famiglia 2, cella P3):    |
+//|                                            GoldenArtu.mq5 |
+//|  GoldenArtu: breakout giornaliero NOSTRO sull'oro (famiglia 2):    |
 //|  dopo un giorno COMPRESSO (range di ieri < 0,8 x ATR14) piazza   |
 //|  Buy Stop sull'ultimo pivot alto e Sell Stop sull'ultimo pivot   |
 //|  basso (forza 3, ultimi 60 giorni), OCO. SL = 1 ATR, TP = 3R.    |
@@ -36,7 +36,7 @@ input int    InpCloseHour     = 23;      // chiude tutto e cancella gli ordini a
 input int    InpCloseMin      = 50;
 input int    InpMaxSpreadPts  = 0;       // 0 = nessun limite; solo per gli ingressi a mercato (gap)
 input long   InpMagic         = 974311;
-input string InpComment       = "BrkComp";
+input string InpComment       = "GoldenArtu";
 input bool   InpVerbose       = true;    // stampa la riga BRKCOMP_DAY ogni giorno (serve al confronto col simulatore)
 
 //==================== STATO ====================
@@ -48,7 +48,7 @@ bool     gClosed    = false;  // fine giornata gestita
 double   gSlDist    = 0.0;    // distanza SL di oggi (in prezzo)
 datetime gCloseT    = 0;
 
-void Say(const string s){ if(InpVerbose) Print("[BrkComp] ",s); }
+void Say(const string s){ if(InpVerbose) Print("[GoldenArtu] ",s); }
 
 //==================== UTILITA ====================
 double NormP(const double p){ return NormalizeDouble(p,_Digits); }

@@ -1,4 +1,4 @@
-; ABTG_BreakoutComp - XAUUSD BCM, tester a tick reali. Cella di riferimento della famiglia 2: pivot forza 3 (60 giorni), filtro compressione 0,8 ATR, SL 1 ATR, TP 3R, uscita a fine giornata. Lotti fissi 0,10.
+; GoldenArtu - XAUUSD BCM, tester a tick reali. Cella di riferimento della famiglia 2: pivot forza 3 (60 giorni), filtro compressione 0,8 ATR, SL 1 ATR, TP 3R, uscita a fine giornata. Lotti fissi 0,10.
 InpAtrPeriod=14
 InpCompressMax=0.8
 InpPivotStrength=3
@@ -14,5 +14,5 @@ InpCloseHour=23
 InpCloseMin=50
 InpMaxSpreadPts=0
 InpMagic=974311
-InpComment=BrkComp
+InpComment=GoldenArtu
 InpVerbose=true
