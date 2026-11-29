@@ -1,0 +1,53 @@
+{
+ "esito": "SCARTA",
+ "motivo": "nessuna leva porta il PF OOS a >= 1.05 con almeno 100 trade OOS; movimento lordo medio (-0.004R) inferiore ai costi (0.027R)",
+ "baseline_pf": 0.9254521850708377,
+ "baseline_oos_pf": 0.9080584180638577,
+ "n_leve_testate": 4,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long",
+   "n_is": 11894,
+   "pf_is": 0.9536427553242341,
+   "n_oos": 7943,
+   "pf_oos": 0.9259601948788346,
+   "lordo_medio_R": 0.003066899425451445,
+   "costo_medio_R": 0.02613146809426621,
+   "passa": false
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short [NON scelta su IS: solo informativa]",
+   "n_is": 11790,
+   "pf_is": 0.9213991418965021,
+   "n_oos": 7847,
+   "pf_oos": 0.8905688788021822,
+   "lordo_medio_R": -0.010332016390758569,
+   "costo_medio_R": 0.027292883336600512,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [16, 17, 18, 19] (server, scelta su IS)",
+   "n_is": 16056,
+   "pf_is": 0.964101861636308,
+   "n_oos": 10468,
+   "pf_oos": 0.9080062261134358,
+   "lordo_medio_R": 0.00271627688169232,
+   "costo_medio_R": 0.027415839371394562,
+   "passa": false
+  },
+  {
+   "leva": "solo_simboli_pf_is_ge_1",
+   "descrizione": "solo simboli con PF IS>=1: ['EURUSD', 'USDCHF']",
+   "n_is": 4606,
+   "pf_is": 1.0477484757278315,
+   "n_oos": 3104,
+   "pf_oos": 0.898858497900962,
+   "lordo_medio_R": 0.01706668916714337,
+   "costo_medio_R": 0.02289385928620932,
+   "passa": false
+  }
+ ]
+}
