@@ -1,12 +1,14 @@
 # MARCATORE_TESTER_GOLDENARTU_PORT_v1
-# Installa e COMPILA GoldenArtu.mq5 (+ preset) nel terminale PORTABLE C:\MT5_BCM_Tester2 (il principale puo restare aperto con l'ottimizzazione), poi lancia nel Strategy Tester XAUUSD 2024-07-10 -> 2026-11-01: A) tick reali, B) 1 minuto OHLC (calibrazione). Raccoglie report e journal in uno zip sul Desktop. Non apre ordini sul conto: gira SOLO nel tester. Si ferma se MT5 e aperto o se nel profilo ci sono EA attaccati ai grafici. Se la compilazione ha errori si ferma e ti mostra il log da allegare.
+# Installa e COMPILA GoldenArtu.mq5 (+ preset) nel terminale PORTABLE (C:\MT5_BCM_Tester2, altrimenti C:\MT5_BCM_Opt; il principale puo restare aperto), poi lancia nel Strategy Tester XAUUSD 2024-07-10 -> 2026-11-01: A) tick reali, B) 1 minuto OHLC (calibrazione). Raccoglie report e journal in uno zip sul Desktop. Non apre ordini sul conto: gira SOLO nel tester. Si ferma se MT5 e aperto o se nel profilo ci sono EA attaccati ai grafici. Se la compilazione ha errori si ferma e ti mostra il log da allegare.
 $ErrorActionPreference='Continue'; $INV=[Globalization.CultureInfo]::InvariantCulture
 function Fermo($m){ Write-Host ''; Write-Host ('FERMO: ' + $m) -ForegroundColor Red; Write-Host 'NIENTE E STATO AVVIATO.' -ForegroundColor Red; return }
 if($env:COMPUTERNAME -ne 'DESKTOP-H4D7CAJ'){ Fermo ('questa riga e per il PC di backtest DESKTOP-H4D7CAJ. Qui: ' + $env:COMPUTERNAME); return }
-$INST='C:\MT5_BCM_Tester2'; $EXE=Join-Path $INST 'terminal64.exe'
+$cand=@('C:\MT5_BCM_Tester2','C:\MT5_BCM_Opt'); if($env:GA_INST){ $cand=@($env:GA_INST) + $cand }; $INST=$null; foreach($c in $cand){ if((-not $INST) -and (Test-Path -LiteralPath (Join-Path $c 'terminal64.exe'))){ $INST=$c } }
+if(-not $INST){ Write-Host 'MT5 portable cercati e NON trovati: C:\MT5_BCM_Tester2, C:\MT5_BCM_Opt. Cartelle con terminal64.exe che vedo:' -ForegroundColor Yellow; foreach($r in @('C:\',[Environment]::GetFolderPath('Desktop'),(Join-Path $env:USERPROFILE 'Documents'),'D:\')){ if(Test-Path -LiteralPath $r){ foreach($d in @(Get-ChildItem -LiteralPath $r -Directory -ErrorAction SilentlyContinue)){ if(Test-Path -LiteralPath (Join-Path $d.FullName 'terminal64.exe')){ Write-Host ('   ' + $d.FullName) -ForegroundColor Yellow } } } }; Fermo 'nessun MT5 portable trovato: mandami lo screenshot di questa finestra.'; return }
+Write-Host ('Uso il terminale portable: ' + $INST) -ForegroundColor Cyan; $EXE=Join-Path $INST 'terminal64.exe'
 if(-not (Test-Path -LiteralPath $EXE)){ Fermo ('manca ' + $EXE); return }
 $vivi=@(Get-Process -Name terminal64 -ErrorAction SilentlyContinue | Where-Object { (-not $_.Path) -or $_.Path.StartsWith($INST + '\',[StringComparison]::OrdinalIgnoreCase) })
-if($vivi.Count -gt 0){ Fermo 'MT5 portable C:\MT5_BCM_Tester2 e APERTO: chiudilo (File > Esci) e rilancia.'; return }
+if($vivi.Count -gt 0){ Fermo 'MT5 portable e APERTO (vedi riga sopra): chiudilo (File > Esci) e rilancia.'; return }
 $DATI=$INST; $baseT=Join-Path $env:APPDATA 'MetaQuotes\Terminal'
 if(-not (Test-Path -LiteralPath (Join-Path $DATI 'MQL5'))){ Fermo ('non trovo la cartella MQL5 in ' + $DATI + ': non sembra un MT5 portable.'); return }
 $bs=Join-Path $DATI 'bases'; if(Test-Path -LiteralPath $bs){ Write-Host ('Server/storici presenti in ' + $bs + ': ' + ((Get-ChildItem -LiteralPath $bs -Directory | ForEach-Object { $_.Name }) -join ', ')) -ForegroundColor Cyan } else { Write-Host ('ATTENZIONE: nessuna cartella bases in ' + $DATI + ': il terminale potrebbe non avere mai scaricato storici.') -ForegroundColor Yellow }
