@@ -1,0 +1,4 @@
+{"deposito_test":80000,"rischio_pct":{"PROP":0.5,"MEDIO":0.9,"ALTO":1.3},"shield":{"daily_dd_interno_pct":4.0,"total_dd_interno_pct":8.0,"max_richieste_giorno":1500},
+ "periodi":{"IS":"2004-2014","OOS":"2015-2022","HO":"2023-2026 (aperto una volta)"},
+ "validatore":{"pf_is_min":1.25,"pf_oos_min":1.15,"min_trade":200,"anni_positivi_min":0.6,"plateau_vicini_min":0.8,"costi_x2_pf_min":1.1,"rango_casuale_pattern_min":95},
+ "contatore_prove":"obbligatorio, la soglia sale con il numero di candidati provati"}
