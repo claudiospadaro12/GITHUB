@@ -6,10 +6,10 @@
 //|  basso (forza 3, ultimi 60 giorni), OCO. SL = 1 ATR, TP = 3R.    |
 //|  Un solo trade al giorno, uscita a fine giornata (nessuna notte  |
 //|  ne weekend). Ora = ORA SERVER. DEMO / tester. Nessuna garanzia. |
-//|  v1.00 (30/11/2026)                                              |
+//|  v1.01 (30/11/2026): chiusura legata alla sessione del broker    |
 //+------------------------------------------------------------------+
 #property copyright "Progetto EA Aperture Mercati"
-#property version   "1.00"
+#property version   "1.01"
 #property strict
 
 #include <Trade/Trade.mqh>
@@ -34,6 +34,7 @@ input double InpRiskPercent   = 0.50;
 input group "=== Orari (ORA SERVER) e controlli ==="
 input int    InpCloseHour     = 23;      // chiude tutto e cancella gli ordini a questa ora server
 input int    InpCloseMin      = 50;
+input int    InpCloseBeforeMin= 10;      // chiude almeno N minuti PRIMA della fine della sessione di trading del simbolo (vale il piu presto fra i due orari)
 input int    InpMaxSpreadPts  = 0;       // 0 = nessun limite; solo per gli ingressi a mercato (gap)
 input long   InpMagic         = 974311;
 input string InpComment       = "GoldenArtu";
@@ -89,7 +90,25 @@ bool MyPosition(ulong &ticket,datetime &openT,double &openP,long &type,double &v
    return false;
   }
 
-int CountMyPending(const bool onlyOld,const datetime d0)
+// modo: 0 = tutti, 1 = solo dei giorni precedenti (< d0), 2 = solo di oggi (>= d0)
+int CountMyPositions(const int mode,const datetime d0)
+  {
+   int n=0;
+   for(int i=PositionsTotal()-1;i>=0;i--)
+     {
+      ulong tk=PositionGetTicket(i);
+      if(tk==0) continue;
+      if(PositionGetString(POSITION_SYMBOL)!=_Symbol) continue;
+      if(PositionGetInteger(POSITION_MAGIC)!=InpMagic) continue;
+      datetime t=(datetime)PositionGetInteger(POSITION_TIME);
+      if(mode==1 && t>=d0) continue;
+      if(mode==2 && t<d0) continue;
+      n++;
+     }
+   return n;
+  }
+
+int CountMyPending(const int mode,const datetime d0)
   {
    int n=0;
    for(int i=OrdersTotal()-1;i>=0;i--)
@@ -98,13 +117,15 @@ int CountMyPending(const bool onlyOld,const datetime d0)
       if(tk==0) continue;
       if(OrderGetString(ORDER_SYMBOL)!=_Symbol) continue;
       if(OrderGetInteger(ORDER_MAGIC)!=InpMagic) continue;
-      if(onlyOld && (datetime)OrderGetInteger(ORDER_TIME_SETUP)>=d0) continue;
+      datetime t=(datetime)OrderGetInteger(ORDER_TIME_SETUP);
+      if(mode==1 && t>=d0) continue;
+      if(mode==2 && t<d0) continue;
       n++;
      }
    return n;
   }
 
-void DeleteMyPending(const bool onlyOld,const datetime d0)
+void DeleteMyPending(const int mode,const datetime d0)
   {
    for(int i=OrdersTotal()-1;i>=0;i--)
      {
@@ -112,12 +133,14 @@ void DeleteMyPending(const bool onlyOld,const datetime d0)
       if(tk==0) continue;
       if(OrderGetString(ORDER_SYMBOL)!=_Symbol) continue;
       if(OrderGetInteger(ORDER_MAGIC)!=InpMagic) continue;
-      if(onlyOld && (datetime)OrderGetInteger(ORDER_TIME_SETUP)>=d0) continue;
-      if(!gTrade.OrderDelete(tk)) Say("cancellazione ordine fallita, errore "+IntegerToString(GetLastError()));
+      datetime t=(datetime)OrderGetInteger(ORDER_TIME_SETUP);
+      if(mode==1 && t>=d0) continue;
+      if(mode==2 && t<d0) continue;
+      if(!gTrade.OrderDelete(tk)) Say("cancellazione ordine fallita (riprovo), retcode "+IntegerToString((int)gTrade.ResultRetcode()));
      }
   }
 
-void CloseMyPositions(const bool onlyOld,const datetime d0)
+void CloseMyPositions(const int mode,const datetime d0)
   {
    for(int i=PositionsTotal()-1;i>=0;i--)
      {
@@ -125,9 +148,37 @@ void CloseMyPositions(const bool onlyOld,const datetime d0)
       if(tk==0) continue;
       if(PositionGetString(POSITION_SYMBOL)!=_Symbol) continue;
       if(PositionGetInteger(POSITION_MAGIC)!=InpMagic) continue;
-      if(onlyOld && (datetime)PositionGetInteger(POSITION_TIME)>=d0) continue;
-      if(!gTrade.PositionClose(tk)) Say("chiusura posizione fallita, errore "+IntegerToString(GetLastError()));
+      datetime t=(datetime)PositionGetInteger(POSITION_TIME);
+      if(mode==1 && t>=d0) continue;
+      if(mode==2 && t<d0) continue;
+      if(!gTrade.PositionClose(tk)) Say("chiusura posizione fallita (riprovo), retcode "+IntegerToString((int)gTrade.ResultRetcode()));
      }
+  }
+
+// orario di chiusura di oggi: il piu presto fra InpCloseHour:InpCloseMin e (fine sessione di trading del simbolo - InpCloseBeforeMin)
+datetime TodayCloseTime(const datetime d0)
+  {
+   datetime c=d0+InpCloseHour*3600+InpCloseMin*60;
+   MqlDateTime dt; TimeToStruct(d0,dt);
+   datetime from,to; int best=-1;
+   for(int k=0;k<10;k++)
+     {
+      if(!SymbolInfoSessionTrade(_Symbol,(ENUM_DAY_OF_WEEK)dt.day_of_week,k,from,to)) break;
+      int e=(int)(to-0);            // secondi dalla mezzanotte
+      if(e<=0) e=86400;
+      if(e>best) best=e;
+     }
+   if(best>0)
+     {
+      datetime cs=d0+best-InpCloseBeforeMin*60;
+      if(cs<c) c=cs;
+     }
+   else
+     {
+      datetime cf=d0+21*3600+50*60;   // sessione non leggibile: prudenza, prima della chiusura invernale e di quella estiva
+      if(cf<c) c=cf;
+     }
+   return c;
   }
 
 // true se oggi (da d0 in poi) c'e gia stato un ingresso col nostro magic (utile se l'EA riparte a meta giornata)
@@ -150,17 +201,17 @@ bool TradedSince(const datetime d0)
 void NewDay(const datetime d0)
   {
    gDay=d0; gPlaced=false; gTraded=false; gAdjusted=false; gClosed=false; gSlDist=0.0;
-   gCloseT=d0+InpCloseHour*3600+InpCloseMin*60;
+   gCloseT=TodayCloseTime(d0);
    // residui dei giorni precedenti
-   CloseMyPositions(true,d0);
-   DeleteMyPending(true,d0);
+   CloseMyPositions(1,d0);
+   DeleteMyPending(1,d0);
 
    MqlDateTime dt; TimeToStruct(d0,dt);
    if(dt.day_of_week<1 || dt.day_of_week>5){ gPlaced=true; return; }
 
    // se l'EA riparte a meta giornata e c'e gia qualcosa di oggi, non si rifa nulla
    ulong tk; datetime ot; double op; long ty; double vv;
-   if(MyPosition(tk,ot,op,ty,vv) || CountMyPending(false,d0)>0 || TradedSince(d0))
+   if(CountMyPositions(2,d0)>0 || CountMyPending(2,d0)>0 || TradedSince(d0))
      { gPlaced=true; gTraded=true; gAdjusted=true; return; }
 
    int need=InpPivotLookback+InpPivotStrength*2+InpAtrPeriod+5;
@@ -202,8 +253,8 @@ void NewDay(const datetime d0)
    if(hasL && ll>=C[0]) hasL=false;   // e quello di vendita sotto
 
    if(InpVerbose)
-      PrintFormat("BRKCOMP_DAY;%s;atr=%.3f;rng=%.3f;ratio=%.3f;filtro=%d;hh=%s;ll=%s;chiusuraIeri=%.3f",
-                  TimeToString(d0,TIME_DATE),atr,rng,(atr>0?rng/atr:0.0),(int)filt,(hasH?DoubleToString(hh,_Digits):"-"),(hasL?DoubleToString(ll,_Digits):"-"),C[0]);
+      PrintFormat("BRKCOMP_DAY;%s;atr=%.3f;rng=%.3f;ratio=%.3f;filtro=%d;hh=%s;ll=%s;chiusuraIeri=%.3f;chiusuraEA=%s",
+                  TimeToString(d0,TIME_DATE),atr,rng,(atr>0?rng/atr:0.0),(int)filt,(hasH?DoubleToString(hh,_Digits):"-"),(hasL?DoubleToString(ll,_Digits):"-"),C[0],TimeToString(gCloseT,TIME_MINUTES));
 
    if(!filt || atr<=0 || (!hasH && !hasL)){ gPlaced=true; return; }
    if(TimeCurrent()>=gCloseT){ gPlaced=true; return; }
@@ -220,7 +271,7 @@ void NewDay(const datetime d0)
         {
          if(InpMaxSpreadPts>0 && spread>InpMaxSpreadPts){ Say("gap: spread troppo largo, salto"); gPlaced=true; return; }
          double lots=CalcLots(true,ask,gSlDist);
-         if(gTrade.Buy(lots,_Symbol,0.0,NormP(ask-gSlDist),NormP(ask+InpTpR*gSlDist),InpComment+" Buy")){ gTraded=true; DeleteMyPending(false,d0); Say("ingresso a mercato BUY (gap sopra il livello)"); gPlaced=true; return; }
+         if(gTrade.Buy(lots,_Symbol,0.0,NormP(ask-gSlDist),NormP(ask+InpTpR*gSlDist),InpComment+" Buy")){ gTraded=true; DeleteMyPending(0,d0); Say("ingresso a mercato BUY (gap sopra il livello)"); gPlaced=true; return; }
          Say("BUY a mercato fallito, errore "+IntegerToString(GetLastError()));
         }
       else if(hh-ask>=stopsLvl+pt)
@@ -238,7 +289,7 @@ void NewDay(const datetime d0)
         {
          if(InpMaxSpreadPts>0 && spread>InpMaxSpreadPts){ Say("gap: spread troppo largo, salto"); gPlaced=true; return; }
          double lots=CalcLots(false,bid,gSlDist);
-         if(gTrade.Sell(lots,_Symbol,0.0,NormP(bid+gSlDist),NormP(bid-InpTpR*gSlDist),InpComment+" Sell")){ gTraded=true; DeleteMyPending(false,d0); Say("ingresso a mercato SELL (gap sotto il livello)"); gPlaced=true; return; }
+         if(gTrade.Sell(lots,_Symbol,0.0,NormP(bid+gSlDist),NormP(bid-InpTpR*gSlDist),InpComment+" Sell")){ gTraded=true; DeleteMyPending(0,d0); Say("ingresso a mercato SELL (gap sotto il livello)"); gPlaced=true; return; }
          Say("SELL a mercato fallito, errore "+IntegerToString(GetLastError()));
         }
       else if(bid-ll>=stopsLvl+pt)
@@ -257,10 +308,11 @@ void Manage()
   {
    ulong tk; datetime ot; double op; long ty; double vv;
    bool has=MyPosition(tk,ot,op,ty,vv);
-   if(has && !gTraded){ gTraded=true; }
-   if(has)
+   bool today=(has && ot>=gDay);
+   if(today && !gTraded){ gTraded=true; }
+   if(today)
      {
-      DeleteMyPending(false,gDay);   // OCO: l'altro ordine non serve piu
+      DeleteMyPending(0,gDay);   // OCO: l'altro ordine non serve piu
       if(!gAdjusted && gSlDist>0.0)
         {
          bool buy=(ty==POSITION_TYPE_BUY);
@@ -275,12 +327,20 @@ void Manage()
          gAdjusted=true;
         }
      }
-   // fine giornata
+   // residui dei giorni precedenti (es. chiusura fallita perche il mercato era chiuso): si riprova una volta al minuto
+   static datetime lastSweep=0;
+   if(TimeCurrent()-lastSweep>=60)
+     {
+      lastSweep=TimeCurrent();
+      if(CountMyPositions(1,gDay)>0) CloseMyPositions(1,gDay);
+      if(CountMyPending(1,gDay)>0)   DeleteMyPending(1,gDay);
+     }
+   // fine giornata: si riprova finche non e tutto chiuso
    if(!gClosed && TimeCurrent()>=gCloseT)
      {
-      CloseMyPositions(false,gDay);
-      DeleteMyPending(false,gDay);
-      gClosed=true;
+      CloseMyPositions(0,gDay);
+      DeleteMyPending(0,gDay);
+      if(CountMyPositions(0,gDay)==0 && CountMyPending(0,gDay)==0) gClosed=true;
      }
   }
 

@@ -12,6 +12,7 @@ InpLots=0.10
 InpRiskPercent=0.50
 InpCloseHour=23
 InpCloseMin=50
+InpCloseBeforeMin=10
 InpMaxSpreadPts=0
 InpMagic=974311
 InpComment=GoldenArtu
