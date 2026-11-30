@@ -8,10 +8,11 @@ if(-not $INST){ Write-Host 'MT5 portable cercati e NON trovati: C:\MT5_BCM_Teste
 Write-Host ('Uso il terminale portable: ' + $INST) -ForegroundColor Cyan; $EXE=Join-Path $INST 'terminal64.exe'
 if(-not (Test-Path -LiteralPath $EXE)){ Fermo ('manca ' + $EXE); return }
 $vivi=@(Get-Process -Name terminal64 -ErrorAction SilentlyContinue | Where-Object { (-not $_.Path) -or $_.Path.StartsWith($INST + '\',[StringComparison]::OrdinalIgnoreCase) })
-if($vivi.Count -gt 0){ Fermo 'MT5 portable e APERTO (vedi riga sopra): chiudilo (File > Esci) e rilancia.'; return }
-$DATI=$INST; $baseT=Join-Path $env:APPDATA 'MetaQuotes\Terminal'
-if(-not (Test-Path -LiteralPath (Join-Path $DATI 'MQL5'))){ Fermo ('non trovo la cartella MQL5 in ' + $DATI + ': non sembra un MT5 portable.'); return }
-$bs=Join-Path $DATI 'bases'; if(Test-Path -LiteralPath $bs){ Write-Host ('Server/storici presenti in ' + $bs + ': ' + ((Get-ChildItem -LiteralPath $bs -Directory | ForEach-Object { $_.Name }) -join ', ')) -ForegroundColor Cyan } else { Write-Host ('ATTENZIONE: nessuna cartella bases in ' + $DATI + ': il terminale potrebbe non avere mai scaricato storici.') -ForegroundColor Yellow }
+if($vivi.Count -gt 0){ Fermo 'il terminale scelto (vedi riga sopra) e APERTO: chiudilo (File > Esci) e rilancia.'; return }
+$PORT=Test-Path -LiteralPath (Join-Path $INST 'MQL5'); $PF=$(if($PORT){'/portable '}else{''}); $DATI=$null; $baseT=Join-Path $env:APPDATA 'MetaQuotes\Terminal'
+if($PORT){ $DATI=$INST } else { foreach($o in @(Get-ChildItem -LiteralPath $baseT -Directory -ErrorAction SilentlyContinue)){ $of=Join-Path $o.FullName 'origin.txt'; if(Test-Path -LiteralPath $of){ $c0=((Get-Content -LiteralPath $of -Raw -Encoding Unicode) -replace '[\r\n\0]','').Trim(); if($c0 -ieq $INST){ $DATI=$o.FullName } } } }
+if(-not $DATI){ Fermo ('non trovo i dati di ' + $INST + ': ne cartella MQL5 dentro (portable) ne origin.txt in AppData (installazione normale). Mandami lo screenshot.'); return }
+Write-Host ('Modo: ' + $(if($PORT){'portable'}else{'installazione normale'}) + '; cartella dati ' + $DATI) -ForegroundColor Cyan; $bs=Join-Path $DATI 'bases'; if(Test-Path -LiteralPath $bs){ Write-Host ('Server/storici presenti: ' + ((Get-ChildItem -LiteralPath $bs -Directory | ForEach-Object { $_.Name }) -join ', ')) -ForegroundColor Cyan } else { Write-Host 'ATTENZIONE: nessuna cartella bases: il terminale potrebbe non avere mai scaricato storici.' -ForegroundColor Yellow }
 [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
 $MEE=Join-Path $INST 'metaeditor64.exe'; if(-not (Test-Path -LiteralPath $MEE)){ Fermo ('manca ' + $MEE); return }
 $PIN='3444c618acee6e74c3d4245bf3d3c1e85f53d270'; $stamp=(Get-Date).ToString('yyyyMMdd_HHmmss',$INV)
@@ -22,7 +23,7 @@ foreach($x in $FILES){ $tmp=Join-Path $W0 ([IO.Path]::GetFileName($x.dst)); New-
 $SET='GoldenArtu_XAUUSD_ref.set'; $mq5=$FILES[0].dst; $ex5=[IO.Path]::ChangeExtension($mq5,'.ex5'); Remove-Item -LiteralPath $ex5 -Force -ErrorAction SilentlyContinue
 $desk=[Environment]::GetFolderPath('Desktop'); $od=Join-Path $desk 'ABTG_RISULTATI'; New-Item -ItemType Directory -Force -Path $od | Out-Null
 $clog=Join-Path $od ('GOLDENARTU_compilazione_' + $stamp + '.log')
-[void](Start-Process -FilePath $MEE -ArgumentList ('/portable /compile:"' + $mq5 + '" /include:"' + (Join-Path $DATI 'MQL5') + '" /log:"' + $clog + '"') -PassThru -Wait)
+[void](Start-Process -FilePath $MEE -ArgumentList ($PF + '/compile:"' + $mq5 + '" /include:"' + (Join-Path $DATI 'MQL5') + '" /log:"' + $clog + '"') -PassThru -Wait)
 $esito='NESSUN LOG'; if(Test-Path -LiteralPath $clog){ $b=[IO.File]::ReadAllBytes($clog); $tx=$(if($b.Length -ge 2 -and $b[0] -eq 255 -and $b[1] -eq 254){ [Text.Encoding]::Unicode.GetString($b) } else { [Text.Encoding]::UTF8.GetString($b) }); $m=[regex]::Match($tx,'Result:\s*(\d+) errors?,\s*(\d+) warnings?'); if($m.Success){ $esito=('errori ' + $m.Groups[1].Value + ', avvisi ' + $m.Groups[2].Value) }; ($tx -split "`r?`n" | Where-Object { $_ -match 'error' } | Select-Object -First 25) | ForEach-Object { Write-Host $_ -ForegroundColor Red } }
 if(-not ((Test-Path -LiteralPath $ex5) -and $esito -match 'errori 0')){ Write-Host ('COMPILAZIONE NON RIUSCITA (' + $esito + '): NIENTE TEST. Allega il log qui sotto.') -ForegroundColor Red; Write-Host $clog -ForegroundColor Black -BackgroundColor Yellow; try { if(Test-Path -LiteralPath $clog){ Start-Process explorer.exe -ArgumentList ('/select,"' + $clog + '"') } } catch { }; return }
 Write-Host ('COMPILATO: ' + $esito) -ForegroundColor Green
@@ -41,7 +42,7 @@ function Corsa($model,$tag,$minuti){
   $L=@('[Tester]','Expert=GoldenArtu',('ExpertParameters=' + $SET),'Symbol=XAUUSD','Period=H1','Optimization=0',('Model=' + $model),'FromDate=2024.07.10','ToDate=2026.11.01','ForwardMode=0','Deposit=100000','Currency=EUR','Leverage=100','ExecutionMode=0','Visual=0',('Report=' + $rep),'ReplaceReport=1','ShutdownTerminal=1')
   Set-Content -LiteralPath $iniRun -Value ($L -join "`r`n") -Encoding Unicode
   Write-Host ('Avvio la corsa ' + $tag + ' (modello ' + $model + ')...') -ForegroundColor Cyan
-  $t0=Get-Date; $p=Start-Process -FilePath $EXE -ArgumentList ('/portable /config:"' + $iniRun + '"') -PassThru; $scad=(Get-Date).AddMinutes($minuti); $ult=Get-Date
+  $t0=Get-Date; $p=Start-Process -FilePath $EXE -ArgumentList ($PF + '/config:"' + $iniRun + '"') -PassThru; $scad=(Get-Date).AddMinutes($minuti); $ult=Get-Date
   while(-not $p.HasExited -and (Get-Date) -lt $scad){ Start-Sleep -Seconds 10; if(((Get-Date) - $ult).TotalSeconds -ge 60){ Write-Host ('  ... ' + $tag + ' in corso da ' + [int]((Get-Date) - $t0).TotalMinutes + ' min'); $ult=Get-Date } }
   if(-not $p.HasExited){ Write-Host ('ATTENZIONE: la corsa ' + $tag + ' non e finita entro ' + $minuti + ' minuti. NON chiudo il terminale: guardalo a mano.') -ForegroundColor Yellow; $script:ok=$false }
   foreach($dir in @($DATI,$INST)){ foreach($f in @(Get-ChildItem -LiteralPath $dir -Filter ($rep + '*') -File -ErrorAction SilentlyContinue)){ Copy-Item -LiteralPath $f.FullName -Destination $raccolta -Force } }
