@@ -1,5 +1,5 @@
 //+------------------------------------------------------------------+
-//| PropFirmShield.mqh  v1.00 (30/11/2026)  - EA FACTORY, modulo comune |
+//| PropFirmShield.mqh  v1.01 (01/12/2026): nel tester cancella le variabili globali EAF_ all'avvio (niente HALT ereditato fra prove). v1.00 30/11/2026  - EA FACTORY, modulo comune |
 //| Claudio - EA proprietari. Uso in ogni EA:                          |
 //|   #include <EAF/PropFirmShield.mqh>                                |
 //|   CPropShield shield;                                              |
@@ -69,6 +69,7 @@ public:
       m_magic=magic; m_req=0; m_haltDay=false; m_haltTotal=false;
       m_t.SetExpertMagicNumber(magic); m_t.SetTypeFillingBySymbol(_Symbol); m_t.SetDeviationInPoints(30);
       m_gv="EAF_"+(string)AccountInfoInteger(ACCOUNT_LOGIN)+"_";
+      if(MQLInfoInteger(MQL_TESTER)) GlobalVariablesDeleteAll(m_gv);   // tester: ogni prova parte pulita (in reale lo stato HALT resta di proposito)
       m_init=InpShInitBalance;
       if(m_init<=0){ if(GlobalVariableCheck(m_gv+"INIT")) m_init=Key("INIT"); else { m_init=AccountInfoDouble(ACCOUNT_BALANCE); Put("INIT",m_init); } }
       m_haltTotal=(GlobalVariableCheck(m_gv+"HALTT") && Key("HALTT")>0);
