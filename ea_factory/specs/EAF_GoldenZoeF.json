@@ -1,0 +1,6 @@
+{"name":"EAF_GoldenZoeF","version":"1.00","magic":975001,"comment":"EAF GZF","main":{"tf":"H4","atr_period":14},
+ "entry":{"type":"donchian","n":55,"p1":0.0,"p2":0.0},"sides":{"long":true,"short":false},
+ "exit":{"stop_atr":3.0,"trail_atr":3.0,"tp_r":0.0,"time_bars":0},"filters":[],"reentry":1,
+ "tunable":["entry.n","exit.stop_atr","exit.trail_atr"],
+ "shield":{"risk_pct":0.5,"daily_dd_pct":4.0,"total_dd_pct":8.0,"friday_close_hr":20},
+ "note":"Pilota 1: deve riprodurre GoldenZoe_H4 v1.14 (oro H4 long, canale 55, SL 3 ATR, trail 3 ATR, venerdi 20:00, rientro solo su nuovo breakout)."}

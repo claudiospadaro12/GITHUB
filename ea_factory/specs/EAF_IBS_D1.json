@@ -1,0 +1,50 @@
+{
+ "name": "EAF_IBS_D1",
+ "version": "1.00",
+ "magic": 975002,
+ "comment": "EAF IBS",
+ "main": {
+  "tf": "D1",
+  "atr_period": 14
+ },
+ "entry": {
+  "type": "ibs",
+  "n": 0,
+  "p1": 0.2,
+  "p2": 1.1
+ },
+ "sides": {
+  "long": true,
+  "short": false
+ },
+ "exit": {
+  "stop_atr": 2.0,
+  "trail_atr": 0.0,
+  "tp_r": 0.0,
+  "time_bars": 1
+ },
+ "filters": [
+  {
+   "type": "trend_ema",
+   "tf": "D1",
+   "period": 200,
+   "lookback": 0,
+   "p1": 0.0,
+   "p2": 0.0
+  }
+ ],
+ "reentry": 0,
+ "tunable": [
+  "entry.p1",
+  "exit.stop_atr",
+  "exit.time_bars",
+  "filters.f0.period"
+ ],
+ "shield": {
+  "risk_pct": 0.5,
+  "daily_dd_pct": 4.0,
+  "total_dd_pct": 8.0
+ },
+ "note": "Pilota 2: mean reversion IBS D1 con filtro EMA200 su indice (NASUSD_EXT). Famiglia nota: 5 celle su 24 passavano i cancelli di PF ma erano al 72-91% del controllo casuale (28/11): il tribunale deve SCARTARE.",
+ "wait_after_exit": false
+}

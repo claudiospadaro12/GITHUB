@@ -1,5 +1,5 @@
 //+------------------------------------------------------------------+
-//| PropFirmShield.mqh  v1.01 (01/12/2026): nel tester cancella le variabili globali EAF_ all'avvio (niente HALT ereditato fra prove). v1.00 30/11/2026  - EA FACTORY, modulo comune |
+//| PropFirmShield.mqh  v1.02 (01/12/2026): TakeFridayClosed(), CloseOwn(), Modify per ticket, messaggio 'ingresso saltato' una volta al giorno. v1.01 (01/12/2026): nel tester cancella le variabili globali EAF_ all'avvio (niente HALT ereditato fra prove). v1.00 30/11/2026  - EA FACTORY, modulo comune |
 //| Claudio - EA proprietari. Uso in ogni EA:                          |
 //|   #include <EAF/PropFirmShield.mqh>                                |
 //|   CPropShield shield;                                              |
@@ -37,6 +37,8 @@ private:
    double   m_dayRef;
    bool     m_haltDay, m_haltTotal;
    int      m_req;
+   bool     m_friClosed;
+   datetime m_skipDay;
    string   m_gv;
    string   Tag(){ return "[EAF "+(string)m_magic+"] "; }
    double   Key(const string n){ return GlobalVariableGet(m_gv+n); }
@@ -66,7 +68,7 @@ private:
 public:
    bool Init(const long magic)
      {
-      m_magic=magic; m_req=0; m_haltDay=false; m_haltTotal=false;
+      m_magic=magic; m_req=0; m_haltDay=false; m_haltTotal=false; m_friClosed=false; m_skipDay=0;
       m_t.SetExpertMagicNumber(magic); m_t.SetTypeFillingBySymbol(_Symbol); m_t.SetDeviationInPoints(30);
       m_gv="EAF_"+(string)AccountInfoInteger(ACCOUNT_LOGIN)+"_";
       if(MQLInfoInteger(MQL_TESTER)) GlobalVariablesDeleteAll(m_gv);   // tester: ogni prova parte pulita (in reale lo stato HALT resta di proposito)
@@ -98,7 +100,7 @@ public:
       if(m_haltDay) { if(HasOwn()) CloseAll(); return false; }
       if(InpShFridayCloseHr>=0)
         { MqlDateTime d; TimeToStruct(TimeCurrent(),d);
-          if(d.day_of_week==5 && d.hour>=InpShFridayCloseHr){ if(HasOwn()) CloseAll(); } }
+          if(d.day_of_week==5 && d.hour>=InpShFridayCloseHr){ if(HasOwn()){ CloseAll(); m_friClosed=true; } } }
       return true;
      }
    bool InSession()
@@ -145,12 +147,17 @@ public:
       double price=buy?SymbolInfoDouble(_Symbol,SYMBOL_ASK):SymbolInfoDouble(_Symbol,SYMBOL_BID);
       double rm; double lot=Lots(buy,price,MathAbs(price-sl),rm); if(lot<=0){ Print(Tag(),"lotto non valido o rischio minimo troppo alto"); return false; }
       double eq=AccountInfoDouble(ACCOUNT_EQUITY);
-      if((m_dayRef-eq)+rm>DailyLimitMoney() || (eq-rm)<=TotalFloor()){ Print(Tag(),"ingresso saltato: il rischio non entra nei limiti residui"); return false; }
+      if((m_dayRef-eq)+rm>DailyLimitMoney() || (eq-rm)<=TotalFloor()){ if(m_skipDay!=m_dayKey){ Print(Tag(),"ingresso saltato: il rischio non entra nei limiti residui (messaggio una volta al giorno)"); m_skipDay=m_dayKey; } return false; }
       string cm=comment; StringReplace(cm,";"," "); if(StringLen(cm)>24) cm=StringSubstr(cm,0,24);
       m_req++;
       return buy ? m_t.Buy(lot,_Symbol,0,sl,tp,cm) : m_t.Sell(lot,_Symbol,0,sl,tp,cm);
      }
    bool Modify(const double sl,const double tp)
      { if(sl<=0) return false; m_req++; return m_t.PositionModify(_Symbol,sl,tp); }
+   bool Modify(const ulong ticket,const double sl,const double tp)
+     { if(sl<=0) return false; m_req++; return m_t.PositionModify(ticket,sl,tp); }
+   void CloseOwn(){ CloseAll(); }
+   bool TakeFridayClosed(){ bool r=m_friClosed; m_friClosed=false; return r; }
+   long Magic(){ return m_magic; }
    int  Requests(){ return m_req; }
   };
