@@ -30,8 +30,21 @@ def trades(p):
         lato = 'sell' if tp == 'buy' else 'buy'          # il deal di uscita ha il tipo opposto
         if not ap[lato]: continue
         a = ap[lato].pop(0)
-        out.append(dict(apre=a[0], chiude=ts, lato='long' if lato == 'buy' else 'short', vol=a[1], px_in=a[2], px_out=px, netto=pr + com + a[3] + sw))
+        out.append(dict(apre=a[0], chiude=ts, lato='long' if lato == 'buy' else 'short', vol=a[1], px_in=a[2], px_out=px, netto=pr + com + a[3] + sw, lordo=pr, comm=com + a[3], swap=sw))
     return pd.DataFrame(out)
+
+def ripesa(df, swap_pct=None, costo_pct=0.0):
+    """Sostituisce lo swap del tester (spec ODIERNA applicata a prezzi vecchi) con un modello % annuo del nozionale (long: swap_pct, short: 0)
+    e aggiunge un costo % del nozionale per giro (spread di simboli custom a spread 0). Nozionale = vol * contratto * prezzo; il contratto e ricavato dai deal."""
+    if df is None or len(df) == 0: return df
+    d = df.copy(); dif = np.where(d.lato == 'long', d.px_out - d.px_in, d.px_in - d.px_out)
+    ok = np.abs(dif * d.vol.values) > 1e-9
+    cs = np.nanmedian((d.lordo.values[ok]) / (dif[ok] * d.vol.values[ok])) if ok.any() else 1.0
+    giorni = (d.chiude - d.apre).dt.total_seconds() / 86400.0; nozionale = d.vol * cs * d.px_in
+    sw = 0.0 if swap_pct is None else np.where(d.lato == 'long', swap_pct / 360.0 * giorni * nozionale, 0.0)
+    d['netto'] = d.lordo + d.comm - sw - costo_pct / 100.0 * nozionale
+    if swap_pct is None: d['netto'] = d.lordo + d.comm + d.swap - costo_pct / 100.0 * nozionale
+    return d
 
 def metriche(df, costo_extra=0.0):
     if df is None or len(df) == 0: return dict(n=0)

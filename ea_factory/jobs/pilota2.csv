@@ -1,0 +1,4 @@
+name;expert;symbol;period;from;to;model;deposit;inputs
+P2_IBS_IS;EAF\EAF_IBS_D1.ex5;NASUSD_EXT;D1;2010.01.01;2017.12.31;1;80000;InpShRiskPct=0.5|InpShDailyDDPct=99|InpShTotalDDPct=99
+P2_IBS_OOS;EAF\EAF_IBS_D1.ex5;NASUSD_EXT;D1;2018.01.01;2022.12.31;1;80000;InpShRiskPct=0.5|InpShDailyDDPct=99|InpShTotalDDPct=99
+P2_IBS_HO;EAF\EAF_IBS_D1.ex5;NASUSD_EXT;D1;2023.01.01;2026.11.01;1;80000;InpShRiskPct=0.5|InpShDailyDDPct=99|InpShTotalDDPct=99
