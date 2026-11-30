@@ -17,7 +17,8 @@ function LeggiCfg($d){ $r=@{}; $f=Join-Path $d 'config\common.ini'; if(Test-Path
 $acc=LeggiCfg $DATI; $fonte='del terminale scelto'
 if((-not $acc['Login']) -or (-not $acc['Server'])){ $MAIN='C:\Program Files\BCM Markets MT5 Terminal'; foreach($o in @(Get-ChildItem -LiteralPath $baseT -Directory -ErrorAction SilentlyContinue)){ $of=Join-Path $o.FullName 'origin.txt'; if(Test-Path -LiteralPath $of){ $c0=((Get-Content -LiteralPath $of -Raw -Encoding Unicode) -replace '[\r\n\0]','').Trim(); if($c0 -ieq $MAIN){ $acc=LeggiCfg $o.FullName; $fonte='copiato dal terminale principale' } } } }
 if((-not $acc['Login']) -or (-not $acc['Server'])){ Fermo 'non trovo Login e Server in nessun config\common.ini: apri il terminale scelto, accedi al conto demo BCM con Salva password e rilancia.'; return }
-Write-Host ('Conto per il tester: ' + $acc['Login'] + ' su ' + $acc['Server'] + ' (' + $fonte + '); la password e quella salvata nel terminale.') -ForegroundColor Cyan
+Write-Host ('Conto per il tester: ' + $acc['Login'] + ' su ' + $acc['Server'] + ' (' + $fonte + ').') -ForegroundColor Cyan
+$ss=Read-Host ('Password del conto demo ' + $acc['Login'] + ' (resta SOLO su questo PC: non viene scritta nello zip ne inviata; il file di configurazione temporaneo viene cancellato a fine corsa. Invio vuoto = provo con quella salvata nel terminale)') -AsSecureString; $pw=''; if($ss.Length -gt 0){ $pw=[Runtime.InteropServices.Marshal]::PtrToStringAuto([Runtime.InteropServices.Marshal]::SecureStringToBSTR($ss)) }
 [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
 $MEE=Join-Path $INST 'metaeditor64.exe'; if(-not (Test-Path -LiteralPath $MEE)){ Fermo ('manca ' + $MEE); return }
 $PIN='3444c618acee6e74c3d4245bf3d3c1e85f53d270'; $stamp=(Get-Date).ToString('yyyyMMdd_HHmmss',$INV)
@@ -45,6 +46,7 @@ $script:ok=$true
 function Corsa($model,$tag,$minuti){
   $rep='GOLDENARTU_' + $tag + '_' + $stamp; $iniRun=Join-Path $W ('goldenartu_' + $tag + '_' + $stamp + '.ini')
   $L=@('[Common]',('Login=' + $acc['Login']),('Server=' + $acc['Server']),'[Tester]','Expert=GoldenArtu',('ExpertParameters=' + $SET),'Symbol=XAUUSD','Period=H1','Optimization=0',('Model=' + $model),'FromDate=2024.07.10','ToDate=2026.11.01','ForwardMode=0','Deposit=100000','Currency=EUR','Leverage=100','ExecutionMode=0','Visual=0',('Report=' + $rep),'ReplaceReport=1','ShutdownTerminal=1')
+  if($pw){ $L=@($L[0..2]) + @('Password=' + $pw) + @($L[3..($L.Count-1)]) }
   Set-Content -LiteralPath $iniRun -Value ($L -join "`r`n") -Encoding Unicode
   Write-Host ('Avvio la corsa ' + $tag + ' (modello ' + $model + ')...') -ForegroundColor Cyan
   $t0=Get-Date; $p=Start-Process -FilePath $EXE -ArgumentList ($PF + '/config:"' + $iniRun + '"') -PassThru; $scad=(Get-Date).AddMinutes($minuti); $ult=Get-Date
@@ -52,7 +54,7 @@ function Corsa($model,$tag,$minuti){
   if(-not $p.HasExited){ Write-Host ('ATTENZIONE: la corsa ' + $tag + ' non e finita entro ' + $minuti + ' minuti. NON chiudo il terminale: guardalo a mano.') -ForegroundColor Yellow; $script:ok=$false }
   foreach($dir in @($DATI,$INST)){ foreach($f in @(Get-ChildItem -LiteralPath $dir -Filter ($rep + '*') -File -ErrorAction SilentlyContinue)){ Copy-Item -LiteralPath $f.FullName -Destination $raccolta -Force } }
   $logs=Join-Path $DATI 'Tester'; foreach($lg in @(Get-ChildItem -LiteralPath $logs -Recurse -Filter '*.log' -File -ErrorAction SilentlyContinue | Where-Object { $_.LastWriteTime -ge $t0 -and $_.Directory.Name -eq 'logs' })){ Copy-Item -LiteralPath $lg.FullName -Destination (Join-Path $raccolta ('journal_' + $tag + '_' + $lg.Directory.Parent.Name + '_' + $lg.Name)) -Force }
-  Copy-Item -LiteralPath $iniRun -Destination $raccolta -Force
+  ($L | Where-Object { $_ -notlike 'Password=*' }) | Set-Content -LiteralPath (Join-Path $raccolta (Split-Path $iniRun -Leaf)) -Encoding Unicode; Remove-Item -LiteralPath $iniRun -Force -ErrorAction SilentlyContinue
 }
 Corsa 4 'TICK' 420
 if($script:ok){ Corsa 1 'M1' 60 }
