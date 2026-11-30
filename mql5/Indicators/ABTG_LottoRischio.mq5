@@ -4,12 +4,14 @@
 //|  del saldo, per il simbolo del grafico. Non apre ordini.          |
 //|  Si mette sul grafico come indicatore: convive con qualsiasi EA   |
 //|  (sta sotto la scritta dell'EA, InpTopOffset).                    |
+//|  Tasto UNICO: disegna linee rosse tratteggiate (Supertrend, EMA200, |
+//|  massimi/minimi di notte, giorno, settimana, mese, numeri tondi).  |
 //|  Il lotto dipende dalla distanza dello stop: due modi (tasto):    |
 //|  PUNTI (1 punto = SYMBOL_POINT, oro di solito 0,01 USD) oppure    |
 //|  ATR x moltiplicatore (es. 1, 2, 3 come SL della Bulge).          |
 //+------------------------------------------------------------------+
 #property copyright "ABTG"
-#property version   "1.10"
+#property version   "1.20"
 #property strict
 #property indicator_chart_window
 #property indicator_plots   0
@@ -22,6 +24,22 @@ input double InpFixedBase       = 0;     // base fissa (es. capitale iniziale de
 input int    InpAtrPeriod       = 14;    // periodo ATR per lo SL in ATR
 input ENUM_TIMEFRAMES InpAtrTF  = PERIOD_CURRENT; // timeframe ATR (CURRENT = quello del grafico)
 input double InpDefaultAtrMult  = 3.0;   // moltiplicatore ATR iniziale (SL = ATR x moltiplicatore)
+input bool   InpShowST          = true;  // tasto UNICO: mostra i Supertrend (H1, H4, D1, W1)
+input bool   InpShowEMA         = true;  // tasto UNICO: mostra la EMA 200 (H1, H4, D1, W1)
+input bool   InpShowLevels      = true;  // tasto UNICO: mostra notte, giorno prec., settimana, mese
+input bool   InpShowRound       = true;  // tasto UNICO: mostra i numeri tondi vicini
+input int    InpST1Per          = 10;    // Supertrend 1: periodo ATR
+input double InpST1Mult         = 3.0;   // Supertrend 1: moltiplicatore
+input int    InpST2Per          = 11;    // Supertrend 2: periodo ATR
+input double InpST2Mult         = 2.0;   // Supertrend 2: moltiplicatore
+input int    InpST3Per          = 12;    // Supertrend 3: periodo ATR
+input double InpST3Mult         = 1.0;   // Supertrend 3: moltiplicatore
+input int    InpEmaPeriod       = 200;   // periodo EMA
+input int    InpNightStartHour  = 22;    // inizio notte (ora SERVER)
+input int    InpNightEndHour    = 8;     // fine notte (ora SERVER)
+input double InpRoundStep       = 0;     // passo numeri tondi in prezzo (0 = automatico)
+input color  InpLineColor       = clrRed;// colore delle linee
+input int    InpLabelSize       = 8;     // dimensione testo delle etichette
 input color  InpColBack         = C'28,30,38';
 input color  InpColBtn          = C'58,62,78';
 input color  InpColBtnSel       = C'0,122,204';
@@ -40,6 +58,11 @@ double g_sl   = 500.0;   // stop in punti per il simbolo corrente
 int    g_slmode = 0;     // 0 = SL in punti, 1 = SL in ATR
 double g_mult = 3.0;     // moltiplicatore ATR
 int    g_atrH = INVALID_HANDLE;
+bool   g_unico = false;                  // linee UNICO accese
+int    g_emaH[4];
+ENUM_TIMEFRAMES g_tfs[4] = {PERIOD_H1, PERIOD_H4, PERIOD_D1, PERIOD_W1};
+string g_tfn[4]          = {"H1", "H4", "D1", "W1"};
+#define UPFX "ABTGUNI_"
 
 string GVName(const string k) { return PFX + k; }
 string GVSl()                 { return PFX + "SL_" + _Symbol; }
@@ -55,6 +78,7 @@ void LoadState()
    g_mult   = GlobalVariableCheck(GVName("MULT"))   ? GlobalVariableGet(GVName("MULT")) : InpDefaultAtrMult;
    if(g_slmode < 0 || g_slmode > 1) g_slmode = 0;
    if(g_mult <= 0.0) g_mult = InpDefaultAtrMult;
+   g_unico = GlobalVariableCheck(GVName("UNICO")) ? (GlobalVariableGet(GVName("UNICO")) > 0.5) : false;
    if(g_mode < 0 || g_mode > 2) g_mode = 0;
    if(g_mode == 2 && InpFixedBase <= 0.0) g_mode = 0;
   }
@@ -67,6 +91,7 @@ void SaveState()
    GlobalVariableSet(GVSl(), g_sl);
    GlobalVariableSet(GVName("SLMODE"), (double)g_slmode);
    GlobalVariableSet(GVName("MULT"), g_mult);
+   GlobalVariableSet(GVName("UNICO"), g_unico ? 1.0 : 0.0);
   }
 
 double GetAtr()
@@ -134,6 +159,153 @@ bool CalcLot(const double riskPct, const double slPoints, const double base,
    lot = NormalizeDouble(lot, VolDigits(step));
    realRiskPct = (base > 0.0) ? lot * loss / base * 100.0 : 0.0;
    return true;
+  }
+
+//--- Supertrend (RMA come TradingView) --------------------------------------
+bool SuperTrend(const ENUM_TIMEFRAMES tf, const int per, const double mult, double &val, int &dir)
+  {
+   MqlRates r[];
+   int need = MathMax(400, per * 10);
+   int got = CopyRates(_Symbol, tf, 0, need, r);   // r[0] = piu vecchia, r[got-1] = barra in formazione
+   if(got < per + 5) return false;
+   double atr = 0.0, fub = 0.0, flb = 0.0, st = 0.0;
+   int d = 1;
+   for(int i = 0; i < got; i++)
+     {
+      double tr = r[i].high - r[i].low;
+      if(i > 0) tr = MathMax(tr, MathMax(MathAbs(r[i].high - r[i-1].close), MathAbs(r[i].low - r[i-1].close)));
+      if(i < per - 1) { atr += tr; continue; }
+      if(i == per - 1) atr = (atr + tr) / per; else atr = (atr * (per - 1) + tr) / per;
+      double hl2 = (r[i].high + r[i].low) / 2.0;
+      double ub = hl2 + mult * atr, lb = hl2 - mult * atr;
+      if(i == per - 1) { fub = ub; flb = lb; d = 1; st = flb; continue; }
+      double pfub = fub, pflb = flb;
+      fub = (ub < pfub || r[i-1].close > pfub) ? ub : pfub;
+      flb = (lb > pflb || r[i-1].close < pflb) ? lb : pflb;
+      if(d == 1 && r[i].close < flb) d = -1;
+      else if(d == -1 && r[i].close > fub) d = 1;
+      st = (d == 1) ? flb : fub;
+     }
+   val = st; dir = d;
+   return true;
+  }
+
+double RateVal(const ENUM_TIMEFRAMES tf, const int shift, const int which)  // 0 open, 1 high, 2 low, 3 close
+  {
+   MqlRates r[];
+   if(CopyRates(_Symbol, tf, shift, 1, r) != 1) return 0.0;
+   if(which == 0) return r[0].open;
+   if(which == 1) return r[0].high;
+   if(which == 2) return r[0].low;
+   return r[0].close;
+  }
+
+bool NightRange(double &hi, double &lo)
+  {
+   datetime now = TimeCurrent();
+   MqlDateTime t; TimeToStruct(now, t);
+   datetime today0 = now - (t.hour * 3600 + t.min * 60 + t.sec);
+   datetime endT = today0 + InpNightEndHour * 3600;
+   if(now < endT) endT -= 86400;
+   int len = InpNightEndHour - InpNightStartHour; if(len <= 0) len += 24;
+   for(int k = 0; k < 6; k++)
+     {
+      datetime e = endT - k * 86400, b = e - len * 3600;
+      MqlRates r[];
+      int g = CopyRates(_Symbol, PERIOD_M15, b, e - 1, r);
+      if(g >= 4)
+        {
+         hi = r[0].high; lo = r[0].low;
+         for(int i = 1; i < g; i++) { if(r[i].high > hi) hi = r[i].high; if(r[i].low < lo) lo = r[i].low; }
+         return true;
+        }
+     }
+   return false;
+  }
+
+void PutLine(const string key, const double price, const string label)
+  {
+   string n = UPFX + key, tn = UPFX + "T_" + key;
+   if(price <= 0.0) { ObjectDelete(0, n); ObjectDelete(0, tn); return; }
+   if(ObjectFind(0, n) < 0) ObjectCreate(0, n, OBJ_HLINE, 0, 0, price);
+   ObjectSetDouble(0, n, OBJPROP_PRICE, price);
+   ObjectSetInteger(0, n, OBJPROP_COLOR, InpLineColor);
+   ObjectSetInteger(0, n, OBJPROP_STYLE, STYLE_DASH);
+   ObjectSetInteger(0, n, OBJPROP_WIDTH, 1);
+   ObjectSetInteger(0, n, OBJPROP_BACK, true);
+   ObjectSetInteger(0, n, OBJPROP_SELECTABLE, false);
+   ObjectSetInteger(0, n, OBJPROP_HIDDEN, true);
+   datetime tt = iTime(_Symbol, _Period, 0) + (datetime)(PeriodSeconds(_Period) * 2);
+   if(ObjectFind(0, tn) < 0) ObjectCreate(0, tn, OBJ_TEXT, 0, tt, price);
+   ObjectSetInteger(0, tn, OBJPROP_TIME, tt);
+   ObjectSetDouble(0, tn, OBJPROP_PRICE, price);
+   ObjectSetString(0, tn, OBJPROP_TEXT, label + " " + DoubleToString(price, _Digits));
+   ObjectSetString(0, tn, OBJPROP_FONT, "Arial");
+   ObjectSetInteger(0, tn, OBJPROP_FONTSIZE, InpLabelSize);
+   ObjectSetInteger(0, tn, OBJPROP_COLOR, InpLineColor);
+   ObjectSetInteger(0, tn, OBJPROP_ANCHOR, ANCHOR_LEFT_LOWER);
+   ObjectSetInteger(0, tn, OBJPROP_SELECTABLE, false);
+   ObjectSetInteger(0, tn, OBJPROP_HIDDEN, true);
+  }
+
+void ClearUnico() { ObjectsDeleteAll(0, UPFX); }
+
+void UpdateUnico()
+  {
+   if(!g_unico) return;
+   int    stPer[3];
+   double stMul[3];
+   stPer[0] = InpST1Per; stPer[1] = InpST2Per; stPer[2] = InpST3Per;
+   stMul[0] = InpST1Mult; stMul[1] = InpST2Mult; stMul[2] = InpST3Mult;
+   if(InpShowST)
+      for(int f = 0; f < 4; f++)
+         for(int q = 0; q < 3; q++)
+           {
+            double v; int d;
+            string key = "ST" + IntegerToString(q + 1) + "_" + g_tfn[f];
+            if(SuperTrend(g_tfs[f], stPer[q], stMul[q], v, d))
+               PutLine(key, v, "ST" + IntegerToString(q + 1) + " " + g_tfn[f] + (d == 1 ? " su" : " giu"));
+            else PutLine(key, 0.0, "");
+           }
+   if(InpShowEMA)
+      for(int f = 0; f < 4; f++)
+        {
+         double b[1]; double v = 0.0;
+         if(g_emaH[f] != INVALID_HANDLE && CopyBuffer(g_emaH[f], 0, 0, 1, b) == 1) v = b[0];
+         PutLine("EMA_" + g_tfn[f], v, "EMA" + IntegerToString(InpEmaPeriod) + " " + g_tfn[f]);
+        }
+   if(InpShowLevels)
+     {
+      double nh = 0.0, nl = 0.0;
+      if(NightRange(nh, nl)) { PutLine("NH", nh, "Max notte"); PutLine("NL", nl, "Min notte"); }
+      else { PutLine("NH", 0.0, ""); PutLine("NL", 0.0, ""); }
+      PutLine("PDH", RateVal(PERIOD_D1, 1, 1), "Max ieri");
+      PutLine("PDL", RateVal(PERIOD_D1, 1, 2), "Min ieri");
+      PutLine("PDC", RateVal(PERIOD_D1, 1, 3), "Chiusura ieri");
+      PutLine("DO",  RateVal(PERIOD_D1, 0, 0), "Apertura giorno");
+      PutLine("TH",  RateVal(PERIOD_D1, 0, 1), "Max oggi");
+      PutLine("TL",  RateVal(PERIOD_D1, 0, 2), "Min oggi");
+      PutLine("PWH", RateVal(PERIOD_W1, 1, 1), "Max sett. prec.");
+      PutLine("PWL", RateVal(PERIOD_W1, 1, 2), "Min sett. prec.");
+      PutLine("WO",  RateVal(PERIOD_W1, 0, 0), "Apertura sett.");
+      PutLine("PMH", RateVal(PERIOD_MN1, 1, 1), "Max mese prec.");
+      PutLine("PML", RateVal(PERIOD_MN1, 1, 2), "Min mese prec.");
+     }
+   if(InpShowRound)
+     {
+      double p = SymbolInfoDouble(_Symbol, SYMBOL_BID);
+      if(p > 0.0)
+        {
+         double step = InpRoundStep;
+         if(step <= 0.0) step = MathPow(10.0, MathFloor(MathLog10(p)) - 1.0) / 2.0;
+         double base = MathFloor(p / step) * step;
+         PutLine("RN1", base - step,       "Tondo");
+         PutLine("RN2", base,              "Tondo");
+         PutLine("RN3", base + step,       "Tondo");
+         PutLine("RN4", base + 2.0 * step, "Tondo");
+        }
+     }
+   ChartRedraw();
   }
 
 //--- oggetti grafici ---------------------------------------------------------
@@ -231,7 +403,8 @@ void Build()
    int y0 = InpTopOffset;
    int H = g_min ? 24 : PH;
    MkRect(PFX + "BG", x0, y0, W, H, InpColBack);
-   MkLbl(PFX + "TIT", x0 + 8, y0 + 5, "LOTTO DA RISCHIO  -  " + _Symbol, 8, clrSilver, true);
+   MkLbl(PFX + "TIT", x0 + 8, y0 + 5, "LOTTO - " + _Symbol, 8, clrSilver, true);
+   MkBtn(PFX + "UNI", x0 + W - 76, y0 + 3, 48, 18, "UNICO", g_unico ? InpColBtnSel : InpColBtn, 8);
    MkBtn(PFX + "MIN", x0 + W - 24, y0 + 3, 20, 18, g_min ? "+" : "-", InpColBtn, 9);
 
    string bname; double base = BaseValue(bname);
@@ -299,6 +472,7 @@ int OnInit()
   {
    LoadState();
    g_atrH = iATR(_Symbol, InpAtrTF, InpAtrPeriod);
+   for(int f = 0; f < 4; f++) g_emaH[f] = iMA(_Symbol, g_tfs[f], InpEmaPeriod, 0, MODE_EMA, PRICE_CLOSE);
    EventSetTimer(1);
    Build();
    return INIT_SUCCEEDED;
@@ -308,6 +482,8 @@ void OnDeinit(const int reason)
   {
    EventKillTimer();
    if(g_atrH != INVALID_HANDLE) IndicatorRelease(g_atrH);
+   for(int f = 0; f < 4; f++) if(g_emaH[f] != INVALID_HANDLE) IndicatorRelease(g_emaH[f]);
+   ClearUnico();
    ObjectsDeleteAll(0, PFX);
    ChartRedraw();
   }
@@ -315,6 +491,7 @@ void OnDeinit(const int reason)
 void OnTimer()
   {
    Build();   // aggiorna saldo/equity e lotto
+   UpdateUnico();
   }
 
 int OnCalculate(const int rates_total, const int prev_calculated, const int begin, const double &price[])
@@ -356,6 +533,11 @@ void OnChartEvent(const int id, const long &lparam, const double &dparam, const 
       else if(k == "MIN")
         {
          g_min = !g_min;
+        }
+      else if(k == "UNI")
+        {
+         g_unico = !g_unico;
+         if(g_unico) UpdateUnico(); else ClearUnico();
         }
       else if(k == "SLM")
         {
