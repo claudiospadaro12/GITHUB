@@ -1,5 +1,6 @@
 //+------------------------------------------------------------------+
 //|                                              GoldenZoe_H4.mq5    |
+//|  v1.14 (30/11/2026): CHIUSURA DEL VENERDI opzionale (SPENTA di default = v1.13 identica): InpFridayClose, InpFridayCloseHour (ora SERVER della candela H4 di apertura: alla prima candela del venerdi con ora >= valore chiude la posizione a mercato e non apre nuovi ingressi), InpFridayReentry (0 = rientro col segnale normale, 1 = rientro solo dopo un NUOVO breakout). Misura: report/GOLDENZOE_VENERDI_RISULTATI_2026-11-30.md |
 //|  v1.13 (22/11/2026): DUE INGRESSI OPZIONALI, SPENTI DI DEFAULT (= v1.12 identica): InpEntryN (canale d'ingresso, 0 = usa InpDonchianN) e |
 //|   InpTrendEMA (filtro: solo se la chiusura e sopra/sotto la EMA di N candele, 0 = spento). Stop e stop mobile invariati. Test: report/GOLDENZOE_PIU_TRADE_CRITERI_2026-11-22.md |
 //|  v1.12 (22/11/2026): SOLO ETICHETTE: commento ordine = InpComment + " Buy"/" Sell" (es. "GoldenZoe Buy"); logica, lotti e stop IDENTICI a v1.11. |
@@ -25,7 +26,7 @@
 //|  simulatore Python usava la media di Wilder): differenza piccola.  |
 //+------------------------------------------------------------------+
 #property copyright "Claudio - GoldenZoe (strategia propria)"
-#property version   "1.13"
+#property version   "1.14"
 #property strict
 #include <Trade/Trade.mqh>
 
@@ -42,6 +43,9 @@ input double InpRiskPercent          = 1.0;    // % equity rischiata sullo stop 
 input int    InpLotMode              = 0;      // 0 = valore del tick (come v1.00), 1 = OrderCalcProfit (consigliato per CFD in valuta diversa dal conto, es. 225JPY)
 input long   InpMagic                = 972301;
 input string InpComment              = "GoldenZoe"; // il comando aggiunge " Buy" o " Sell"
+input bool   InpFridayClose          = false;  // true = chiude la posizione il venerdi (per conti prop che vietano il weekend)
+input int    InpFridayCloseHour      = 20;     // ora SERVER della candela H4 del venerdi alla cui apertura si chiude (20 = candela 20:00; il mercato dell'oro chiude dopo)
+input int    InpFridayReentry        = 1;      // 0 = rientro lunedi col segnale normale; 1 = rientro solo dopo un NUOVO breakout (consigliato dal test)
 input bool   InpVerbose              = false;
 // --- FILTRO NEWS (v1.10, default spento): niente NUOVI ingressi da N minuti prima a N minuti dopo una notizia ---
 input bool   InpNewsFilter           = false;
@@ -59,6 +63,7 @@ int    hAtr = INVALID_HANDLE;
 int    hEma = INVALID_HANDLE;
 datetime gLastBar = 0;
 datetime gLastHadPos = 0;
+bool     gFriBlock = false;   // dopo una chiusura del venerdi: aspetta un nuovo breakout (InpFridayReentry=1)
 datetime gNewsT[]; int gNewsN = 0; int gNewsBlocked = 0;
 
 bool LoadNews()
@@ -221,6 +226,18 @@ void OnTick()
    if(SelectMyPosition()) gLastHadPos=t0;            // c'e' una posizione in questa candela
    if(t0==gLastBar) return;                           // lavoro solo alla nuova candela
    gLastBar=t0;
+   MqlDateTime dtn; TimeToStruct(t0,dtn);
+   bool friWin = InpFridayClose && dtn.day_of_week==5 && dtn.hour>=InpFridayCloseHour;
+   if(friWin)
+     {
+      if(SelectMyPosition())
+        {
+         ulong tk=PositionGetInteger(POSITION_TICKET);
+         if(gTrade.PositionClose(tk)){ Log("chiusura del venerdi"); if(InpFridayReentry==1) gFriBlock=true; gLastHadPos=0; }
+         else Print("[GoldenZoe] chiusura del venerdi FALLITA, errore ",GetLastError()," (riprovo alla prossima candela)");
+        }
+      return;   // nessun nuovo ingresso dalla candela di chiusura in poi
+     }
    int N = (InpEntryN>0 ? InpEntryN : InpDonchianN);
    if(Bars(_Symbol,InpTF)<MathMax(N,InpTrendEMA)+InpAtrPeriod+10) return;
    double a[]; ArraySetAsSeries(a,true);
@@ -241,6 +258,8 @@ void OnTick()
       if(c1<=em[0]) sigL=false;
       if(c1>=em[0]) sigS=false;
      }
+   if(gFriBlock && !(sigL || sigS)) gFriBlock=false;   // nuovo ciclo: il segnale e' sparito, il prossimo breakout e' nuovo
+   if(gFriBlock) return;
    if(!(sigL || sigS)) return;
    if(NewsBlocked(t0)){ gNewsBlocked++; Log("ingresso saltato: finestra notizie"); return; }
    if(sigL) { OpenTrade(true ,atr); return; }
