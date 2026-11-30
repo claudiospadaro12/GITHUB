@@ -12,6 +12,15 @@ L[i:i+3]=["$PORT=Test-Path -LiteralPath (Join-Path $INST 'MQL5'); $PF=$(if($PORT
  "if($PORT){ $DATI=$INST } else { foreach($o in @(Get-ChildItem -LiteralPath $baseT -Directory -ErrorAction SilentlyContinue)){ $of=Join-Path $o.FullName 'origin.txt'; if(Test-Path -LiteralPath $of){ $c0=((Get-Content -LiteralPath $of -Raw -Encoding Unicode) -replace '[\\r\\n\\0]','').Trim(); if($c0 -ieq $INST){ $DATI=$o.FullName } } } }",
  "if(-not $DATI){ Fermo ('non trovo i dati di ' + $INST + ': ne cartella MQL5 dentro (portable) ne origin.txt in AppData (installazione normale). Mandami lo screenshot.'); return }",
  "Write-Host ('Modo: ' + $(if($PORT){'portable'}else{'installazione normale'}) + '; cartella dati ' + $DATI) -ForegroundColor Cyan; $bs=Join-Path $DATI 'bases'; if(Test-Path -LiteralPath $bs){ Write-Host ('Server/storici presenti: ' + ((Get-ChildItem -LiteralPath $bs -Directory | ForEach-Object { $_.Name }) -join ', ')) -ForegroundColor Cyan } else { Write-Host 'ATTENZIONE: nessuna cartella bases: il terminale potrebbe non avere mai scaricato storici.' -ForegroundColor Yellow }"]
+# --- conto per il tester: Login/Server dal config del terminale scelto, altrimenti da quello principale (la password NON si scrive: e quella salvata dal terminale)
+k=[n for n,l in enumerate(L) if l.startswith("Write-Host ('Modo: '")][0]
+L[k+1:k+1]=[
+ "function LeggiCfg($d){ $r=@{}; $f=Join-Path $d 'config\\common.ini'; if(Test-Path -LiteralPath $f){ $b=[IO.File]::ReadAllBytes($f); $tx=$(if($b.Length -ge 2 -and $b[0] -eq 255 -and $b[1] -eq 254){ [Text.Encoding]::Unicode.GetString($b) } else { [Text.Encoding]::UTF8.GetString($b) }); foreach($kk in @('Login','Server')){ $m=[regex]::Match($tx,'(?im)^\\s*' + $kk + '\\s*=\\s*(.+?)\\s*$'); if($m.Success){ $r[$kk]=$m.Groups[1].Value.Trim() } } }; return $r }",
+ "$acc=LeggiCfg $DATI; $fonte='del terminale scelto'",
+ "if((-not $acc['Login']) -or (-not $acc['Server'])){ $MAIN='C:\\Program Files\\BCM Markets MT5 Terminal'; foreach($o in @(Get-ChildItem -LiteralPath $baseT -Directory -ErrorAction SilentlyContinue)){ $of=Join-Path $o.FullName 'origin.txt'; if(Test-Path -LiteralPath $of){ $c0=((Get-Content -LiteralPath $of -Raw -Encoding Unicode) -replace '[\\r\\n\\0]','').Trim(); if($c0 -ieq $MAIN){ $acc=LeggiCfg $o.FullName; $fonte='copiato dal terminale principale' } } } }",
+ "if((-not $acc['Login']) -or (-not $acc['Server'])){ Fermo 'non trovo Login e Server in nessun config\\common.ini: apri il terminale scelto, accedi al conto demo BCM con Salva password e rilancia.'; return }",
+ "Write-Host ('Conto per il tester: ' + $acc['Login'] + ' su ' + $acc['Server'] + ' (' + $fonte + '); la password e quella salvata nel terminale.') -ForegroundColor Cyan",
+]
 src='\n'.join(L)
 rep("MT5 BCM principale e APERTO","il terminale scelto (vedi riga sopra) e APERTO")
 rep("('/compile:\"' + $mq5","($PF + '/compile:\"' + $mq5")
@@ -19,5 +28,6 @@ rep("('/config:\"' + $iniRun + '\"')","($PF + '/config:\"' + $iniRun + '\"')")
 rep("MARCATORE_TESTER_GOLDENARTU_v1","MARCATORE_TESTER_GOLDENARTU_PORT_v1")
 rep("nel terminale PRINCIPALE BCM","nel terminale PORTABLE (C:\\MT5_BCM_Tester2, altrimenti C:\\MT5_BCM_Opt; il principale puo restare aperto)")
 rep("Corsa 4 'TICK' 240","Corsa 4 'TICK' 420")
+src=src.replace("$L=@('[Tester]',","$L=@('[Common]',('Login=' + $acc['Login']),('Server=' + $acc['Server']),'[Tester]',")
 open('/home/user/GITHUB/backtest_pipeline/righe/TESTER_GOLDENARTU_PORT.ps1','w',encoding='utf-8',newline='\n').write(src)
 print(len(src),hashlib.sha256(src.encode()).hexdigest().upper())

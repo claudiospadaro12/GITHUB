@@ -13,6 +13,11 @@ $PORT=Test-Path -LiteralPath (Join-Path $INST 'MQL5'); $PF=$(if($PORT){'/portabl
 if($PORT){ $DATI=$INST } else { foreach($o in @(Get-ChildItem -LiteralPath $baseT -Directory -ErrorAction SilentlyContinue)){ $of=Join-Path $o.FullName 'origin.txt'; if(Test-Path -LiteralPath $of){ $c0=((Get-Content -LiteralPath $of -Raw -Encoding Unicode) -replace '[\r\n\0]','').Trim(); if($c0 -ieq $INST){ $DATI=$o.FullName } } } }
 if(-not $DATI){ Fermo ('non trovo i dati di ' + $INST + ': ne cartella MQL5 dentro (portable) ne origin.txt in AppData (installazione normale). Mandami lo screenshot.'); return }
 Write-Host ('Modo: ' + $(if($PORT){'portable'}else{'installazione normale'}) + '; cartella dati ' + $DATI) -ForegroundColor Cyan; $bs=Join-Path $DATI 'bases'; if(Test-Path -LiteralPath $bs){ Write-Host ('Server/storici presenti: ' + ((Get-ChildItem -LiteralPath $bs -Directory | ForEach-Object { $_.Name }) -join ', ')) -ForegroundColor Cyan } else { Write-Host 'ATTENZIONE: nessuna cartella bases: il terminale potrebbe non avere mai scaricato storici.' -ForegroundColor Yellow }
+function LeggiCfg($d){ $r=@{}; $f=Join-Path $d 'config\common.ini'; if(Test-Path -LiteralPath $f){ $b=[IO.File]::ReadAllBytes($f); $tx=$(if($b.Length -ge 2 -and $b[0] -eq 255 -and $b[1] -eq 254){ [Text.Encoding]::Unicode.GetString($b) } else { [Text.Encoding]::UTF8.GetString($b) }); foreach($kk in @('Login','Server')){ $m=[regex]::Match($tx,'(?im)^\s*' + $kk + '\s*=\s*(.+?)\s*$'); if($m.Success){ $r[$kk]=$m.Groups[1].Value.Trim() } } }; return $r }
+$acc=LeggiCfg $DATI; $fonte='del terminale scelto'
+if((-not $acc['Login']) -or (-not $acc['Server'])){ $MAIN='C:\Program Files\BCM Markets MT5 Terminal'; foreach($o in @(Get-ChildItem -LiteralPath $baseT -Directory -ErrorAction SilentlyContinue)){ $of=Join-Path $o.FullName 'origin.txt'; if(Test-Path -LiteralPath $of){ $c0=((Get-Content -LiteralPath $of -Raw -Encoding Unicode) -replace '[\r\n\0]','').Trim(); if($c0 -ieq $MAIN){ $acc=LeggiCfg $o.FullName; $fonte='copiato dal terminale principale' } } } }
+if((-not $acc['Login']) -or (-not $acc['Server'])){ Fermo 'non trovo Login e Server in nessun config\common.ini: apri il terminale scelto, accedi al conto demo BCM con Salva password e rilancia.'; return }
+Write-Host ('Conto per il tester: ' + $acc['Login'] + ' su ' + $acc['Server'] + ' (' + $fonte + '); la password e quella salvata nel terminale.') -ForegroundColor Cyan
 [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
 $MEE=Join-Path $INST 'metaeditor64.exe'; if(-not (Test-Path -LiteralPath $MEE)){ Fermo ('manca ' + $MEE); return }
 $PIN='3444c618acee6e74c3d4245bf3d3c1e85f53d270'; $stamp=(Get-Date).ToString('yyyyMMdd_HHmmss',$INV)
@@ -39,7 +44,7 @@ $raccolta=Join-Path $od ('GOLDENARTU_' + $stamp); New-Item -ItemType Directory -
 $script:ok=$true
 function Corsa($model,$tag,$minuti){
   $rep='GOLDENARTU_' + $tag + '_' + $stamp; $iniRun=Join-Path $W ('goldenartu_' + $tag + '_' + $stamp + '.ini')
-  $L=@('[Tester]','Expert=GoldenArtu',('ExpertParameters=' + $SET),'Symbol=XAUUSD','Period=H1','Optimization=0',('Model=' + $model),'FromDate=2024.07.10','ToDate=2026.11.01','ForwardMode=0','Deposit=100000','Currency=EUR','Leverage=100','ExecutionMode=0','Visual=0',('Report=' + $rep),'ReplaceReport=1','ShutdownTerminal=1')
+  $L=@('[Common]',('Login=' + $acc['Login']),('Server=' + $acc['Server']),'[Tester]','Expert=GoldenArtu',('ExpertParameters=' + $SET),'Symbol=XAUUSD','Period=H1','Optimization=0',('Model=' + $model),'FromDate=2024.07.10','ToDate=2026.11.01','ForwardMode=0','Deposit=100000','Currency=EUR','Leverage=100','ExecutionMode=0','Visual=0',('Report=' + $rep),'ReplaceReport=1','ShutdownTerminal=1')
   Set-Content -LiteralPath $iniRun -Value ($L -join "`r`n") -Encoding Unicode
   Write-Host ('Avvio la corsa ' + $tag + ' (modello ' + $model + ')...') -ForegroundColor Cyan
   $t0=Get-Date; $p=Start-Process -FilePath $EXE -ArgumentList ($PF + '/config:"' + $iniRun + '"') -PassThru; $scad=(Get-Date).AddMinutes($minuti); $ult=Get-Date
