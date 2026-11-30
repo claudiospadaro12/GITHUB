@@ -1,0 +1,9 @@
+# GoldenZoe con chiusura il venerdi: criteri scritti PRIMA dei risultati (30/11/2026)
+
+**Domanda (Claudio):** se per il conto Standard FTMO (niente posizioni oltre pause > 2 h) GoldenZoe chiude tutto il venerdi, quanto perde? Alternativa: conto Swing.
+**Dati/motore:** replica Python gia usata nel triage (`ea_triage_routine/adapters/goldenzoe_trades.py`): oro H4 da H1 FTMO 2004-26, long, canale 55, stop 3 ATR, trail 3 ATR, costo 0,35 USD per operazione + swap long 5,5% annuo. Base = 3 anni di riferimento IS 2004-14 / OOS 2015-22 / 2023-26 (non si sceglie nulla su di essi).
+**Varianti:** V0 = base (posizioni tenute nel weekend). V1 = uscita alla APERTURA della candela H4 delle 20:00 del venerdi (server FTMO; circa 3 ore prima della chiusura del mercato, ipotesi prudente), rientro lunedi col segnale normale (stop e trail ripartono da zero). V2 = come V1 ma dopo l uscita del venerdi si rientra solo con un NUOVO breakout (la candela precedente non era in segnale). Nessun parametro ottimizzato.
+**Cosa si misura:** PF netto, R totale per anno, operazioni, DD chiuso in R (e in % a 0,5% di rischio per operazione), per periodo; costi x2; quante operazioni attraversavano il weekend in V0.
+**Criterio di "tollerabile" (scritto prima):** R totale annuo >= 70% della base e DD chiuso <= 1,3 volte la base, in ENTRAMBI IS e OOS. Altrimenti lo Standard penalizza GoldenZoe e lo Swing e la strada.
+**Previsioni:** (P1) V1 perde il 25-45% del R annuo (le tendenze lunghe vengono spezzate, lo stop ripartisce piu vicino al prezzo); (P2) operazioni x 1,5-2; (P3) PF scende ma resta > 1,2; (P4) V2 meglio di V1 per costo ma perde i rientri in trend. Se sbaglio lo dichiaro.
+**Limiti:** barre H4 (non tick), uscita del venerdi approssimata alle 20:00 server; il tempo reale dell EA dipende da come si scrive la regola nel codice (da fare solo se si adotta).
