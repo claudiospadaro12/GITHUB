@@ -9,7 +9,7 @@ foreach($o in @(Get-ChildItem -LiteralPath $baseT -Directory -ErrorAction Silent
 if(-not $DATI){ Write-Host 'MI FERMO: non trovo la cartella dati del terminale BCM principale.' -ForegroundColor Red; return }
 $exp=Join-Path $DATI 'MQL5\Indicators'; if(-not (Test-Path -LiteralPath $exp)){ Write-Host ('MI FERMO: non esiste ' + $exp) -ForegroundColor Red; return }
 [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
-$PIN='7b3ad6e1774f28f8e603311b8793d3225819836f'; $SHA='5B4C01D276A6FA3979ACC3F3FA6BDD2BF3A62AA9E52F74AFCC6FACCC7426B770'; $W=Join-Path $env:TEMP 'lotto_rischio'; New-Item -ItemType Directory -Force -Path $W | Out-Null
+$PIN='64daa270770393935df3337c7f3754aaa92cee4f'; $SHA='5302332EA633494B091C0001ABC7D8F70992E93D302C761A0907AEB7FF12C109'; $W=Join-Path $env:TEMP 'lotto_rischio'; New-Item -ItemType Directory -Force -Path $W | Out-Null
 $tmp=Join-Path $W 'ABTG_LottoRischio.mq5'; Remove-Item -LiteralPath $tmp -Force -ErrorAction SilentlyContinue
 irm ('https://raw.githubusercontent.com/claudiospadaro12/GITHUB/' + $PIN + '/mql5/Indicators/ABTG_LottoRischio.mq5?cb=' + [Guid]::NewGuid().ToString('N')) -OutFile $tmp
 $H=(Get-FileHash -LiteralPath $tmp -Algorithm SHA256).Hash.ToUpperInvariant(); if($H -ne $SHA){ Write-Host ('MI FERMO: SHA256 diverso: ' + $H) -ForegroundColor Red; return }
