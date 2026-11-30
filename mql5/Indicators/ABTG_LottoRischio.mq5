@@ -29,11 +29,11 @@ input bool   InpShowEMA         = true;  // tasto UNICO: mostra la EMA 200 (H1, 
 input bool   InpShowLevels      = true;  // tasto UNICO: mostra notte, giorno prec., settimana, mese
 input bool   InpShowRound       = true;  // tasto UNICO: mostra i numeri tondi vicini
 input int    InpST1Per          = 10;    // Supertrend 1: periodo ATR
-input double InpST1Mult         = 3.0;   // Supertrend 1: moltiplicatore
-input int    InpST2Per          = 11;    // Supertrend 2: periodo ATR
-input double InpST2Mult         = 2.0;   // Supertrend 2: moltiplicatore
-input int    InpST3Per          = 12;    // Supertrend 3: periodo ATR
-input double InpST3Mult         = 1.0;   // Supertrend 3: moltiplicatore
+input double InpST1Mult         = 2.5;   // Supertrend 1: moltiplicatore
+input int    InpST2Per          = 10;    // Supertrend 2: periodo ATR
+input double InpST2Mult         = 3.0;   // Supertrend 2: moltiplicatore
+input int    InpST3Per          = 10;    // Supertrend 3: periodo ATR
+input double InpST3Mult         = 3.5;   // Supertrend 3: moltiplicatore
 input int    InpEmaPeriod       = 200;   // periodo EMA
 input int    InpNightStartHour  = 22;    // inizio notte (ora SERVER)
 input int    InpNightEndHour    = 8;     // fine notte (ora SERVER)
@@ -264,7 +264,7 @@ void UpdateUnico()
             double v; int d;
             string key = "ST" + IntegerToString(q + 1) + "_" + g_tfn[f];
             if(SuperTrend(g_tfs[f], stPer[q], stMul[q], v, d))
-               PutLine(key, v, "ST" + IntegerToString(q + 1) + " " + g_tfn[f] + (d == 1 ? " su" : " giu"));
+               PutLine(key, v, "ST" + DoubleToString(stMul[q], 1) + " " + g_tfn[f] + (d == 1 ? " su" : " giu"));
             else PutLine(key, 0.0, "");
            }
    if(InpShowEMA)
