@@ -1,14 +1,15 @@
 //+------------------------------------------------------------------+
-//|  ABTG_LottoRischio.mq5  v1.00  (30/11/2026)                       |
+//|  ABTG_LottoRischio.mq5  v1.10  (30/11/2026)                       |
 //|  Pannello piccolo in alto a destra: calcola il LOTTO dal rischio %|
 //|  del saldo, per il simbolo del grafico. Non apre ordini.          |
 //|  Si mette sul grafico come indicatore: convive con qualsiasi EA   |
 //|  (sta sotto la scritta dell'EA, InpTopOffset).                    |
-//|  Il lotto dipende dalla distanza dello stop: campo "SL punti"     |
-//|  (1 punto = SYMBOL_POINT; sull'oro di solito 0,01 USD).           |
+//|  Il lotto dipende dalla distanza dello stop: due modi (tasto):    |
+//|  PUNTI (1 punto = SYMBOL_POINT, oro di solito 0,01 USD) oppure    |
+//|  ATR x moltiplicatore (es. 1, 2, 3 come SL della Bulge).          |
 //+------------------------------------------------------------------+
 #property copyright "ABTG"
-#property version   "1.00"
+#property version   "1.10"
 #property strict
 #property indicator_chart_window
 #property indicator_plots   0
@@ -18,6 +19,9 @@ input int    InpTopOffset       = 32;    // distanza dall'alto in pixel (sotto l
 input int    InpRightMargin     = 8;     // distanza dal bordo destro in pixel
 input double InpDefaultSLPoints = 500;   // stop iniziale in PUNTI se non ancora salvato per il simbolo
 input double InpFixedBase       = 0;     // base fissa (es. capitale iniziale della prop); 0 = non usata
+input int    InpAtrPeriod       = 14;    // periodo ATR per lo SL in ATR
+input ENUM_TIMEFRAMES InpAtrTF  = PERIOD_CURRENT; // timeframe ATR (CURRENT = quello del grafico)
+input double InpDefaultAtrMult  = 3.0;   // moltiplicatore ATR iniziale (SL = ATR x moltiplicatore)
 input color  InpColBack         = C'28,30,38';
 input color  InpColBtn          = C'58,62,78';
 input color  InpColBtnSel       = C'0,122,204';
@@ -25,7 +29,7 @@ input color  InpColText         = clrWhite;
 
 #define PFX "ABTGLOT_"
 #define PW  236
-#define PH  252
+#define PH  278
 
 double g_risks[9] = {0.5,1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5};
 double g_risk = 0.0;     // rischio selezionato in % (0 = nessuno)
@@ -33,6 +37,9 @@ int    g_mode = 0;       // 0 saldo, 1 equity, 2 base fissa
 bool   g_min  = false;   // pannello ridotto
 bool   g_edit = false;   // sto scrivendo nel campo SL: il timer non lo riscrive
 double g_sl   = 500.0;   // stop in punti per il simbolo corrente
+int    g_slmode = 0;     // 0 = SL in punti, 1 = SL in ATR
+double g_mult = 3.0;     // moltiplicatore ATR
+int    g_atrH = INVALID_HANDLE;
 
 string GVName(const string k) { return PFX + k; }
 string GVSl()                 { return PFX + "SL_" + _Symbol; }
@@ -44,6 +51,10 @@ void LoadState()
    g_min  = GlobalVariableCheck(GVName("MIN"))  ? (GlobalVariableGet(GVName("MIN")) > 0.5) : false;
    g_sl   = GlobalVariableCheck(GVSl())         ? GlobalVariableGet(GVSl()) : InpDefaultSLPoints;
    if(g_sl <= 0.0) g_sl = InpDefaultSLPoints;
+   g_slmode = GlobalVariableCheck(GVName("SLMODE")) ? (int)GlobalVariableGet(GVName("SLMODE")) : 0;
+   g_mult   = GlobalVariableCheck(GVName("MULT"))   ? GlobalVariableGet(GVName("MULT")) : InpDefaultAtrMult;
+   if(g_slmode < 0 || g_slmode > 1) g_slmode = 0;
+   if(g_mult <= 0.0) g_mult = InpDefaultAtrMult;
    if(g_mode < 0 || g_mode > 2) g_mode = 0;
    if(g_mode == 2 && InpFixedBase <= 0.0) g_mode = 0;
   }
@@ -54,6 +65,24 @@ void SaveState()
    GlobalVariableSet(GVName("MODE"), (double)g_mode);
    GlobalVariableSet(GVName("MIN"),  g_min ? 1.0 : 0.0);
    GlobalVariableSet(GVSl(), g_sl);
+   GlobalVariableSet(GVName("SLMODE"), (double)g_slmode);
+   GlobalVariableSet(GVName("MULT"), g_mult);
+  }
+
+double GetAtr()
+  {
+   if(g_atrH == INVALID_HANDLE) return 0.0;
+   double b[1];
+   if(CopyBuffer(g_atrH, 0, 1, 1, b) != 1) return 0.0;
+   return b[0];
+  }
+
+string NumTxt(const double v)
+  {
+   if(MathAbs(v - MathRound(v)) < 1e-9) return DoubleToString(v, 0);
+   string t = DoubleToString(v, 2);
+   if(StringSubstr(t, StringLen(t) - 1) == "0") t = StringSubstr(t, 0, StringLen(t) - 1);
+   return t;
   }
 
 double BaseValue(string &name)
@@ -185,6 +214,11 @@ string BodyNames(const int i)
       case 4: return PFX + "RES1";
       case 5: return PFX + "LOT";
       case 6: return PFX + "RES3";
+      case 7: return PFX + "SLM";
+      case 8: return PFX + "ATI";
+      case 9: return PFX + "Q1";
+      case 10: return PFX + "Q2";
+      case 11: return PFX + "Q3";
      }
    return "";
   }
@@ -206,16 +240,28 @@ void Build()
 
    double point = SymbolInfoDouble(_Symbol, SYMBOL_POINT);
    int pdig = (int)SymbolInfoInteger(_Symbol, SYMBOL_DIGITS);
-   MkLbl(PFX + "SLT", x0 + 8, y0 + 62, "SL punti:", 9, clrSilver, false);
-   MkEdit(PFX + "SL", x0 + 70, y0 + 58, 64, 22, DoubleToString(g_sl, 0), !g_edit);
-   MkLbl(PFX + "SLP", x0 + 142, y0 + 62, "= " + DoubleToString(g_sl * point, pdig), 9, clrSilver, false);
+   double atr = GetAtr();
+   double slEff = g_sl;                       // stop effettivo in punti
+   if(g_slmode == 1) slEff = (atr > 0.0 && point > 0.0) ? g_mult * atr / point : 0.0;
+   MkBtn(PFX + "SLM", x0 + 6, y0 + 56, 66, 24, g_slmode == 1 ? "SL: ATR" : "SL: PUNTI", InpColBtnSel, 8);
+   MkEdit(PFX + "SL", x0 + 76, y0 + 57, 52, 22, g_slmode == 1 ? NumTxt(g_mult) : DoubleToString(g_sl, 0), !g_edit);
+   if(g_slmode == 1)
+      MkLbl(PFX + "SLP", x0 + 134, y0 + 61, (slEff > 0.0 ? "x ATR = " + DoubleToString(slEff, 0) + " pt" : "x ATR = ---"), 8, clrSilver, false);
+   else
+      MkLbl(PFX + "SLP", x0 + 134, y0 + 61, "pt = " + DoubleToString(g_sl * point, pdig), 8, clrSilver, false);
+   ENUM_TIMEFRAMES atf = (InpAtrTF == PERIOD_CURRENT) ? (ENUM_TIMEFRAMES)_Period : InpAtrTF;
+   string tfn = StringSubstr(EnumToString(atf), 7);
+   MkLbl(PFX + "ATI", x0 + 8, y0 + 90, "ATR" + IntegerToString(InpAtrPeriod) + " " + tfn + ": " + (atr > 0.0 ? DoubleToString(atr, pdig) : "---"), 8, clrSilver, false);
+   for(int q = 1; q <= 3; q++)
+      MkBtn(PFX + "Q" + IntegerToString(q), x0 + 128 + (q - 1) * 34, y0 + 86, 30, 20, "x" + IntegerToString(q),
+            (g_slmode == 1 && MathAbs(g_mult - q) < 1e-9) ? InpColBtnSel : InpColBtn, 8);
 
    int bw = (W - 12 - 2 * 4) / 3, bh = 26;
    for(int i = 0; i < 9; i++)
      {
       int r = i / 3, c = i % 3;
       bool sel = (g_risk > 0.0 && MathAbs(g_risk - g_risks[i]) < 1e-9);
-      MkBtn(PFX + "R" + IntegerToString(i), x0 + 6 + c * (bw + 4), y0 + 88 + r * 30, bw, bh,
+      MkBtn(PFX + "R" + IntegerToString(i), x0 + 6 + c * (bw + 4), y0 + 114 + r * 30, bw, bh,
             DoubleToString(g_risks[i], 1) + "%", sel ? InpColBtnSel : InpColBtn, 10);
      }
 
@@ -223,7 +269,8 @@ void Build()
    if(g_risk > 0.0)
      {
       double lot, money, realr; string warn;
-      if(CalcLot(g_risk, g_sl, base, lot, money, realr, warn))
+      if(slEff <= 0.0) { l1 = "Rischio " + DoubleToString(g_risk, 1) + "%"; lt = "LOTTO  ---"; l3 = "ATR non disponibile"; }
+      else if(CalcLot(g_risk, slEff, base, lot, money, realr, warn))
         {
          l1 = "Rischio " + DoubleToString(g_risk, 1) + "% = " + DoubleToString(money, 2) + " " + cur;
          lt = "LOTTO  " + DoubleToString(lot, VolDigits(SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_STEP) > 0.0 ? SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_STEP) : 0.01));
@@ -236,13 +283,13 @@ void Build()
          l3 = warn;
         }
      }
-   MkLbl(PFX + "RES1", x0 + 8, y0 + 184, l1, 9, clrSilver, false);
-   MkLbl(PFX + "LOT",  x0 + 8, y0 + 202, lt, 16, clrLime, true);
-   MkLbl(PFX + "RES3", x0 + 8, y0 + 232, l3, 8, clrKhaki, false);
+   MkLbl(PFX + "RES1", x0 + 8, y0 + 210, l1, 9, clrSilver, false);
+   MkLbl(PFX + "LOT",  x0 + 8, y0 + 228, lt, 16, clrLime, true);
+   MkLbl(PFX + "RES3", x0 + 8, y0 + 258, l3, 8, clrKhaki, false);
 
    // pannello ridotto: nasconde il corpo
    long vis = g_min ? 0 : OBJ_ALL_PERIODS;
-   for(int k = 0; k < 7; k++) ObjectSetInteger(0, BodyNames(k), OBJPROP_TIMEFRAMES, vis);
+   for(int k = 0; k < 12; k++) ObjectSetInteger(0, BodyNames(k), OBJPROP_TIMEFRAMES, vis);
    for(int i = 0; i < 9; i++) ObjectSetInteger(0, PFX + "R" + IntegerToString(i), OBJPROP_TIMEFRAMES, vis);
    ChartRedraw();
   }
@@ -251,6 +298,7 @@ void Build()
 int OnInit()
   {
    LoadState();
+   g_atrH = iATR(_Symbol, InpAtrTF, InpAtrPeriod);
    EventSetTimer(1);
    Build();
    return INIT_SUCCEEDED;
@@ -259,6 +307,7 @@ int OnInit()
 void OnDeinit(const int reason)
   {
    EventKillTimer();
+   if(g_atrH != INVALID_HANDLE) IndicatorRelease(g_atrH);
    ObjectsDeleteAll(0, PFX);
    ChartRedraw();
   }
@@ -282,7 +331,11 @@ void OnChartEvent(const int id, const long &lparam, const double &dparam, const 
       StringReplace(t, ",", ".");
       double v = StringToDouble(t);
       g_edit = false;
-      if(v > 0.0) { g_sl = v; GlobalVariableSet(GVSl(), g_sl); }
+      if(v > 0.0)
+        {
+         if(g_slmode == 1) g_mult = v; else g_sl = v;
+         SaveState();
+        }
       Build();
       return;
      }
@@ -290,7 +343,7 @@ void OnChartEvent(const int id, const long &lparam, const double &dparam, const 
    if(id == CHARTEVENT_OBJECT_CLICK && StringFind(sparam, PFX) == 0)
      {
       string k = StringSubstr(sparam, StringLen(PFX));
-      if(StringLen(k) == 2 && StringGetCharacter(k, 0) == 'R')
+      if(StringLen(k) == 2 && StringGetCharacter(k, 0) == 'R' && StringGetCharacter(k, 1) >= '0' && StringGetCharacter(k, 1) <= '8')
         {
          int i = (int)StringToInteger(StringSubstr(k, 1));
          if(i >= 0 && i < 9) g_risk = g_risks[i];
@@ -303,6 +356,17 @@ void OnChartEvent(const int id, const long &lparam, const double &dparam, const 
       else if(k == "MIN")
         {
          g_min = !g_min;
+        }
+      else if(k == "SLM")
+        {
+         g_slmode = (g_slmode == 0) ? 1 : 0;
+         g_edit = false;
+        }
+      else if(k == "Q1" || k == "Q2" || k == "Q3")
+        {
+         g_slmode = 1;
+         g_mult = (double)StringToInteger(StringSubstr(k, 1));
+         g_edit = false;
         }
       else
          return;
