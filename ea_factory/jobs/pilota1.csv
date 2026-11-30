@@ -1,0 +1,7 @@
+name;expert;symbol;period;from;to;model;deposit;inputs
+P1_ORIG_IS;EAF\GoldenZoe_H4.ex5;XAUUSD;H4;2004.01.01;2014.12.31;1;80000;InpRiskPercent=0.5|InpFridayClose=true|InpFridayCloseHour=20|InpFridayReentry=1|InpMagic=972321
+P1_FACT_IS;EAF\EAF_GoldenZoeF.ex5;XAUUSD;H4;2004.01.01;2014.12.31;1;80000;InpShRiskPct=0.5|InpShDailyDDPct=99|InpShTotalDDPct=99|InpShFridayCloseHr=20
+P1_ORIG_OOS;EAF\GoldenZoe_H4.ex5;XAUUSD;H4;2015.01.01;2022.12.31;1;80000;InpRiskPercent=0.5|InpFridayClose=true|InpFridayCloseHour=20|InpFridayReentry=1|InpMagic=972321
+P1_FACT_OOS;EAF\EAF_GoldenZoeF.ex5;XAUUSD;H4;2015.01.01;2022.12.31;1;80000;InpShRiskPct=0.5|InpShDailyDDPct=99|InpShTotalDDPct=99|InpShFridayCloseHr=20
+P1_ORIG_HO;EAF\GoldenZoe_H4.ex5;XAUUSD;H4;2023.01.01;2026.11.01;1;80000;InpRiskPercent=0.5|InpFridayClose=true|InpFridayCloseHour=20|InpFridayReentry=1|InpMagic=972321
+P1_FACT_HO;EAF\EAF_GoldenZoeF.ex5;XAUUSD;H4;2023.01.01;2026.11.01;1;80000;InpShRiskPct=0.5|InpShDailyDDPct=99|InpShTotalDDPct=99|InpShFridayCloseHr=20
