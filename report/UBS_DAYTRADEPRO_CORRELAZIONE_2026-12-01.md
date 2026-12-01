@@ -1,0 +1,3 @@
+# Correlazione Daytrade Pro EURUSD J008 / USDJPY J037 con la flotta nostra (01/12/2026)
+Profitti a chiusura per mese/settimana, 01/2025-10/2026 (22 mesi, 83 settimane): J008 e J037 dal tester a tick (R9, 0,1 lotti, EUR), GoldenArtu v1.03 dal tester a tick, GoldenZoeF (venerdi) e GBPUSD_H dal simulatore Factory (R). Soglia |rho| <= 0,5.
+Mensile: J008 vs Zoe 0,18 / Artu 0,19 / GBPUSD_H 0,11 / J037 0,24; J037 vs Zoe -0,01 / Artu 0,28 / GBPUSD_H 0,29; per confronto Artu-GBPUSD_H 0,44 e Artu-Zoe 0,25. Settimanale: tutti fra -0,06 e 0,17. **Tutti sotto la soglia.** Limiti: finestra corta (22 mesi), profitti aggregati per giorno, serie su unita diverse (la correlazione non dipende dalla scala), nessun flottante.
