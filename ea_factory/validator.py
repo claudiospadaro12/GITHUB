@@ -54,6 +54,14 @@ def metriche(df, costo_extra=0.0):
     cum = np.cumsum(x); dd = (np.maximum.accumulate(np.r_[0, cum])[1:] - cum).max()
     return dict(n=len(df), pf=(w / l if l > 0 else np.inf), netto=float(x.sum()), anni_pos=float((anni > 0).mean()), dd=float(dd))
 
+def qualita(p):
+    """Qualita dello storico dichiarata dal report (0-100; 'ticks reali' = 100). Sotto 90% il verdetto e NON GIUDICABILE."""
+    tx = re.sub(r'<[^>]+>', '|', leggi(p)); tx = re.sub(r'\|[\s|]*\|', '|', tx)
+    m = re.search(r'Qualit[^|]*Storico:\|([^|]+)\|', tx)
+    if not m: return np.nan
+    if 'tick' in m.group(1).lower(): return 100.0
+    n = re.search(r'(\d+)', m.group(1)); return float(n.group(1)) if n else np.nan
+
 def parita(cart, A, B):
     righe = []
     for per in ('IS', 'OOS', 'HO'):
@@ -83,7 +91,10 @@ def verdetto(rep_is, rep_oos, rep_ho=None, costo_extra=0.0):
     g.append(('anni positivi >= %.0f%%' % (CFG['anni_positivi_min'] * 100), ap >= CFG['anni_positivi_min'], round(ap, 2)))
     g.append(('costi aggiuntivi x1 (costo extra %.1f per lotto): PF >= %.2f' % (costo_extra, CFG['costi_x2_pf_min']), x2.get('pf', 0) >= CFG['costi_x2_pf_min'], round(x2.get('pf', 0), 2)))
     if 'HO' in m: g.append(('hold-out PF >= 1.0 (aperto una volta)', m['HO'].get('pf', 0) >= 1.0, round(m['HO'].get('pf', 0), 2)))
-    esito = 'PROMUOVI (cancelli implementati superati; plateau e controllo casuale NON ancora verificati)' if all(c[1] for c in g) else 'SCARTA'
+    qs = [qualita(r) for r in (rep_is, rep_oos) + ((rep_ho,) if rep_ho else ())]
+    g.append(('qualita storico >= 90%% (IS %s OOS %s)' % (qs[0], qs[1]), all(q >= 90 for q in qs if q == q), qs))
+    esito = 'NON GIUDICABILE (qualita dello storico < 90%: il verdetto del tester non vale, giudicare con dati puliti)' if any(q < 90 for q in qs if q == q) else None
+    if esito is None: esito = 'PROMUOVI (cancelli implementati superati; plateau e controllo casuale NON ancora verificati)' if all(c[1] for c in g) else 'SCARTA'
     return m, g, esito
 
 if __name__ == '__main__':
