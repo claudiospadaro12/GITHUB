@@ -12,6 +12,11 @@ MERCATI = {
     'NASUSD': dict(tipo='m1idx', sym='NASUSD', shift_h=6, cost_abs=0.0, cost_pct=0.0002, swap_long=0.073, periodi=((2011, 2017), (2018, 2022), (2023, 2026))),
     'SPXUSD': dict(tipo='m1idx', sym='SPXUSD', shift_h=6, cost_abs=0.0, cost_pct=0.0002, swap_long=0.073, periodi=((2011, 2017), (2018, 2022), (2023, 2026))),
 }
+
+# lotto 1 (01/12): 10 cross forex H1 BCM 2005-26 (costo a giro in prezzo: ~1,5 pip majors, 2 pip JPY, 3 pip GBPJPY; swap non modellato = LIMITE dichiarato)
+_FX = {'EURUSD': 0.00015, 'GBPUSD': 0.00018, 'AUDUSD': 0.00018, 'NZDUSD': 0.00020, 'USDCAD': 0.00020, 'USDCHF': 0.00020, 'EURGBP': 0.00020, 'USDJPY': 0.020, 'EURJPY': 0.025, 'GBPJPY': 0.035}
+for _s, _c in _FX.items():
+    MERCATI['FX_' + _s] = dict(tipo='h1csv', path='/tmp/claude-0/fxh1/ABTG_H1_%s.csv' % _s, cost_abs=_c, cost_pct=0.0, swap_long=0.0, periodi=((2005, 2014), (2015, 2022), (2023, 2026)))
 def _d1_registro():
     for f in glob.glob('/tmp/claude-0/d1/D1_*.csv'):
         nome = os.path.basename(f)[3:-4].upper()
