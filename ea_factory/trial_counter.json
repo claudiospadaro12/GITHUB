@@ -1,5 +1,5 @@
 {
- "candidati": 89,
+ "candidati": 91,
  "famiglie": {
   "donchian_XAUUSD": 10,
   "ibs_NASUSD": 1,
@@ -20,7 +20,7 @@
   "rsi_FX_EURJPY": 1,
   "rsi_FX_EURUSD": 1,
   "rsi_FX_GBPJPY": 1,
-  "rsi_FX_GBPUSD": 13,
+  "rsi_FX_GBPUSD": 15,
   "rsi_FX_NZDUSD": 1,
   "rsi_FX_USDCAD": 11,
   "rsi_FX_USDCHF": 1,
