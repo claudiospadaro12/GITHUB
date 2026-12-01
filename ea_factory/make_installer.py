@@ -6,9 +6,9 @@ R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 pin = sys.argv[1]
 def sha(p): return hashlib.sha256(open(os.path.join(R, p), 'rb').read()).hexdigest().upper()
 FILES = [('ea_factory/mql5/Include/EAF/' + n, 'MQL5\\Include\\EAF', n) for n in ('PropFirmShield.mqh', 'Blocks.mqh', 'Engine.mqh')]
-EXPERTS = ['mql5/Experts/GoldenZoe_H4.mq5', 'ea_factory/mql5/Experts/EAF_ShieldSmoke.mq5', 'ea_factory/generated/EAF_GoldenZoeF.mq5', 'ea_factory/generated/EAF_IBS_D1.mq5', 'ea_factory/generated/EAF_RSIPB_GBPUSD.mq5']
+EXPERTS = ['mql5/Experts/GoldenZoe_H4.mq5', 'ea_factory/mql5/Experts/EAF_ShieldSmoke.mq5', 'ea_factory/generated/EAF_GoldenZoeF.mq5', 'ea_factory/generated/EAF_IBS_D1.mq5', 'ea_factory/generated/EAF_RSIPB_GBPUSD.mq5', 'ea_factory/generated/EAF_RSIPB_GBPUSD_H.mq5']
 FILES += [(p, 'MQL5\\Experts\\EAF', os.path.basename(p)) for p in EXPERTS]
-FILES += [('ea_factory/generated/' + n, 'MQL5\\Profiles\\Tester', n) for n in ('EAF_GoldenZoeF.set', 'EAF_IBS_D1.set', 'EAF_RSIPB_GBPUSD.set')]
+FILES += [('ea_factory/generated/' + n, 'MQL5\\Profiles\\Tester', n) for n in ('EAF_GoldenZoeF.set', 'EAF_IBS_D1.set', 'EAF_RSIPB_GBPUSD.set', 'EAF_RSIPB_GBPUSD_H.set')]
 lista = ',\n  '.join("@('%s','%s','%s','%s')" % (p, d, n, sha(p)) for p, d, n in FILES)
 comp = ','.join("'%s'" % os.path.basename(p) for p in EXPERTS)
 ps = r"""# MARCATORE_INSTALLA_EAF_v1
