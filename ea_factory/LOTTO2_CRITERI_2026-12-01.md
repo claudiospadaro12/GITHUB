@@ -1,0 +1,7 @@
+# EA Factory, LOTTO 2 (mirato): criteri PRIMA dei numeri (01/12/2026)
+**Cosa:** pullback con RSI(14) su H4 nella direzione del trend D1 (long se RSI < 30 e chiusura D1 > EMA200 D1; short se RSI > 70 e chiusura D1 < EMA200; indici solo long), stop 2 ATR, TP 1,5R, uscita a tempo 18 barre, nessuna scelta di parametri. **12 specifiche** (stessi 12 mercati del lotto 1: 10 cross forex 2005-26, Nasdaq e S&P 2011-26), contatore 27 -> 39.
+**Perche:** famiglia di tipo PATTERN (mean reversion nel trend) mai misurata su forex H4 con questo schema; il lotto 1 (breakout di trend) non ha dato candidati, qui la logica e opposta (compra il calo). Gia chiusi: RSI(2) D1 indici, Media 200 rimbalzo 10 pip, Fibo H4, pullback EMA nel trend dell'oro: non si ripetono.
+**Cancelli:** quelli di `config/factory.json`, invariati; essendo un sistema a PATTERN il controllo con ingressi casuali e CANCELLO DURO (rango >= 95 piu log2(1 + prove della famiglia)). Periodi forex IS 2005-14 / OOS 2015-22 / HO 2023-26; indici 2011-17 / 2018-22 / 2023-26. L'HO non si usa per scegliere.
+**Regola di esito (come lotto 1):** un PROMUOVI isolato NON basta: serve lo stesso schema su >= 2 mercati non banalmente correlati e HO PF > 1,15. Se 0 candidati il lotto e chiuso, soglie e parametri non si toccano.
+**Previsioni:** >= 1 PROMUOVI su 12: **8%** (cancello duro del controllo casuale); 0 PROMUOVI: **92%**; operazioni IS+OOS >= 200 in almeno 8 mercati su 12: **70%**; PF IS mediano dei 12 sotto 1,10: **75%**.
+**Limiti:** motore a barre; swap forex non modellato; costi fissi; un solo broker (BCM).

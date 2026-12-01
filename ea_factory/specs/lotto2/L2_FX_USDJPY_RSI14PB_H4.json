@@ -1,0 +1,51 @@
+{
+ "name": "L2_FX_USDJPY_RSI14PB_H4",
+ "version": "1.00",
+ "magic": 976108,
+ "comment": "L2 RSIPB",
+ "main": {
+  "tf": "H4",
+  "atr_period": 14
+ },
+ "entry": {
+  "type": "rsi",
+  "n": 14,
+  "p1": 30,
+  "p2": 70
+ },
+ "sides": {
+  "long": true,
+  "short": true
+ },
+ "exit": {
+  "stop_atr": 2.0,
+  "trail_atr": 0.0,
+  "tp_r": 1.5,
+  "time_bars": 18
+ },
+ "filters": [
+  {
+   "type": "trend_ema",
+   "tf": "D1",
+   "period": 200,
+   "lookback": 0,
+   "p1": 0.0,
+   "p2": 0.0
+  }
+ ],
+ "reentry": 0,
+ "tunable": [
+  "entry.n",
+  "entry.p1",
+  "exit.stop_atr",
+  "exit.time_bars"
+ ],
+ "shield": {
+  "risk_pct": 0.5,
+  "daily_dd_pct": 4.0,
+  "total_dd_pct": 8.0
+ },
+ "note": "Lotto 2: pullback RSI14 30/70 contro il trend D1 EMA200 (si compra il calo nel rialzo), H4, stop 2 ATR, TP 1,5R, uscita a tempo 18 barre.",
+ "wait_after_exit": false,
+ "market": "FX_USDJPY"
+}
