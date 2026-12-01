@@ -20,7 +20,7 @@
  "exit": {
   "stop_atr": 2.0,
   "trail_atr": 0.0,
-  "tp_r": 2.0,
+  "tp_r": 1.5,
   "time_bars": 18
  },
  "filters": [
@@ -45,7 +45,7 @@
   "daily_dd_pct": 4.0,
   "total_dd_pct": 8.0
  },
- "note": "M5: cella scelta su IS dalla griglia 3x3 (RSI p1 x TP): p1=30 TP=2.0",
+ "note": "M5: cella scelta su IS dalla griglia 3x3 (RSI p1 x TP): p1=30 TP=1.5",
  "wait_after_exit": false,
  "market": "SPXUSD"
 }
