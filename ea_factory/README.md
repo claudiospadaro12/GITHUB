@@ -12,3 +12,8 @@ Config e soglie: `config/factory.json` (stesse di `ea_triage_routine/config/sogl
 - `mql5_generator.py specs/NOME.json`: genera `generated/NOME.mq5` + `.set`; RIFIUTA specifiche senza SL, con piu di 6 parametri liberi, magic duplicato o parole di martingala/griglia.
 - Specifiche pilota: `EAF_GoldenZoeF` (deve riprodurre GoldenZoe v1.14: PROMUOVERE) e `EAF_IBS_D1` (mean reversion nota fallita: SCARTARE).
 - `make_installer.py <pin>`: genera l'installatore PowerShell con SHA256 di tutti i file e la compilazione di tutti gli EA.
+
+## Moduli 3b e 4 automatici (01/12/2026)
+- `fastsim.py`: simulatore Python che esegue la specifica JSON con la stessa logica di `Engine.mqh` (verificato: GoldenZoeF 232/170/98 operazioni, PF 1,26 / 1,23 / 2,02 contro la replica separata 230/171/96, 1,27 / 1,20 / 2,17). Mercati: `XAUUSD`, `NASUSD`, `SPXUSD` e i 33 D1 lunghi (`D1_*`).
+- `tribunale.py specs/NOME.json`: tribunale automatico (PF IS/OOS, operazioni, anni positivi, costi x2, plateau dei vicini +-20/40%, controllo ingressi casuali, contatore prove) -> `verdetti/NOME_<data>.md`. Circa 45 secondi per specifica.
+- `trial_counter.json`: contatore dei candidati valutati (il rango casuale richiesto sale col numero di candidati della famiglia).

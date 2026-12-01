@@ -46,5 +46,6 @@
   "total_dd_pct": 8.0
  },
  "note": "Pilota 2: mean reversion IBS D1 con filtro EMA200 su indice (NASUSD_EXT). Famiglia nota: 5 celle su 24 passavano i cancelli di PF ma erano al 72-91% del controllo casuale (28/11): il tribunale deve SCARTARE.",
- "wait_after_exit": false
+ "wait_after_exit": false,
+ "market": "NASUSD"
 }
