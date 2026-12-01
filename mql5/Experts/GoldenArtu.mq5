@@ -8,9 +8,10 @@
 //|  ne weekend). Ora = ORA SERVER. DEMO / tester. Nessuna garanzia. |
 //|  v1.01 (30/11/2026): chiusura legata alla sessione del broker    |
 //|  v1.02 (01/12/2026): chiusura rigida del VENERDI (no weekend)    |
+//|  v1.03 (01/12/2026): venerdi chiusura 20:30 e niente ingressi dopo 19:30 |
 //+------------------------------------------------------------------+
 #property copyright "Progetto EA Aperture Mercati"
-#property version   "1.02"
+#property version   "1.03"
 #property strict
 
 #include <Trade/Trade.mqh>
@@ -36,8 +37,10 @@ input group "=== Orari (ORA SERVER) e controlli ==="
 input int    InpCloseHour     = 23;      // chiude tutto e cancella gli ordini a questa ora server
 input int    InpCloseMin      = 50;
 input int    InpCloseBeforeMin= 10;      // chiude almeno N minuti PRIMA della fine della sessione di trading del simbolo (vale il piu presto fra i due orari)
-input int    InpFridayCloseHour= 21;     // v1.02: il VENERDI chiude tutto a quest'ora server (mai posizioni nel weekend); -1 = disattivato
+input int    InpFridayCloseHour= 20;     // v1.03: il VENERDI chiude tutto a quest'ora server (mai posizioni nel weekend); -1 = disattivato
 input int    InpFridayCloseMin = 30;
+input int    InpFridayNoEntryHour= 19;   // v1.03: dal VENERDI a quest'ora server niente nuovi ingressi (si cancellano gli ordini pendenti); -1 = disattivato
+input int    InpFridayNoEntryMin = 30;
 input int    InpMaxSpreadPts  = 0;       // 0 = nessun limite; solo per gli ingressi a mercato (gap)
 input long   InpMagic         = 974311;
 input string InpComment       = "GoldenArtu";
@@ -50,6 +53,7 @@ bool     gTraded    = false;  // oggi c'e stato un ingresso
 bool     gAdjusted  = false;  // SL/TP riallineati al prezzo reale di ingresso
 bool     gClosed    = false;  // fine giornata gestita
 double   gSlDist    = 0.0;    // distanza SL di oggi (in prezzo)
+datetime gNoEntryT=0;   // v1.03: venerdi, ora dopo la quale non si entra piu
 datetime gCloseT    = 0;
 
 void Say(const string s){ if(InpVerbose) Print("[GoldenArtu] ",s); }
@@ -210,7 +214,12 @@ void NewDay(const datetime d0)
   {
    gDay=d0; gPlaced=false; gTraded=false; gAdjusted=false; gClosed=false; gSlDist=0.0;
    gCloseT=TodayCloseTime(d0);
-   { MqlDateTime dd; TimeToStruct(d0,dd); if(dd.day_of_week>=4) Print("GoldenArtu v1.02: orario di chiusura di oggi (server) ",TimeToString(gCloseT,TIME_DATE|TIME_MINUTES)); }
+   gNoEntryT=0;
+   { MqlDateTime dn; TimeToStruct(d0,dn);
+     if(InpFridayNoEntryHour>=0 && dn.day_of_week==5) gNoEntryT=d0+InpFridayNoEntryHour*3600+InpFridayNoEntryMin*60; }
+   { MqlDateTime dd; TimeToStruct(d0,dd); if(dd.day_of_week>=4) Print("GoldenArtu v1.03: chiusura di oggi (server) ",TimeToString(gCloseT,TIME_DATE|TIME_MINUTES)," | stop ingressi ",(gNoEntryT>0?TimeToString(gNoEntryT,TIME_MINUTES):"-")); }
+   // v1.03: venerdi, dopo l'ora di stop ingressi non resta nessun ordine pendente (i trade gia aperti restano e si chiudono all'orario del venerdi)
+   if(gNoEntryT>0 && TimeCurrent()>=gNoEntryT && CountMyPending(0,gDay)>0) DeleteMyPending(0,gDay);
    // residui dei giorni precedenti
    CloseMyPositions(1,d0);
    DeleteMyPending(1,d0);
@@ -266,7 +275,7 @@ void NewDay(const datetime d0)
                   TimeToString(d0,TIME_DATE),atr,rng,(atr>0?rng/atr:0.0),(int)filt,(hasH?DoubleToString(hh,_Digits):"-"),(hasL?DoubleToString(ll,_Digits):"-"),C[0],TimeToString(gCloseT,TIME_MINUTES));
 
    if(!filt || atr<=0 || (!hasH && !hasL)){ gPlaced=true; return; }
-   if(TimeCurrent()>=gCloseT){ gPlaced=true; return; }
+   if(TimeCurrent()>=gCloseT || (gNoEntryT>0 && TimeCurrent()>=gNoEntryT)){ gPlaced=true; return; }
 
    gSlDist=InpSlAtr*atr;
    double ask=SymbolInfoDouble(_Symbol,SYMBOL_ASK), bid=SymbolInfoDouble(_Symbol,SYMBOL_BID), pt=SymbolInfoDouble(_Symbol,SYMBOL_POINT);
