@@ -218,8 +218,6 @@ void NewDay(const datetime d0)
    { MqlDateTime dn; TimeToStruct(d0,dn);
      if(InpFridayNoEntryHour>=0 && dn.day_of_week==5) gNoEntryT=d0+InpFridayNoEntryHour*3600+InpFridayNoEntryMin*60; }
    { MqlDateTime dd; TimeToStruct(d0,dd); if(dd.day_of_week>=4) Print("GoldenArtu v1.03: chiusura di oggi (server) ",TimeToString(gCloseT,TIME_DATE|TIME_MINUTES)," | stop ingressi ",(gNoEntryT>0?TimeToString(gNoEntryT,TIME_MINUTES):"-")); }
-   // v1.03: venerdi, dopo l'ora di stop ingressi non resta nessun ordine pendente (i trade gia aperti restano e si chiudono all'orario del venerdi)
-   if(gNoEntryT>0 && TimeCurrent()>=gNoEntryT && CountMyPending(0,gDay)>0) DeleteMyPending(0,gDay);
    // residui dei giorni precedenti
    CloseMyPositions(1,d0);
    DeleteMyPending(1,d0);
@@ -345,6 +343,8 @@ void Manage()
          gAdjusted=true;
         }
      }
+   // v1.03: venerdi, dopo l'ora di stop ingressi non resta nessun ordine pendente (i trade gia aperti restano e si chiudono all'orario del venerdi)
+   if(gNoEntryT>0 && TimeCurrent()>=gNoEntryT && CountMyPending(0,gDay)>0) DeleteMyPending(0,gDay);
    // residui dei giorni precedenti (es. chiusura fallita perche il mercato era chiuso): si riprova una volta al minuto
    static datetime lastSweep=0;
    if(TimeCurrent()-lastSweep>=60)
