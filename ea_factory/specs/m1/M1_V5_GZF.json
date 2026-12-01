@@ -1,0 +1,50 @@
+{
+ "name": "M1_V5_GZF",
+ "version": "1.00",
+ "magic": 976205,
+ "comment": "EAF GZF",
+ "main": {
+  "tf": "H4",
+  "atr_period": 14
+ },
+ "entry": {
+  "type": "donchian",
+  "n": 55,
+  "p1": 0.0,
+  "p2": 0.0
+ },
+ "sides": {
+  "long": true,
+  "short": false
+ },
+ "exit": {
+  "stop_atr": 3.0,
+  "trail_atr": 3.0,
+  "tp_r": 0.0,
+  "time_bars": 0
+ },
+ "filters": [
+  {
+   "type": "volrel",
+   "tf": "H4",
+   "period": 14,
+   "lookback": 50,
+   "p1": 0.8,
+   "p2": 2.0
+  }
+ ],
+ "reentry": 1,
+ "tunable": [
+  "entry.n",
+  "exit.stop_atr",
+  "exit.trail_atr"
+ ],
+ "shield": {
+  "risk_pct": 0.5,
+  "daily_dd_pct": 4.0,
+  "total_dd_pct": 8.0,
+  "friday_close_hr": 20
+ },
+ "note": "M1 variante 5: volrel",
+ "market": "XAUUSD"
+}
