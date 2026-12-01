@@ -1,0 +1,51 @@
+{
+ "name": "EAF_RSIPB_GBPUSD",
+ "version": "1.00",
+ "magic": 976301,
+ "comment": "EAF RSIPB",
+ "main": {
+  "tf": "H4",
+  "atr_period": 14
+ },
+ "entry": {
+  "type": "rsi",
+  "n": 14,
+  "p1": 30,
+  "p2": 70
+ },
+ "sides": {
+  "long": true,
+  "short": true
+ },
+ "exit": {
+  "stop_atr": 2.0,
+  "trail_atr": 0.0,
+  "tp_r": 1.0,
+  "time_bars": 18
+ },
+ "filters": [
+  {
+   "type": "trend_ema",
+   "tf": "D1",
+   "period": 200,
+   "lookback": 0,
+   "p1": 0.0,
+   "p2": 0.0
+  }
+ ],
+ "reentry": 0,
+ "tunable": [
+  "entry.n",
+  "entry.p1",
+  "exit.stop_atr",
+  "exit.time_bars"
+ ],
+ "shield": {
+  "risk_pct": 0.5,
+  "daily_dd_pct": 4.0,
+  "total_dd_pct": 8.0
+ },
+ "note": "M5: GBPUSD RSI(14) pullback H4 nel trend D1 (EMA200), RSI 30/70, TP 1R, stop 2 ATR, uscita a tempo 18 barre. Candidato in osservazione (categoria B).",
+ "wait_after_exit": false,
+ "market": "FX_GBPUSD"
+}

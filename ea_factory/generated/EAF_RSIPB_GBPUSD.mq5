@@ -1,0 +1,33 @@
+//+------------------------------------------------------------------+
+//| EAF_RSIPB_GBPUSD.mq5 - GENERATO da EA Factory (mql5_generator.py), NON modificare a mano |
+//| specifica sha bf0834172017  | EA proprietario, SL fisico, Prop Firm Shield            |
+//| parametri liberi (max 6): InpEntryN, InpEntryP1, InpStopAtr, InpTimeBars
+//+------------------------------------------------------------------+
+#property copyright "Claudio - EA Factory (proprietario)"
+#property version   "1.00"
+#include <EAF/Engine.mqh>
+
+input long   InpMagic = 976301;   // magic univoco
+input int    InpEntryN = 14;
+input int    InpEntryP1 = 30;
+input double InpStopAtr = 2.0;
+input int    InpTimeBars = 18;
+
+CPropShield g_shield;
+CEafEngine  g_eng;
+
+int OnInit()
+ {
+  if(!g_shield.Init(InpMagic)) return INIT_FAILED;
+  g_eng.SetMain(PERIOD_H4,14);
+  g_eng.SetEntry(EAF_E_RSI,InpEntryN,InpEntryP1,70);
+  g_eng.SetExit(InpStopAtr,0.0,1.0,InpTimeBars);
+  g_eng.SetSides(true,true);
+  g_eng.SetReentry(0);
+  g_eng.SetWaitAfterExit(false);
+  g_eng.SetFilter(0,EAF_F_TREND_EMA,PERIOD_D1,200,0,0.0,0.0);
+  if(!g_eng.Init(GetPointer(g_shield),"EAF RSIPB")) return INIT_FAILED;
+  return INIT_SUCCEEDED;
+ }
+void OnDeinit(const int reason){ g_eng.Deinit(); }
+void OnTick(){ g_eng.OnTick(); }

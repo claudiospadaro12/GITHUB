@@ -1,0 +1,25 @@
+EA,freq,periodo,corr,n
+GoldenZoeF (venerdi),mensile,2005-2026,0.04,248
+GoldenZoeF (venerdi),mensile,2005-2014,-0.03,109
+GoldenZoeF (venerdi),mensile,2015-2022,0.09,94
+GoldenZoeF (venerdi),mensile,2023-2026,0.09,45
+GoldenZoeF (venerdi),settimanale,2005-2026,-0.02,619
+GoldenZoeF (venerdi),settimanale,2005-2014,-0.05,282
+GoldenZoeF (venerdi),settimanale,2015-2022,0.06,221
+GoldenZoeF (venerdi),settimanale,2023-2026,-0.08,116
+GoldenZoe V0,mensile,2005-2026,0.09,247
+GoldenZoe V0,mensile,2005-2014,-0.04,108
+GoldenZoe V0,mensile,2015-2022,0.19,94
+GoldenZoe V0,mensile,2023-2026,0.12,45
+GoldenZoe V0,settimanale,2005-2026,-0.03,536
+GoldenZoe V0,settimanale,2005-2014,-0.06,237
+GoldenZoe V0,settimanale,2015-2022,-0.04,200
+GoldenZoe V0,settimanale,2023-2026,0.03,99
+GoldenArtu P3,mensile,2005-2026,-0.03,235
+GoldenArtu P3,mensile,2005-2014,-0.05,109
+GoldenArtu P3,mensile,2015-2022,0.04,85
+GoldenArtu P3,mensile,2023-2026,-0.17,41
+GoldenArtu P3,settimanale,2005-2026,-0.03,498
+GoldenArtu P3,settimanale,2005-2014,-0.02,239
+GoldenArtu P3,settimanale,2015-2022,-0.02,177
+GoldenArtu P3,settimanale,2023-2026,-0.08,82
