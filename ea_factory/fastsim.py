@@ -70,7 +70,7 @@ def segnali(spec, r, d1=None, ov=None):
             if ft == spec['main']['tf'] or d1 is None: ema = _ema(C, per); cl = C
             else:   # EMA del timeframe del filtro, solo barre completate (shift 1 sul giorno)
                 dd = d1; em = pd.Series(_ema(dd.close.values, per), index=dd.index); cc = dd.close
-                idx = r.index; pos = dd.index.searchsorted(idx, side='left') - 1; ok = pos >= 0; pos = np.clip(pos, 0, len(dd) - 1)
+                idx = r.index.normalize(); pos = dd.index.searchsorted(idx, side='left') - 1; ok = pos >= 0   # FIX 01/12: giorno PRECEDENTE (prima usava la chiusura D1 dello stesso giorno = lookahead); pos = np.clip(pos, 0, len(dd) - 1)
                 ema = np.where(ok, em.values[pos], np.nan); cl = np.where(ok, cc.values[pos], np.nan)
             sig[(sig > 0) & ~(cl > ema)] = 0; sig[(sig < 0) & ~(cl < ema)] = 0
         elif f['type'] == 'dow':
