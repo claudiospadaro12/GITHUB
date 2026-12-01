@@ -1,10 +1,12 @@
 {
- "candidati": 9,
+ "candidati": 13,
  "famiglie": {
   "donchian_XAUUSD": 2,
   "ibs_NASUSD": 1,
   "donchian_FX_AUDUSD": 2,
   "donchian_FX_EURGBP": 2,
-  "donchian_FX_EURJPY": 2
+  "donchian_FX_EURJPY": 2,
+  "donchian_FX_EURUSD": 2,
+  "donchian_FX_GBPJPY": 2
  }
 }
