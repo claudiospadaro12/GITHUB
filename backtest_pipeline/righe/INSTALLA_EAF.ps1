@@ -10,7 +10,7 @@ $DATI=$null; $baseT=Join-Path $env:APPDATA 'MetaQuotes\Terminal'
 foreach($o in @(Get-ChildItem -LiteralPath $baseT -Directory -ErrorAction SilentlyContinue)){ $of=Join-Path $o.FullName 'origin.txt'; if(Test-Path -LiteralPath $of){ $c0=((Get-Content -LiteralPath $of -Raw -Encoding Unicode) -replace '[\r\n\0]','').Trim(); if($c0.TrimEnd('\') -eq $INST){ $DATI=$o.FullName; break } } }
 if(-not $DATI){ Write-Host 'MI FERMO: non trovo la cartella dati del terminale BCM principale.' -ForegroundColor Red; return }
 [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
-$PIN='7f051e1c161f6d668c9b9af3735776e2a635012e'
+$PIN='019ff088f7df6b384e65f3b00aac7f4da86676e8'
 $LISTA=@(
   @('ea_factory/mql5/Include/EAF/PropFirmShield.mqh','MQL5\Include\EAF','PropFirmShield.mqh','FA3F9DA8B1F86D3ED63DB4E5BE830303555C028BD02F72D910CAB4AA6B81ECDE'),
   @('ea_factory/mql5/Include/EAF/Blocks.mqh','MQL5\Include\EAF','Blocks.mqh','B9322F10A0EEB7E529314EE810E54971F0DF78E296945B49FD29ABE3CF42079A'),
@@ -19,8 +19,10 @@ $LISTA=@(
   @('ea_factory/mql5/Experts/EAF_ShieldSmoke.mq5','MQL5\Experts\EAF','EAF_ShieldSmoke.mq5','D4BBFB1D855C3DBEE92BC358DD6F9EDA38C024BB4BE7F5449EBBB4FDDD0AF634'),
   @('ea_factory/generated/EAF_GoldenZoeF.mq5','MQL5\Experts\EAF','EAF_GoldenZoeF.mq5','6ACF359BD255BAD64AF073A22C6120D168B758B2BF5BE1059EACFFDB4855AA44'),
   @('ea_factory/generated/EAF_IBS_D1.mq5','MQL5\Experts\EAF','EAF_IBS_D1.mq5','33C62F4FBEB16165A76B0D3CC9AE676A1B17A988AF4A15EFE13D72112E1D19CA'),
+  @('ea_factory/generated/EAF_RSIPB_GBPUSD.mq5','MQL5\Experts\EAF','EAF_RSIPB_GBPUSD.mq5','B5F5291388FB9D58D27026F4B6B2E1128A9BA2369DE52A1C42057537692858B9'),
   @('ea_factory/generated/EAF_GoldenZoeF.set','MQL5\Profiles\Tester','EAF_GoldenZoeF.set','522C2035E247E64E554397530EBE66AA031ED4922F0BEA8610BB1802CFCC7F5E'),
-  @('ea_factory/generated/EAF_IBS_D1.set','MQL5\Profiles\Tester','EAF_IBS_D1.set','B061A4C123B6E057ECC8889FC63377E39408B9B247EEB0543669B653D98B617B')
+  @('ea_factory/generated/EAF_IBS_D1.set','MQL5\Profiles\Tester','EAF_IBS_D1.set','B061A4C123B6E057ECC8889FC63377E39408B9B247EEB0543669B653D98B617B'),
+  @('ea_factory/generated/EAF_RSIPB_GBPUSD.set','MQL5\Profiles\Tester','EAF_RSIPB_GBPUSD.set','5D8399C7FEC2E787009B55C9C5332B8952C68F95E32E4593B90D4A009D076FA2')
 )
 $W=Join-Path $env:TEMP 'eaf_install'; New-Item -ItemType Directory -Force -Path $W | Out-Null
 foreach($f in $LISTA){ $tmp=Join-Path $W $f[2]; Remove-Item -LiteralPath $tmp -Force -ErrorAction SilentlyContinue
@@ -31,7 +33,7 @@ foreach($f in $LISTA){ $tmp=Join-Path $W $f[2]; Remove-Item -LiteralPath $tmp -F
   Copy-Item -LiteralPath $tmp -Destination $dst -Force; Write-Host ('Installato: ' + $f[1] + '\' + $f[2]) -ForegroundColor Green }
 $od=Join-Path ([Environment]::GetFolderPath('Desktop')) 'ABTG_RISULTATI'; New-Item -ItemType Directory -Force -Path $od | Out-Null
 $stamp=(Get-Date).ToString('yyyyMMdd_HHmm'); $logTot=Join-Path $od ('EAF_compilazione_' + $stamp + '.log'); $sommario=New-Object System.Collections.Generic.List[string]; $tutti=$true
-foreach($nome in @('GoldenZoe_H4.mq5','EAF_ShieldSmoke.mq5','EAF_GoldenZoeF.mq5','EAF_IBS_D1.mq5')){
+foreach($nome in @('GoldenZoe_H4.mq5','EAF_ShieldSmoke.mq5','EAF_GoldenZoeF.mq5','EAF_IBS_D1.mq5','EAF_RSIPB_GBPUSD.mq5')){
   $src=Join-Path $DATI ('MQL5\Experts\EAF\' + $nome); $ex5=[IO.Path]::ChangeExtension($src,'.ex5'); Remove-Item -LiteralPath $ex5 -Force -ErrorAction SilentlyContinue
   $lg=Join-Path $W ($nome + '.log')
   [void](Start-Process -FilePath $MEE -ArgumentList ('/compile:"' + $src + '" /include:"' + (Join-Path $DATI 'MQL5') + '" /log:"' + $lg + '"') -PassThru -Wait)
