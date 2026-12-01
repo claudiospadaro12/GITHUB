@@ -1,0 +1,4 @@
+# R11: le 11 varianti Daytrade Pro a tick reali 2025-26: criteri e previsioni, scritti PRIMA (01/12/2026)
+Passate: 11 (6 EURUSD + 5 USDJPY, le congiunte utilizzabili di R10) a tick reali BCM 2025-01-01..2026-11-01, 0,1 lotti, deposito 100.000, `JOBS_R11.csv`. Riferimenti R9 (set base a tick): EURUSD 11,74 / 138 op; USDJPY 1,24 / 78 op.
+**Cancello per variante:** PF tick >= 1,15 con >= 15 operazioni. **Famiglia:** >= 4/6 EURUSD e >= 3/5 USDJPY passano. Le varianti che passano ricevono magic/commento propri (gia nei set) e restano 'utilizzabili', non 'in flotta' (decisione di Claudio su flotta e taglie).
+**Previsioni:** P1 EURUSD >= 4/6 passano (75%); P2 USDJPY >= 3/5 (50%); P3 il PF mediano delle varianti EURUSD a tick e inferiore a 11,74 (90%: il valore del base e gonfiato da stop virtuali); P4 almeno una variante USDJPY < 1,0 (45%).
