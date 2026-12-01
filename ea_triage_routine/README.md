@@ -29,3 +29,5 @@ Ogni leva (solo Long, solo Short, solo segmento, finestra oraria contigua max 4 
 - Dati sintetici con un edge nei soli Long: PROCEDI (solo_long, tp). Il cancello non dice sempre no.
 ## Limiti noti
 Il lever "cambio timeframe" non e calcolabile da un log: va provato a mano. MAE/MFE da barre H1 e approssimato (usare M1 dove possibile). Le ore sono quelle del server del log (BCM = GMT+1 fisso; dati importati NY: fare la diagnostica orari prima).
+
+- **Factory lotto 1 (01/12, 10 cross forex donchian H4, adattatore `adapters/factory_trades.py`):** N55 (7.044 operazioni, baseline PF IS 0,98 / OOS 0,86): PROCEDI solo per la leva 'solo GBPJPY' (IS 1,33 / OOS 1,24: la stessa coppia gia nota, scelta fra 10 coppie e con HO 0,94, nessuna altra coppia regge; solo simboli con PF IS >= 1 OOS 1,02; TP 0,5R e volatilita peggiorano). N20 (11.379 operazioni): SCARTA (lordo medio +0,005R contro costi 0,022R). Il triage non alza il PF in modo generale: l'unica leva e un sottoinsieme di UN mercato.

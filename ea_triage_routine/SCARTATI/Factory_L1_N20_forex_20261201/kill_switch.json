@@ -1,0 +1,185 @@
+{
+ "esito": "SCARTA",
+ "motivo": "nessuna leva porta il PF OOS a >= 1.05 con almeno 100 trade OOS; movimento lordo medio (+0.005R) inferiore ai costi (0.022R)",
+ "baseline_pf": 0.9519768463830446,
+ "baseline_oos_pf": 0.8938764402266932,
+ "n_leve_testate": 16,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long",
+   "n_is": 3433,
+   "pf_is": 1.0515168302640923,
+   "n_oos": 2341,
+   "pf_oos": 0.8742137910328412,
+   "lordo_medio_R": 0.013143781289384801,
+   "costo_medio_R": 0.021674633550830442,
+   "passa": false
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short [NON scelta su IS: solo informativa]",
+   "n_is": 3396,
+   "pf_is": 0.9390755447076088,
+   "n_oos": 2209,
+   "pf_oos": 0.9146058404297794,
+   "lordo_medio_R": -0.003818842251504812,
+   "costo_medio_R": 0.021570778714249204,
+   "passa": false
+  },
+  {
+   "leva": "segmento:L1_FX_EURUSD_DON20_H4",
+   "descrizione": "solo segmento L1_FX_EURUSD_DON20_H4 [NON scelta su IS: solo informativa]",
+   "n_is": 715,
+   "pf_is": 0.970409691108273,
+   "n_oos": 458,
+   "pf_oos": 0.8652366048439936,
+   "lordo_medio_R": -0.009223453501108668,
+   "costo_medio_R": 0.015633075094163857,
+   "passa": false
+  },
+  {
+   "leva": "segmento:L1_FX_USDCHF_DON20_H4",
+   "descrizione": "solo segmento L1_FX_USDCHF_DON20_H4 [NON scelta su IS: solo informativa]",
+   "n_is": 681,
+   "pf_is": 1.0166311164967596,
+   "n_oos": 442,
+   "pf_oos": 0.9113506520309762,
+   "lordo_medio_R": 0.014175445865814304,
+   "costo_medio_R": 0.023646743177441674,
+   "passa": false
+  },
+  {
+   "leva": "segmento:L1_FX_GBPUSD_DON20_H4",
+   "descrizione": "solo segmento L1_FX_GBPUSD_DON20_H4 [NON scelta su IS: solo informativa]",
+   "n_is": 716,
+   "pf_is": 1.0086350147603473,
+   "n_oos": 463,
+   "pf_oos": 0.8143318774281181,
+   "lordo_medio_R": -0.009907228215519464,
+   "costo_medio_R": 0.014476322491517174,
+   "passa": false
+  },
+  {
+   "leva": "segmento:L1_FX_USDCAD_DON20_H4",
+   "descrizione": "solo segmento L1_FX_USDCAD_DON20_H4 [NON scelta su IS: solo informativa]",
+   "n_is": 671,
+   "pf_is": 0.980855708368504,
+   "n_oos": 449,
+   "pf_oos": 0.9210999172920381,
+   "lordo_medio_R": 0.006370985414805792,
+   "costo_medio_R": 0.021284196149645596,
+   "passa": false
+  },
+  {
+   "leva": "segmento:L1_FX_AUDUSD_DON20_H4",
+   "descrizione": "solo segmento L1_FX_AUDUSD_DON20_H4 [NON scelta su IS: solo informativa]",
+   "n_is": 699,
+   "pf_is": 0.9006308914185651,
+   "n_oos": 479,
+   "pf_oos": 0.7347480048831843,
+   "lordo_medio_R": -0.04212482167044131,
+   "costo_medio_R": 0.021274643886040296,
+   "passa": false
+  },
+  {
+   "leva": "segmento:L1_FX_USDJPY_DON20_H4",
+   "descrizione": "solo segmento L1_FX_USDJPY_DON20_H4 [NON scelta su IS: solo informativa]",
+   "n_is": 690,
+   "pf_is": 0.9876513004800275,
+   "n_oos": 453,
+   "pf_oos": 1.2218051562093242,
+   "lordo_medio_R": 0.04889460270844635,
+   "costo_medio_R": 0.02175809769503084,
+   "passa": false
+  },
+  {
+   "leva": "segmento:L1_FX_EURGBP_DON20_H4",
+   "descrizione": "solo segmento L1_FX_EURGBP_DON20_H4 [NON scelta su IS: solo informativa]",
+   "n_is": 674,
+   "pf_is": 0.8952052658607251,
+   "n_oos": 446,
+   "pf_oos": 0.6160832737237545,
+   "lordo_medio_R": -0.047002846076259854,
+   "costo_medio_R": 0.034247558245366114,
+   "passa": false
+  },
+  {
+   "leva": "segmento:L1_FX_NZDUSD_DON20_H4",
+   "descrizione": "solo segmento L1_FX_NZDUSD_DON20_H4 [NON scelta su IS: solo informativa]",
+   "n_is": 627,
+   "pf_is": 0.9251444887338126,
+   "n_oos": 462,
+   "pf_oos": 0.8644037076348542,
+   "lordo_medio_R": -0.012058970796865194,
+   "costo_medio_R": 0.024201380769654106,
+   "passa": false
+  },
+  {
+   "leva": "segmento:L1_FX_GBPJPY_DON20_H4",
+   "descrizione": "solo segmento L1_FX_GBPJPY_DON20_H4",
+   "n_is": 665,
+   "pf_is": 1.238415093089542,
+   "n_oos": 452,
+   "pf_oos": 1.0446745960988777,
+   "lordo_medio_R": 0.0758903824288774,
+   "costo_medio_R": 0.02075843671811935,
+   "passa": false
+  },
+  {
+   "leva": "segmento:L1_FX_EURJPY_DON20_H4",
+   "descrizione": "solo segmento L1_FX_EURJPY_DON20_H4 [NON scelta su IS: solo informativa]",
+   "n_is": 691,
+   "pf_is": 1.0154449281192695,
+   "n_oos": 446,
+   "pf_oos": 1.0176235382822563,
+   "lordo_medio_R": 0.025220004097094295,
+   "costo_medio_R": 0.019722072442181486,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [0] (server, scelta su IS)",
+   "n_is": 6243,
+   "pf_is": 1.0078868316705294,
+   "n_oos": 4212,
+   "pf_oos": 0.8846276747142675,
+   "lordo_medio_R": 0.006334088247869408,
+   "costo_medio_R": 0.021707131482706872,
+   "passa": false
+  },
+  {
+   "leva": "solo_simboli_pf_is_ge_1",
+   "descrizione": "solo simboli con PF IS>=1: ['FX_USDCHF', 'FX_GBPUSD', 'FX_GBPJPY', 'FX_EURJPY']",
+   "n_is": 2753,
+   "pf_is": 1.068479817774914,
+   "n_oos": 1803,
+   "pf_oos": 0.9463106668933332,
+   "lordo_medio_R": 0.025830356776265207,
+   "costo_medio_R": 0.019586050699443684,
+   "passa": false
+  },
+  {
+   "leva": "senza_terzile_vol_peggiore",
+   "descrizione": "togliere il terzile di volatilita 2 (0=bassa,2=alta), scelto su IS",
+   "n_is": 3806,
+   "pf_is": 1.0875266340435839,
+   "n_oos": 3781,
+   "pf_oos": 0.9192980225594732,
+   "lordo_medio_R": 0.026150370640169892,
+   "costo_medio_R": 0.025532586248793475,
+   "passa": false
+  },
+  {
+   "leva": "tp_a_0.5R",
+   "descrizione": "take profit a 0.5R da MAE/MFE (scelto su IS, stima prudente)",
+   "n_is": 6829,
+   "pf_is": 0.993438873201476,
+   "n_oos": 4550,
+   "pf_oos": 0.8938764402266932,
+   "lordo_medio_R": null,
+   "costo_medio_R": null,
+   "passa": false
+  }
+ ]
+}
