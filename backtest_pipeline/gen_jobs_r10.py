@@ -32,7 +32,7 @@ for tag, (fn, sym) in SETS.items():
                 if nv != (round(v) if k in INT else round(v, 1)): ch += 1
                 imp.append(fmt(k, nv))
             if ch >= 6: break
-        rows.append(('Q%sJ%dA' % (tag, j), fn, sym, 'R10_JOINT_%s_%d' % (tag, j), ';'.join(imp)))
+        rows.append(('Q%sJ%dA' % (tag, j), fn, sym, 'R10_JOINT_%s_%d' % (tag, j), '|'.join(imp)))
 with open('../report/UBS_NOTTE/JOBS_R10.csv', 'w', encoding='utf-8', newline='\n') as f:
     f.write('job;zip;file;simbolo;tf;anno;fine;gruppo;imp\n')
     for job, fn, sym, g, imp in rows: f.write(';'.join((job, 'UBS_NOTTE_SET.zip', fn, sym, 'D1', '2005', '2013.01.01', g, imp)) + '\n')

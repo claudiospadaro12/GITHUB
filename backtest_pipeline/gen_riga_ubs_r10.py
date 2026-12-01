@@ -6,7 +6,7 @@ s = open('gen_riga_ubs_u2.py', encoding='utf-8').read()
 a = s.index("U2SETS = ["); b = s.index("N = len(runs)")
 import csv as _csv
 _J=list(_csv.DictReader(open('../report/UBS_NOTTE/JOBS_R10.csv',encoding='utf-8'),delimiter=';'))
-IMP = {r['job']: r['imp'] for r in _J}
+IMP = {r['job']: r['imp'].replace('|', ';') for r in _J}
 FX = [(r['zip'], r['anno'], r['fine'], r['tf'], r['file'], r['simbolo'], r['job']) for r in _J]
 assert len(FX) == 61
 nuovo = ("IMP = " + repr(IMP) + "\n"
