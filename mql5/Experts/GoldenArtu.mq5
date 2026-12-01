@@ -7,9 +7,10 @@
 //|  Un solo trade al giorno, uscita a fine giornata (nessuna notte  |
 //|  ne weekend). Ora = ORA SERVER. DEMO / tester. Nessuna garanzia. |
 //|  v1.01 (30/11/2026): chiusura legata alla sessione del broker    |
+//|  v1.02 (01/12/2026): chiusura rigida del VENERDI (no weekend)    |
 //+------------------------------------------------------------------+
 #property copyright "Progetto EA Aperture Mercati"
-#property version   "1.01"
+#property version   "1.02"
 #property strict
 
 #include <Trade/Trade.mqh>
@@ -35,6 +36,8 @@ input group "=== Orari (ORA SERVER) e controlli ==="
 input int    InpCloseHour     = 23;      // chiude tutto e cancella gli ordini a questa ora server
 input int    InpCloseMin      = 50;
 input int    InpCloseBeforeMin= 10;      // chiude almeno N minuti PRIMA della fine della sessione di trading del simbolo (vale il piu presto fra i due orari)
+input int    InpFridayCloseHour= 21;     // v1.02: il VENERDI chiude tutto a quest'ora server (mai posizioni nel weekend); -1 = disattivato
+input int    InpFridayCloseMin = 30;
 input int    InpMaxSpreadPts  = 0;       // 0 = nessun limite; solo per gli ingressi a mercato (gap)
 input long   InpMagic         = 974311;
 input string InpComment       = "GoldenArtu";
@@ -178,6 +181,11 @@ datetime TodayCloseTime(const datetime d0)
       datetime cf=d0+21*3600+50*60;   // sessione non leggibile: prudenza, prima della chiusura invernale e di quella estiva
       if(cf<c) c=cf;
      }
+   if(InpFridayCloseHour>=0 && dt.day_of_week==5)
+     {
+      datetime cfri=d0+InpFridayCloseHour*3600+InpFridayCloseMin*60;
+      if(cfri<c) c=cfri;
+     }
    return c;
   }
 
@@ -202,6 +210,7 @@ void NewDay(const datetime d0)
   {
    gDay=d0; gPlaced=false; gTraded=false; gAdjusted=false; gClosed=false; gSlDist=0.0;
    gCloseT=TodayCloseTime(d0);
+   { MqlDateTime dd; TimeToStruct(d0,dd); if(dd.day_of_week>=4) Print("GoldenArtu v1.02: orario di chiusura di oggi (server) ",TimeToString(gCloseT,TIME_DATE|TIME_MINUTES)); }
    // residui dei giorni precedenti
    CloseMyPositions(1,d0);
    DeleteMyPending(1,d0);
