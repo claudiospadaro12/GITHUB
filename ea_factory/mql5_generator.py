@@ -6,7 +6,7 @@ magic univoco fra le specifiche, nessuna parola di martingala/griglia/recovery, 
 import json, sys, os, re, hashlib, glob
 TF = {'M1':'PERIOD_M1','M5':'PERIOD_M5','M15':'PERIOD_M15','M30':'PERIOD_M30','H1':'PERIOD_H1','H4':'PERIOD_H4','D1':'PERIOD_D1','W1':'PERIOD_W1'}
 ENTRY = {'donchian':'EAF_E_DONCHIAN','rsi':'EAF_E_RSI','ibs':'EAF_E_IBS'}
-FILT = {'trend_ema':'EAF_F_TREND_EMA','volrel':'EAF_F_VOLREL','dow':'EAF_F_DOW','compression':'EAF_F_COMPRESSION'}
+FILT = {'trend_ema':'EAF_F_TREND_EMA','volrel':'EAF_F_VOLREL','dow':'EAF_F_DOW','compression':'EAF_F_COMPRESSION','hour':'EAF_F_HOUR'}
 VIETATE = ('martingal','grid','griglia','recovery','averag','hedge_recover')
 MAXPARAM = 6
 HERE = os.path.dirname(os.path.abspath(__file__))

@@ -73,6 +73,9 @@ def segnali(spec, r, d1=None, ov=None):
                 idx = r.index.normalize(); pos = dd.index.searchsorted(idx, side='left') - 1; ok = pos >= 0   # FIX 01/12: giorno PRECEDENTE (prima usava la chiusura D1 dello stesso giorno = lookahead); pos = np.clip(pos, 0, len(dd) - 1)
                 ema = np.where(ok, em.values[pos], np.nan); cl = np.where(ok, cc.values[pos], np.nan)
             sig[(sig > 0) & ~(cl > ema)] = 0; sig[(sig < 0) & ~(cl < ema)] = 0
+        elif f['type'] == 'hour':   # maschera bit 0..23 = ore server ammesse della barra di ENTRATA (barra successiva a quella del segnale)
+            mask = int(ov.get(pre + 'p1', f.get('p1', 16777215))); he = np.roll(r.index.hour.values, -1)
+            ok = ((mask >> he) & 1) == 1; sig[~ok] = 0
         elif f['type'] == 'dow':
             mask = int(ov.get(pre + 'p1', f.get('p1', 62))); dw = ((r.index.dayofweek.values + 1) % 7)   # 0 = domenica come MQL5
             ok = ((mask >> dw) & 1) == 1; sig[~ok] = 0

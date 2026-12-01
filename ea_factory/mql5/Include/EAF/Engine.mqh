@@ -19,6 +19,7 @@
 #define EAF_F_VOLREL       2
 #define EAF_F_DOW          3
 #define EAF_F_COMPRESSION  4
+#define EAF_F_HOUR         5
 
 class CEafEngine
   {
@@ -63,6 +64,7 @@ private:
          else if(m_fType[k]==EAF_F_VOLREL){ okL=Eaf_FVolRel(m_fH[k],m_fLb[k],m_fP1[k],m_fP2[k]); okS=okL; }
          else if(m_fType[k]==EAF_F_DOW){ okL=Eaf_FDow((int)m_fP1[k],tNow); okS=okL; }
          else if(m_fType[k]==EAF_F_COMPRESSION){ okL=Eaf_FCompression(_Symbol,m_fH[k],m_fP1[k]); okS=okL; }
+         else if(m_fType[k]==EAF_F_HOUR){ MqlDateTime dh; TimeToStruct(tNow,dh); okL=((((int)m_fP1[k])>>dh.hour)&1)==1; okS=okL; }
          if(s>0 && !okL) return 0;
          if(s<0 && !okS) return 0;
         }
@@ -123,7 +125,7 @@ public:
          if(m_fType[k]==EAF_F_TREND_EMA) m_fH[k]=iMA(_Symbol,m_fTf[k],m_fPer[k],0,MODE_EMA,PRICE_CLOSE);
          else if(m_fType[k]==EAF_F_VOLREL) m_fH[k]=iATR(_Symbol,m_fTf[k],m_fPer[k]);
          else if(m_fType[k]==EAF_F_COMPRESSION) m_fH[k]=iATR(_Symbol,PERIOD_D1,14);
-         if(m_fType[k]!=EAF_F_NONE && m_fType[k]!=EAF_F_DOW && m_fH[k]==INVALID_HANDLE) return false;
+         if(m_fType[k]!=EAF_F_NONE && m_fType[k]!=EAF_F_DOW && m_fType[k]!=EAF_F_HOUR && m_fH[k]==INVALID_HANDLE) return false;
         }
       return true;
      }

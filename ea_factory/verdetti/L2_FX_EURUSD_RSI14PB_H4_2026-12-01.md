@@ -2,41 +2,41 @@
 
 **ESITO: SCARTA**
 
-Periodi (IS / OOS / HO): ((2005, 2014), (2015, 2022), (2023, 2026)). Contatore prove: candidato n. 31 in totale, n. 1 della famiglia `rsi_FX_EURUSD` (rango casuale richiesto 95.0).
+Periodi (IS / OOS / HO): ((2005, 2014), (2015, 2022), (2023, 2026)). Contatore prove: candidato n. 91 in totale, n. 2 della famiglia `rsi_FX_EURUSD` (rango casuale richiesto 96.0).
 
 | Periodo | Operazioni | PF | R totale | Anni positivi |
 |---|---|---|---|---|
-| IS | 147 | 0.69 | -25.1 | 10% |
-| OOS | 114 | 1.35 | 17.2 | 100% |
-| HO (non usato per scegliere) | 50 | 1.19 | 4.0 | 75% |
+| IS | 171 | 0.68 | -29.2 | 10% |
+| OOS | 137 | 1.03 | 1.6 | 50% |
+| HO (non usato per scegliere) | 61 | 0.75 | -8.0 | 50% |
 
 ## Cancelli
 
-- **NO** PF IS >= 1.25 -> 0.69
-- OK  PF OOS >= 1.15 -> 1.35
-- OK  operazioni IS+OOS >= 200 -> 261
-- **NO** anni positivi >= 60% -> 0.5
-- **NO** costi x2: PF IS+OOS >= 1.10 -> 0.9
-- **NO** plateau: vicini con PF > 1 >= 80% (16 vicini) -> 0.38
-- **NO** ingressi casuali: rango >= 95.0 in IS e OOS (CANCELLO DURO) -> [0, 94]
+- **NO** PF IS >= 1.25 -> 0.68
+- **NO** PF OOS >= 1.15 -> 1.03
+- OK  operazioni IS+OOS >= 200 -> 308
+- **NO** anni positivi >= 60% -> 0.28
+- **NO** costi x2: PF IS+OOS >= 1.10 -> 0.79
+- **NO** plateau: vicini con PF > 1 >= 80% (16 vicini) -> 0.0
+- **NO** ingressi casuali: rango >= 96.0 in IS e OOS (CANCELLO DURO) -> [0, 53]
 
 ## Plateau (PF IS+OOS dei vicini)
 
-- entry.n x0.6 = 8 -> PF 1.01
-- entry.n x0.8 = 11 -> PF 0.95
-- entry.n x1.2 = 17 -> PF 0.90
+- entry.n x0.6 = 8 -> PF 0.94
+- entry.n x0.8 = 11 -> PF 0.88
+- entry.n x1.2 = 17 -> PF 0.78
 - entry.n x1.4 = 20 -> PF 0.63
-- entry.p1 x0.6 = 18 -> PF 1.00
-- entry.p1 x0.8 = 24 -> PF 0.96
-- entry.p1 x1.2 = 36 -> PF 0.99
-- entry.p1 x1.4 = 42 -> PF 1.01
-- exit.stop_atr x0.6 = 1.2 -> PF 1.03
-- exit.stop_atr x0.8 = 1.6 -> PF 0.93
-- exit.stop_atr x1.2 = 2.4 -> PF 1.02
-- exit.stop_atr x1.4 = 2.8 -> PF 0.97
-- exit.time_bars x0.6 = 11 -> PF 0.96
-- exit.time_bars x0.8 = 14 -> PF 1.03
-- exit.time_bars x1.2 = 22 -> PF 0.98
-- exit.time_bars x1.4 = 25 -> PF 1.01
+- entry.p1 x0.6 = 18 -> PF 0.84
+- entry.p1 x0.8 = 24 -> PF 0.84
+- entry.p1 x1.2 = 36 -> PF 0.87
+- entry.p1 x1.4 = 42 -> PF 0.90
+- exit.stop_atr x0.6 = 1.2 -> PF 0.99
+- exit.stop_atr x0.8 = 1.6 -> PF 0.87
+- exit.stop_atr x1.2 = 2.4 -> PF 0.93
+- exit.stop_atr x1.4 = 2.8 -> PF 0.91
+- exit.time_bars x0.6 = 11 -> PF 0.88
+- exit.time_bars x0.8 = 14 -> PF 0.92
+- exit.time_bars x1.2 = 22 -> PF 0.85
+- exit.time_bars x1.4 = 25 -> PF 0.89
 
 Limiti: motore a barre (non tick), costi modellati, nessun test su feed della prop; cio che il tribunale non misura resta dichiarato sopra.
