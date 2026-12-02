@@ -19,3 +19,15 @@
 **Domanda di Claudio:** 'se supera il 5% abbiamo il guardiano'. Il guardiano (set FTMO 4,5/9,5) a -4,5% giornaliero CHIUDE TUTTO e blocca fino al reset; a -9,5% totale blocca in modo definitivo; la pausa morbida a -4% blocca solo i nuovi ingressi e la leggono solo gli EA con `ABTG_PausaGuardian.mqh` (GoldenZoe_H4 e GoldenArtu NON lo includono: per loro vale solo il lockdown). Simulato in `challenge_oro_ribasso_guardiano.py` (stesse 279 partenze).
 **Risultato 1: nello stress NESSUNA partenza fallisce per il 5% giornaliero.** Tutte le fallite (x1,0: 30; x1,75: 62, di cui 41 in fase 1 e 21 in fase 2) sono per il 10% TOTALE statico: perdita che si accumula in settimane, non una giornata. Il guardiano giornaliero non ha niente da bloccare.
 **Risultato 2:** con il guardiano a 4,5% le fallite del x1,75 salgono da 62 a 89 su 279 (mediana dei completati 256 giorni contro 312): chiudere tutto realizza perdite che sarebbero rientrate. A 9,5% totale il blocco salva il conto dalla violazione ma la prova non si passa (stesso esito). Lo slittamento fino a 4,9% non cambia nulla (nessun caso fra 4,5 e 5%). **Il guardiano protegge dal giorno-disastro (gap, notizie) che il simulatore a 1 minuto non vede; non protegge dal logoramento.**
+
+## Guardiano a 4,7% e taglie piu alte (02/12, domanda di Claudio 'come diminuire i giorni; guardiano al 5% messo a 4,7%')
+`challenge_guardiano_47_taglie.py`, `CHALLENGE_GUARDIANO_47_TAGLIE_2026-12-02.csv`. Mix 5 EA (con GoldJack e Dow g), finestra 2025-26 (oro in rialzo), fallite su 90 partenze, giorni su partenze gen-giu 2025 (26/26 complete in tutte le righe). **Correzione:** nella simulazione del guardiano a 4,5% il controllo del 5% giornaliero scattava PRIMA del guardiano (errore d'ordine; le conclusioni di quel test restano valide perche nessuna partenza arrivava al 5% a x1,75, ma non valgono per taglie piu alte): qui il guardiano agisce prima.
+| Taglia | Senza guardiano: fallite / giorni | Guardiano 4,7% ideale: fallite / giorni | Guardiano che non ferma oltre -6% |
+|---|---|---|---|
+| x1,75 | 0 (2 con guard) / 154 | 2 / 154 | 2 / 154 |
+| x2,0 | 3 / 150 | 3 / 150 | 3 / 150 |
+| x2,25 | 31 (26 giornaliere) / 124 | **6 / 124** | 6 / 124 |
+| x2,5 | 31 / 93 | **7 / 105** | 7 / 105 |
+| x3,0 | 51 / 124 | **13 / 87** | 29 / 87 |
+| x3,5 | 51 / 113 | 13 / 78 | 51 / 113 |
+**Lettura:** il guardiano a 4,7% trasforma le fallite per il 5% giornaliero in giorni di blocco: a x2,5 i giorni scendono a circa 105 con 7 fallite su 90 (contro 31), a x3 a 87 con 13 su 90. Resta la parte per il 10% totale (7-13 su 90) e il guardiano ideale assume che chiuda a 4,7% senza slittamento: se il prezzo salta oltre -6% prima che reagisca (gap), a x3 le fallite tornano 29 e a x3,5 51. **Limiti:** una finestra con oro in rialzo (nello stress 2014-26 le fallite sono per il 10% totale e il guardiano non le evita); 1 minuto, nessun slittamento reale; il guardiano ha una reazione al secondo non misurata; 4,7% lascia 0,3% (circa 240 EUR su 80k) di margine dal limite FTMO. Per mettere 4,7%: set `ABTG_Guardian_v118_FTMO_4_5_9_5.set`, input `InpDailyLossPct=4.7` (oggi 4,5), `InpTotalDDPct=9.5`.

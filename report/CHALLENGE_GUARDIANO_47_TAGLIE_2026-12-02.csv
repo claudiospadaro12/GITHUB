@@ -1,0 +1,19 @@
+scala,scenario,fallite_su90,di_cui_giornaliere,complete90,giorno_peggiore,fair_complete,fair_su,fair_fallite,fair_mediana
+1.75,senza guardiano,0,0,64,4.15,26,26,0,153.5
+1.75,"guardiano 4,7% ideale",2,0,64,4.15,26,26,0,153.5
+1.75,"guardiano 4,7% ma non ferma oltre -6%",2,0,64,4.15,26,26,0,153.5
+2.0,senza guardiano,3,0,64,4.75,26,26,0,150.0
+2.0,"guardiano 4,7% ideale",3,0,61,4.75,26,26,0,150.0
+2.0,"guardiano 4,7% ma non ferma oltre -6%",3,0,61,4.75,26,26,0,150.0
+2.25,senza guardiano,31,26,59,5.35,26,26,0,123.5
+2.25,"guardiano 4,7% ideale",6,0,69,5.35,26,26,0,123.5
+2.25,"guardiano 4,7% ma non ferma oltre -6%",6,0,69,5.35,26,26,0,123.5
+2.5,senza guardiano,31,24,59,5.94,26,26,0,92.5
+2.5,"guardiano 4,7% ideale",7,0,69,5.94,26,26,0,104.5
+2.5,"guardiano 4,7% ma non ferma oltre -6%",7,0,69,5.94,26,26,0,104.5
+3.0,senza guardiano,51,51,39,7.09,16,26,10,123.5
+3.0,"guardiano 4,7% ideale",13,0,66,7.09,26,26,0,87.0
+3.0,"guardiano 4,7% ma non ferma oltre -6%",29,20,61,7.09,26,26,0,87.0
+3.5,senza guardiano,51,50,39,8.28,16,26,10,113.0
+3.5,"guardiano 4,7% ideale",13,0,66,8.28,25,26,1,78.0
+3.5,"guardiano 4,7% ma non ferma oltre -6%",51,49,39,8.28,16,26,10,113.0
