@@ -1,0 +1,75 @@
+{
+ "esito": "PROCEDI",
+ "motivo": "Leve che reggono sull'OOS: solo_simboli_pf_is_ge_1",
+ "baseline_pf": 0.9157248639819292,
+ "baseline_oos_pf": 0.9306702175922423,
+ "n_leve_testate": 6,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long",
+   "n_is": 2958,
+   "pf_is": 0.9445114878184364,
+   "n_oos": 1938,
+   "pf_oos": 0.9662008450409384,
+   "lordo_medio_R": -0.0033748950313449455,
+   "costo_medio_R": 0.020714420497034435,
+   "passa": false
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short [NON scelta su IS: solo informativa]",
+   "n_is": 2986,
+   "pf_is": 0.8691577354625261,
+   "n_oos": 2024,
+   "pf_oos": 0.8978426607981868,
+   "lordo_medio_R": -0.04314145693693469,
+   "costo_medio_R": 0.020454210067316143,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [16, 17, 18, 19] (server, scelta su IS)",
+   "n_is": 4796,
+   "pf_is": 0.9237686662171791,
+   "n_oos": 2973,
+   "pf_oos": 0.9321095861921629,
+   "lordo_medio_R": -0.01726569846886561,
+   "costo_medio_R": 0.020715519298047536,
+   "passa": false
+  },
+  {
+   "leva": "solo_simboli_pf_is_ge_1",
+   "descrizione": "solo simboli con PF IS>=1: ['FX_USDCAD']",
+   "n_is": 566,
+   "pf_is": 1.0708366173991897,
+   "n_oos": 390,
+   "pf_oos": 1.0547340436261619,
+   "lordo_medio_R": 0.0516256476557257,
+   "costo_medio_R": 0.020523377895660746,
+   "passa": true
+  },
+  {
+   "leva": "senza_terzile_vol_peggiore",
+   "descrizione": "togliere il terzile di volatilita 0 (0=bassa,2=alta), scelto su IS",
+   "n_is": 4405,
+   "pf_is": 0.9434969368357118,
+   "n_oos": 2194,
+   "pf_oos": 0.9509478014401399,
+   "lordo_medio_R": -0.013152993771347243,
+   "costo_medio_R": 0.014644354166978008,
+   "passa": false
+  },
+  {
+   "leva": "tp_a_0.75R",
+   "descrizione": "take profit a 0.75R da MAE/MFE (scelto su IS, stima prudente)",
+   "n_is": 5944,
+   "pf_is": 0.9070487124133763,
+   "n_oos": 3962,
+   "pf_oos": 0.9683419390008483,
+   "lordo_medio_R": null,
+   "costo_medio_R": null,
+   "passa": false
+  }
+ ]
+}
