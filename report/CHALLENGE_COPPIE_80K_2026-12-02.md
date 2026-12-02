@@ -22,3 +22,11 @@ Criteri e previsioni scritti prima: `CHALLENGE_COPPIE_CRITERI_2026-12-02.md`. Sc
 **Previsioni:** P1 (Zoe+Artu le piu veloci) SBAGLIATA: piu veloci Zoe + Daytrade EURUSD (250 giorni) e Zoe + GoldJack (250); Zoe + Artu 301. P2 (nessuna sotto 6 mesi) GIUSTA: la migliore e' circa 8 mesi (250 giorni). P3 (con Daytrade Pro piu veloci delle coppie nostre-nostre) PARZIALE: vero per EURUSD (250 contro 301-309), non per USDJPY (330).
 
 **Limiti:** (1) tutte le scelte stanno al bordo della griglia (Zoe 1,3%, Daytrade k=4 = 0,4 lotti): la taglia ottima potrebbe essere piu alta, ma il giorno peggiore e' il limite, non lo abbiamo spinto; (2) Daytrade Pro, Dow e GoldJack hanno solo i profitti a chiusura: flottante NON misurato, stop virtuali senza hard stop; (3) una finestra, oro in rialzo; (4) taglie = livelli provati, nessun consiglio; (5) per le coppie con Daytrade solo partenze dal 2025.
+## Correzione al dato di ieri (02/12, dopo la domanda di Claudio sui "6 mesi" contro gli 8 mesi)
+Ieri (`CHALLENGE_5EA_80K_2026-12-01.md`) la mediana di **189 giorni (~6 mesi)** era calcolata sulle SOLE partenze che finivano entro la fine dei dati (55 su 90; le altre 35, le piu tarde, non fanno in tempo e erano escluse): misura ottimistica. Stesso set di 5 EA (Zoe 1,3% + Artu 0,9% + GBPUSD_H 0,9% + Dow g 1,55 lotti + GoldJack 1,3 lotti), stesso simulatore, per gruppo di partenze:
+| Partenze | Complete / n | Mediana (giorni) | 75% |
+|---|---|---|---|
+| tutte (dal 26/09/2024) | 55 / 90 (35 incomplete) | 189 | 223 |
+| ott-dic 2024 | 14 / 14 | 185 | 207 |
+| gen-giu 2025 (tutte finiscono) | 26 / 26 | **220 (7,2 mesi)** | 244 |
+Coppia Zoe 1,3% + Daytrade EURUSD (k=4): tutte 258 (54/90), gen-giu 2025 **248 (8,2 mesi)**. Quindi 5 EA contro 2 EA: ~220 contro ~250 giorni (-12%), non 6 contro 8 mesi. Misura onesta = partenze con tempo sufficiente a finire; il "6 mesi" di ieri va letto come "7-8 mesi" (e dipende dalla finestra con oro in rialzo).
