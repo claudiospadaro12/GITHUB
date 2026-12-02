@@ -1,0 +1,22 @@
+coppia;taglia_a;taglia_b;early_ok;early_n;early_med;early_p75;ok;n;worst_day;dd
+Zoe + Artu;1.3;0.9;26;26;301.0;310.0;35;76;1.3;6.25
+Zoe + GBPUSD_H;1.3;0.9;25;26;309.0;336.0;35;76;1.85;7.12
+Zoe + Dow_g;1.3;15.5;26;26;319.0;411.25;35;76;2.38;4.44
+Zoe + GoldJack;1.3;13.0;26;26;250.0;279.25;35;76;1.81;6.61
+Zoe + DTP_EURUSD;1.3;4;26;26;249.5;267.75;41;76;1.2;3.6
+Zoe + DTP_USDJPY;1.3;4;25;26;330.0;371.0;34;76;2.34;4.15
+Artu + GBPUSD_H;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna
+Artu + Dow_g;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna
+Artu + GoldJack;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna
+Artu + DTP_EURUSD;0.9;4;26;26;477.0;493.75;38;76;0.97;3.6
+Artu + DTP_USDJPY;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna
+GBPUSD_H + Dow_g;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna
+GBPUSD_H + GoldJack;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna
+GBPUSD_H + DTP_EURUSD;0.9;4;16;26;534.0;549.75;23;76;1.85;3.6
+GBPUSD_H + DTP_USDJPY;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna
+Dow_g + GoldJack;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna
+Dow_g + DTP_EURUSD;15.5;4;26;26;477.0;502.75;38;76;2.1;3.64
+Dow_g + DTP_USDJPY;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna
+GoldJack + DTP_EURUSD;13.0;4;20;26;386.5;506.75;20;76;1.81;4.99
+GoldJack + DTP_USDJPY;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna;nessuna
+DTP_EURUSD + DTP_USDJPY;4;4;26;26;512.5;564.0;38;76;1.96;3.66
