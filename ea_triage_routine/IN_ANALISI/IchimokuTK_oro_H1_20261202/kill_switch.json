@@ -1,0 +1,64 @@
+{
+ "esito": "BASELINE_OK",
+ "motivo": "PF IS 1.26 >= 1.25 e PF OOS 1.30 >= 1.15 con 2008 trade: l'EA non ha bisogno di recupero. Va al verdetto (plateau, anni positivi, DD prop), non si ottimizza.",
+ "baseline_pf": 1.2769217246085405,
+ "baseline_oos_pf": 1.3043721961736612,
+ "n_leve_testate": 5,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long",
+   "n_is": 1205,
+   "pf_is": 1.2580365894586296,
+   "n_oos": 803,
+   "pf_oos": 1.3043721961736612,
+   "lordo_medio_R": 0.3012278080642211,
+   "costo_medio_R": 0.12708903370966315,
+   "passa": false
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short [NON scelta su IS: solo informativa]",
+   "n_is": 0,
+   "pf_is": NaN,
+   "n_oos": 0,
+   "pf_oos": NaN,
+   "lordo_medio_R": NaN,
+   "costo_medio_R": NaN,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [15, 16, 17, 18] (server, scelta su IS)",
+   "n_is": 963,
+   "pf_is": 1.42205463409309,
+   "n_oos": 629,
+   "pf_oos": 1.2297639871547714,
+   "lordo_medio_R": 0.3312412448756381,
+   "costo_medio_R": 0.12340206157168711,
+   "passa": false
+  },
+  {
+   "leva": "senza_terzile_vol_peggiore",
+   "descrizione": "togliere il terzile di volatilita 2 (0=bassa,2=alta), scelto su IS",
+   "n_is": 762,
+   "pf_is": 1.3055820390320787,
+   "n_oos": 577,
+   "pf_oos": 1.2951913310340029,
+   "lordo_medio_R": 0.3533012726805523,
+   "costo_medio_R": 0.1523299728161901,
+   "passa": false
+  },
+  {
+   "leva": "tp_a_3R",
+   "descrizione": "take profit a 3R da MAE/MFE (scelto su IS, stima prudente)",
+   "n_is": 1205,
+   "pf_is": 1.1449796422387486,
+   "n_oos": 803,
+   "pf_oos": 1.1426859409379577,
+   "lordo_medio_R": null,
+   "costo_medio_R": null,
+   "passa": false
+  }
+ ]
+}

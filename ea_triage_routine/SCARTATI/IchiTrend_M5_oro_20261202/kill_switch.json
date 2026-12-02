@@ -1,0 +1,64 @@
+{
+ "esito": "SCARTA",
+ "motivo": "nessuna leva porta il PF OOS a >= 1.05 con almeno 100 trade OOS; movimento lordo medio (+0.000R) inferiore ai costi (0.342R)",
+ "baseline_pf": 0.5867228945827196,
+ "baseline_oos_pf": 0.6566185188103667,
+ "n_leve_testate": 5,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long",
+   "n_is": 11813,
+   "pf_is": 0.5593637762038615,
+   "n_oos": 7915,
+   "pf_oos": 0.7014305093958065,
+   "lordo_medio_R": 0.03489425611740043,
+   "costo_medio_R": 0.35426273317228146,
+   "passa": false
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short [NON scelta su IS: solo informativa]",
+   "n_is": 11270,
+   "pf_is": 0.5351180531450049,
+   "n_oos": 7474,
+   "pf_oos": 0.610541804416757,
+   "lordo_medio_R": -0.03573789273470829,
+   "costo_medio_R": 0.32954932974514867,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [4, 5, 6, 7] (server, scelta su IS)",
+   "n_is": 19457,
+   "pf_is": 0.579183621247257,
+   "n_oos": 12935,
+   "pf_oos": 0.6531278504065307,
+   "lordo_medio_R": 5.884466840248359e-06,
+   "costo_medio_R": 0.32077246291754563,
+   "passa": false
+  },
+  {
+   "leva": "senza_terzile_vol_peggiore",
+   "descrizione": "togliere il terzile di volatilita 0 (0=bassa,2=alta), scelto su IS",
+   "n_is": 15504,
+   "pf_is": 0.6549243105777839,
+   "n_oos": 10144,
+   "pf_oos": 0.7656257927016366,
+   "lordo_medio_R": 0.009292166471474121,
+   "costo_medio_R": 0.23424040658630696,
+   "passa": false
+  },
+  {
+   "leva": "tp_a_3R",
+   "descrizione": "take profit a 3R da MAE/MFE (scelto su IS, stima prudente)",
+   "n_is": 23083,
+   "pf_is": 0.5310479498395515,
+   "n_oos": 15389,
+   "pf_oos": 0.6613523850752373,
+   "lordo_medio_R": null,
+   "costo_medio_R": null,
+   "passa": false
+  }
+ ]
+}
