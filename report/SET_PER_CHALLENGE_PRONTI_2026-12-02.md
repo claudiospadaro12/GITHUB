@@ -1,0 +1,11 @@
+# Set pronti per la challenge: nostri contro Wim (02/12/2026, richiesta di Claudio: 'andiamo direttamente in challenge, ma prima: i set degli EA di Wim sono nostri?')
+| EA | Motore | Set | Origine del set | Pronto per challenge FTMO 80k Standard? |
+|---|---|---|---|---|
+| GoldenZoe v1.14 (Venerdi) | nostro | `CHALLENGE_80K_COMBO_CON_WIM/1_...` magic 972323 | nostro | si (nel tester, compilato; tenere il rischio %) |
+| GoldenArtu v1.03 | nostro | `2_...` magic 974311 | nostro | si (tick PF 2,38; chiude il venerdi) |
+| GBPUSD_H (EAF) | nostro | `3_...` magic 976302 | nostro | categoria B (osservazione), condizioni di Claudio 01/12 |
+| GoldJack (UBS) | Wim | `5_GoldJack_ALTO_WIM_1.3lotti.set` magic 973313 | **nostro**: passaggio 233 della NOSTRA ottimizzazione (famiglia 'Gold Various daily' di Wim), 37/37 vicini, hold-out passato, solo lotti/magic/commento cambiati | quasi: manca `VirtualSL_Safety_Hardstop_dist` > 0 (oggi 0) |
+| Dow g (UBS) | Wim | `4_DowRaptor_g_WIM_1.55lotti.set` magic 790001 | **di Wim, non modificato** (solo magic/commento/lotti) | **NO**: set non nostro; simbolo BCM `U30USD` (su FTMO `US30.cash`); 'Invalid stops' sul simbolo vero; mai provato sul feed FTMO; hard SL 0 |
+| Daytrade Pro EURUSD V2 / USDJPY V3 (UBS) | Wim | `DAYTRADEPRO_VARIANTI/` magic 977102 / 977203 | **nostre varianti** (6 combinazioni di parametri +-20% dei set J008/J037 di Wim) testate a tick | **NO per FTMO Standard**: 26-39% delle operazioni attraversa il weekend; set a StartLots 0,01 (non dimensionati); hard SL 0 |
+**Mix da 5 senza Dow (4 EA)**, stesso simulatore, partenze gen-giu 2025: base 242 giorni, 0 fallite, DD 8,9%; x1,5: 190 giorni con 3 fallite su 90 (con il Dow: 165 giorni, 0 fallite). Il Dow g accorcia e riduce il DD: non e' trascurabile.
+**Da fare prima di una challenge (nessuna taglia consigliata):** (1) hard SL > 0 su ogni set UBS con stop virtuali; (2) nomi simbolo del feed FTMO (`US30.cash`, XAUUSD, ...) e lotti da ricalcolare sulle specifiche FTMO (i lotti dei set UBS sono tarati sul BCM); (3) Dow: o set nostro (varianti testate) e prova sul feed FTMO/clone a tick 0,01, o fuori dal mix; (4) EA UBS .ex5 installato sul terminale FTMO (licenza di Wim: non verificato che valga su quel terminale); (5) senza demo il primo ordine dei set UBS e' in challenge: errori di simbolo/stop si pagano li.
