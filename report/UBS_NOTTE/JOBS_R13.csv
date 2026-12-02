@@ -1,0 +1,15 @@
+job;zip;file;simbolo;tf;anno;fine;gruppo;imp
+DG0A;UBS_LIBPACK_VOL_M15.zip;US30_VOL_M15_g.set;U30USD_T;M15;2025;2026.11.13;R13_CTRL_g;
+DGJ1A;UBS_LIBPACK_VOL_M15.zip;US30_VOL_M15_g.set;U30USD_T;M15;2025;2026.11.13;R13_JOINT_1;minSize=8500:d|AtrPeriod=31:i|DevFactor=2.3:d|Exit_stop=62000:d|Exit_limit=40000:d|Exit_TrailSL_size=4000:d|Exit_TrailSL_Start=1500:d
+DGJ2A;UBS_LIBPACK_VOL_M15.zip;US30_VOL_M15_g.set;U30USD_T;M15;2025;2026.11.13;R13_JOINT_2;minSize=10000:d|AtrPeriod=27:i|DevFactor=2:d|Exit_stop=62000:d|Exit_limit=32000:d|Exit_TrailSL_size=3500:d|Exit_TrailSL_Start=2000:d
+DGJ3A;UBS_LIBPACK_VOL_M15.zip;US30_VOL_M15_g.set;U30USD_T;M15;2025;2026.11.13;R13_JOINT_3;minSize=10500:d|AtrPeriod=31:i|DevFactor=2:d|Exit_stop=72000:d|Exit_limit=40000:d|Exit_TrailSL_size=4000:d|Exit_TrailSL_Start=2000:d
+DGJ4A;UBS_LIBPACK_VOL_M15.zip;US30_VOL_M15_g.set;U30USD_T;M15;2025;2026.11.13;R13_JOINT_4;minSize=10500:d|AtrPeriod=34:i|DevFactor=1.8:d|Exit_stop=72000:d|Exit_limit=36000:d|Exit_TrailSL_size=3500:d|Exit_TrailSL_Start=2000:d
+DGJ5A;UBS_LIBPACK_VOL_M15.zip;US30_VOL_M15_g.set;U30USD_T;M15;2025;2026.11.13;R13_JOINT_5;minSize=12000:d|AtrPeriod=32:i|DevFactor=1.9:d|Exit_stop=60000:d|Exit_limit=44000:d|Exit_TrailSL_size=3500:d|Exit_TrailSL_Start=2000:d
+DGJ6A;UBS_LIBPACK_VOL_M15.zip;US30_VOL_M15_g.set;U30USD_T;M15;2025;2026.11.13;R13_JOINT_6;minSize=9500:d|AtrPeriod=37:i|DevFactor=1.9:d|Exit_stop=66000:d|Exit_limit=34000:d|Exit_TrailSL_size=4000:d|Exit_TrailSL_Start=1500:d
+DG0H;UBS_LIBPACK_VOL_M15.zip;US30_VOL_M15_g.set;U30USD_T;M15;2024;2025.01.01;R13_CTRL_g;
+DGJ1H;UBS_LIBPACK_VOL_M15.zip;US30_VOL_M15_g.set;U30USD_T;M15;2024;2025.01.01;R13_JOINT_1;minSize=8500:d|AtrPeriod=31:i|DevFactor=2.3:d|Exit_stop=62000:d|Exit_limit=40000:d|Exit_TrailSL_size=4000:d|Exit_TrailSL_Start=1500:d
+DGJ2H;UBS_LIBPACK_VOL_M15.zip;US30_VOL_M15_g.set;U30USD_T;M15;2024;2025.01.01;R13_JOINT_2;minSize=10000:d|AtrPeriod=27:i|DevFactor=2:d|Exit_stop=62000:d|Exit_limit=32000:d|Exit_TrailSL_size=3500:d|Exit_TrailSL_Start=2000:d
+DGJ3H;UBS_LIBPACK_VOL_M15.zip;US30_VOL_M15_g.set;U30USD_T;M15;2024;2025.01.01;R13_JOINT_3;minSize=10500:d|AtrPeriod=31:i|DevFactor=2:d|Exit_stop=72000:d|Exit_limit=40000:d|Exit_TrailSL_size=4000:d|Exit_TrailSL_Start=2000:d
+DGJ4H;UBS_LIBPACK_VOL_M15.zip;US30_VOL_M15_g.set;U30USD_T;M15;2024;2025.01.01;R13_JOINT_4;minSize=10500:d|AtrPeriod=34:i|DevFactor=1.8:d|Exit_stop=72000:d|Exit_limit=36000:d|Exit_TrailSL_size=3500:d|Exit_TrailSL_Start=2000:d
+DGJ5H;UBS_LIBPACK_VOL_M15.zip;US30_VOL_M15_g.set;U30USD_T;M15;2024;2025.01.01;R13_JOINT_5;minSize=12000:d|AtrPeriod=32:i|DevFactor=1.9:d|Exit_stop=60000:d|Exit_limit=44000:d|Exit_TrailSL_size=3500:d|Exit_TrailSL_Start=2000:d
+DGJ6H;UBS_LIBPACK_VOL_M15.zip;US30_VOL_M15_g.set;U30USD_T;M15;2024;2025.01.01;R13_JOINT_6;minSize=9500:d|AtrPeriod=37:i|DevFactor=1.9:d|Exit_stop=66000:d|Exit_limit=34000:d|Exit_TrailSL_size=4000:d|Exit_TrailSL_Start=1500:d
