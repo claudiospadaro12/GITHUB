@@ -5,11 +5,11 @@ File                                       EA                       Rischio  Mag
 1_GoldenZoe_H4_rischio0.5_Venerdi.set      GoldenZoe_H4 v1.14       0,5%     972321  GoldenZoe   (solo acquisti, chiude il venerdi 20:00 server, rientro solo su nuovo breakout)
 2_GoldenArtu_XAUUSD_rischio0.9.set         GoldenArtu v1.03         0,9%     974311  GoldenArtu  (InpLotMode=1: % sul saldo; venerdi chiusura 20:30, niente ingressi dopo le 19:30)
 3_EAF_RSIPB_GBPUSD_H_rischio0.9.set        EAF_RSIPB_GBPUSD_H       0,9%     976302  EAF RSIPB H (filtro orario: niente ingressi alle 12:00 server)
-4_Gold_Ichimoku_TK_PROP_rischio0.15.set    Gold_Ichimoku_TK_ATR_EA  0,15%    979101  (l'EA non ha input per il commento)
+4_Gold_Ichimoku_TK_PROP_rischio0.15_Venerdi.set  Gold_Ichimoku_TK_ATR_EA v3.10  0,15%  979101  (chiusura venerdi 20:30 server, niente ingressi dopo le 19:30; l'EA non ha input per il commento)
 
 Limiti da ricordare:
 - Quattro EA, tre sull'oro (correlazione Ichimoku-GoldenZoe 0,44-0,49): vantaggio di TEMPO, non di diversificazione. Rischio comune = mercato oro.
-- Ichimoku NON ha la chiusura del venerdi: 17% delle operazioni attraversa il weekend (mediana 16 ore). Per il funded Standard FTMO serve una soluzione prima di usarlo (EA da modificare o conto Swing).
+- Ichimoku v3.10 ha la chiusura del venerdi (set _Venerdi): simulato 0,1% di operazioni nel weekend (era 17%), PF OOS 1,13 (era 1,20), R totale -16%; mediana della combinazione 584,5 giorni (583 prima). Va COMPILATA la v3.10 (non compilata ne collaudata da me) e provata nel tester.
 - I set di Ichimoku non sono stati provati nel tester; simulazione Python con flottante H1.
 - Ogni set ha magic unico: NON cambiare il magic quando i set girano (cancellare prima gli ordini pendenti).
 - Una sola finestra recente con oro in rialzo; stessa regola: nessun consiglio su taglie, decide Claudio.

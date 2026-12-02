@@ -21,9 +21,12 @@
 //|  DEFAULT = configurazione VALIDATA:                             |
 //|   Solo Long, Kumo ON (altri filtri OFF), EXIT_CROSS,            |
 //|   atrMultSL=1.5, rischio 0.5%.                                  |
+//|  v3.10: CHIUSURA DEL VENERDI opzionale (default spenta = v3.00): |
+//|   a InpFridayCloseHour:Min (ora server) chiude la posizione e    |
+//|   dal InpFridayNoEntryHour:Min niente nuovi ingressi.            |
 //+------------------------------------------------------------------+
 #property copyright "Progetto EA Oro - Claudio"
-#property version   "3.00"
+#property version   "3.10"
 #property strict
 
 #include <Trade/Trade.mqh>
@@ -108,6 +111,13 @@ input double InpRiskPercent   = 0.5;   // Rischio per trade (% del balance)
 input group "=== Generali / esecuzione ==="
 input long   InpMagic          = 250604; // Numero magico
 input int    InpMaxSpreadPoints = 0;     // Spread massimo (in POINT); 0 = disattivato
+
+//--- Chiusura del venerdi (v3.10; per il funded FTMO Standard: niente weekend) ---
+input group "=== Chiusura del venerdi (v3.10) ==="
+input int    InpFridayCloseHour   = -1;  // VENERDI: chiude la posizione a quest'ora SERVER (es. 20); -1 = disattivato (= v3.00)
+input int    InpFridayCloseMin    = 30;  // minuti dell'ora di chiusura
+input int    InpFridayNoEntryHour = -1;  // VENERDI: da quest'ora server niente nuovi ingressi (es. 19); -1 = disattivato
+input int    InpFridayNoEntryMin  = 30;  // minuti dell'ora di stop ingressi
 
 //==================================================================
 //  STATO GLOBALE
@@ -196,6 +206,9 @@ void ConfigureFilling()
 //+------------------------------------------------------------------+
 void OnTick()
   {
+   // 0) v3.10: chiusura del venerdi (se attiva), prima di ogni altra gestione.
+   FridayCloseCheck();
+
    // 1) Gestione della posizione aperta (trailing ATR e SL hard) -> ogni tick.
    //    Il trailing chandelier ATR e' monotono e si aggiorna ad ogni tick
    //    (coerente col Pine, che aggiorna lo stop barra per barra ma in modo
@@ -209,6 +222,33 @@ void OnTick()
    // Su nuova barra: gestione uscite "su chiusura" (cross opposto, Kijun)
    // e poi eventuale nuova entrata.
    OnNewBar();
+  }
+
+//+------------------------------------------------------------------+
+//| v3.10: ora del venerdi (server) da cui scatta la regola          |
+//+------------------------------------------------------------------+
+bool FridayAfter(const int hour, const int minute)
+  {
+   if(hour < 0) return(false);
+   MqlDateTime dt; TimeToStruct(TimeCurrent(), dt);
+   if(dt.day_of_week != 5) return(false);
+   return(dt.hour*60 + dt.min >= hour*60 + minute);
+  }
+
+// Chiude la posizione del venerdi (ripete a ogni tick finche non riesce).
+void FridayCloseCheck()
+  {
+   if(InpFridayCloseHour < 0) return;
+   if(!FridayAfter(InpFridayCloseHour, InpFridayCloseMin)) return;
+   if(!HasOpenPosition()) return;
+   ClosePosition("Chiusura venerdi");
+  }
+
+// true se dal venerdi (stop ingressi o chiusura) non si aprono nuove posizioni.
+bool FridayEntryBlocked()
+  {
+   return(FridayAfter(InpFridayNoEntryHour, InpFridayNoEntryMin) ||
+          FridayAfter(InpFridayCloseHour,   InpFridayCloseMin));
   }
 
 //+------------------------------------------------------------------+
@@ -411,6 +451,10 @@ void OnNewBar()
          return;
       // Altrimenti proseguo: la stessa barra puo' generare una nuova entrata.
      }
+
+   // v3.10: venerdi dopo l'ora di stop ingressi / di chiusura: nessun nuovo ingresso.
+   if(FridayEntryBlocked())
+      return;
 
    // -------- NESSUNA POSIZIONE: valuto le ENTRATE --------
    double atrVal;

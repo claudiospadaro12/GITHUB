@@ -13,7 +13,11 @@ for k,t in enumerate(G.itertuples()):
     for q,u in enumerate(days):
         ex=(q==len(days)-1); f=min(t.R,0.0); GD.setdefault(np.datetime64(u,'D'),[]).append((k,f,f,t.R,ex))
 # Ichimoku
-d,m=F.carica_mercato('XAUUSD'); S=GI.segnali(d); T=MI.simula(d,S,np.ones(len(d),bool),'cross'); T=T[(T.ts_open>='2014-12-01')&(T.ts_close<='2026-11-13')].reset_index(drop=True)
+d,m=F.carica_mercato('XAUUSD'); S=GI.segnali(d)
+if os.environ.get('ICHI_FRI')=='1':
+    import ichimoku_venerdi as IV; T=IV.simula(d,S,fri=True)
+else: T=MI.simula(d,S,np.ones(len(d),bool),'cross')
+T=T; T=T[(T.ts_open>='2014-12-01')&(T.ts_close<='2026-11-13')].reset_index(drop=True)
 idx=d.index; Aatr=S.atr.values; O=d.open.values; L=d.low.values; C=d.close.values; ID={}
 for k,r in enumerate(T.itertuples()):
     e=idx.get_loc(r.ts_open); j=idx.get_loc(r.ts_close); ent=O[e]; dist=1.5*Aatr[e-1]; cr=r.cost_R
