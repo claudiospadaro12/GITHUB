@@ -18,6 +18,7 @@ if($LASTEXITCODE -ne 0){ Write-Host 'Installo faster-whisper (pip, circa 200 MB)
 $pyf=Join-Path $out 'trascrivi_live.py'
 $code=@'
 import sys, os, re, time, csv, subprocess, datetime, argparse, ctypes
+import numpy as np
 ap = argparse.ArgumentParser(); ap.add_argument('out'); ap.add_argument('--modello', default='auto'); ap.add_argument('--max-ore', type=float, default=0); ap.add_argument('--root', action='append')
 a = ap.parse_args()
 try: ctypes.windll.kernel32.SetThreadExecutionState(0x80000001)
@@ -41,6 +42,10 @@ from faster_whisper import WhisperModel
 def mk(dev):
     if dev == 'cuda': nm = a.modello if a.modello != 'auto' else 'medium'; return WhisperModel(nm, device='cuda', compute_type='float16'), 'cuda', nm
     nm = a.modello if a.modello != 'auto' else 'small'; return WhisperModel(nm, device='cpu', compute_type='int8'), 'cpu', nm
+def audio(p):
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-nostdin', '-i', p, '-vn', '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True)
+    if r.returncode != 0 or len(r.stdout) < 64000: raise RuntimeError('ffmpeg: ' + r.stderr.decode('utf-8', 'replace')[-200:])
+    return np.frombuffer(r.stdout, dtype=np.float32)
 dev = 'cpu'
 try:
     if subprocess.run(['nvidia-smi'], capture_output=True).returncode == 0: dev = 'cuda'
@@ -51,6 +56,8 @@ except Exception as e:
 print('Modello %s su %s. File da fare: %d' % (nm, dev, len(files)))
 prog = os.path.join(a.out, 'progresso.csv'); err = os.path.join(a.out, 'errori.txt')
 if not os.path.exists(prog): open(prog, 'w', encoding='utf-8').write('file,durata_min,secondi,volte_tempo_reale,modello,dispositivo\n')
+if os.path.exists(err): os.replace(err, err + '.vecchio')
+consec = 0
 t0 = time.time(); done_n = 0; done_mb = 0.0; done_s = 0.0
 tot_mb = sum(f['sz'] for f in files) / 1048576.0
 for k, f in enumerate(files, 1):
@@ -62,7 +69,8 @@ for k, f in enumerate(files, 1):
     for tentativo in (1, 2):
         try:
             segs = []
-            it, info = model.transcribe(f['p'], language='it', vad_filter=True, beam_size=(5 if dev == 'cuda' else 1), condition_on_previous_text=False)
+            a16 = audio(f['p'])
+            it, info = model.transcribe(a16, language='it', vad_filter=True, beam_size=(5 if dev == 'cuda' else 1), condition_on_previous_text=False)
             ultimo = 0
             for s in it:
                 segs.append((s.start, s.end, s.text.strip()))
@@ -73,7 +81,11 @@ for k, f in enumerate(files, 1):
             if tentativo == 1 and dev == 'cuda' and re.search(r'cuda|cublas|cudnn', msg, re.I):
                 print('  GPU in errore: passo alla CPU'); model, dev, nm = mk('cpu'); continue
             open(err, 'a', encoding='utf-8').write('%s | %s\n' % (f['n'], msg[:300])); print('  ERRORE: %s' % msg[:120]); segs = None; break
-    if segs is None: continue
+    if segs is None:
+        consec += 1
+        if consec >= 3: print('\nMI FERMO: 3 errori di fila, c e un problema generale. Guarda errori.txt e mandami lo screenshot.'); break
+        continue
+    consec = 0
     dur = info.duration; sec = time.time() - s0
     with open(os.path.join(a.out, f['lab'] + '.srt'), 'w', encoding='utf-8') as fh:
         for i, (s, e, t) in enumerate(segs, 1): fh.write('%d\n%s,000 --> %s,000\n%s\n\n' % (i, tc(s), tc(e), t))
