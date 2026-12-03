@@ -37,8 +37,7 @@ $PIN='3bbd8f1f1f032619275f956417f12727b845ac1b'
 $LISTA=@(
   @('mql5_patch/copia_v1_18/ABTG_Guardian_v118_PROVA.mq5','MQL5\Experts\FTMO_COMBO','ABTG_Guardian_v118.mq5','3D84598066650DBE07A70E795290D7CC750001C3DF6953EBFBD3C2D424219853'),
   @('mql5/Include/ABTG_PausaGuardian.mqh','MQL5\Include','ABTG_PausaGuardian.mqh','3EC971152E85E0082488CC4243FF45AE09948C191D52AB96050B48F94641A737'),
-  @('forward_demo/FTMO_COMBO_05_09_09_015/5_Guardian_v118_FTMO.set','MQL5\Presets','5_Guardian_v118_FTMO.set','915B75EEF47362C17167D17D9B4954BA15D86A711FE89B468DEE0EDEB232E812'),
-  @('forward_demo/FTMO_COMBO_05_09_09_015/5b_Guardian_v118_FTMO_SOLO_OGGI.set','MQL5\Presets','5b_Guardian_v118_FTMO_SOLO_OGGI.set','87CB6C327316CF320F43F50102D092F10BECBC193C6B0C9A3C8560844A6E4727')
+  @('forward_demo/FTMO_COMBO_05_09_09_015/5_Guardian_v118_FTMO.set','MQL5\Presets','5_Guardian_v118_FTMO.set','915B75EEF47362C17167D17D9B4954BA15D86A711FE89B468DEE0EDEB232E812')
 )
 $W=Join-Path $env:TEMP 'ftmo_combo_install'; New-Item -ItemType Directory -Force -Path $W | Out-Null
 foreach($f in $LISTA){ $tmp=Join-Path $W $f[2]; Remove-Item -LiteralPath $tmp -Force -ErrorAction SilentlyContinue
@@ -61,8 +60,8 @@ Write-Host ''
 if($tutti){ Write-Host 'GUARDIAN COMPILATO. Ora i passi a mano (nessun EA e stato attaccato):' -ForegroundColor Green
   Write-Host ' 1) Navigatore -> tasto destro su Expert Advisors -> Aggiorna: il Guardian e in Expert Advisors\FTMO_COMBO\ABTG_Guardian_v118.' -ForegroundColor Cyan
   Write-Host ' 2) UN SOLO grafico nuovo (es. XAUUSD H1): trascina il Guardian, spunta Consenti trading algoritmico, Input -> Carica.' -ForegroundColor Cyan
-  Write-Host ' 3) OGGI carica 5b_Guardian_v118_FTMO_SOLO_OGGI.set (2,36%): partendo a meta giornata il Guardian non vede la perdita gia fatta oggi. Pannello: StartBalance 80000, giornaliero 2,36%, totale 9,5%, baseline = saldo di adesso.' -ForegroundColor Yellow
-  Write-Host ' 4) DOMANI dopo le 01:00 server: Input -> Carica 5_Guardian_v118_FTMO.set (4,7%). Quando scatta chiude TUTTO il conto (anche ordini manuali) e blocca fino al reset (01:00 server).' -ForegroundColor Cyan
+  Write-Host ' 3) DA ATTACCARE DOPO LE 01:00 SERVER (nuovo giorno FTMO): Input -> Carica 5_Guardian_v118_FTMO.set. Pannello: StartBalance 80000, giornaliero 4,7%, totale 9,5%, baseline = saldo. Se lo attacchi a meta giornata non vede la perdita gia fatta quel giorno.' -ForegroundColor Yellow
+  Write-Host ' 4) Quando scatta chiude TUTTO il conto (anche ordini manuali) e blocca fino al reset (01:00 server).' -ForegroundColor Cyan
 } else { Write-Host 'IL GUARDIAN NON COMPILA: allega il log qui sotto.' -ForegroundColor Red }
 Write-Host '##########  FILE DA ALLEGARE ALLA CHAT (log di compilazione)  ##########' -ForegroundColor Black -BackgroundColor Yellow
 Write-Host $logTot -ForegroundColor Black -BackgroundColor Yellow
