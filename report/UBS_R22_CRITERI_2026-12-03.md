@@ -21,3 +21,11 @@ Finestra A tick: >= 50 operazioni (>= 25 per D1), PF >= 1,15, PF >= 0,5 del PF E
 
 ## Limiti
 Indici BCM solo dal 2024 (finestra corta, rialzo); sets di terzi costruiti su storia lunga e su altri feed (ICMarkets/MetaQuotes nel report utente); R4: la nostra ottimizzazione non migliora; il report utente e tutto in campione (lo dichiara).
+
+## AGGIORNAMENTO (03/12 sera): COSA GIRA DAVVERO NELLA RIGA R22 (v1)
+La prima riga copre i soli set che si possono provare SENZA infrastruttura nuova: **12 set, 34 passate**.
+- **Forex e argento D1 (6 set: gbpusd_a, eurusd_c, hangsan_JPYc, hangsan_1 su USDJPY; hangsan_DS e hangsan_Kg su XAGUSD):** 1 minuto 2013-2019 e 2020-2026 (il 1 minuto sui D1 non gonfia: rapporto 0,92-0,95 misurato). Cancello: PF >= 1,20 in entrambe le finestre, >= 100 operazioni in totale.
+- **Forex veloci (gbpusd_H1, hangsan_R3 H4):** tick reali 2025-01..2026-11 (A), tick hold-out 2024 (H) e 1 minuto 2013-2019 (L, gonfiato 1,2-3x: si legge con margine). Cancello A: >= 50 operazioni, PF >= 1,15 e >= 0,5 del PF Excel.
+- **US30 (4 set: Till U3V12 M15, US30_1 e US30_2 D1, US30_M15_h):** le 4 finestre di R16 (tick U30USD_T 2025-26 e 2024; 1 minuto US30F_T 2020-23 e 2024-26). Cancello come R16: tick PF >= 1,15 con >= 50 operazioni, W1 >= 1,15 con >= 60, W2 >= 1,15.
+- **NON incluse (serve infrastruttura nuova):** US500, USTEC, DE40 (9 set di tier 1) e i 3 EURUSD senza timeframe nel set (m, l, e). Per gli indici manca la copia dei TICK REALI nei cloni SPXUSD_T / NASUSD_T (oggi solo U30USD_T li ha) e per il DAX manca il clone. Passo preliminare R22-prep: estendere `CLONA_TICK` a SPXUSD_T e NASUSD_T e creare D30EUR_T; poi R22-indici.
+Set di terzi, nessuna modifica; zip dei set `UBS_R22_SET.zip` (12 file, 39 KB) generato da me e dato a Claudio da mettere sul Desktop; jobs `UBS_NOTTE/JOBS_R22.csv`, generatore `backtest_pipeline/gen_riga_ubs_r22.py`, riga lunga `backtest_pipeline/righe/RIGA_LANCIA_UBS_R22.txt`.
