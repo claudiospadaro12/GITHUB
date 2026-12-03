@@ -1,0 +1,6 @@
+Combinazione FTMO 80k STANDARD 0,5 / 0,9 / 0,9 / 0,15 (03/12/2026): tutti gli EA chiudono il venerdi. Orari in ORA SERVER FTMO (= ora italiana + 1).
+1 GoldenZoe_H4 v1.14   XAUUSD H4  rischio 0,50%  magic 972321  chiude la candela H4 del venerdi alle 20:00
+2 GoldenArtu v1.03     XAUUSD H1  rischio 0,90%  magic 974311  venerdi: niente ingressi dopo 20:30, chiusura 21:30 (ultima barra del venerdi FTMO 23:49)
+3 EAF_RSIPB_GBPUSD_H   GBPUSD H4  rischio 0,90%  magic 976302  Shield: capitale 80000, cambio giorno 01:00 server, chiusura venerdi dalle 20:00
+4 Gold_Ichimoku v3.10  XAUUSD H1  rischio 0,15%  magic 979101  venerdi: niente ingressi dopo 20:30, chiusura 21:30
+Simulazione (report/CHALLENGE_RECUPERO_ORDINI_APERTI_2026-12-03.md): da equity 78.885 passa 98% / fallisce 2% / mediana 394 giorni. Non provati nel tester con questi set FTMO; Artu e Ichimoku testati su BCM (orari +1 h per FTMO). Al cambio ora legale (fine marzo) rivedere gli orari del venerdi. Magic: non cambiarli a EA attivi. Nessun consiglio su taglie.
