@@ -6,7 +6,7 @@ import numpy as np,pandas as pd
 src=open('/home/user/GITHUB/backtest_runner/simulatore/gz_artu_dd_flottante.py').read().split("out=['# DD flottante")[0]
 exec(src)
 sys.path.insert(0,'/home/user/GITHUB/ea_factory'); import fastsim as F
-s=json.load(open('/home/user/GITHUB/ea_factory/specs/EAF_RSIPB_GBPUSD_H.json')); dd_,mm_=F.carica_mercato(s['market']); G=F.simula(s,dd_,mm_)
+s=json.load(open('/home/user/GITHUB/ea_factory/specs/EAF_RSIPB_GBPUSD_H.json')); s.setdefault('shield',{})['friday_close_hr']=int(os.environ.get('GBP_FRI','-1')); dd_,mm_=F.carica_mercato(s['market']); G=F.simula(s,dd_,mm_)
 G=G[(G.t_out>='2014-12-01')&(G.t_out<='2026-11-13')]
 print('GBPUSD_H operazioni',len(G),flush=True)
 GD={}  # giorno -> lista (id, fmin, fend, R, is_exit)

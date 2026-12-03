@@ -1,0 +1,9 @@
+start,scala,scenario,fair_n,fair_fallite,fair_passate,fair_nonfinite,fair_mediana,fair_giorno_peggiore,tutte_n,tutte_fallite,tutte_passate,tutte_nonfinite,tutte_mediana
+77600.0,1.0,senza guardiano,26,0,26,0,197.0,2.38,90,0,60,30,141.0
+77600.0,1.0,"guardiano 4,7%",26,0,26,0,197.0,2.38,90,0,60,30,141.0
+77600.0,1.5,senza guardiano,26,0,26,0,150.5,2.88,90,5,68,17,95.5
+77600.0,1.5,"guardiano 4,7%",26,0,26,0,150.5,2.88,90,6,68,16,95.5
+77600.0,2.0,senza guardiano,26,0,26,0,116.5,3.83,90,8,74,8,85.0
+77600.0,2.0,"guardiano 4,7%",26,0,26,0,116.5,3.83,90,9,73,8,85.0
+77600.0,2.5,senza guardiano,26,1,25,0,71.0,4.79,90,21,69,0,85.0
+77600.0,2.5,"guardiano 4,7%",26,1,25,0,71.0,4.79,90,13,76,1,78.0
