@@ -1,0 +1,14 @@
+# UBS R17, Dow a e c: leve una alla volta, risultati (03/12/2026)
+Zip `ANNO_ORO_GRADINI_UBSR17_20261203_1035`: 56/56 passate valide (W1 98%, tick 100%). Parser `backtest_pipeline/ubs_r17_parse.py`, dati `report/UBS_NOTTE/RISULTATI_R17_2026-12-03.csv`, esiti per leva `LEVE_R17_ESITI_2026-12-03.csv`. Criteri e previsioni scritti prima: `UBS_DOW_R17_CRITERI_2026-12-03.md`. Controlli = R16: a W1 1,13 (138 op) / tick 1,62 (95); c W1 1,24 (146) / tick 1,18 (111).
+**Regola:** leva migliorativa = W1 e tick entrambi >= controllo + 0,10 con >= 70% delle operazioni (tick >= 50) e direzione opposta non migliorativa.
+
+| Set | Migliorative | Neutre (entro +-0,10) | Dannose | Miste (una finestra su, l'altra giu) |
+|---|---|---|---|---|
+| a (14 leve) | **1** | 3 | 7 | 3 |
+| c (14 leve) | **0** | 8 | 2 | 4 |
+
+**Dow a: AtrPeriod -20% (49 -> 39) e l'unica leva migliorativa:** W1 1,26 (+0,13, 153 op) e tick 1,74 (+0,12, 108 op). La direzione opposta (+20%) e limitata dal massimo del set a 50 (+2%, quindi non e una vera prova del lato opposto): W1 1,06, tick 1,63, neutra. Coerente con R16: a V4 (AtrPeriod 39) era l'unica variante utilizzabile di a. Ma le altre 13 leve di a non migliorano nulla e 7 peggiorano: il set a e un punto isolato, non un altopiano.
+**Dow c: nessuna leva migliorativa.** Quasi: Exit_limit +20% (+0,08 / +0,09, 145 op / 111 op) sotto soglia di 0,02 e 0,01; Exit_TrailSL_Start +20% e DevFactor -20% migliorano una finestra sola (W1 +0,23 / tick +0,16) e peggiorano o lasciano l'altra; **Exit_stop e non monotona** (-20% migliora W1 e rovina il tick 1,03; +20% rovina W1 1,03 e migliora il tick 1,36). `minSize` +-20% su c e INERTE (identico al controllo: 1,24/146 e 1,18/111). AtrPeriod -20% e +20% peggiorano entrambe le finestre (0,99/0,86 e 1,04/0,95): c sta in un punto stretto.
+**Previsioni:** P1 (a >= 1 leva migliorativa, 40%) giusta; P2 (c >= 1, 40%) sbagliata (0); P3 (<= 2 su 14 per set) giusta; P4 (minSize -20% peggiora il tick in entrambi) meta: a 1,52 contro 1,62 giusta, c inerte; P5 (c: >= 8 neutre) giusta (8, al limite). 3,5 su 5.
+**Lettura onesta:** su 28 leve testate con soglia +0,10 su due finestre, una passa: a questa soglia ne escono 1-2 per puro caso anche sul rumore (il contatore di campagna e a 63 + 56 + 24 prove). AtrPeriod 39 sul set a va confermato prima di chiamarlo miglioramento: plateau sull'AtrPeriod (33-45), finestra di conferma W2 2024-26, nessuna combinazione con altre leve. I set a/b/c restano fragili: nessuno entra nella flotta.
+**Prossimo passo possibile (decide Claudio):** R18 piccolo = solo a, AtrPeriod a 33, 36, 39, 42, 45 (49 = controllo) su W1, W2 e tick = 15 passate (~1-2 ore), criteri scritti prima: la leva e reale se almeno 4 valori su 5 (36-45) stanno sopra il controllo su W1 e tick e W2 non peggiora. Nessun consiglio su taglie.
