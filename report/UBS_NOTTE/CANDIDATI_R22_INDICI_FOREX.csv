@@ -1,0 +1,42 @@
+tier;set;simbolo;tf;pf_excel;op_excel;provenienza;motivo
+1;DAX_M15_a.set;DE40;M15;1.49;609;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;DAX_M15_c.set;DE40;M15;1.32;602;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;EURUSD_m.set;EURUSD;?;1.45;117;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;EURUSD_l.set;EURUSD;?;1.4;140;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;EURUSD_e.set;EURUSD;?;1.4;106;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+2;eurusd_c.set;EURUSD;D1;1.37;109;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+2;EURUSD_i.set;EURUSD;?;1.36;154;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+2;EURUSD_o.set;EURUSD;?;1.35;160;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;gbpusd_a.set;GBPUSD;D1;1.59;127;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;gbpusd_H1.set;GBPUSD;H1;1.22;995;pacchetto_V9.8_di_Wim;report utente 02/12
+1;9637033_Till_UBS-US30-M15-U3V12.set;US30;M15;1.67;371;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;US30_2.set;US30;D1;1.6;344;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;US30_1.set;US30;D1;1.44;305;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+2;US30_3.set;US30;D1;1.4;457;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+2;9637032_Till_UBS-US30-D1-IU03_Short-1.set;US30;D1;1.34;130;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;US30_M15_h.set;US30;M15;1.24;497;pacchetto_V9.8_di_Wim;report utente 02/12
+1;VolUS500_a.set;US500;?;1.78;219;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;US500_M15_c.set;US500;M15;1.64;312;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;VolUS500_c.set;US500;?;1.57;229;pacchetto_V9.8_di_Wim;report utente 02/12
+2;US500c.set;US500;M15;1.36;431;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+2;US500b.set;US500;M15;1.35;493;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+2;VolUS500_g.set;US500;?;1.33;1250;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+2;US500_M15_a.set;US500;M15;1.32;595;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;9637060_hangsan_R3.set;USDJPY;H4;1.49;207;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;9637059_hangsan_JPYc.set;USDJPY;D1;1.44;102;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;9637057_hangsan_1.set;USDJPY;D1;1.36;272;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;USTEC_M15_a.set;USTEC;M15;1.63;317;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;nas100_H1_L.set;USTEC;H1;1.52;653;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;nas100_H1_G.set;USTEC;H1;1.51;755;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+2;NAS_VOL_M15_B.set;USTEC;?;1.5;471;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+2;NAS_VOL_M15_C.set;USTEC;?;1.46;475;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+2;US100_2.set;USTEC;H1;1.42;587;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+2;NAS_VOL_M15_E.set;USTEC;?;1.39;544;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+2;ETH_Optimization_Set.set;USTEC;?;1.37;460;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+2;NAS_VOL_M15_D.set;USTEC;?;1.37;441;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+2;nas100_H1_A.set;USTEC;H1;1.36;1280;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+2;nas100_H1_E.set;USTEC;H1;1.33;2277;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+2;nas100_H1_C.set;USTEC;H1;1.3;1747;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;UBS_NAS100_H1_A_P006.set;USTEC;H1;;;pacchetto_V9.8_di_Wim;report utente 02/12
+1;9637065_hangsan_DS.set;XAGUSD;D1;1.92;127;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
+1;9637066_hangsan_Kg.set;XAGUSD;D1;1.83;156;pacchetto_V9.8_di_Wim;Excel PF>=1,3 e >=100 op
