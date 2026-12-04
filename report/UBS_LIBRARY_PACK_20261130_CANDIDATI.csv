@@ -1,0 +1,422 @@
+collezione;set;simbolo;tf;IS_da;IS_a;own_set;origine
+44strategy;BitcoinReaper1.set;BTCUSD;H1;;;True;
+44strategy;BitcoinReaper8.set;BTCUSD;H1;;;True;
+44strategy;BitcoinReaper9.set;BTCUSD;H1;;;True;
+44strategy;dailyK.set;XAUUSD;D1;2012.01.01;2023.12.31;True;
+44strategy;DaytradePro_CHFJPY.set;CHFJPY;D1;;;True;
+44strategy;DaytradePro_EURUSD.set;EURUSD;D1;;;True;
+44strategy;DaytradePro_GBPUSD.set;GBPUSD;D1;;;True;
+44strategy;DaytradePro_XAUUSD.set;XAUUSD;D1;2012.01.01;2023.12.31;True;
+44strategy;EURUSD_e.set;EURUSD;M15;;;True;
+44strategy;EURUSD_f.set;EURUSD;M15;;;True;
+44strategy;EURUSD_i.set;EURUSD;M15;;;True;
+44strategy;EURUSD_k.set;EURUSD;M15;;;True;
+44strategy;EURUSD_l.set;EURUSD;M15;;;True;
+44strategy;EURUSD_m.set;EURUSD;M15;;;True;
+44strategy;EURUSD_o.set;EURUSD;M15;;;True;
+44strategy;Gold_a.set;XAUUSD;D1;2012.01.01;2023.12.31;True;
+44strategy;Gold_b.set;XAUUSD;D1;2012.01.01;2023.12.31;True;
+44strategy;Gold_c.set;XAUUSD;D1;2012.01.01;2023.12.31;True;
+44strategy;GOLDTRADEPRO_d.set;XAUUSD;D1;2012.01.01;2023.12.31;True;
+44strategy;GOLDTRADEPRO_E.set;XAUUSD;D1;2012.01.01;2023.12.31;True;
+44strategy;GOLDTRADEPRO_H.set;XAUUSD;D1;2012.01.01;2023.12.31;True;
+44strategy;H1_F.set;BTCUSD;H1;;;True;
+44strategy;H1_H.set;BTCUSD;M15;;;True;
+44strategy;H1_J.set;BTCUSD;M15;;;True;
+44strategy;H1_O.set;BTCUSD;M15;;;True;
+44strategy;IND_US30_3.set;US30;D1;;;True;
+44strategy;IND_US30_4.set;US30;D1;;;True;
+44strategy;M5_C.set;XAUUSD;M5;2012.01.01;2023.12.31;True;
+44strategy;M5_H.set;XAUUSD;M5;2012.01.01;2023.12.31;True;
+44strategy;NAS_VOL_M15_C.set;USTEC;M15;;;True;
+44strategy;NAS_VOL_M15_D.set;USTEC;M15;;;True;
+44strategy;strategy4_H4.set;XAUUSD;H4;2012.01.01;2023.12.31;True;
+44strategy;strategy5_H1.set;XAUUSD;H1;2012.01.01;2023.12.31;True;
+44strategy;strategy6_H1.set;XAUUSD;H1;2012.01.01;2023.12.31;True;
+44strategy;strategy7_H1.set;XAUUSD;H1;2012.01.01;2023.12.31;True;
+44strategy;US30_VOL_M15_a.set;US30;M15;;;True;
+44strategy;US30_VOL_M15_b.set;US30;M15;;;True;
+44strategy;US30_VOL_M15_c.set;US30;M15;;;True;
+44strategy;US30_VOL_M15_g.set;US30;M15;;;True;
+44strategy;US100_1.set;USTEC;H1;;;True;
+44strategy;US100_4.set;USTEC;H1;;;True;
+44strategy;VolUS500_a.set;US500;M15;;;True;
+44strategy;VolUS500_c.set;US500;M15;;;True;
+44strategy;VolUS500_g.set;US500;M15;;;True;
+Advanced Scalper;eurusd_H1_SL14.set;EURUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Advanced Scalper/eurusd_H1_SL1
+Advanced Scalper;eurusd_H1_SL17.set;EURUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Advanced Scalper/eurusd_H1_SL1
+Advanced Scalper;eurusd_H1_SL18.set;EURUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Advanced Scalper/eurusd_H1_SL1
+Advanced Scalper;eurusd_H1_SL22.set;EURUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Advanced Scalper/eurusd_H1_SL2
+Advanced Scalper;gbpusd_H1.set;GBPUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Advanced Scalper/gbpusd_H1.set
+Advanced Scalper;usdjpy_H1_SL22.set;USDJPY;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Advanced Scalper/usdjpy_H1_SL2
+Advanced Scalper;usdjpy_H1_SL30.set;USDJPY;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Advanced Scalper/usdjpy_H1_SL3
+Advanced Scalper;usdjpy_H4_SL14.set;USDJPY;H4;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Advanced Scalper/usdjpy_H4_SL1
+Advanced Scalper;usdjpy_H4_SL17.set;USDJPY;H4;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Advanced Scalper/usdjpy_H4_SL1
+Bitcoin Reaper;BitcoinReaper1.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/BitcoinReaper1.
+Bitcoin Reaper;BitcoinReaper2.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/BitcoinReaper2.
+Bitcoin Reaper;BitcoinReaper3.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/BitcoinReaper3.
+Bitcoin Reaper;BitcoinReaper4.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/BitcoinReaper4.
+Bitcoin Reaper;BitcoinReaper5.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/BitcoinReaper5.
+Bitcoin Reaper;BitcoinReaper6.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/BitcoinReaper6.
+Bitcoin Reaper;BitcoinReaper7.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/BitcoinReaper7.
+Bitcoin Reaper;BitcoinReaper8.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/BitcoinReaper8.
+Bitcoin Reaper;BitcoinReaper9.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/BitcoinReaper9.
+Bitcoin Reaper;BitcoinReaper10.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/BitcoinReaper10
+Bitcoin Reaper;BTC_Reaper_Aggr_1.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/Aggressive SL/B
+Bitcoin Reaper;BTC_Reaper_Aggr_2.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/Aggressive SL/B
+Bitcoin Reaper;BTC_Reaper_Aggr_3.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/Aggressive SL/B
+Bitcoin Reaper;BTC_Reaper_Aggr_4.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/Aggressive SL/B
+Bitcoin Reaper;BTC_Reaper_Aggr_5.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/Aggressive SL/B
+Bitcoin Reaper;BTC_Reaper_Aggr_6.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/Aggressive SL/B
+Bitcoin Reaper;BTC_Reaper_Aggr_7.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/Aggressive SL/B
+Bitcoin Reaper;BTC_Reaper_Aggr_8.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/Aggressive SL/B
+Bitcoin Reaper;BTC_Reaper_Aggr_9.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Bitcoin Reaper/Aggressive SL/B
+Bitcoin Scalp Pro;BitcoinScalpPro.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/bitcoin Scalp Pro(H1)/BitcoinS
+Clients - Forex;9637057_hangsan_1.set;USDJPY;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/hangsan/9637057_hangsan_1.set
+Clients - Forex;9637058_hangsan_4.set;USDJPY;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/hangsan/9637058_hangsan_4.set
+Clients - Forex;9637059_hangsan_JPYc.set;USDJPY;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/hangsan/9637059_hangsan_JPYc.set
+Clients - Forex;9637060_hangsan_R3.set;USDJPY;H4;;;True;UPDATED SETS UBS_V9.0/Client sets/hangsan/9637060_hangsan_R3.set
+Clients - Forex;9637061_hangsan_b.set;USDJPY;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/hangsan/9637061_hangsan_b.set
+Clients - Forex;9637062_hangsan_bojpy1.set;USDJPY;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/hangsan/9637062_hangsan_bojpy1.set
+Clients - Forex;9637063_hangsan_bojpy3.set;USDJPY;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/hangsan/9637063_hangsan_bojpy3.set
+Clients - Forex;9637064_hangsan_bojpy4.set;USDJPY;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/hangsan/9637064_hangsan_bojpy4.set
+Clients - Forex;eurusd_f356_d1_storyg.set;EURUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/eurusd_f356_d1_storyg.set
+Clients - Forex;eurusd_h368_h4_storyg.set;EURUSD;H4;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/eurusd_h368_h4_storyg.set
+Clients - Forex;eurusd_p3516_d1_storyg.set;EURUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/eurusd_p3516_d1_storyg.set
+Clients - Forex;R3_148.set;USDJPY;H4;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/R3_148.set
+Clients - Forex;9637068_storyG_eurusd_f356_d1_storyg.set;EURUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/StoryG/9637068_storyG_eurusd f356 d1 storyg.se
+Clients - Forex;9637069_storyG_eurusd_g357_d1_storyg.set;EURUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/StoryG/9637069_storyG_eurusd g357 d1 storyg.se
+Clients - Forex;9637070_storyG_eurusd_h368_h4_storyg.set;EURUSD;H4;;;True;UPDATED SETS UBS_V9.0/Client sets/StoryG/9637070_storyG_eurusd h368 h4 storyg.se
+Clients - Forex;9637071_storyG_eurusd_o3515_d1_storyg.set;EURUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/StoryG/9637071_storyG_eurusd o3515 d1 storyg.s
+Clients - Forex;9637072_storyG_eurusd_p3516_d1_storyg.set;EURUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/StoryG/9637072_storyG_eurusd p3516 d1 storyg.s
+Clients - Forex;9637073_storyG_usdjpy_a341_d1_storyg.set;USDJPY;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/StoryG/9637073_storyG_usdjpy a341 d1 storyg.se
+Clients - Forex;9637074_storyG_usdjpy_d343_d1_storyg.set;USDJPY;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/StoryG/9637074_storyG_usdjpy d343 d1 storyg.se
+Clients - Forex;9637075_storyG_usdjpy_e345_d1_storyg.set;USDJPY;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/StoryG/9637075_storyG_usdjpy e345 d1 storyg.se
+Clients - Forex;9637076_storyG_usdjpy_g347_d1_storyg.set;USDJPY;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/StoryG/9637076_storyG_usdjpy g347 d1 storyg.se
+Clients - Forex;9637034_Till_UBS-USDJPY-D1-HJP09.set;USDJPY;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637034_Till_UBS-USDJPY-D1-HJP09.set
+Clients - Forex;9637035_Till_UBS-USDJPY-D1-HJP10.set;USDJPY;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637035_Till_UBS-USDJPY-D1-HJP10.set
+Clients - Gold & Silver;9637045_basa_gold_d1_-_sr_-_2008-2024_-_11.set;XAUUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/BaSa/9637045_basa_gold d1 - sr - 2008-2024 - 1
+Clients - Gold & Silver;9637046_basa_gold_d1_-_sr_-_2008-2024_-_14.set;XAUUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/BaSa/9637046_basa_gold d1 - sr - 2008-2024 - 1
+Clients - Gold & Silver;9637047_basa_gold_d1_-_sr_-_2008-2024_-_5.set;XAUUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/BaSa/9637047_basa_gold d1 - sr - 2008-2024 - 5
+Clients - Gold & Silver;9637048_basa_gold_d1_-_sr_-_2008-2024_-_9.set;XAUUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/BaSa/9637048_basa_gold d1 - sr - 2008-2024 - 9
+Clients - Gold & Silver;9637049_basa_xauusd_h1_-_sr_-_scalp_-_2010-2020_.set;XAUUSD;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/BaSa/9637049_basa_xauusd h1 - sr - scalp - 201
+Clients - Gold & Silver;9637050_basa_xauusd_h1_-_sr_-_scalp_-_2010-2020_.set;XAUUSD;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/BaSa/9637050_basa_xauusd h1 - sr - scalp - 201
+Clients - Gold & Silver;9637051_basa_xauusd_h1_-_sr_-_scalp_-_2010-2020_.set;XAUUSD;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/BaSa/9637051_basa_xauusd h1 - sr - scalp - 201
+Clients - Gold & Silver;9637052_basa_xauusd_h1_-_sr_-_scalp_-_2010-2020_.set;XAUUSD;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/BaSa/9637052_basa_xauusd h1 - sr - scalp - 201
+Clients - Gold & Silver;9637053_basa_xauusd-h1-2007-2023-1.set;XAUUSD;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/BaSa/9637053_basa_xauusd-h1-2007-2023-1.set
+Clients - Gold & Silver;9637054_basa_xauusd-h1-2007-2023-2.set;XAUUSD;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/BaSa/9637054_basa_xauusd-h1-2007-2023-2.set
+Clients - Gold & Silver;9637055_basa_xauusd-h1-2007-2023-3.set;XAUUSD;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/BaSa/9637055_basa_xauusd-h1-2007-2023-3.set
+Clients - Gold & Silver;9637056_basa_xauusd-h1-2007-2023-4.set;XAUUSD;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/BaSa/9637056_basa_xauusd-h1-2007-2023-4.set
+Clients - Gold & Silver;9637065_hangsan_DS.set;XAGUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/hangsan/9637065_hangsan_DS.set
+Clients - Gold & Silver;9637066_hangsan_Kg.set;XAGUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/hangsan/9637066_hangsan_Kg.set
+Clients - Gold & Silver;9637067_hangsan_SILVERR3.set;XAGUSD;H4;;;True;UPDATED SETS UBS_V9.0/Client sets/hangsan/9637067_hangsan_SILVERR3.set
+Clients - Gold & Silver;UBS-XAGUSD-H2-AGA04.set;XAGUSD;H2;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-XAGUSD-H2-AGA04.set
+Clients - Gold & Silver;UBS-XAUUSD-H1-H1E04.set;XAUUSD;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-XAUUSD-H1-H1E04.set
+Clients - Gold & Silver;UBS-XAUUSD-H2-H2A10.set;XAUUSD;H2;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-XAUUSD-H2-H2A10.set
+Clients - Gold & Silver;UBS-XAUUSD-H3-H3V113.set;XAUUSD;H3;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-XAUUSD-H3-H3V113.set
+Clients - Gold & Silver;UBS-XAUUSD-H4-H4A04.set;XAUUSD;H4;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-XAUUSD-H4-H4A04.set
+Clients - Gold & Silver;9637036_Till_UBS-XAGUSD-H2-AGA04.set;XAGUSD;H2;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637036_Till_UBS-XAGUSD-H2-AGA04.set
+Clients - Gold & Silver;9637037_Till_UBS-XAGUSD-H2-AGA06.set;XAGUSD;H2;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637037_Till_UBS-XAGUSD-H2-AGA06.set
+Clients - Gold & Silver;9637038_Till_UBS-XAGUSD-H2-AGA09.set;XAGUSD;H2;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637038_Till_UBS-XAGUSD-H2-AGA09.set
+Clients - Gold & Silver;9637039_Till_UBS-XAUUSD-H1-H1E04.set;XAUUSD;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637039_Till_UBS-XAUUSD-H1-H1E04.set
+Clients - Gold & Silver;9637040_Till_UBS-XAUUSD-H2-H2A10.set;XAUUSD;H2;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637040_Till_UBS-XAUUSD-H2-H2A10.set
+Clients - Gold & Silver;9637041_Till_UBS-XAUUSD-H3-H3V113.set;XAUUSD;H3;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637041_Till_UBS-XAUUSD-H3-H3V113.set
+Clients - Gold & Silver;9637042_Till_UBS-XAUUSD-H4-H4A05.set;XAUUSD;H4;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637042_Till_UBS-XAUUSD-H4-H4A05.set
+Clients - Gold & Silver;UBS-XAGUSD-H2-AGA12.set;XAGUSD;H2;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/UBS-XAGUSD-H2-AGA12.set
+Clients - Gold & Silver;UBS-XAGUSD-H8-AGX09.set;XAGUSD;H8;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/UBS-XAGUSD-H8-AGX09.set
+Clients - Gold & Silver;UBS-XAUUSD-H1-H1P01.set;XAUUSD;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/UBS-XAUUSD-H1-H1P01.set
+Clients - Gold & Silver;UBS-XAUUSD-H2-H2T09.set;XAUUSD;H2;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/UBS-XAUUSD-H2-H2T09.set
+Clients - Gold & Silver;UBS-XAUUSD-H3-H3T03.set;XAUUSD;H3;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/UBS-XAUUSD-H3-H3T03.set
+Clients - Gold & Silver;UBS-XAUUSD-H6-H6P08.set;XAUUSD;H6;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/UBS-XAUUSD-H6-H6P08.set
+Clients - Gold & Silver;UBS-XAUUSD-H1-G50449.set;XAUUSD;H1;2023.01.01;2024.12.31;True;
+Clients - Gold & Silver;UBS-XAUUSD-H1-G50455.set;XAUUSD;H1;2022.01.01;2024.12.31;True;
+Clients - Gold & Silver;UBS-XAUUSD-H1-G50482.set;XAUUSD;H1;2022.01.01;2024.12.31;True;
+Clients - Gold & Silver;UBS-XAUUSD-H1-G50561.set;XAUUSD;H1;2023.01.01;2024.12.31;True;
+Clients - Gold & Silver;UBS-XAUUSD-H1-G50601.set;XAUUSD;H1;2021.01.01;2022.12.31;True;
+Clients - Gold & Silver;UBS-XAUUSD-H1-G80381.set;XAUUSD;H1;2023.01.01;2024.12.31;True;
+Clients - Gold & Silver;UBS-XAUUSD-H1-G80388.set;XAUUSD;H1;2023.01.01;2024.12.31;True;
+Clients - Gold & Silver;UBS-XAUUSD-H1-G80449.set;XAUUSD;H1;2022.01.01;2024.12.31;True;
+Clients - Gold & Silver;UBS-XAUUSD-H1-G80480.set;XAUUSD;H1;2023.01.01;2024.12.31;True;
+Clients - Gold & Silver;UBS-XAUUSD-H1-G80482.set;XAUUSD;H1;2023.01.01;2024.12.31;True;
+Clients - Gold & Silver;Zairex_XAUUSD_c.set;XAUUSD;D1;2012.01.01;2023.12.31;True;
+Clients - Gold & Silver;Zairex_XAUUSD_GOLD_Goldbot_One__dailyA.set;XAUUSD;D1;2012.01.01;2023.12.31;True;
+Clients - Gold & Silver;Zairex_XAUUSD_GOLD_Goldbot_One__dailyH.set;XAUUSD;D1;2012.01.01;2023.12.31;True;
+Clients - Gold & Silver;Zairex_XAUUSD_GOLD_Goldbot_One__dailyI.set;XAUUSD;D1;2012.01.01;2023.12.31;True;
+Clients - Gold & Silver;Zairex_XAUUSD_GOLD_Goldtrade_Pro__GOLDTRADEPRO_F.set;XAUUSD;D1;2012.01.01;2023.12.31;True;
+Clients - Gold & Silver;Zairex_XAUUSD_MT4A.set;XAUUSD;H1;2012.01.01;2023.12.31;True;
+Clients - Gold & Silver;Zairex_XAUUSD_MT5_C.set;XAUUSD;H1;2012.01.01;2023.12.31;True;
+Clients - Gold & Silver;Zairex_XAUUSD_MT5_longterm_A.set;XAUUSD;D1;2012.01.01;2023.12.31;True;
+Clients - Gold & Silver;Zairex_XAUUSD_MT5_longterm_C.set;XAUUSD;D1;2012.01.01;2023.12.31;True;
+Clients - Gold & Silver;Zairex_XAUUSD_MT5_longterm_M.set;XAUUSD;H1;2012.01.01;2023.12.31;True;
+Clients - Gold & Silver;Zairex_XAUUSD_MT5_longterm_O.set;XAUUSD;H1;2012.01.01;2023.12.31;True;
+Clients - Gold & Silver;Zairex_XAUUSD_MT5_longterm_S.set;XAUUSD;H1;2012.01.01;2023.12.31;True;
+Clients - Indices;9637021_BK_US30_1H_Scalp_A.set;US30;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637021_BK_US30_1H_Scalp_A.set
+Clients - Indices;9637022_BK_US30_1H_Scalp_B.set;US30;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637022_BK_US30_1H_Scalp_B.set
+Clients - Indices;9637023_BK_US30_1H_Scalp_C.set;US30;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637023_BK_US30_1H_Scalp_C.set
+Clients - Indices;9637024_BK_US30_1H_Scalp_D.set;US30;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637024_BK_US30_1H_Scalp_D.set
+Clients - Indices;9637025_BK_US30_1H_Scalp_E.set;US30;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637025_BK_US30_1H_Scalp_E.set
+Clients - Indices;UBS-US30-D1-IU03_Short-1.set;US30;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-US30-D1-IU03_Short-1.s
+Clients - Indices;UBS_NAS100_H1_A_P006.set;USTEC;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS_NAS100_H1_A_P006.set
+Clients - Indices;UBS_NAS100_H1_L_P006.set;USTEC;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS_NAS100_H1_L_P006.set
+Clients - Indices;UBS_US30_Daily_H_P006.set;US30;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS_US30_Daily_H_P006.set
+Clients - Indices;US30_1H_Scalp_B.set;US30;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/US30_1H_Scalp_B.set
+Clients - Indices;US30_1H_Scalp_C.set;US30;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/US30_1H_Scalp_C.set
+Clients - Indices;US30_1H_Scalp_D.set;US30;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/US30_1H_Scalp_D.set
+Clients - Indices;9637032_Till_UBS-US30-D1-IU03_Short-1.set;US30;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637032_Till_UBS-US30-D1-IU03_Short-1.set
+Clients - Oil & Crypto;BTCUSD_D1_A.set;BTCUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/BTC_CommunityShare/BTCUSD_D1_A.set
+Clients - Oil & Crypto;BTCUSD_D1_B.set;BTCUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/BTC_CommunityShare/BTCUSD_D1_B.set
+Clients - Oil & Crypto;BTCUSD_D1_C.set;BTCUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/BTC_CommunityShare/BTCUSD_D1_C.set
+Clients - Oil & Crypto;BTCUSD_H12_A.set;BTCUSD;H12;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/BTC_CommunityShare/BTCUSD_H12_A.set
+Clients - Oil & Crypto;BTCUSD_H1_A.set;BTCUSD;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/BTC_CommunityShare/BTCUSD_H1_A.set
+Clients - Oil & Crypto;BTCUSD_H4_A.set;BTCUSD;H4;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/BTC_CommunityShare/BTCUSD_H4_A.set
+Clients - Oil & Crypto;BTCUSD_M15_A.set;BTCUSD;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/BTC_CommunityShare/BTCUSD_M15_A.set
+Clients - Oil & Crypto;UBS-XTIUSD-H1-XTO06.set;XTIUSD;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-XTIUSD-H1-XTO06.set
+Clients - Oil & Crypto;UBS-XTIUSD-H4-XTW07.set;XTIUSD;H4;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-XTIUSD-H4-XTW07.set
+Clients - Oil & Crypto;UBS_SpotCrude_Daily_A_P006.set;XTIUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS_SpotCrude_Daily_A_P006
+Clients - Oil & Crypto;UBS_SpotCrude_Daily_G_P006.set;XTIUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS_SpotCrude_Daily_G_P006
+Clients - Oil & Crypto;9637043_Till_UBS-XTIUSD-H1-XTO06.set;XTIUSD;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637043_Till_UBS-XTIUSD-H1-XTO06.set
+Clients - Oil & Crypto;9637044_Till_UBS-XTIUSD-H4-XTW07.set;XTIUSD;H4;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637044_Till_UBS-XTIUSD-H4-XTW07.set
+Clients - Oil & Crypto;UBS-XTIUSD-H2-XT207.set;XTIUSD;H2;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/UBS-XTIUSD-H2-XT207.set
+Clients - Oil & Crypto;Zairex_BTCUSD_BitcoinReaper5.set;BTCUSD;H1;2020.01.01;2023.12.31;True;
+Clients - Range Breakout;xauusd-h1-rb-2008-2018-1-146002.set;XAUUSD;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/BaSa/xauusd-h1-rb-2008-2018-1-146002.set
+Clients - Range Breakout;9637019_BK_C__Users_basju_Documents_Projects_str.set;DE40;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637019_BK_C__Users_basju_Documents_Project
+Clients - Range Breakout;9637020_BK_C__Users_basju_Documents_Projects_str.set;DE40;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637020_BK_C__Users_basju_Documents_Project
+Clients - Stocks;9637012_BK_TSLA_SR_H4.set;TSLA.NAS;H4;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637012_BK_TSLA_SR_H4.set
+Clients - Stocks;9637013_BK_TSLA_SR_D1.set;TSLA.NAS;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637013_BK_TSLA_SR_D1.set
+Clients - Stocks;UBS-AAPL_NAS-H1-AAPP07.set;AAPL.NAS;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/UBS-AAPL.NAS-H1-AAPP07.set
+Clients - Volatility;9637003_TSLA_SC_A.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637003_TSLA_SC_A.set
+Clients - Volatility;9637004_TSLA_SC_C.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637004_TSLA_SC_C.set
+Clients - Volatility;9637005_TSLA_SC_B.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637005_TSLA_SC_B.set
+Clients - Volatility;9637006_TSLA_SC_D.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637006_TSLA_SC_D.set
+Clients - Volatility;9637008_BK_TSLA_A_1H.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637008_BK_TSLA_A_1H.set
+Clients - Volatility;9637009_BK_TSLA_B_1H.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637009_BK_TSLA_B_1H.set
+Clients - Volatility;9637010_BK_TSLA_C_1H.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637010_BK_TSLA_C_1H.set
+Clients - Volatility;9637011_BK_TSLA_D_1H.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637011_BK_TSLA_D_1H.set
+Clients - Volatility;9637014_BK_TSLA_VOL_D1ATR.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637014_BK_TSLA_VOL_D1ATR.set
+Clients - Volatility;9637015_BK_TSLA_VOL_M15.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/BK/9637015_BK_TSLA_VOL_M15.set
+Clients - Volatility;9637014_BK_TSLA_VOL_D1ATR_2.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/9637014_BK_TSLA_VOL_D1ATR.
+Clients - Volatility;9637015_BK_TSLA_VOL_M15_2.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/9637015_BK_TSLA_VOL_M15.se
+Clients - Volatility;TSLA_A_1H_129.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/TSLA_A_1H_129.set
+Clients - Volatility;TSLA_B_1H_130.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/TSLA_B_1H_130.set
+Clients - Volatility;TSLA_D_1H_132.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/TSLA_D_1H_132.set
+Clients - Volatility;UBS-TSLA_NAS-H1-TSV01.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-TSLA.NAS-H1-TSV01.set
+Clients - Volatility;UBS-TSLA_NAS-H1-TSV02.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-TSLA.NAS-H1-TSV02.set
+Clients - Volatility;UBS-TSLA_NAS-H1-TSV07.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-TSLA.NAS-H1-TSV07.set
+Clients - Volatility;UBS-TSLA_NAS-H1-TSV08.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-TSLA.NAS-H1-TSV08.set
+Clients - Volatility;UBS-TSLA_NAS-H1-TSV09.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-TSLA.NAS-H1-TSV09.set
+Clients - Volatility;UBS-TSLA_NAS-H1-TSV12.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-TSLA.NAS-H1-TSV12.set
+Clients - Volatility;UBS-US30-M15-U3V12.set;US30;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-US30-M15-U3V12.set
+Clients - Volatility;9637026_Till_UBS-TSLA_NAS-H1-TSV01.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637026_Till_UBS-TSLA.NAS-H1-TSV01.set
+Clients - Volatility;9637027_Till_UBS-TSLA_NAS-H1-TSV02.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637027_Till_UBS-TSLA.NAS-H1-TSV02.set
+Clients - Volatility;9637028_Till_UBS-TSLA_NAS-H1-TSV07.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637028_Till_UBS-TSLA.NAS-H1-TSV07.set
+Clients - Volatility;9637029_Till_UBS-TSLA_NAS-H1-TSV08.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637029_Till_UBS-TSLA.NAS-H1-TSV08.set
+Clients - Volatility;9637030_Till_UBS-TSLA_NAS-H1-TSV09.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637030_Till_UBS-TSLA.NAS-H1-TSV09.set
+Clients - Volatility;9637031_Till_UBS-TSLA_NAS-H1-TSV12.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637031_Till_UBS-TSLA.NAS-H1-TSV12.set
+Clients - Volatility;9637033_Till_UBS-US30-M15-U3V12.set;US30;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/9637033_Till_UBS-US30-M15-U3V12.set
+Clients - Volatility;UBS-US30-M15-U3V08.set;US30;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/UBS-US30-M15-U3V08.set
+Clients - Volatility;UBS-US500-M15-U5W10.set;US500;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/Till/UBS-US500-M15-U5W10.set
+Clients - Volatility;Zairex_BTCUSD_H1_N.set;BTCUSD;M15;2020.01.01;2023.12.31;True;
+Daytrade Pro;DaytradePro_AUDJPY.set;AUDJPY;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Daytrade Pro/DaytradePro_AUDJP
+Daytrade Pro;DaytradePro_AUDUSD.set;AUDUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Daytrade Pro/DaytradePro_AUDUS
+Daytrade Pro;DaytradePro_CHFJPY.set;CHFJPY;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Daytrade Pro/DaytradePro_CHFJP
+Daytrade Pro;DaytradePro_EURAUD.set;EURAUD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Daytrade Pro/DaytradePro_EURAU
+Daytrade Pro;DaytradePro_EURJPY.set;EURJPY;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Daytrade Pro/DaytradePro_EURJP
+Daytrade Pro;DaytradePro_EURNZD.set;EURNZD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Daytrade Pro/DaytradePro_EURNZ
+Daytrade Pro;DaytradePro_EURUSD.set;EURUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Daytrade Pro/DaytradePro_EURUS
+Daytrade Pro;DaytradePro_GBPJPY.set;GBPJPY;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Daytrade Pro/DaytradePro_GBPJP
+Daytrade Pro;DaytradePro_GBPUSD.set;GBPUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Daytrade Pro/DaytradePro_GBPUS
+Daytrade Pro;DaytradePro_NZDUSD.set;NZDUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Daytrade Pro/DaytradePro_NZDUS
+Daytrade Pro;DaytradePro_USDCAD.set;USDCAD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Daytrade Pro/DaytradePro_USDCA
+Daytrade Pro;DaytradePro_USDJPY.set;USDJPY;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Daytrade Pro/DaytradePro_USDJP
+Daytrade Pro;DaytradePro_XAUUSD.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Daytrade Pro/DaytradePro_XAUUS
+Gold Phantom;Gold_Phantom_strat1.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Gold Phantom/Gold_Phantom
+Gold Phantom;Gold_Phantom_strat2.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Gold Phantom/Gold_Phantom
+Gold Phantom;Gold_Phantom_strat3.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Gold Phantom/Gold_Phantom
+Gold Phantom;Gold_Phantom_strat4.set;XAUUSD;H4;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Gold Phantom/Gold_Phantom
+Gold Phantom;Gold_Phantom_strat5.set;XAUUSD;H4;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Gold Phantom/Gold_Phantom
+Gold Phantom;Gold_Phantom_strat6.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Gold Phantom/Gold_Phantom
+Gold Phantom;Gold_Phantom_strat7.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Gold Phantom/Gold_Phantom
+Gold Phantom;Gold_Phantom_strat8.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Gold Phantom/Gold_Phantom
+Gold Phantom;Gold_Phantom_strat9.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Gold Phantom/Gold_Phantom
+Gold Reaper;strategy1_Daily.set;XAUUSD+;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Gold Reaper/strategy1_Dai
+Gold Reaper;strategy2_Daily.set;XAUUSD+;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Gold Reaper/strategy2_Dai
+Gold Reaper;strategy3_Daily.set;XAUUSD+;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Gold Reaper/strategy3_Dai
+Gold Reaper;strategy4_H4.set;XAUUSD+;H4;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Gold Reaper/strategy4_H4.
+Gold Reaper;strategy5_H1.set;XAUUSD+;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Gold Reaper/strategy5_H1.
+Gold Reaper;strategy6_H1.set;XAUUSD+;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Gold Reaper/strategy6_H1.
+Gold Reaper;strategy7_H1.set;XAUUSD+;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Gold Reaper/strategy7_H1.
+Gold Reaper;strategy8_H1.set;XAUUSD+;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Gold Reaper/strategy8_H1.
+Gold Reaper;strategy9_H1.set;XAUUSD+;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Gold Reaper/strategy9_H1.
+Gold Scalp;ScalpH1_A.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Scalp/ScalpH1_A.set
+Gold Scalp;ScalpH1_B.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Scalp/ScalpH1_B.set
+Gold Scalp;ScalpH1_C.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Scalp/ScalpH1_C.set
+Gold Scalp;scalph1_C_LiveSettings.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Scalp/scalph1_C_Live
+goldbot one;dailyA.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Goldbot One/dailyA.set
+goldbot one;dailyB.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Goldbot One/dailyB.set
+goldbot one;dailyC.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Goldbot One/dailyC.set
+goldbot one;dailyD.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Goldbot One/dailyD.set
+goldbot one;dailyE.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Goldbot One/dailyE.set
+goldbot one;dailyH.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Goldbot One/dailyH.set
+goldbot one;dailyI.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Goldbot One/dailyI.set
+goldbot one;dailyK.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Goldbot One/dailyK.set
+Goldtrade Pro;GOLDTRADEPRO_a.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Goldtrade Pro/GOLDTRADEPR
+Goldtrade Pro;GOLDTRADEPRO_c.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Goldtrade Pro/GOLDTRADEPR
+Goldtrade Pro;GOLDTRADEPRO_d.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Goldtrade Pro/GOLDTRADEPR
+Goldtrade Pro;GOLDTRADEPRO_E.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Goldtrade Pro/GOLDTRADEPR
+Goldtrade Pro;GOLDTRADEPRO_F.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Goldtrade Pro/GOLDTRADEPR
+Goldtrade Pro;GOLDTRADEPRO_G.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Goldtrade Pro/GOLDTRADEPR
+Goldtrade Pro;GOLDTRADEPRO_H.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Goldtrade Pro/GOLDTRADEPR
+Goldtrade Pro;GOLDTRADEPROH4_b.set;XAUUSD;H4;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V7.7/Breakout_Support_Resistance/GOLD/Goldtrade Pro/GOLDTRADEPR
+Indicement;US30_1.set;US30;D1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Indicement/US30/US30_1.set
+Indicement;US30_2.set;US30;D1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Indicement/US30/US30_2.set
+Indicement;US30_3.set;US30;D1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Indicement/US30/US30_3.set
+Indicement;US30_4.set;US30;D1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Indicement/US30/US30_4.set
+Indicement;IND_US30_1.set;US30;D1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Indicement/US30/US30_Daily/IND
+Indicement;IND_US30_2.set;US30;D1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Indicement/US30/US30_Daily/IND
+Indicement;IND_US30_3.set;US30;D1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Indicement/US30/US30_Daily/IND
+Indicement;IND_US30_4.set;US30;D1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Indicement/US30/US30_Daily/IND
+Indicement;US500a.set;US500;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Indicement/US500/US500a.set
+Indicement;US500b.set;US500;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Indicement/US500/US500b.set
+Indicement;US500c.set;US500;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Indicement/US500/US500c.set
+Indicement;US500d.set;US500;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Indicement/US500/US500d.set
+Indicement;US500e.set;US500;D1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Indicement/US500/US500e.set
+Indicement;US500f.set;US500;D1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Indicement/US500/US500f.set
+Indicement;US100_1.set;USTEC;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Indicement/USTEC(H1)/US100_1.s
+Indicement;US100_2.set;USTEC;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Indicement/USTEC(H1)/US100_2.s
+Indicement;US100_3.set;USTEC;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Indicement/USTEC(H1)/US100_3.s
+Indicement;US100_4.set;USTEC;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Indicement/USTEC(H1)/US100_4.s
+Orb Master;DAX_M15_a.set;DE40;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/ORB Master/DAX_M15_a.set
+Orb Master;DAX_M15_c.set;DE40;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/ORB Master/DAX_M15_c.set
+Orb Master;DAX_M15_f.set;DE40;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/ORB Master/DAX_M15_f.set
+Orb Master;US30_M15_c.set;US30;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/ORB Master/US30_M15_c.set
+Orb Master;US30_M15_f.set;US30;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/ORB Master/US30_M15_f.set
+Orb Master;US30_M15_h.set;US30;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/ORB Master/US30_M15_h.set
+Orb Master;US500_M15_a.set;US500;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/ORB Master/US500_M15_a.set
+Orb Master;US500_M15_c.set;US500;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/ORB Master/US500_M15_c.set
+Orb Master;US500_M15_d.set;US500;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/ORB Master/US500_M15_d.set
+Orb Master;USTEC_M15_a.set;USTEC;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/ORB Master/USTEC_M15_a.set
+Orb Master;USTEC_M15_e.set;USTEC;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/ORB Master/USTEC_M15_e.set
+Orb Master;USTEC_M15_g.set;USTEC;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/ORB Master/USTEC_M15_g.set
+Range Breakout;RANGE_USDJPY.set;USDJPY;H1;;;True;UPDATED SETS UBS_V9.0/Range Breakout/RANGE_USDJPY.set
+Range Breakout;RANGE_XAUUSD.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Range Breakout/RANGE_XAUUSD.set
+Range Breakout;XAUUSD_M5_Range_C28t6.set;XAUUSD;M5;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Range Breakout/XAUUSD_M5_Range_C28t6.set
+Various - Daytrade 2;eurusd_a.set;EURUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Other sets/daytrade 2(DAILY)/e
+Various - Daytrade 2;eurusd_b.set;EURUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Other sets/daytrade 2(DAILY)/e
+Various - Daytrade 2;eurusd_c.set;EURUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Other sets/daytrade 2(DAILY)/e
+Various - Daytrade 2;eurusd_d.set;EURUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Other sets/daytrade 2(DAILY)/e
+Various - Daytrade 2;gbpusd_a.set;GBPUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Other sets/daytrade 2(DAILY)/g
+Various - GOLD;dailyF.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;dailyG.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;dailyJ.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;dailyL.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_longterm_A.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_longterm_C.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT4_F.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT4A.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_A.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_B.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_C.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_D.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_E.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_F.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_longterm_D.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_longterm_E.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_longterm_F.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_longterm_H.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_longterm_I.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_longterm_J.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_longterm_L.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_longterm_M.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_longterm_O.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_longterm_P.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_longterm_Q.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_longterm_S.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_longterm_T.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;MT5_longterm_U.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;A.set;XAUUSD;H4;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;B.set;XAUUSD;H4;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;C.set;XAUUSD;H4;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;D.set;XAUUSD;H4;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;E.set;XAUUSD;H4;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/old opti
+Various - GOLD;a.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/Variable
+Various - GOLD;b.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/Variable
+Various - GOLD;c.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/Variable
+Various - GOLD;d.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/Variable
+Various - GOLD;e.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/Variable
+Various - GOLD;f.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/Variable
+Various - GOLD;g.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/Variable
+Various - GOLD;h.set;XAUUSD;D1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/GOLD/GOLD_Various_Old/Variable
+Various - NAS100;nas100_H1_A.set;USTEC;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Other sets/NAS100/nas100_H1_A.
+Various - NAS100;nas100_H1_C.set;USTEC;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Other sets/NAS100/nas100_H1_C.
+Various - NAS100;nas100_H1_E.set;USTEC;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Other sets/NAS100/nas100_H1_E.
+Various - NAS100;nas100_H1_G.set;USTEC;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Other sets/NAS100/nas100_H1_G.
+Various - NAS100;nas100_H1_L.set;USTEC;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Breakout_Support_Resistance/Other sets/NAS100/nas100_H1_L.
+Volatility Breakout;H1_B.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/BTCUSD/H1_B.set
+Volatility Breakout;H1_C.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/BTCUSD/H1_C.set
+Volatility Breakout;H1_E.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/BTCUSD/H1_E.set
+Volatility Breakout;H1_F.set;BTCUSD;H1;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/BTCUSD/H1_F.set
+Volatility Breakout;H1_H.set;BTCUSD;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/BTCUSD/H1_H.set
+Volatility Breakout;H1_J.set;BTCUSD;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/BTCUSD/H1_J.set
+Volatility Breakout;H1_M.set;BTCUSD;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/BTCUSD/H1_M.set
+Volatility Breakout;H1_O.set;BTCUSD;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/BTCUSD/H1_O.set
+Volatility Breakout;EURUSD_e.set;EURUSD;M15;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/EURUSD/EURUSD_e.set
+Volatility Breakout;EURUSD_f.set;EURUSD;M15;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/EURUSD/EURUSD_f.set
+Volatility Breakout;EURUSD_i.set;EURUSD;M15;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/EURUSD/EURUSD_i.set
+Volatility Breakout;EURUSD_k.set;EURUSD;M15;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/EURUSD/EURUSD_k.set
+Volatility Breakout;EURUSD_l.set;EURUSD;M15;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/EURUSD/EURUSD_l.set
+Volatility Breakout;EURUSD_m.set;EURUSD;M15;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/EURUSD/EURUSD_m.set
+Volatility Breakout;EURUSD_o.set;EURUSD;M15;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/EURUSD/EURUSD_o.set
+Volatility Breakout;EURUSD_M15_VolBrk_C10.set;EURUSD;M15;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/EURUSD/new EURUSD VolBreakout/EURUSD_M
+Volatility Breakout;EURUSD_M15_VolBrk_C20.set;EURUSD;M15;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/EURUSD/new EURUSD VolBreakout/EURUSD_M
+Volatility Breakout;EURUSD_M15_VolBrk_C35.set;EURUSD;M15;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/EURUSD/new EURUSD VolBreakout/EURUSD_M
+Volatility Breakout;EURUSD_M15_VolBrk_C37.set;EURUSD;M15;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/EURUSD/new EURUSD VolBreakout/EURUSD_M
+Volatility Breakout;EURUSD_M15_VolBrk_C55.set;EURUSD;M15;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/EURUSD/new EURUSD VolBreakout/EURUSD_M
+Volatility Breakout;EURUSD_M15_VolBrk_C63.set;EURUSD;M15;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/EURUSD/new EURUSD VolBreakout/EURUSD_M
+Volatility Breakout;NAS_VOL_M15_A.set;USTEC;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/NAS100/NAS_VOL_M15_A.set
+Volatility Breakout;NAS_VOL_M15_B.set;USTEC;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/NAS100/NAS_VOL_M15_B.set
+Volatility Breakout;NAS_VOL_M15_C.set;USTEC;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/NAS100/NAS_VOL_M15_C.set
+Volatility Breakout;NAS_VOL_M15_D.set;USTEC;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/NAS100/NAS_VOL_M15_D.set
+Volatility Breakout;NAS_VOL_M15_E.set;USTEC;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/NAS100/NAS_VOL_M15_E.set
+Volatility Breakout;US30_VOL_M15_a.set;US30;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/US30/US30_VOL_M15_a.set
+Volatility Breakout;US30_VOL_M15_b.set;US30;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/US30/US30_VOL_M15_b.set
+Volatility Breakout;US30_VOL_M15_c.set;US30;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/US30/US30_VOL_M15_c.set
+Volatility Breakout;US30_VOL_M15_g.set;US30;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/US30/US30_VOL_M15_g.set
+Volatility Breakout;VolUS500_a.set;US500;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/US500/VolUS500_a.set
+Volatility Breakout;VolUS500_c.set;US500;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/US500/VolUS500_c.set
+Volatility Breakout;VolUS500_g.set;US500;M15;2020.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/US500/VolUS500_g.set
+Volatility Breakout;M5_C.set;XAUUSD;M5;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/xauusd/M5_C.set
+Volatility Breakout;M5_E.set;XAUUSD;M5;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/xauusd/M5_E.set
+Volatility Breakout;M5_G.set;XAUUSD;M5;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/xauusd/M5_G.set
+Volatility Breakout;M5_H.set;XAUUSD;M5;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Volatility Breakout/xauusd/M5_H.set
+Xmas portfolio;9637014_BK_TSLA_VOL_D1ATR.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/9637014_BK_TSLA_VOL_D1ATR.
+Xmas portfolio;9637015_BK_TSLA_VOL_M15.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/9637015_BK_TSLA_VOL_M15.se
+Xmas portfolio;eurusd_f356_d1_storyg.set;EURUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/eurusd_f356_d1_storyg.set
+Xmas portfolio;eurusd_h368_h4_storyg.set;EURUSD;H4;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/eurusd_h368_h4_storyg.set
+Xmas portfolio;eurusd_p3516_d1_storyg.set;EURUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/eurusd_p3516_d1_storyg.set
+Xmas portfolio;R3_148.set;USDJPY;H4;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/R3_148.set
+Xmas portfolio;TSLA_A_1H_129.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/TSLA_A_1H_129.set
+Xmas portfolio;TSLA_B_1H_130.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/TSLA_B_1H_130.set
+Xmas portfolio;TSLA_D_1H_132.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/TSLA_D_1H_132.set
+Xmas portfolio;UBS-TSLA_NAS-H1-TSV01.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-TSLA.NAS-H1-TSV01.set
+Xmas portfolio;UBS-TSLA_NAS-H1-TSV02.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-TSLA.NAS-H1-TSV02.set
+Xmas portfolio;UBS-TSLA_NAS-H1-TSV07.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-TSLA.NAS-H1-TSV07.set
+Xmas portfolio;UBS-TSLA_NAS-H1-TSV08.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-TSLA.NAS-H1-TSV08.set
+Xmas portfolio;UBS-TSLA_NAS-H1-TSV09.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-TSLA.NAS-H1-TSV09.set
+Xmas portfolio;UBS-TSLA_NAS-H1-TSV12.set;TSLA.NAS;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-TSLA.NAS-H1-TSV12.set
+Xmas portfolio;UBS-US30-D1-IU03_Short-1.set;US30;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-US30-D1-IU03_Short-1.s
+Xmas portfolio;UBS-US30-M15-U3V12.set;US30;M15;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-US30-M15-U3V12.set
+Xmas portfolio;UBS-XAGUSD-H2-AGA04.set;XAGUSD;H2;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-XAGUSD-H2-AGA04.set
+Xmas portfolio;UBS-XAUUSD-H1-H1E04.set;XAUUSD;H1;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-XAUUSD-H1-H1E04.set
+Xmas portfolio;UBS-XAUUSD-H2-H2A10.set;XAUUSD;H2;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-XAUUSD-H2-H2A10.set
+Xmas portfolio;UBS-XAUUSD-H3-H3V113.set;XAUUSD;H3;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-XAUUSD-H3-H3V113.set
+Xmas portfolio;UBS-XAUUSD-H4-H4A04.set;XAUUSD;H4;2012.01.01;2023.12.31;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-XAUUSD-H4-H4A04.set
+Xmas portfolio;UBS-XTIUSD-H1-XTO06.set;XTIUSD;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-XTIUSD-H1-XTO06.set
+Xmas portfolio;UBS-XTIUSD-H4-XTW07.set;XTIUSD;H4;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS-XTIUSD-H4-XTW07.set
+Xmas portfolio;UBS_NAS100_H1_A_P006.set;USTEC;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS_NAS100_H1_A_P006.set
+Xmas portfolio;UBS_NAS100_H1_L_P006.set;USTEC;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS_NAS100_H1_L_P006.set
+Xmas portfolio;UBS_SpotCrude_Daily_A_P006.set;XTIUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS_SpotCrude_Daily_A_P006
+Xmas portfolio;UBS_SpotCrude_Daily_G_P006.set;XTIUSD;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS_SpotCrude_Daily_G_P006
+Xmas portfolio;UBS_US30_Daily_H_P006.set;US30;D1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/UBS_US30_Daily_H_P006.set
+Xmas portfolio;US30_1H_Scalp_B.set;US30;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/US30_1H_Scalp_B.set
+Xmas portfolio;US30_1H_Scalp_C.set;US30;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/US30_1H_Scalp_C.set
+Xmas portfolio;US30_1H_Scalp_D.set;US30;H1;;;True;UPDATED SETS UBS_V9.0/Client sets/MisterMember (Xmas)/US30_1H_Scalp_D.set
