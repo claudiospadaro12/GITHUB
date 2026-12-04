@@ -1,0 +1,6 @@
+SET NOSTRI DAI 6 FINALISTI R20 (04/12/2026): PROP / MEDIO / ALTO
+Ogni file = set originale testato in R20 (K035, K033, K064, K030, K015, K014) con SOLO 3 righe cambiate: EA_MagicNumber, EA_Comment, StartLots (come GoldJack).
+Magic 981011-3 (K035), 981021-3 (K033), 981031-3 (K064), 981041-3 (K030), 981051-3 (K015), 981061-3 (K014). Commento 'GoldK035 PROP' ecc. (nome da decidere).
+Lotti = lotto di prova 0,1 x (DD obiettivo su 80.000 / DD equity peggiore anno del test R20 a 0,1 lotti): obiettivo 3% PROP, 6% MEDIO, 10% ALTO. Il DD vero e' piu alto (1 minuto, anni separati, set insieme).
+NON provati nel tester con questi lotti. NON tenere piu di 1-2 set insieme sullo stesso conto: sono tutti oro e il DD si somma. Hard SL = 0 nei set (manuale UBS: impostare VirtualSL_Safety_Hardstop_dist > 0). Chiusura venerdi non toccata (K064 10,6% dei trade attraversa il weekend).
+Dati: report/UBS_NOTTE/R20_SET_NOSTRI_PROFILI_2026-12-04.csv
