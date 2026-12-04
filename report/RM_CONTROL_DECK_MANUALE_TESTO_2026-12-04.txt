@@ -1,0 +1,1334 @@
+                                                                    RM Control Deck – Manuale operativo
+
+
+
+
+                    RM Control Deck
+               Manuale operativo per MetaTrader 5
+
+                              Versioni Lite (gratuita) e Pro
+Redatto a partire dalle sessioni di formazione del 23 e 26 novembre 2026 tenute dall'autore,
+                                       Roberto Mazzardi
+
+                         Versione indicatore di riferimento: 1.84
+
+
+
+
+                                         Pagina 1
+                                                                                                            RM Control Deck – Manuale operativo
+
+
+
+
+Indice
+1. Cos'è RM Control Deck ................................................................................................................... 5
+
+   1.1 Versione Lite e versione Pro.....................................................................................................5
+
+2. Installazione e aggiornamenti ........................................................................................................ 5
+
+   2.1 Accesso all'account MQL5 ....................................................................................................... 5
+
+   2.2 Scaricare l'indicatore ................................................................................................................ 5
+
+   2.3 Ricevere la notifica degli aggiornamenti ................................................................................. 6
+
+   2.4 Installare un aggiornamento .................................................................................................... 6
+
+3. Primo avvio......................................................................................................................................7
+
+4. La slot bar ........................................................................................................................................ 7
+
+   4.1 Modalità guida...........................................................................................................................8
+
+5. Accendere e spegnere gli indicatori .............................................................................................. 8
+
+   5.1 Dal pulsante IND........................................................................................................................8
+
+   5.2 Tasti scorciatoia ....................................................................................................................... 8
+
+   5.3 Combinazioni tasto + clic ......................................................................................................... 9
+
+   5.4 Reset .......................................................................................................................................... 9
+
+6. Le linee sul grafico ........................................................................................................................ 10
+
+7. Le pulsantiere................................................................................................................................10
+
+   7.1 Comandi comuni ..................................................................................................................... 10
+
+   7.2 Comandi tipici dei box orari e dei livelli ................................................................................. 10
+
+8. Grafici multipli e batch..................................................................................................................11
+
+   8.1 Aggiungere un grafico ............................................................................................................ 11
+
+   8.2 Applicare gli indicatori ad altri grafici .................................................................................... 11
+
+   8.3 Togliere, sganciare e chiudere ............................................................................................... 11
+
+   8.4 Rinominare un batch ............................................................................................................... 11
+
+9. Il pannello Info...............................................................................................................................11
+
+   9.1 Contenuto ................................................................................................................................ 11
+
+   9.2 Candela in formazione e candela puntata.............................................................................12
+
+10. Tema e cambio simbolo.............................................................................................................12
+
+   10.1 Tema chiaro e scuro ............................................................................................................. 12
+
+   10.2 Selettore del simbolo............................................................................................................12
+
+11. Impostazioni (IMP) ..................................................................................................................... 12
+
+   11.1 Modificare un pulsante esistente ........................................................................................ 12
+
+   11.2 Aggiungere un nuovo pulsante ............................................................................................ 13
+
+   11.3 Riordinare pulsanti e categorie ............................................................................................ 13
+
+   11.4 Pulsanti senza parametri ..................................................................................................... 13
+
+
+                                                                     Pagina 2
+                                                                                                          RM Control Deck – Manuale operativo
+
+
+
+   11.5 Esempio: ADX ....................................................................................................................... 13
+
+   11.6 Dove si vede il tasto scorciatoia e la pulsantiera all'accensione.......................................14
+
+   11.7 Elenco dei tipi di indicatore .................................................................................................. 14
+
+   11.8 Scheda Categorie..................................................................................................................14
+
+   11.9 Scheda Generali .................................................................................................................... 14
+
+12. Box orari: ORB e Night ................................................................................................................ 14
+
+   12.1 Il principio del fuso orario.....................................................................................................15
+
+   12.2 Impostazioni consigliate (le "ricette")..................................................................................15
+
+   12.3 Scheda Orario........................................................................................................................15
+
+   12.4 Scheda Box ........................................................................................................................... 15
+
+   12.5 Scheda Linee ......................................................................................................................... 15
+
+   12.6 Scheda Pulsantiera ............................................................................................................... 16
+
+13. Gli indicatori principali ................................................................................................................ 16
+
+   13.1 Livelli e Open Week ............................................................................................................... 16
+
+   13.2 ADR Lines .............................................................................................................................. 16
+
+   13.3 VWAP ..................................................................................................................................... 16
+
+   13.4 Supertrend e Supertrend multi-timeframe .......................................................................... 16
+
+   13.5 Medie mobili e Multi EMA .................................................................................................... 16
+
+   13.6 Supporti e resistenze ............................................................................................................ 16
+
+   13.7 Fibonacci ............................................................................................................................... 17
+
+   13.8 Numeri tondi..........................................................................................................................17
+
+   13.9 Imbalance e gap....................................................................................................................17
+
+   13.10 Pivot.....................................................................................................................................17
+
+   13.11 Volumi ................................................................................................................................. 17
+
+   13.12 Volume Profile e Market Profile.........................................................................................17
+
+   13.13 Heikin Ashi e tipo di grafico ............................................................................................... 18
+
+   13.14 Sotto-grafico ....................................................................................................................... 18
+
+   13.15 Ciclo e Target di ciclo ......................................................................................................... 18
+
+   13.16 Oscillatori ............................................................................................................................ 18
+
+14. Scenari.........................................................................................................................................18
+
+   14.1 Applicare uno scenario ......................................................................................................... 19
+
+   14.2 Esempi dell'autore ................................................................................................................ 19
+
+   14.3 I gruppi di simbolo ................................................................................................................ 19
+
+   14.4 Creare uno scenario..............................................................................................................19
+
+   14.5 Scenari di soli indicatori ....................................................................................................... 20
+
+   14.6 Cosa mettere in uno scenario .............................................................................................. 20
+
+
+
+                                                                    Pagina 3
+                                                                                                        RM Control Deck – Manuale operativo
+
+
+
+   14.7 Applicare con "qui" o "Nuovo" .............................................................................................. 20
+
+   14.8 Cattura scenario ................................................................................................................... 20
+
+   14.9 Eliminare uno scenario ......................................................................................................... 20
+
+15. Problemi frequenti e soluzioni ................................................................................................... 21
+
+16. Assistenza e novità in arrivo ...................................................................................................... 21
+
+   16.1 Assistenza ............................................................................................................................. 21
+
+   16.2 Novità annunciate ................................................................................................................. 22
+
+17. Riepilogo rapido .......................................................................................................................... 22
+
+
+
+
+                                                                  Pagina 4
+                                                                             RM Control Deck – Manuale operativo
+
+
+
+
+1. Cos'è RM Control Deck
+
+RM Control Deck è un indicatore per MetaTrader 5 che porta sul grafico una barra compatta (la
+slot bar) e una serie di pannelli da cui si gestiscono gli indicatori senza passare dai menu di
+MT5. Gli indicatori si accendono e si spengono con un clic o con un tasto; colori, periodi e stili
+si impostano da un pannello integrato; gli indicatori sono raggruppati in categorie che si
+possono riordinare trascinandole.
+
+L'idea di fondo dell'autore è pulizia, praticità e velocità: il grafico resta pulito, si vede solo ciò
+che serve e si passa da una configurazione all'altra in un attimo.
+
+1.1 Versione Lite e versione Pro
+
+ Aspetto                  Lite (gratuita)                       Pro (a pagamento)
+
+ Prezzo                   Gratuita                              39 $ + IVA (circa 48 €)
+
+ Pulsanti indicatore      15 preconfigurati in 7 categorie.     Illimitati: si aggiungono con il "+"
+                          Si possono modificare, non            verde in ogni categoria
+                          aggiungere
+
+ Scenari                  3 (2 di esempio già pronti)           Illimitati
+
+ Indicatori avanzati      Alcuni sono bloccati (icona           Tutti: supporti/resistenze,
+                          lucchetto)                            Fibonacci, EMA e Supertrend
+                                                                multi-timeframe, pattern Heikin
+                                                                Ashi, ecc.
+
+ Aggiornamenti            Sì, dal Market                        Sì, dal Market
+
+
+Entrambe le versioni funzionano su qualsiasi simbolo e timeframe, sono bilingui
+(italiano/inglese), hanno tema chiaro e scuro e funzionano su Windows e su Mac (MT5 tramite
+Wine), con supporto ai display Retina. Non usano DLL.
+
+ Nota: nella barra compaiono già alcune icone di funzioni non ancora attive: sono funzioni
+ pronte che l'autore sta trasferendo dalla sua vecchia dashboard e che arriveranno con i
+ prossimi aggiornamenti.
+
+
+2. Installazione e aggiornamenti
+
+2.1 Accesso all'account MQL5
+Sia per scaricare sia per aggiornare bisogna essere collegati (loggati) all'account MQL5 dentro
+MetaTrader 5. In alto a destra nella finestra del Market si vede il proprio nome utente; se
+compaiono solo i campi username e password, il login non è ancora stato fatto. In alternativa:
+Strumenti → Opzioni → Community.
+
+2.2 Scaricare l'indicatore
+  1. In MT5 apri Strumenti → MQL5 Mercato. Il Market si apre come una scheda, accanto alle
+     schede dei grafici (si chiude con clic destro → Chiudi).
+  2. Nella casella di ricerca scrivi RM Control Deck: compaiono le due versioni, gratuita e Pro.
+
+
+                                                Pagina 5
+                                                                                       RM Control Deck – Manuale operativo
+
+
+
+ 3. Apri la scheda del prodotto e clicca Download (per la Pro, prima l'acquisto).
+ 4. L'indicatore compare nel Navigatore → Indicatori → Market. Da lì lo trascini sul grafico.
+
+ Attenzione: il pulsante "Download demo" della versione Pro non serve per provare
+ l'indicatore: scarica una versione usabile solo nel tester di strategia. Trascinata su un grafico
+ normale non fa nulla.
+
+
+
+
+       La pagina del prodotto sul sito MQL5: a sinistra il pulsante "Installa sul terminale" e la versione attuale.
+
+
+2.3 Ricevere la notifica degli aggiornamenti
+L'aggiornamento non è automatico: MQL5 manda solo una notifica via email. Per riceverla
+servono due passaggi, da fare una volta sola.
+
+Passo A: mettere il prodotto nei preferiti (in MT5)
+ 1. Strumenti → MQL5 Mercato, cerca "RM Control Deck" (o "RM Control Deck Pro") e apri la
+    scheda del prodotto.
+ 2. Clicca la stellina sulla destra: deve diventare gialla.
+
+Passo B: attivare la notifica (sul sito mql5.com)
+ 1. Accedi a mql5.com con lo stesso account.
+ 2. Clicca sul tuo nome in alto a destra → Impostazioni.
+ 3. Apri la scheda Notifiche, scorri in basso e spunta "Ricevi messaggi di posta sui nuovi
+    aggiornamenti nei miei preferiti".
+ 4. Clicca Salva: compare "Salvato con successo".
+
+ Nota: durante la formazione qualcuno ha visto l'impostazione non restare salvata. Dopo aver
+ salvato, ricarica la pagina e controlla che la spunta ci sia ancora.
+
+2.4 Installare un aggiornamento
+ 1. Quando arriva la notifica, apri MT5 (collegato all'account MQL5).
+ 2. Strumenti → MQL5 Mercato, cerca RM Control Deck e apri la scheda del prodotto.
+
+
+
+                                                       Pagina 6
+                                                                                   RM Control Deck – Manuale operativo
+
+
+
+ 3. Al posto di "Download" trovi il pulsante Aggiorna: cliccalo. L'aggiornamento vale sia per la
+    Lite sia per la Pro.
+ 4. Sui grafici dove il Deck è già caricato cambia timeframe almeno una volta: solo così il
+    grafico carica la nuova versione. In alternativa togli l'indicatore e rimettilo, oppure riavvia
+    MT5.
+In alternativa, sul sito MQL5 la pagina del prodotto ha il link "Installa sul terminale", che apre
+MT5 e installa l'ultima versione.
+
+ Attenzione: ogni installazione di MT5 si aggiorna per conto suo. Se usi più terminali (broker
+ diversi, VPS), ripeti l'aggiornamento in ciascuno.
+
+
+3. Primo avvio
+
+ 1. Trascina RM Control Deck su un grafico (meglio uno pulito, senza altri indicatori).
+ 2. A prima vista non succede nulla: la barra è nascosta. Compare un messaggio: "premi
+    spazio per aprire e chiudere la barra". Puoi scegliere "Ho capito, non mostrare più".
+ 3. Clicca col mouse sul grafico (per dargli il "focus") e premi la barra spaziatrice: in alto
+    compare la slot bar.
+ 4. Premendo di nuovo lo spazio la barra sparisce e il grafico torna pulito.
+
+ Attenzione: tutti i tasti (spazio, scorciatoie) funzionano solo se il grafico ha il focus. Se un
+ tasto "non fa niente", clicca prima sul grafico e riprova. È la causa più frequente dei problemi
+ visti in formazione.
+
+Regola d'oro: se qualcosa sparisce o non lo trovi più, clicca sul grafico e premi lo spazio. Quasi
+sempre ricompare.
+
+
+4. La slot bar
+
+La slot bar è la barra di comando in alto sul grafico. Contiene, da sinistra a destra, i comandi
+principali.
+
+
+
+
+                   Il Deck Pro su GER40 H1: in alto la slot bar aperta con la barra spaziatrice.
+
+
+                                      Dettaglio dei comandi della slot bar.
+
+
+
+
+                                                    Pagina 7
+                                                                           RM Control Deck – Manuale operativo
+
+
+
+
+ Comando                        A cosa serve                                                 Capitolo
+
+ i                              Pannello Info (timer candela, aperture mercati,              9
+                                spread, swap, dati candela…)
+
+ Luna                           Tema scuro o chiaro                                          10.1
+
+ Ω                              Selettore del simbolo: cambia lo strumento del               10.2
+                                grafico con un clic
+
+ ?                              Modalità guida                                               4.1
+
+ IND                            Catalogo dei pulsanti indicatore, divisi per categoria,      5
+                                per accenderli e spegnerli. Contiene anche Applica e
+                                Reset
+
+ SCE                            Scenari: configurazioni multi-grafico pronte o               14
+                                catturate
+
+ IMP                            Impostazioni: schede Indicatori, Categorie, Scenari,         11
+                                Generali
+
+ DIS, DASH, TF, SIG,            Hanno l'icona dell'orologio: sono funzioni                   16
+ PREF1…PREF6                    annunciate e non ancora attive (dashboard, preferiti
+                                e altre)
+
+ ORD                            Ordini. Non è stata spiegata in formazione; la               16
+                                gestione degli ordini arriverà con il Position
+                                Manager annunciato
+
+
+La batch bar (con +, −, X e Reset) e le pulsantiere degli indicatori compaiono sul grafico come
+pannelli separati (capitoli 7 e 8).
+
+ Nota: i riquadri SELL / BUY con il lotto in alto a sinistra non fanno parte del Deck: sono il
+ pannello di trading con un clic di MT5. Quando il mercato è chiuso diventano bianchi e neri
+ invece che rossi e blu.
+
+4.1 Modalità guida
+Il punto interrogativo arancione attiva la modalità guida: cliccando su qualsiasi elemento
+compare la spiegazione di cosa fa. Cliccando in uno spazio vuoto del grafico vengono spiegate
+le azioni che si fanno direttamente sul grafico (scorciatoie da tastiera). Si esce ricliccando il
+punto interrogativo oppure con Esc.
+
+Anche dentro ogni pannello di impostazioni c'è un punto interrogativo che spiega i campi di
+quel pannello.
+
+
+5. Accendere e spegnere gli indicatori
+
+5.1 Dal pulsante IND
+     1. Clicca IND nella slot bar: si apre l'elenco dei pulsanti, divisi per categoria (Supertrend,
+        EMA, Bande, ORB, Livelli, Volumi, Oscillatori…).
+
+
+
+
+                                                 Pagina 8
+                                                                          RM Control Deck – Manuale operativo
+
+
+
+     2. Clicca un pulsante (per esempio BB 20.2, le Bande di Bollinger): l'indicatore compare sul
+        grafico. Ricliccalo per spegnerlo.
+     3. Puoi accendere più indicatori insieme o uno alla volta. Per chiudere l'elenco clicca di
+        nuovo IND oppure clicca in un punto qualsiasi del grafico.
+Con la versione Lite si parte con i 15 pulsanti preconfigurati; chi ha la Pro può averne molti di
+più. È normale non vedere gli stessi pulsanti dell'autore: vanno configurati (capitolo 11).
+
+5.2 Tasti scorciatoia
+Ogni pulsante può avere un tasto scorciatoia: premendolo con il focus sul grafico l'indicatore si
+accende, ripremendolo si spegne. Tra quelli preimpostati:
+
+ Tasto                 Azione
+
+ Spazio                Mostra / nasconde la slot bar
+
+ 2                     Supertrend (impostato dall'autore nella configurazione di partenza)
+
+ B                     Bande di Bollinger 20.2
+
+ L                     Livelli (massimo e minimo di ieri)
+
+ N                     Night (box della sessione notturna/asiatica)
+
+ I                     Pannello Info
+
+ Q                     Reset: spegne tutti gli indicatori del grafico (Q come "quit")
+
+ Esc                   Esce dalla modalità guida
+
+
+Ognuno assegna i tasti che preferisce. Come esempio, la configurazione dell'autore:
+
+ Tasti                   Indicatore (configurazione dell'autore)
+
+ 1, 2, 3                 Supertrend 2.5, 3.0, 3.5
+
+ 4…0                     Le 7 medie mobili
+
+ B                       Bande di Bollinger 20.2
+
+ R/W                     RSI / Williams %R
+
+ P                       Volume Profile
+
+ F                       Fibonacci
+
+ S                       Supporti e resistenze
+
+ L                       Livelli
+
+ N/O                     Night / ORB della mattina (DAX)
+
+ H                       Heikin Ashi
+
+
+ Attenzione: per i numeri usa i tasti sopra le lettere, non il tastierino numerico a destra: il
+ tastierino non viene letto, perché per usare le scorciatoie il Deck disattiva la gestione
+ standard della tastiera di MT5.
+
+
+
+
+                                                 Pagina 9
+                                                                           RM Control Deck – Manuale operativo
+
+
+
+5.3 Combinazioni tasto + clic
+Sui pulsanti funzionano tre tipi di clic. Conviene memorizzarli subito, perché valgono ovunque:
+
+ Azione                             Effetto
+
+ Clic                               Accende / spegne l'indicatore
+
+ Maiuscolo (Shift) + clic           Apre / chiude la pulsantiera dell'indicatore (se ne ha una).
+                                    Tieni premuto Shift, clicca, poi lascia
+
+ Ctrl + clic                        Apre le impostazioni di quel pulsante. Promemoria
+                                    dell'autore: "Ctrl controlla"
+
+ Shift + tasto scorciatoia          Mostra / nasconde la pulsantiera di quell'indicatore (es.
+                                    Shift+N per il Night)
+
+
+5.4 Reset
+Il pulsante Reset (o il tasto Q) spegne tutti gli indicatori accesi sul grafico. Non cancella le
+impostazioni né i pulsanti configurati: agisce solo su ciò che è visibile. Se hai più grafici aperti
+dal Deck, il reset riporta a un solo grafico pulito (vedi capitolo 8). Il tasto del reset si può
+cambiare in IMP.
+
+
+6. Le linee sul grafico
+
+Tutte le linee disegnate dal Deck (livelli, ORB, supporti e resistenze, numeri tondi, POC…) hanno
+un comportamento comune:
+
+   •    Passaggio del mouse (hover): la linea si evidenzia e si allunga su tutto il grafico, così si
+        vede bene dove il prezzo ha reagito in passato, anche senza cliccare.
+   •    Clic sulla linea: la linea resta fissata. L'etichetta si sposta per lasciare libera la zona dei
+        prezzi.
+   •    Nuovo clic: la linea si stacca.
+Le linee fissate restano anche quando si nasconde l'indicatore con il tasto on/off della
+pulsantiera (capitolo 7): è il modo per tenere solo i livelli che interessano, con il grafico pulito.
+
+
+7. Le pulsantiere
+
+Molti indicatori (Livelli, ORB, Night, Supertrend, EMA, Supporti/Resistenze, Fibonacci, Volume
+Profile, Heikin Ashi, Imbalance…) hanno una pulsantiera: un piccolo pannello per regolarli al
+volo. Si apre con Shift + clic sul pulsante dell'indicatore. Tutte le pulsantiere, compresa la batch
+bar, funzionano allo stesso modo.
+
+7.1 Comandi comuni
+
+ Comando                          Funzione
+
+ Trascina dalla parte alta        Sposta la pulsantiera dove vuoi sul grafico
+
+ Aggancio ai bordi                Portata su un bordo si aggancia (sinistra, destra o in basso;
+                                  non in alto) e resta come linguetta: un clic la riapre
+
+
+
+                                                 Pagina 10
+                                                                           RM Control Deck – Manuale operativo
+
+
+
+
+ Pin (puntina)                     Se fissata, la pulsantiera resta visibile anche quando premi lo
+                                   spazio; altrimenti sparisce insieme alla slot bar
+
+ Orizzontale / verticale           Dispone gli stessi pulsanti in riga o in colonna
+
+ Collassa                          Riduce la pulsantiera a una barra minima
+
+ X                                 Chiude la pulsantiera ma lascia acceso l'indicatore. Per
+                                   riaprirla: Shift + clic o Shift + tasto scorciatoia
+
+ On / Off                          Nasconde l'indicatore lasciando sul grafico le linee fissate
+
+ Default                           Riporta l'indicatore alla configurazione di default salvata nelle
+                                   impostazioni
+
+
+7.2 Comandi tipici dei box orari e dei livelli
+     •   Giorni / sessioni: quanti giorni mostrare (1, 2, 3, …).
+     •   Box, linee, breakout, etichette: accendono o spengono le singole parti.
+     •   Campanella: allarme sonoro, disattivato di default dall'autore perché fastidioso. Si attiva
+         da qui.
+     •   Livelli: accendi tutti, spegni tutti, oppure torna a quelli di default (per esempio massimo e
+         minimo di ieri).
+
+ Nota: se una pulsantiera sembra bloccata e la X non risponde, di solito è il computer
+ rallentato (per esempio da Zoom). Cambiare timeframe sblocca la situazione.
+
+
+8. Grafici multipli e batch
+
+Il Deck può aprire e gestire più grafici. Un batch è un gruppo di grafici gestiti insieme: può
+contenere un solo grafico o più grafici. La batch bar mostra il batch attivo (con un numero, es.
+181) e i grafici che contiene.
+
+8.1 Aggiungere un grafico
+ 1. Nella batch bar clicca +.
+ 2. Scegli simbolo e timeframe (es. Oro, M5) e conferma.
+ 3. Si apre il nuovo grafico, già con il Deck caricato: non devi trascinarlo di nuovo.
+ 4. Per passare da un grafico all'altro clicca il suo nome nella batch bar o la scheda di MT5 in
+    basso.
+
+8.2 Applicare gli indicatori ad altri grafici
+Nell'elenco IND c'è Applica con quattro destinazioni, per copiare gli indicatori accesi sul grafico
+corrente:
+
+ Opzione                    Applica gli indicatori a…
+
+ Chart                      Solo questo grafico
+
+ Simbolo                    Tutti i grafici dello stesso simbolo
+
+ Batch                      Tutti i grafici del batch corrente, anche di simboli diversi
+
+
+
+                                                  Pagina 11
+                                                                          RM Control Deck – Manuale operativo
+
+
+
+
+ All                      Tutti i grafici con il Deck
+
+
+8.3 Togliere, sganciare e chiudere
+  •    − (meno) sul grafico selezionato: chiude quel grafico oppure lo sgancia, cioè lo trasforma
+       in un batch separato con un nuovo numero. Con un solo grafico nel batch non fa nulla.
+  •    X: chiude l'intero batch con tutti i suoi grafici. Compare solo se esiste più di un batch,
+       perché almeno un grafico con il Deck (il "master", da cui si aprono gli altri) deve restare
+       sempre aperto.
+  •    Reset: riporta a un solo grafico pulito, chiudendo i grafici in più.
+
+ Attenzione: non usare la X per chiudere un singolo grafico: chiude tutto il batch. Per un
+ grafico solo usa il "−".
+
+8.4 Rinominare un batch
+Shift + clic sul nome del batch permette di rinominarlo (es. "Gold", "SP"). Con nomi chiari i batch
+diventano gruppi di lavoro: per esempio un batch per l'oro su più timeframe e uno per l'S&P.
+
+
+9. Il pannello Info
+
+Si apre con il tasto I (grafico con il focus) oppure con l'icona i accanto alla luna nella slot bar.
+Ha il pin come le pulsantiere: si può tenere visibile anche con la barra chiusa.
+
+9.1 Contenuto
+  •    Timer candela: quanto manca alla chiusura della candela corrente.
+  •    Chiusura del simbolo: ora locale di chiusura del mercato e tempo mancante.
+  •    Aperture dei mercati (Tokyo, Europa, Wall Street): in verde quelli aperti (con l'ora di
+       chiusura), in giallo la prossima apertura, in bianco le aperture più lontane. Tutti gli orari
+       sono in ora locale.
+  •    Spread (in pip), prezzi bid/ask e swap long e short del simbolo. Con una posizione aperta
+       il pannello calcola quanti euro costa lo swap se la posizione resta aperta oltre il rollover, e
+       segnala il giorno in cui lo swap si paga tre volte (×3: mercoledì o venerdì secondo lo
+       strumento). I dati arrivano dal broker.
+  •    Dati della candela: ora, Open, High, Low, Close, dimensione del corpo in pip, range
+       comprese le spike, volume scambiato.
+  •    ATR (14) della candela e ADR (50 giorni, cioè 10 settimane, come Mataf), con la
+       percentuale fatta oggi rispetto alla media (es. 263% vuol dire che oggi il mercato si è
+       mosso più del doppio del solito).
+  •    Distanza del prezzo dalle medie (es. quanti pip dalla EMA 200).
+  •    Valori degli oscillatori caricati (RSI, ADX, Williams…). La sezione compare solo se c'è
+       almeno un oscillatore e si allarga su due o tre colonne secondo quanti sono.
+
+
+
+
+                                                Pagina 12
+                                                                          RM Control Deck – Manuale operativo
+
+
+
+9.2 Candela in formazione e candela puntata
+Con il mouse sul pannello, i dati sono quelli della candela in formazione. Spostando il mouse
+sul grafico compare una linea verticale e i dati diventano quelli della candela puntata (non
+serve stare sopra la candela, basta essere sulla sua verticale). È il modo rapido per misurare
+corpo e range di una candela specifica.
+
+ Nota: i dati arrivano direttamente dal broker collegato. Con broker diversi alcuni valori
+ (candele H4 o D1, quindi anche medie e livelli) possono differire leggermente: non è il
+ calcolo, sono i dati del broker.
+
+
+10. Tema e cambio simbolo
+
+10.1 Tema chiaro e scuro
+Il pulsante luna/sole passa dal tema scuro a quello chiaro. Si può cambiare solo il grafico
+corrente oppure tutti i grafici aperti con il Deck. Ogni pulsante e ogni linea ha due colori, uno per
+tema, così restano leggibili in entrambi i casi.
+
+10.2 Selettore del simbolo
+Il selettore nella slot bar cambia lo strumento con un clic, senza cercarlo e trascinarlo dalla
+Finestra di Mercato. I simboli sono sempre nello stesso ordine: indici, oro e metalli, Forex,
+commodities (es. petrolio). I simboli che il tuo broker non offre appaiono oscurati.
+
+ Attenzione: il riconoscimento dei nomi dei simboli non funziona ancora con tutti i broker. Per
+ esempio il DAX può chiamarsi DE30 su un broker e GER40 su un altro, e il selettore può
+ mostrare il nome sbagliato. L'autore ha in programma la correzione. Le criptovalute (es.
+ Bitcoin) non sono ancora gestite.
+
+
+11. Impostazioni (IMP)
+
+Il pulsante IMP apre le impostazioni, divise in quattro schede: Indicatori, Categorie, Scenari,
+Generali. In alternativa, Ctrl + clic su un pulsante apre direttamente le impostazioni di quel
+pulsante.
+
+11.1 Modificare un pulsante esistente
+ 1. IMP → scheda Indicatori → clicca il pulsante da cambiare (es. EMA 14).
+ 2. In alto c'è il tipo di indicatore: cliccandolo si vede l'elenco di tutti gli indicatori disponibili.
+    Puoi tenere lo stesso tipo e cambiarne i parametri, oppure trasformare il pulsante in un
+    altro indicatore.
+ 3. Imposta i parametri (es. periodo 9 e tipo di media).
+ 4. Dai un nome al pulsante (es. "EMA 9").
+ 5. Scegli il colore del pulsante per il tema scuro (luna) e per il tema chiaro (sole).
+ 6. Imposta la linea: colore per i due temi, stile (cliccando cambia ciclicamente) e spessore
+    da 1 a 5.
+ 7. Scegli la categoria in cui mostrarlo e, se vuoi, un tasto scorciatoia (clicca il campo e
+    premi il tasto).
+
+
+
+                                               Pagina 13
+                                                                         RM Control Deck – Manuale operativo
+
+
+
+ 8. Clicca Applica.
+
+ Nota: le linee tratteggiate o punteggiate non possono essere spesse: se aumenti lo
+ spessore, MT5 le trasforma in continue e il Deck corregge lo stile da solo.
+
+ Nota: se modifichi un indicatore spento, sul grafico non vedi nulla finché non lo accendi. Per
+ vedere le modifiche in tempo reale accendilo prima di aprire le impostazioni.
+
+11.2 Aggiungere un nuovo pulsante
+ Solo versione Pro: con la Lite il limite è di 15 pulsanti: provando ad aggiungerne uno
+ compare un messaggio. Si possono però modificare tutti e 15 a piacere.
+
+ 1. IMP → Indicatori: clicca il + verde nella categoria che vuoi (ogni categoria ne ha uno).
+ 2. Scegli il tipo di indicatore (es. Bande di Bollinger).
+ 3. Imposta i parametri, per esempio periodo 37 e deviazione 1.4, con nome "BB Point Break".
+ 4. Imposta colori, stile e categoria, poi Applica. Il nuovo pulsante si affianca a quelli già
+    presenti.
+
+ Attenzione: per aggiungere usa sempre il "+" verde. Cliccando su un pulsante esistente e
+ cambiandolo, lo sostituisci e perdi quello di prima. In formazione è successo più di una volta.
+
+11.3 Riordinare pulsanti e categorie
+Con Riordina si entra in modalità spostamento: trascina pulsanti e categorie nella posizione e
+nella categoria che preferisci, poi clicca di nuovo Riordina per tornare alla modalità normale. Le
+categorie disponibili sono, tra le altre: Supertrend, EMA, Bande, ORB, Livelli, Volumi, Oscillatori.
+
+11.4 Pulsanti senza parametri
+Alcuni comandi, come Reset e Info, non hanno parametri ma hanno il loro tasto scorciatoia,
+modificabile dalla stessa scheda (di default Q e I).
+
+11.5 Esempio: ADX
+  •   Periodo: 14. Nome: es. "ADX 2" se ne esiste già uno.
+  •   Vista: linea classica oppure istogramma (lo stile che usa Paolo nel percorso).
+  •   Metodo di calcolo: classico oppure Wilder (quello che usa Paolo).
+  •   Colori delle barre, soglie (es. 20 e 25) con colore, stile e spessore delle loro linee; si
+      possono anche nascondere.
+  •   Categoria consigliata: Oscillatori.
+Il Deck è pensato per tutti: ognuno può configurarlo secondo la propria strategia.
+
+11.6 Dove si vede il tasto scorciatoia e la pulsantiera all'accensione
+  •   Il tasto scorciatoia associato a ogni pulsante si vede accanto al pulsante in IMP →
+      Indicatori, non nel catalogo IND.
+  •   Ogni scorciatoia è un solo tasto. Le combinazioni di due tasti (es. "O1") non sono gestite;
+      l'autore valuterà se aggiungerle.
+  •   Pulsantiera all'accensione (on/off): decide se, accendendo l'indicatore, la sua pulsantiera
+      compare subito oppure no.
+
+
+
+                                               Pagina 14
+                                                                         RM Control Deck – Manuale operativo
+
+
+
+  •   Pulsanti della pulsantiera: per ogni voce si sceglie se mostrarla. Ciò che non serve si
+      toglie, e la pulsantiera resta più pulita.
+
+ Attenzione: le impostazioni degli indicatori si salvano solo cliccando Applica. Gli scenari
+ invece si salvano subito, senza pulsante (capitolo 14).
+
+11.7 Elenco dei tipi di indicatore
+In IMP → Indicatori, aprendo un pulsante (esistente o nuovo con il "+"), in alto c'è un pulsante
+largo con il tipo di indicatore corrente (es. "Media mobile"). Cliccandolo si apre l'elenco di tutti i
+tipi disponibili. L'elenco è lungo: scorri con la rotellina del mouse o con le frecce in alto. In
+fondo ci sono Tipo grafico e Sotto grafico.
+
+ Nota: su alcuni schermi l'elenco finisce sotto il bordo della finestra e le ultime voci non si
+ vedono. Prova a ridurre il pannello Casella degli strumenti di MT5 in basso. L'autore ha in
+ programma la correzione.
+
+11.8 Scheda Categorie
+Le categorie sono le righe che vedi in IND (Supertrend, EMA, Bande, ORB, Livelli…). Dalla scheda
+Categorie puoi:
+
+  •   Creare una categoria nuova, con il nome che vuoi.
+  •   Spostarla più in alto o più in basso nell'elenco.
+  •   Tutti on: aggiunge all'inizio della riga un pulsante che accende insieme tutti gli indicatori
+      di quella categoria.
+  •   Elimina: compare solo accanto alle categorie senza pulsanti.
+Una categoria vuota non compare in IND: per vederla devi crearci dentro almeno un pulsante.
+
+11.9 Scheda Generali
+  •   Colori di base per il tema scuro e per il tema chiaro. Senza modifiche, il Deck usa i colori
+      impostati dall'autore.
+  •   Lingua: italiano o inglese (altre lingue sono annunciate).
+
+ Nota: con la versione mostrata in formazione, i nuovi colori non venivano usati sui grafici
+ aperti dopo. L'aggiornamento annunciato corregge il problema per i nuovi grafici; quelli già
+ creati restano come sono. In programma ci sono anche set di colori pronti, da assegnare ai
+ grafici che vuoi.
+
+
+12. Box orari: ORB e Night
+
+ORB (Opening Range Breakout) e Night sono lo stesso tipo di indicatore, il box orario: un
+rettangolo che misura massimo e minimo di una finestra di tempo, con le linee prolungate in
+avanti. Cambiano solo orari e durata. Si possono avere quanti pulsanti box orario si vuole (es.
+ORB DAX alle 9, ORB USA alle 15:30, un ORB di mezzogiorno), ognuno con le sue impostazioni.
+
+ Nota: le impostazioni appartengono al pulsante, non al grafico. Cambiare simbolo sotto un
+ pulsante ORB non cambia l'orario: per orari diversi servono pulsanti diversi.
+
+
+
+
+                                               Pagina 15
+                                                                          RM Control Deck – Manuale operativo
+
+
+
+12.1 Il principio del fuso orario
+Il punto chiave è impostare il fuso orario del mercato, non l'ora italiana né quella del broker.
+Così l'impostazione vale tutto l'anno, con qualsiasi broker, senza ritocchi quando cambia l'ora
+legale. Esempio: Wall Street apre sempre alle 9:30 di New York. In Italia sono di solito le 15:30,
+ma nelle settimane di sfasamento dell'ora legale diventano le 14:30. Con il fuso di New York il
+box si sposta da solo.
+
+12.2 Impostazioni consigliate (le "ricette")
+Le ricette sono suggerimenti pronti che si trovano anche nelle impostazioni, toccando l'icona
+accanto ai campi.
+
+ Box                          Fuso orario        Inizio                      Durata
+
+ ORB USA / Wall Street        New York           09:30                       5, 15 o 30 minuti
+                                                                             secondo la strategia
+
+ ORB Nasdaq (strategia        New York           09:25 (la candela M5        5 minuti
+ 10 minuti)                                      prima dell'apertura)
+
+ ORB DAX (mattina)            Europa             09:00                       5, 15 o 30 minuti
+                              centrale
+
+ Night (sessione              UTC                00:00                       6 ore
+ asiatica)
+
+
+Per verificare: sul grafico la candela di apertura dell'ORB è evidenziata. Se il broker è un'ora
+avanti rispetto all'Italia, la vedrai alle 16:30 ora broker, che corrispondono alle 15:30 italiane: è
+corretto.
+
+12.3 Scheda Orario
+  •    Fuso orario di riferimento, ora di inizio, durata (in minuti o in ore).
+  •    Sessioni da mostrare di default: quanti box dei giorni precedenti (es. 5). Dalla pulsantiera
+       si può arrivare fino a 60, ma il limite reale dipende da quante candele di storico dà il
+       broker.
+  •    Fine linee: fino a fine giornata oppure fino alla sessione successiva (dopo 24 ore). In
+       formazione l'opzione "dopo 24 ore" non allungava correttamente l'ultima linea: è un
+       problema segnalato all'autore.
+
+12.4 Scheda Box
+Mostrare o no il box di default, colore del bordo, colore del riempimento. Si può togliere il
+riempimento e lasciare solo il bordo. Di default si può anche nascondere il box e vedere solo le
+linee: dalla pulsantiera si riaccende quando serve.
+
+12.5 Scheda Linee
+  •    Linee massimo e minimo: mostra o no, colore, stile.
+  •    Linee di breakout: la tolleranza da aspettare oltre il livello prima di entrare davvero (i
+       classici 3, 5, 7, 10 pip/punti secondo strategia e strumento). Di default l'autore le tiene
+
+
+
+
+                                                Pagina 16
+                                                                        RM Control Deck – Manuale operativo
+
+
+
+       spente; dalla pulsantiera si accendono e si possono mostrare solo sull'ultimo box, che è
+       quello che interessa.
+   •   Distanza del breakout: si imposta una base e il Deck la proporziona da solo tra Forex e
+       indici, perché la scala è diversa. In formazione la base usata è stata 1000, che sul DAX
+       corrisponde a circa 10 punti.
+   •   Etichette: testo libero (es. "Massimo", "Max") e scelta se mostrarle, anche per le linee di
+       breakout.
+
+12.6 Scheda Pulsantiera
+Gli indicatori con pulsantiera hanno una scheda per personalizzarla: scegli quali pulsanti
+mostrare (es. togliere Giorni, Allarme o Breakout se non li usi) e i loro colori per tema chiaro e
+scuro. Ogni pulsante box orario ha la sua pulsantiera personalizzata.
+
+
+13. Gli indicatori principali
+
+13.1 Livelli e Open Week
+L'indicatore Livelli (tasto L) gestisce questi livelli:
+
+   •   Giorno: massimo, minimo e chiusura di ieri, apertura di oggi.
+   •   Settimana: massimo, minimo e chiusura della settimana scorsa, apertura di questa
+       settimana.
+   •   Mese: massimo, minimo e chiusura del mese scorso, apertura di questo mese.
+Dalla pulsantiera si accendono uno per uno o tutti insieme. Nelle impostazioni si sceglie quali
+accendere di default: l'autore accende solo massimo e minimo di ieri. Lo stesso indicatore,
+configurato su un altro pulsante, diventa per esempio Open Week (solo l'apertura della
+settimana). È lo stesso principio dei box orari: un indicatore e più pulsanti con impostazioni
+diverse. Massimo e minimo della notte sono gestiti dal Night (capitolo 12); il "box" come
+strategia arriverà più avanti.
+
+13.2 ADR Lines
+Disegna il limite che il prezzo può raggiungere nella giornata secondo l'ADR (Average Daily
+Range). Con l'aggiornamento annunciato, quando il prezzo supera l'ADR la linea non viene più
+"spinta" in avanti: diventa arancione e un'etichetta mostra la percentuale di ADR raggiunta (es.
+120%).
+
+13.3 VWAP
+Il VWAP è disponibile per tutti. Con la Pro si possono accendere le bande adattive basate
+sull'ATR, come nel "VWAP Pro".
+
+13.4 Supertrend e Supertrend multi-timeframe
+Il Supertrend semplice è disponibile per tutti (tasto 2). Con la Pro c'è anche il multi-timeframe:
+valori del Supertrend di più timeframe (es. H4, D1, Weekly) sullo stesso grafico, con fattori
+diversi (2.5, 3.0, 3.5). Dalle impostazioni si sceglie quali mettere nella pulsantiera e quali
+accendere di default (quelli che compaiono quando si accende l'indicatore). Ciò che è acceso
+di default deve essere anche nella pulsantiera, per poterlo spegnere.
+
+
+
+                                                 Pagina 17
+                                                                          RM Control Deck – Manuale operativo
+
+
+
+ Solo versione Pro: Supertrend ed EMA multi-timeframe.
+
+13.5 Medie mobili e Multi EMA
+Ogni media può essere semplice, esponenziale, levigata o ponderata. Con la Pro, la Multi EMA
+gestisce più medie e più timeframe insieme (es. 9, 14, 21, 50, 100, 200, anche la 200 di D1 o
+mensile su un grafico intraday). Si possono aggiungere altre medie, per esempio una SMA 20, e
+scegliere quali stanno nella pulsantiera e quali sono accese di default.
+
+13.6 Supporti e resistenze
+ Solo versione Pro: indicatore disponibile solo nella Pro. L'autore lo sta ancora mettendo a
+ punto (tolleranze di calcolo) con Emiliano.
+
+   •   Si possono considerare i massimi/minimi di tutte le candele oppure solo dei punti di
+       swing. Lo swing dà livelli più forti; tutte le candele danno molti più livelli.
+   •   Forti: livelli che hanno fatto sia da supporto sia da resistenza almeno una volta (flip).
+       Deboli: livelli che hanno fatto solo una delle due cose. Di solito interessano i forti.
+   •   Zone: il livello è disegnato come fascia quando lì c'è una concentrazione di massimi e
+       minimi; si può spegnere per vedere solo le linee. Il colore della zona è quello del
+       timeframe (es. H4 rosso).
+   •   Si accendono e spengono i timeframe di riferimento (H1, H4, D1, W1) per sfoltire i livelli.
+   •   Hover e clic per evidenziare e fissare, come per tutte le linee.
+
+13.7 Fibonacci
+ Solo versione Pro: indicatore disponibile solo nella Pro.
+
+   •   Automatico: il Deck aggancia da solo l'ultimo movimento e indica la fase (es. "fase short,
+       ritracciamento in Golden Zone", cioè tra 50% e 61,8%). La fase si nasconde con il pulsante
+       Fase.
+   •   Manuale: se l'aggancio automatico non convince, trascina i punti di partenza: le linee si
+       riadattano. Il pulsante Auto riporta all'aggancio automatico.
+   •   Proiezione ed estensione: calcolate in automatico. Di solito si dice che il prezzo ritraccia
+       fino al 61,8% oppure fa l'estensione fino al 161,8%, più raramente al 200%.
+   •   Il calcolo dipende dal timeframe: cambiando timeframe il Fibonacci si ricalcola sul
+       movimento di quel timeframe (es. M5 e M15 possono dare letture diverse).
+
+13.8 Numeri tondi
+Disegna i livelli psicologici (es. ogni 100 e ogni 50 punti sul DAX) più i "tondi particolari" (es. il
+livello 17). Ognuno imposta i passi che preferisce; anche queste linee si fissano con un clic.
+
+   •   Dalla pulsantiera si sceglie quali famiglie di livelli vedere: per esempio si spegne il 17 se
+       non interessa.
+   •   Con Ctrl + clic sul pulsante si aprono le impostazioni: si aggiungono livelli personalizzati
+       (es. 87) e, per ciascuno, si decide se mostrarlo o nasconderlo. Un livello aggiunto ma
+       impostato come nascosto non compare finché non lo mostri.
+
+
+
+
+                                               Pagina 18
+                                                                          RM Control Deck – Manuale operativo
+
+
+
+13.9 Imbalance e gap
+Mostra le zone di imbalance (inefficienza) rialziste e ribassiste con colori diversi e i gap come
+rettangolo vuoto dorato. Dalla pulsantiera si sceglie cosa vedere: solo imbalance, solo gap o
+tutto.
+
+13.10 Pivot
+Vari tipi di livelli pivot, impostabili da pulsantiera e impostazioni (utili soprattutto nello
+scalping).
+
+13.11 Volumi
+Istogramma dei volumi con la media delle ultime 20 candele e una soglia a circa 1,5 volte la
+media. Quando il volume arriva alla soglia o la supera, i volumi sono in forte aumento: è il
+segnale che si cerca per entrare. È un indicatore diverso dall'ADX.
+
+13.12 Volume Profile e Market Profile
+   •   Numero di giorni da mostrare (con un massimo, perché il profilo è pesante da calcolare) e
+       lato del grafico.
+   •   POC finale e POC in sviluppo (come si è spostato durante la giornata), insieme o separati;
+       il POC si può prolungare. Si possono fissare anche le linee della Value Area.
+   •   Un pulsante trasforma il Volume Profile (quanti volumi sono stati scambiati a ogni
+       prezzo) in Market Profile (quanto tempo il prezzo è rimasto a ogni livello). L'istogramma
+       si può nascondere.
+
+13.13 Heikin Ashi e tipo di grafico
+Dalla voce Tipo grafico (in fondo all'elenco) si sceglie come disegnare il prezzo: candele
+normali, Heikin Ashi, linea, barre, o combinazioni (Heikin Ashi + linea, Heikin Ashi + barre…). Con
+la Pro si accende anche il pattern delle tre candele Heikin Ashi senza stoppino, evidenziato con
+freccia e pallino.
+
+13.14 Sotto-grafico
+La voce Sotto grafico apre sotto il grafico principale un secondo grafico dello stesso simbolo,
+con un altro timeframe e/o un altro tipo di visualizzazione (es. sopra H1 a candele, sotto H4,
+oppure sopra candele giapponesi e sotto Heikin Ashi, per confrontarli). Le candele "larghe" del
+sotto-grafico raggruppano quelle del timeframe principale.
+
+Creare un pulsante Tipo grafico o Sotto grafico
+  1. IMP → Indicatori → + verde nella categoria che preferisci (con la Lite: modifica un
+     pulsante esistente).
+  2. Clicca il pulsante largo con il tipo di indicatore in alto e scorri fino in fondo all'elenco:
+     scegli Tipo grafico o Sotto grafico.
+  3. Dai un nome al pulsante e scegli i suoi colori.
+  4. Scegli quali visualizzazioni accendere all'avvio (linea, Heikin Ashi, barre, candele) e i colori
+     delle candele rialziste e ribassiste, separati per tema scuro e chiaro.
+  5. Imposta la pulsantiera all'accensione (on/off) e quali pulsanti mostrare (es. togli "+ linea"
+     se non la usi).
+
+
+                                                Pagina 19
+                                                                           RM Control Deck – Manuale operativo
+
+
+
+ 6. Clicca Applica.
+
+13.15 Ciclo e Target di ciclo
+L'indicatore Ciclo è già disponibile (oscillatori). L'indicatore Target di ciclo è stato mostrato
+come anteprima: arriverà con un prossimo aggiornamento e non è ancora rifinito. Come è stato
+presentato:
+
+  •    Il target è calcolato in 2 ATR. Ogni linea dura 6 candele del timeframe del ciclo, perché un
+       ciclo dura 6 candele (es. il target H1 copre 6 ore, cioè 72 candele in M5). Il target
+       dovrebbe essere raggiunto entro la lunghezza della linea.
+  •    Linee verdi = target long, linee rosse = target short, per più timeframe (H1, H4, Weekly…).
+       Riferimento: in M5 si guarda il canale H4, in M1 quello H1.
+  •    I target raggiunti mostrano una spunta e cambiano leggermente colore. I target
+       precedenti si possono nascondere.
+  •    Linee allungabili e fissabili e pulsantiera come gli altri indicatori.
+Per usarlo bene bisogna conoscere la strategia dei cicli.
+
+13.16 Oscillatori
+ATR, RSI, ADX, Williams %R, Ciclo e altri si caricano nella categoria Oscillatori. Quando sono
+accesi, il loro valore compare anche nel pannello Info, per la candela in formazione o per quella
+puntata.
+
+
+14. Scenari
+
+Gli scenari sono configurazioni multi-grafico già pronte, simili ai profili di MT5 ma più flessibili:
+con un clic aprono più grafici con simboli, timeframe e indicatori già impostati.
+
+14.1 Applicare uno scenario
+Clicca Scenari e scegli lo scenario. Hai due modi:
+
+  •    Sul grafico corrente: il grafico su cui sei diventa uno dei grafici dello scenario.
+  •    Nuovo: il grafico attuale resta com'è e lo scenario si apre in un nuovo batch, che prende
+       già il nome dello scenario (es. "DAX").
+Per chiudere uno scenario aperto si chiude il suo batch con la X.
+
+14.2 Esempi dell'autore
+
+ Scenario             Grafici                                    Note
+
+ DAX                  DAX in M15, H1, H4, D1 + S&P 500           I classici 6 grafici del mattino;
+                      D1 + Nikkei D1                             Supertrend e medie, volumi in
+                                                                 M15
+
+ Scalping             Stesso simbolo in M1, M5, M15              Simbolo libero: cambiandolo su
+                                                                 un grafico cambia su tutti e tre
+
+ Alta velocità        Stesso simbolo in M1, M5, M15, H1,         Analisi multi-timeframe
+                      H4, D1                                     completa su un simbolo
+
+
+
+
+                                                Pagina 20
+                                                                      RM Control Deck – Manuale operativo
+
+
+
+14.3 I gruppi di simbolo
+Ogni grafico di uno scenario ha un gruppo. I grafici dello stesso gruppo condividono il simbolo:
+se cambi il simbolo in uno, cambia in tutti quelli del gruppo. Così nello scenario Scalping,
+passando all'oro su un grafico, tutti e tre diventano oro. Una funzione che in MT5 non esiste.
+
+Nello scenario DAX i grafici 1-4 sono gruppo 1 (DAX), il grafico 5 è gruppo 2 (S&P) e il grafico 6
+è gruppo 3 (Nikkei). Se nel gruppo 1 cambi il simbolo, per esempio in CADCHF, cambiano i
+grafici 1-4 ma non S&P e Nikkei.
+
+14.4 Creare uno scenario
+ 1. Apri le impostazioni scenari: Ctrl + clic su Scenari, oppure IMP → scheda Scenari.
+ 2. Aggiungi un nuovo scenario, dagli un nome (es. "DAX 2") e un colore per il pulsante.
+ 3. Per il Grafico 1 scegli: gruppo (il primo è sempre 1), simbolo fisso (il nome del simbolo è
+    quello del tuo broker, es. "DE30" o "GER40") oppure vuoto per usare il simbolo del grafico
+    da cui apri lo scenario, timeframe fisso oppure libero.
+ 4. Seleziona gli indicatori da accendere su quel grafico (es. Supertrend, EMA 50 e 200,
+    VWAP, volumi, Volume Profile, ORB DAX).
+ 5. Con il + accanto ai grafici aggiungi il Grafico 2, 3… Per lo stesso simbolo usa lo stesso
+    gruppo (es. DAX M5 nel gruppo 1); per un altro simbolo usa un nuovo gruppo (es. S&P
+    M15 nel gruppo 2).
+ 6. Salva e prova lo scenario con "Nuovo".
+  •   L'elenco dei simboli è raggruppato: indici, oro, Forex, commodities.
+  •   Un box orario si può includere già nello scenario, ma conviene metterlo solo sul grafico
+      dove serve (es. ORB DAX sul DAX in M5/M15, non sull'S&P).
+  •   Dopo l'apertura puoi comunque cambiare il timeframe di un grafico a mano.
+  •   Per eliminare grafici o scenari il Deck chiede sempre conferma.
+
+ Nota: al momento i grafici di uno scenario non si riordinano trascinandoli (per spostare il
+ grafico 3 al posto del 2 bisogna rifarlo). L'autore ha preso nota del suggerimento.
+
+ Solo versione Pro: la Lite ha 3 scenari.
+
+ Nota: gli scenari si salvano da soli: non c'è un pulsante Salva, ogni modifica è già
+ memorizzata.
+
+ Nota: lo scenario DAX fornito con il Deck ha già i 6 grafici, ma senza simbolo, perché ogni
+ broker chiama il DAX in modo diverso (DE30, GER40…). Imposta il nome del tuo broker nel
+ gruppo 1.
+
+14.5 Scenari di soli indicatori
+Uno scenario può anche non avere né simbolo né timeframe, ma solo una serie di indicatori:
+per esempio "Bande di Bollinger + Williams %R + Stocastico" per una strategia. Applicato con
+"qui", accende quegli indicatori sul grafico corrente, con il suo simbolo e timeframe; se poi
+cambi simbolo, la configurazione resta.
+
+Vale anche il contrario: uno scenario come lo Scalping può avere solo grafici, timeframe e
+gruppo di simbolo, senza indicatori. Gli indicatori li accendi dopo, quando servono.
+
+
+
+
+                                             Pagina 21
+                                                                        RM Control Deck – Manuale operativo
+
+
+
+14.6 Cosa mettere in uno scenario
+Il consiglio emerso in formazione: è più comodo accendere un indicatore quando serve che
+doverlo togliere ogni volta. Metti nello scenario solo ciò che usi sempre (Supertrend, medie,
+volumi dove servono) e accendi gli indicatori "a momenti", come l'ORB DAX, con il loro tasto
+scorciatoia (es. O). Anche l'autore non tiene l'ORB nel suo scenario DAX e mette i volumi solo
+su M15 e H1.
+
+14.7 Applicare con "qui" o "Nuovo"
+  •   Applica qui: il batch corrente viene sostituito dai grafici dello scenario.
+  •   Nuovo: il batch corrente resta com'è e lo scenario si apre in un batch nuovo.
+  •   Il Reset su un batch di scenario lascia un solo grafico pulito e chiude gli altri; la X chiude
+      tutto il batch (con conferma).
+
+14.8 Cattura scenario
+Con Cattura scenario trasformi in uno scenario i grafici che hai già preparato a mano, senza
+configurarlo campo per campo.
+
+ 1. Prepara i grafici: per esempio un EURUSD M15 con Fibonacci e ADR Lines e un EURUSD
+    M5 con le medie.
+ 2. Apri Scenari e scegli Cattura scenario.
+ 3. Dai un nome allo scenario.
+ 4. Includere il simbolo? Sì = lo scenario riaprirà sempre quel simbolo. No = userà il simbolo
+    del grafico da cui lo apri.
+ 5. Includere il timeframe? Sì = riaprirà gli stessi timeframe (qui M15 e M5). No = timeframe
+    libero.
+ 6. Seleziona i grafici da includere, togliendo la spunta da quelli che non c'entrano.
+ 7. Conferma: lo scenario è salvato e lo richiami da Scenari quando vuoi.
+Esempio: con il simbolo non incluso, se apri lo scenario da un grafico NZDCHF ottieni un batch
+con NZDCHF M15 (Fibonacci, ADR Lines) e NZDCHF M5 (medie).
+
+ Attenzione: vengono catturati solo gli indicatori del Control Deck, cioè i suoi pulsanti. Altri
+ indicatori o dashboard caricati sul grafico non entrano nello scenario.
+
+14.9 Eliminare uno scenario
+IMP → Scenari → seleziona lo scenario → Elimina → conferma.
+
+
+15. Problemi frequenti e soluzioni
+
+ Problema                               Soluzione
+
+ Ho caricato il Deck ma non vedo        Clicca sul grafico e premi la barra spaziatrice
+ nulla
+
+ I tasti scorciatoia non rispondono     Clicca prima sul grafico per dargli il focus
+
+ I numeri non funzionano                Usa i numeri sopra le lettere, non il tastierino
+                                        numerico
+
+
+                                              Pagina 22
+                                                                         RM Control Deck – Manuale operativo
+
+
+
+
+ È sparita la barra o una pulsantiera   Clic sul grafico + spazio; per la pulsantiera Shift + clic
+                                        sul pulsante o Shift + tasto scorciatoia
+
+ La pulsantiera non si chiude con la    Computer rallentato: cambia timeframe
+ X
+
+ Pannelli troppo grandi o               Dipende da risoluzione e scala dello schermo o da
+ sovrapposti                            oscillatori aperti sotto. È annunciata una regolazione
+                                        +/− della dimensione di barra e pulsantiere; per i Mac
+                                        c'è un'impostazione dedicata ai display Retina
+
+ Un indicatore si accende e si          Caso isolato emerso in formazione: contatta l'autore
+ spegne subito                          per l'assistenza
+
+ Ho perso un pulsante                   Per aggiungere si usa il + verde; cliccando un
+ modificandolo                          pulsante esistente lo si sostituisce
+
+ Le sessioni passate sono poche         Dipende dallo storico di candele che fornisce il
+                                        broker
+
+ Valori diversi tra broker              Normale: i dati (es. candele H4/D1) arrivano dal
+                                        broker
+
+ Tutto lento durante una                Zoom e simili consumano risorse; chiudili quando fai
+ videochiamata                          trading
+
+ Dopo l'aggiornamento non vedo le       Cambia timeframe sul grafico: solo così carica la
+ novità                                 nuova versione
+
+ Il selettore mostra il simbolo         Il riconoscimento dei simboli dei vari broker è ancora
+ sbagliato (es. DE30 invece di          in sviluppo: imposta a mano il simbolo nello scenario
+ GER40)
+
+ Nell'elenco dei tipi di indicatore     Clicca il pulsante largo del tipo e scorri fino in fondo
+ non vedo Tipo grafico / Sotto          con la rotellina o le frecce; se l'elenco esce dallo
+ grafico                                schermo, riduci la Casella degli strumenti di MT5
+
+ Ho cambiato le impostazioni ma         Clicca Applica; poi accendi l'indicatore se è spento
+ non è cambiato nulla
+
+ I colori di base non sono quelli che   Imposta i colori in IMP → Generali; con
+ ho scelto                              l'aggiornamento valgono per i nuovi grafici
+
+ Una linea resta lunga su tutto il      È fissata (l'hai cliccata): ricliccala per staccarla
+ grafico
+
+
+Bug e suggerimenti vanno segnalati all'autore, che li corregge nei successivi aggiornamenti.
+
+
+16. Assistenza e novità in arrivo
+
+16.1 Assistenza
+  •   Prima di tutto la guida integrata: il punto interrogativo è presente su tutte le funzioni.
+  •   Chi ha la Pro scrive nel gruppo dedicato ai Pro.
+
+
+
+                                              Pagina 23
+                                                                           RM Control Deck – Manuale operativo
+
+
+
+  •   Chi ha la Lite può scrivere all'autore in privato (non nella chat generale del corso).
+
+16.2 Novità annunciate
+L'autore ha indicato queste funzioni come in arrivo, senza date:
+
+  •   Position Manager: un Expert Advisor per gestire gli ordini, con una versione gratuita
+      semplice e una a pagamento. È la priorità.
+  •   Target di ciclo (capitolo 13) e correzione delle ADR Lines.
+  •   Riconoscimento automatico dei simboli dei vari broker e supporto alle criptovalute.
+  •   Parabolic SAR e altri indicatori.
+  •   Dashboard (DASH) e le altre funzioni con l'icona dell'orologio nella slot bar.
+  •   Regolazione +/− della dimensione di barra e pulsantiere, adattamento automatico allo
+      schermo.
+  •   Riordino dei grafici negli scenari, scorciatoie a due tasti, set di colori pronti, altre lingue.
+  •   Uno strumento di disegno rapido sul grafico (puntatore, livelli, testo).
+Chi ha la Pro sarà informato per primo delle novità.
+
+
+17. Riepilogo rapido
+
+ Voglio…                                        Faccio…
+
+ Aprire / chiudere la slot bar                  Clic sul grafico + Spazio
+
+ Accendere / spegnere un indicatore             IND → clic sul pulsante, oppure il suo tasto
+                                                scorciatoia
+
+ Aprire la pulsantiera di un indicatore         Shift + clic sul pulsante (o Shift + tasto
+                                                scorciatoia)
+
+ Aprire le impostazioni di un pulsante          Ctrl + clic sul pulsante
+
+ Togliere tutti gli indicatori                  Reset o tasto Q
+
+ Fissare una linea                              Clic sulla linea (riclic per staccarla)
+
+ Pannello Info                                  Tasto I o icona i
+
+ Copiare gli indicatori su altri grafici        IND → Applica → Chart / Simbolo / Batch / All
+
+ Aprire un altro grafico col Deck               + nella batch bar
+
+ Togliere un grafico dal batch                  − → chiudi o sgancia
+
+ Chiudere un intero batch                       X
+
+ Rinominare un batch                            Shift + clic sul nome
+
+ Tenere visibile una barra con lo spazio        Pin (puntina)
+
+ Spiegazione di un comando                      ? arancione, poi clic sul comando (Esc per
+                                                uscire)
+
+ Aprire più grafici già impostati               Scenari → scegli → corrente o Nuovo
+
+
+
+
+                                                Pagina 24
+
