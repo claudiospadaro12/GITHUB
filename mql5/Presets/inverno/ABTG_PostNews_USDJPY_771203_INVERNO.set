@@ -1,9 +1,9 @@
 ; ABTG_PostNews su USDJPY - magic 771203 - ORA SOLARE (server BCM = ora italiana)
 ; ricostruito da cio che GIRA nel .chr chart30.chr del terminale BCM (demo 50503392), CODA_08 del 04/11/2026
-; unico cambiamento rispetto al live: InpActionHour 14->15, InpExpiryHour 17->18
+; CORREZIONE 04/12/2026 (Claudio): azione NFP = rilascio 14:30 + 15 min = 14:45 ORA ITALIANA/SERVER INVERNO (13:45 server estate); prima 15:45 per errore (+1h applicato al valore del live). Scadenza 18:59 da confermare (il set USD1330 usava azione + 1 h).
 ; d ESTATE (fine marzo) si rimettono i valori vecchi (colonna ->vecchio)
 InpUsaGuardian=true
-InpActionHour=15
+InpActionHour=14
 InpActionMin=45
 InpExpiryHour=18
 InpExpiryMin=59
