@@ -16,7 +16,7 @@ for ds,base,jobs in (('weekend','/tmp/claude-0/r24','/home/user/GITHUB/report/UB
     for _,r in J.iterrows():
         f=r.file
         if r.job[-1]!=WIN: continue
-        if ds=='weekend' and 'MEDIO' not in f: continue
+        if ds=='weekend' and not any(q in f for q in ('PROP','MEDIO','ALTO')): continue
         if ds=='safe' and '_F.set' not in f: continue
         key=None
         k=re.search(r'K0\d\d',f)
@@ -42,5 +42,13 @@ for ds,base,jobs in (('weekend','/tmp/claude-0/r24','/home/user/GITHUB/report/UB
         dd={}
         for i,u in enumerate(udays):
             if abs(rl[i])>0 or abs(fend[i])>1e-9 or emin[i]<-1e-9: dd[np.datetime64(u,'D')]=(float(min(emin[i],0.0) if rl[i]==0 else emin[i]),float(fend[i]),float(rl[i]),bool(op[i]))
-        out[(ds,key)]=dd; print(ds,key,len(dd),'net %.0f'%sum(v[2] for v in dd.values()),'peggior emin %.0f'%min(v[0] for v in dd.values()),flush=True)
-pickle.dump(out,open('/tmp/claude-0/gold6_series2%s.pkl'%('' if WIN=='B' else '_'+WIN),'wb'))
+        prof=next((q for q in ('PROP','MEDIO','ALTO') if q in f),'MEDIO')
+        out[(ds,key,prof)]=dd; print(ds,key,len(dd),'net %.0f'%sum(v[2] for v in dd.values()),'peggior emin %.0f'%min(v[0] for v in dd.values()),flush=True)
+# profili PROP/ALTO per 'safe': MEDIO_F scalato col rapporto dei netti R24 (linearita dei lotti verificata in R24)
+for key in list(NM.values()):
+    base=sum(v[2] for v in out[('weekend',key,'MEDIO')].values())
+    for prof in ('PROP','ALTO'):
+        fct=sum(v[2] for v in out[('weekend',key,prof)].values())/base
+        out[('safe',key,prof)]={d:(v[0]*fct,v[1]*fct,v[2]*fct,v[3]) for d,v in out[('safe',key,'MEDIO')].items()}
+        print('scala safe',key,prof,round(fct,3))
+pickle.dump(out,open('/tmp/claude-0/gold6_series3%s.pkl'%('' if WIN=='B' else '_'+WIN),'wb'))

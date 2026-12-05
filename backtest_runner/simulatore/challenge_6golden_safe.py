@@ -21,11 +21,11 @@ for k,r in enumerate(T.itertuples()):
 print('GBPUSD_H op',len(G),'Ichimoku op (tester)',len(T),flush=True)
 
 import pickle
-SER=pickle.load(open('/tmp/claude-0/gold6_series2.pkl','rb'))
+SER=pickle.load(open('/tmp/claude-0/gold6_series3.pkl','rb'))
 def build_xd(names):
     XD={}
     for nm in names:
-        for dy,(em,fe,rl,op) in SER[('safe',nm)].items(): XD.setdefault(dy,[]).append((nm,em,fe,rl,op))
+        for dy,(em,fe,rl,op) in SER[('safe',nm,os.environ.get('PROF','MEDIO'))].items(): XD.setdefault(dy,[]).append((nm,em,fe,rl,op))
     return XD
 XD={}
 B0=80000.0; LIM_D=0.05; LIM_T=0.10; CAP=900
@@ -96,5 +96,6 @@ def go(lab,names,base):
     XD=build_xd(names); a=run(SB,*base); a.update(lab=lab,x='+'.join(names),base='/'.join(map(str,base))); res.append(a); print(a,flush=True); pd.DataFrame(res).to_csv(sys.argv[1],index=False)
 go('base',[],BASE)
 for n in NAMES: go('base+X',[n],BASE)
-for n in NAMES: go('solo',[n],(0,0,0,0))
-for p in it.combinations(NAMES,2): go('coppia',list(p),(0,0,0,0))
+if not os.environ.get('SOLO_BASEX'):
+    for n in NAMES: go('solo',[n],(0,0,0,0))
+    for p in it.combinations(NAMES,2): go('coppia',list(p),(0,0,0,0))

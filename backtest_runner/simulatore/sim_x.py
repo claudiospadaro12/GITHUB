@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Challenge 80k Fase 1 con SOLO gamba/e Golden (serie giornaliere al minuto). Uso: sim_x.py <pkl> <ds> <starts:A|B> <out.csv>. Regole: perdita giornaliera 5% da equity di fine giorno precedente, totale 10% da 80000, obiettivo +10% con posizioni chiuse."""
+"""Challenge 80k Fase 1 con SOLO gamba/e Golden (serie giornaliere al minuto). Uso: sim_x.py <pkl> <ds> <starts:A|B> <out.csv> [PROP|MEDIO|ALTO]. Regole: perdita giornaliera 5% da equity di fine giorno precedente, totale 10% da 80000, obiettivo +10% con posizioni chiuse."""
 import sys,pickle,itertools,numpy as np,pandas as pd
-pk,ds,win,out=sys.argv[1:5]; S=pickle.load(open(pk,'rb')); B0=80000.0; START=77755.5
+pk,ds,win,out=sys.argv[1:5]; PROF=sys.argv[5] if len(sys.argv)>5 else 'MEDIO'; S=pickle.load(open(pk,'rb')); B0=80000.0; START=77755.5
 NAMES=['GoldenCla','GoldenMax','GoldenTommy','GoldenLory','GoldenNiky','GoldenEmily']
 starts=[str(x.date()) for x in pd.date_range('2013-01-01','2015-06-01',freq='MS')] if win=='A' else [str(x.date()) for x in pd.date_range('2020-01-01','2025-06-01',freq='MS')]+[str(x.date()) for x in pd.date_range('2025-01-01','2025-06-30',freq='W-MON')]
 def run(names):
     XD={}
     for nm in names:
-        for dy,v in S[(ds,nm)].items(): XD.setdefault(dy,[]).append((nm,)+v)
+        for dy,v in S[(ds,nm,PROF)].items(): XD.setdefault(dy,[]).append((nm,)+v)
     days=sorted(XD); ok=fd=ft=op=0; tot=[]; wd=0.0
     for st in starts:
         s0=np.datetime64(st,'D'); Bc=START; eq_prev=START; xo=set(); res='open'; w=0.0
