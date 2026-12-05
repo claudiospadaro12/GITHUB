@@ -1,0 +1,9 @@
+prodotto,versione,data_ora_roma,autore,cosa_cambia,link
+Range Reaper,1.95,30/11 08:30,Wim The Algo Trader,"Fix messaggi ripetuti a mercato chiuso; Friday Stop; manuale 1.95 in plug-and-play-eas (AllSetsAndManuals.zip 6.19 MB, non aperto)",https://discord.com/channels/1463054851205234690/1463173281426309152/1576862871391043717
+Range Reaper,1.96,01/12 20:33,Wim The Algo Trader,Miglior rilevamento GMT,https://discord.com/channels/1463054851205234690/1463173281426309152/1577407426163122368
+Range Reaper,1.97,04/12 16:44,Wim The Algo Trader,Fix broker con 5 cifre (es. USDJPY),https://discord.com/channels/1463054851205234690/1463173281426309152
+Bitcoin Scalp Pro,2.5,02/12 12:34,Wim The Algo Trader,Fix broker senza decimali su BTCUSD,https://discord.com/channels/1463054851205234690/1463173281426309152/1577649221375627375
+UBS,9.95,02/12 18:03,Wim The Algo Trader,Fix bug Max Daily Drawdown (prop firm),https://discord.com/channels/1463054851205234690/1463173281426309152/1577732046078476481
+UBS,9.98,03/12 15:36,Wim The Algo Trader,Sezione group closing separata; tolti dalla sezione prop,https://discord.com/channels/1463054851205234690/1463173281426309152/1578057267549442051
+UBS app,non rilasciata,02/12 16:32,Wim The Algo Trader,Portafogli non correlati (annuncio),https://discord.com/channels/1463054851205234690/1463074780675833970/1577709004958728345
+Set UBS,UBS_V9.8,30/11 17:00,Wim The Algo Trader,added more client sets (5.73 MB),https://discord.com/channels/1463054851205234690/1463078253807013950
