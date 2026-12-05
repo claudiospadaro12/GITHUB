@@ -21,12 +21,17 @@
 //|  DEFAULT = configurazione VALIDATA:                             |
 //|   Solo Long, Kumo ON (altri filtri OFF), EXIT_CROSS,            |
 //|   atrMultSL=1.5, rischio 0.5%.                                  |
-//|  v3.10: CHIUSURA DEL VENERDI opzionale (default spenta = v3.00): |
-//|   a InpFridayCloseHour:Min (ora server) chiude la posizione e    |
-//|   dal InpFridayNoEntryHour:Min niente nuovi ingressi.            |
+//|  v3.10: CHIUSURA DEL VENERDI: a InpFridayCloseHour:Min (ora      |
+//|   server) chiude la posizione; dal InpFridayNoEntryHour:Min      |
+//|   niente nuovi ingressi.                                         |
+//|  v3.11 (05/12/2026): A PROVA DI ERRORE. I default sono il profilo |
+//|   FTMO PROP (rischio 0,15, magic 979101, venerdi 20:30 / 19:30). |
+//|   Fuori dal tester, se la chiusura del venerdi e' spenta (-1)    |
+//|   l'EA NON parte, salvo InpAllowNoFridayClose=true (scelta       |
+//|   esplicita). Avvia stampa e avvisa gli Input effettivi.         |
 //+------------------------------------------------------------------+
 #property copyright "Progetto EA Oro - Claudio"
-#property version   "3.10"
+#property version   "3.11"
 #property strict
 
 #include <Trade/Trade.mqh>
@@ -105,19 +110,20 @@ input bool   InpUseOppositeExit= true;  // Uscita anticipata sul cross opposto (
 
 //--- Rischio / Money Management ----------------------------------
 input group "=== Rischio (Money Management) ==="
-input double InpRiskPercent   = 0.5;   // Rischio per trade (% del balance)
+input double InpRiskPercent   = 0.15;  // Rischio per trade (% del balance) [v3.11: default = profilo PROP]
 
 //--- Generali / esecuzione ---------------------------------------
 input group "=== Generali / esecuzione ==="
-input long   InpMagic          = 250604; // Numero magico
+input long   InpMagic          = 979101; // Numero magico [v3.11: default = FTMO]
 input int    InpMaxSpreadPoints = 0;     // Spread massimo (in POINT); 0 = disattivato
 
 //--- Chiusura del venerdi (v3.10; per il funded FTMO Standard: niente weekend) ---
 input group "=== Chiusura del venerdi (v3.10) ==="
-input int    InpFridayCloseHour   = -1;  // VENERDI: chiude la posizione a quest'ora SERVER (es. 20); -1 = disattivato (= v3.00)
+input int    InpFridayCloseHour   = 20;  // VENERDI: chiude la posizione a quest'ora SERVER (es. 20); -1 = disattivato (richiede InpAllowNoFridayClose)
 input int    InpFridayCloseMin    = 30;  // minuti dell'ora di chiusura
-input int    InpFridayNoEntryHour = -1;  // VENERDI: da quest'ora server niente nuovi ingressi (es. 19); -1 = disattivato
+input int    InpFridayNoEntryHour = 19;  // VENERDI: da quest'ora server niente nuovi ingressi (es. 19); -1 = disattivato
 input int    InpFridayNoEntryMin  = 30;  // minuti dell'ora di stop ingressi
+input bool   InpAllowNoFridayClose = false; // true = consento di tenere posizioni nel weekend (solo Challenge/Verification/Swing). Se false e la chiusura e' spenta, l'EA non parte
 
 //==================================================================
 //  STATO GLOBALE
@@ -143,6 +149,28 @@ bool   g_hasState    = false;// abbiamo memorizzato lo stato di una posizione ap
 //+------------------------------------------------------------------+
 int OnInit()
   {
+   //--- v3.11: controllo di sicurezza sugli Input (non nel tester)
+   if(!MQLInfoInteger(MQL_TESTER))
+     {
+      if(InpFridayCloseHour < 0 && !InpAllowNoFridayClose)
+        {
+         string m = "GoldichiClau: chiusura del VENERDI SPENTA e InpAllowNoFridayClose=false -> EA NON AVVIATO. "
+                    "Carica il set FTMO (4_GoldichiClau_FTMO_rischio0.15.set) oppure imposta InpAllowNoFridayClose=true.";
+         Print(m); Alert(m);
+         return(INIT_PARAMETERS_INCORRECT);
+        }
+      if(InpRiskPercent > 0.30)
+        {
+         string m2 = "GoldichiClau ATTENZIONE: rischio per trade " + DoubleToString(InpRiskPercent,2) +
+                     "% (il profilo PROP e' 0,15%). Controlla di aver caricato il set.";
+         Print(m2); Alert(m2);
+        }
+     }
+   Print("GoldichiClau v3.11 INPUT: rischio=", DoubleToString(InpRiskPercent,2), "% magic=", InpMagic,
+         " venerdi chiusura=", InpFridayCloseHour, ":", InpFridayCloseMin,
+         " stop ingressi=", InpFridayNoEntryHour, ":", InpFridayNoEntryMin,
+         " weekend consentito=", (string)InpAllowNoFridayClose);
+
    hATR = iATR(_Symbol, _Period, InpAtrLen);
    if(hATR == INVALID_HANDLE)
      {
