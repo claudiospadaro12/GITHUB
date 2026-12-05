@@ -1,0 +1,64 @@
+{
+ "esito": "SCARTA",
+ "motivo": "nessuna leva porta il PF OOS a >= 1.05 con almeno 100 trade OOS",
+ "baseline_pf": 1.0162200980634934,
+ "baseline_oos_pf": 1.0932693327675824,
+ "n_leve_testate": 5,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long",
+   "n_is": 81,
+   "pf_is": 1.0122139424136867,
+   "n_oos": 54,
+   "pf_oos": 0.9059051664435107,
+   "lordo_medio_R": -0.0020743335279237167,
+   "costo_medio_R": 0.01799655297028327,
+   "passa": false
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short [NON scelta su IS: solo informativa]",
+   "n_is": 65,
+   "pf_is": 0.8780978554252343,
+   "n_oos": 43,
+   "pf_oos": 1.346127484578478,
+   "lordo_medio_R": 0.052542184416089835,
+   "costo_medio_R": 0.008790273260500931,
+   "passa": false
+  },
+  {
+   "leva": "segmento:W1",
+   "descrizione": "solo segmento W1",
+   "n_is": 146,
+   "pf_is": 0.9487411742846523,
+   "n_oos": 15,
+   "pf_oos": 1.0718846549948509,
+   "lordo_medio_R": -0.00468285997106526,
+   "costo_medio_R": 0.013073780490647488,
+   "passa": false
+  },
+  {
+   "leva": "segmento:W2",
+   "descrizione": "solo segmento W2 [NON scelta su IS: solo informativa]",
+   "n_is": 0,
+   "pf_is": NaN,
+   "n_oos": 82,
+   "pf_oos": 1.0964295498128025,
+   "lordo_medio_R": 0.07498123592694521,
+   "costo_medio_R": 0.015536652489367024,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [0] (server, scelta su IS)",
+   "n_is": 146,
+   "pf_is": 0.9487411742846523,
+   "n_oos": 97,
+   "pf_oos": 1.0932693327675824,
+   "lordo_medio_R": 0.02219967444719341,
+   "costo_medio_R": 0.013904873099268895,
+   "passa": false
+  }
+ ]
+}

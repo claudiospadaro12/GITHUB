@@ -1,0 +1,64 @@
+{
+ "esito": "BASELINE_OK",
+ "motivo": "PF IS 1.35 >= 1.25 e PF OOS 1.41 >= 1.15 con 448 trade: l'EA non ha bisogno di recupero. Va al verdetto (plateau, anni positivi, DD prop), non si ottimizza.",
+ "baseline_pf": 1.37000639522688,
+ "baseline_oos_pf": 1.405420183590264,
+ "n_leve_testate": 5,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long [NON scelta su IS: solo informativa]",
+   "n_is": 121,
+   "pf_is": 1.222179542751994,
+   "n_oos": 104,
+   "pf_oos": 1.3027546773747936,
+   "lordo_medio_R": 0.1969479764659074,
+   "costo_medio_R": 0.025387127988297974,
+   "passa": false
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short",
+   "n_is": 148,
+   "pf_is": 1.4664260423002162,
+   "n_oos": 75,
+   "pf_oos": 1.5887754762384947,
+   "lordo_medio_R": 0.31822393529196624,
+   "costo_medio_R": 0.042459736315042816,
+   "passa": false
+  },
+  {
+   "leva": "segmento:W1",
+   "descrizione": "solo segmento W1 [NON scelta su IS: solo informativa]",
+   "n_is": 226,
+   "pf_is": 1.1915058292501273,
+   "n_oos": 0,
+   "pf_oos": NaN,
+   "lordo_medio_R": 0.15886721921588204,
+   "costo_medio_R": 0.03769269402917096,
+   "passa": false
+  },
+  {
+   "leva": "segmento:W2",
+   "descrizione": "solo segmento W2",
+   "n_is": 43,
+   "pf_is": 2.445330389677625,
+   "n_oos": 179,
+   "pf_oos": 1.405420183590264,
+   "lordo_medio_R": 0.35753712041508245,
+   "costo_medio_R": 0.03000935200463493,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [0, 1, 2, 23] (server, scelta su IS)",
+   "n_is": 164,
+   "pf_is": 1.579928733088611,
+   "n_oos": 115,
+   "pf_oos": 1.5524287161551997,
+   "lordo_medio_R": 0.3411152253336306,
+   "costo_medio_R": 0.032462935517695045,
+   "passa": true
+  }
+ ]
+}
