@@ -12,7 +12,7 @@
 #property script_show_inputs
 #property version "1.00"
 
-input string InpCoppie = "SPXUSD>SPXUSD_T,NASUSD>NASUSD_T,D30EUR>D30EUR_T"; // R30-prep (06/12/2026)
+input string InpCoppie = "NASUSD>NASUSD_T"; // R30-prep (06/12/2026)
 input string InpDa = "2025.01.01";        // inizio (incluso)
 input string InpA  = "2026.11.14";        // fine (esclusa)
 input bool   InpChiudiTerminale = false;
