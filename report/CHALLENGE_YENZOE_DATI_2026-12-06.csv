@@ -1,0 +1,26 @@
+n,ok,fail_d,fail_t,open,med,worst_day,lab,x,base
+92,78,0,2,12,423.5,1.632649444433682,base 4 EA,,0.5/0.9/0.5/0.15
+92,0,0,0,92,,1.2426058456344982,YenZoe da sola,YenZoe:PROP,0/0/0/0
+92,33,0,0,59,987.0,2.795851829048279,YenZoe da sola,YenZoe:MEDIO,0/0/0/0
+92,59,0,2,31,625.0,4.7685912176815695,YenZoe da sola,YenZoe:ALTO,0/0/0/0
+92,88,0,0,4,394.5,1.6408014618794549,base+YenZoe,YenZoe:PROP,0.5/0.9/0.5/0.15
+92,91,0,1,0,284.0,3.063802599917635,base+YenZoe,YenZoe:MEDIO,0.5/0.9/0.5/0.15
+92,78,12,2,0,239.0,5.035716170877003,base+YenZoe,YenZoe:ALTO,0.5/0.9/0.5/0.15
+92,92,0,0,0,214.0,3.560050657895809,base+Golden,GoldenMax,0.5/0.9/0.5/0.15
+92,92,0,0,0,206.5,3.560050657895809,base+Golden+YenZoe,GoldenMax+YenZoe:PROP,0.5/0.9/0.5/0.15
+92,92,0,0,0,193.0,3.560050657895809,base+Golden+YenZoe,GoldenMax+YenZoe:MEDIO,0.5/0.9/0.5/0.15
+92,84,7,1,0,165.0,5.222204901293935,base+Golden+YenZoe,GoldenMax+YenZoe:ALTO,0.5/0.9/0.5/0.15
+92,92,0,0,0,236.0,2.8797351896493275,base+Golden,GoldenEmily,0.5/0.9/0.5/0.15
+92,92,0,0,0,223.0,2.8865977960313103,base+Golden+YenZoe,GoldenEmily+YenZoe:PROP,0.5/0.9/0.5/0.15
+92,92,0,0,0,209.0,3.3189780292324578,base+Golden+YenZoe,GoldenEmily+YenZoe:MEDIO,0.5/0.9/0.5/0.15
+92,84,8,0,0,183.5,5.293715983482252,base+Golden+YenZoe,GoldenEmily+YenZoe:ALTO,0.5/0.9/0.5/0.15
+92,92,0,0,0,282.5,3.321183279356701,base+Golden,GoldenLory,0.5/0.9/0.5/0.15
+92,92,0,0,0,251.0,3.3212922668357896,base+Golden+YenZoe,GoldenLory+YenZoe:PROP,0.5/0.9/0.5/0.15
+92,92,0,0,0,228.0,3.3192801795820017,base+Golden+YenZoe,GoldenLory+YenZoe:MEDIO,0.5/0.9/0.5/0.15
+92,83,9,0,0,192.0,5.033349087998813,base+Golden+YenZoe,GoldenLory+YenZoe:ALTO,0.5/0.9/0.5/0.15
+92,92,0,0,0,343.5,3.560050657895809,coppia Golden+YenZoe,GoldenMax+YenZoe:PROP,0/0/0/0
+92,92,0,0,0,286.0,3.560050657895809,coppia Golden+YenZoe,GoldenMax+YenZoe:MEDIO,0/0/0/0
+92,91,0,1,0,248.0,4.953643355839522,coppia Golden+YenZoe,GoldenMax+YenZoe:ALTO,0/0/0/0
+92,92,0,0,0,360.0,2.3619880012735486,coppia Golden+YenZoe,GoldenEmily+YenZoe:PROP,0/0/0/0
+92,92,0,0,0,321.0,3.0519768654003747,coppia Golden+YenZoe,GoldenEmily+YenZoe:MEDIO,0/0/0/0
+92,82,9,1,0,269.0,5.024716254033665,coppia Golden+YenZoe,GoldenEmily+YenZoe:ALTO,0/0/0/0
