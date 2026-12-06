@@ -1,0 +1,75 @@
+{
+ "esito": "BASELINE_OK",
+ "motivo": "PF IS 1.42 >= 1.25 e PF OOS 1.47 >= 1.15 con 456 trade: l'EA non ha bisogno di recupero. Va al verdetto (plateau, anni positivi, DD prop), non si ottimizza.",
+ "baseline_pf": 1.4411208137210996,
+ "baseline_oos_pf": 1.468855851253365,
+ "n_leve_testate": 6,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long [NON scelta su IS: solo informativa]",
+   "n_is": 133,
+   "pf_is": 1.208330891636612,
+   "n_oos": 85,
+   "pf_oos": 1.1871434645501895,
+   "lordo_medio_R": 0.1306757772721174,
+   "costo_medio_R": 0.03196135960821262,
+   "passa": false
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short",
+   "n_is": 141,
+   "pf_is": 1.6992312864341812,
+   "n_oos": 97,
+   "pf_oos": 1.7337909547571244,
+   "lordo_medio_R": 0.29363048424920374,
+   "costo_medio_R": 0.009970673641933974,
+   "passa": false
+  },
+  {
+   "leva": "segmento:A",
+   "descrizione": "solo segmento A",
+   "n_is": 102,
+   "pf_is": 1.799826450518676,
+   "n_oos": 0,
+   "pf_oos": NaN,
+   "lordo_medio_R": 0.30121782362653204,
+   "costo_medio_R": 0.01710716603786202,
+   "passa": false
+  },
+  {
+   "leva": "segmento:B",
+   "descrizione": "solo segmento B [NON scelta su IS: solo informativa]",
+   "n_is": 172,
+   "pf_is": 1.2553281923614064,
+   "n_oos": 37,
+   "pf_oos": 1.3999838379484968,
+   "lordo_medio_R": 0.14543655306582667,
+   "costo_medio_R": 0.01941763800600302,
+   "passa": false
+  },
+  {
+   "leva": "segmento:C",
+   "descrizione": "solo segmento C [NON scelta su IS: solo informativa]",
+   "n_is": 0,
+   "pf_is": NaN,
+   "n_oos": 145,
+   "pf_oos": 1.48191349733669,
+   "lordo_medio_R": 0.25690287652391747,
+   "costo_medio_R": 0.024395720291407456,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [9, 10, 11, 12] (server, scelta su IS)",
+   "n_is": 173,
+   "pf_is": 1.632754611917679,
+   "n_oos": 163,
+   "pf_oos": 1.5383051241333898,
+   "lordo_medio_R": 0.27583116051209416,
+   "costo_medio_R": 0.02130783646292628,
+   "passa": true
+  }
+ ]
+}
