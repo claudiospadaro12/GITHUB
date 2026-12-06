@@ -1,5 +1,5 @@
 //+------------------------------------------------------------------+
-//| ABTG_FestiviGuard v1.01  (06/12/2026)                             |
+//| ABTG_FestiviGuard v1.02  (06/12/2026)                             |
 //| Chiude posizioni e cancella ordini pendenti dei magic indicati    |
 //| nei giorni di festivita in cui il mercato dell'oro chiude in      |
 //| anticipo o per piu di 2 ore (regola FTMO Standard: nessuna        |
@@ -9,12 +9,12 @@
 //| NON compilato ne collaudato dall'autore.                           |
 //+------------------------------------------------------------------+
 #property copyright "ABTG"
-#property version   "1.01"
+#property version   "1.02"
 #property strict
 #include <Trade\Trade.mqh>
 
 input string InpCalendario    = "abtg_festivi_calendario.csv"; // file in Common\Files
-input string InpMagicOro      = "972321-972323,974311,979101,982011-982063"; // magic dell'ambito ORO (liste e intervalli)
+input string InpMagicOro      = "972321-972323,974311,979101,982011-982063,984011-984013"; // magic dell'ambito ORO (liste e intervalli)
 input string InpMagicTutti    = "976302,983011-983013";         // magic aggiuntivi dell'ambito TUTTI (forex): ClauBigben, YenZoe
 input bool   InpTocca_Manuali = false;                          // true = chiude anche le posizioni senza magic (manuali)
 input int    InpSecondi       = 5;                              // controllo ogni N secondi
@@ -118,7 +118,7 @@ int OnInit()
    trade.SetDeviationInPoints(50);
    LoadCalendar();
    EventSetTimer(MathMax(1, InpSecondi));
-   Print("FESTIVI: avviato v1.01. SoloLog=", InpSoloLog, " ToccaManuali=", InpTocca_Manuali);
+   Print("FESTIVI: avviato v1.02. SoloLog=", InpSoloLog, " ToccaManuali=", InpTocca_Manuali);
    return INIT_SUCCEEDED;
 }
 void OnDeinit(const int r) { EventKillTimer(); Comment(""); }
