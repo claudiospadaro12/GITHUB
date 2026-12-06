@@ -17,8 +17,8 @@ Zip `ANNO_ORO_GRADINI_UBSR22E_20261206_1237`, 25/25 passate valide (qualita 99-1
 ## Letture (non cambiano il verdetto)
 - 12 varianti nostre in due giri indipendenti: 6 utilizzabili col cancello relativo. Con la sola soglia assoluta del tick (PF >= 1,15, >= 15 op) R22e sarebbe 6/6 e R22d 5/6: il cancello relativo (0,75 x 2,21 = 1,66) pesa su un controllo con 35 operazioni, rumoroso. Dichiarato, non applicato.
 - Il vantaggio e' presente in TUTTE le 24 passate: W1 1,75-2,25, W2 1,64-2,01, H 1,23-1,42 (tutti >= 1,20), T 1,36-1,84 (tutti > 1,15). Nessuna variante sotto 1,0 in nessun blocco. Plateau reale in senso largo, ma il cancello scritto e' un altro.
-- PF mediani: W1 1,97, W2 1,72, T 1,58, H 1,40: **decadimento regolare verso il presente** (2005-12 piu debole del 2013-26, come in R22d).
-- Previsioni: P1 (>= 4/6) sbagliata (3/6); P2 giusta (3 varianti cadono solo per il tick relativo); P3 giusta (H tutte >= 1,20, minimo 1,23); P4 giusta (W2 mediana 1,72 < 2,13); P5 giusta (D5H 1,52). **4 su 5.**
+- PF mediani: W1 2,05, W2 1,74, T 1,58, H 1,38: **decadimento regolare verso il presente** (2005-12 piu debole del 2013-26, come in R22d).
+- Previsioni: P1 (>= 4/6) sbagliata (3/6); P2 giusta (3 varianti cadono solo per il tick relativo); P3 giusta (H tutte >= 1,20, minimo 1,23); P4 giusta (W2 mediana 1,74 < 2,13); P5 giusta (D5H 1,52). **4 su 5.**
 - Limiti: set community con periodo di costruzione ignoto (non e' fuori campione); D1 con weekend (non Friday-safe per FTMO Standard); le varianti sono molto correlate fra loro (0,79-0,88, un solo edge); 33-42 operazioni nel tick.
 
 ## Stato
