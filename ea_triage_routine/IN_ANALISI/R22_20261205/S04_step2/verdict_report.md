@@ -10,6 +10,7 @@ EA: R22_S04_hangsan_JPYc | 262 operazioni | IS fino al 2021-06-27, OOS dopo.
 | Anni positivi | 12/14 (86%) | >= 60% | OK |  |
 | PF con costi x2 (stress swap/spread) | 1.80 | > 1.00 | OK |  |
 | Plateau (vicini con PF netto > 1.00) | 100% di 6 | >= 80% | OK | PF vicini min 1.78 / mediana 1.88 |
+| Ingressi casuali (cancello, sistema a pattern) | rango 100% (PF reale 1.93, casuale medio 1.03) | >= 95% | OK |  |
 | DD totale al profilo PROP (0.50% a trade) | 6.0% | <= 8.0% | OK |  |
 | DD giornaliero (chiuso) al profilo PROP | 1.3% | <= 4.0% | OK |  |
 
