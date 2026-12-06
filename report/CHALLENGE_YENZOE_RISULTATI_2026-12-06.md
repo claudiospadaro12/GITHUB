@@ -20,7 +20,7 @@ Operazioni vere del tester (R27, MEDIO_F/PROP_F/ALTO_F, 1 minuto, 2013-19 e 2020
 | base + Emily + YenZoe PROP | 100% | 0% | 0% | 223 | 2,89% |
 | base + Max + YenZoe MEDIO | 100% | 0% | 0% | 193 (senza 214) | 3,56% |
 | base + Max + YenZoe PROP | 100% | 0% | 0% | 206,5 | 3,56% |
-| base + Lory + YenZoe MEDIO | 88% | 12% | 0% | 218 | 5,26% |
+| base + Lory + YenZoe MEDIO | 100% | 0% | 0% | 228 (senza YenZoe 282,5) | 3,32% |
 | base + Lory + YenZoe PROP | 100% | 0% | 0% | 251 (senza 282,5) | 3,32% |
 | base + qualsiasi Golden + YenZoe ALTO | 90-91% | 9-10% | 0% | 165-192 | 5,0-5,3% |
 | coppia Max + YenZoe MEDIO (senza base) | 100% | 0% | 0% | 286 | 3,56% |
@@ -42,3 +42,5 @@ In un regime di oro in calo YenZoe e' la gamba che fa progredire il conto (da 17
 - YenZoe aggiunge velocita e riduce le non finite senza peggiorare il peggior giorno quando e' a MEDIO con un solo Golden; a ALTO fa fallire per il 5% giornaliero (peggior giorno 5,0-7,8%).
 - Correlazione bassa con l'oro (in 2025-26 negativa, mensile fino a -0,59: regime, non stabile) = l'effetto di diversificazione visto nel 2013-19.
 - **Limiti:** flottante approssimato (H1, non M1); lotti fissi dei set (nessun compounding); due finestre, una con oro in rialzo e yen debole 2020-24; set community non fuori campione, PF in calo verso il presente (tick 2025-26 2,14 contro 1,83 nel 2013-19); strategia unica FTMO / un EA su un solo conto; nessun consiglio su taglie (decide Claudio). Guardian 4,7% non simulato in questo giro.
+
+**Correzione (06/12, stesso giorno):** la riga `base + Lory + YenZoe MEDIO` riportava per errore il valore di una prima corsa con la serie di YenZoe sbagliata (flottante contato due volte nella barra di chiusura): 88% / 12% fallite / 5,26%. Il valore giusto e' quello della tabella (100% / 0% / 228 giorni / 3,32%). Le altre righe erano gia della corsa corretta.
