@@ -1,0 +1,3 @@
+data;ora_it;ora_server;conto;simbolo;setup;stato;direzione;ingresso;sl;tp;rischio_pct;lotti;regole_scritte_prima;news_entro_15min;checklist_ok;uscita_prezzo;esito_R;motivo_uscita;note
+2026-12-07;09:12;09:12;DEMO 50503635;D30EUR;E1_ORB_DAX;preso;long;;;;;;si;no;si;;;;esempio: riga da cancellare
+2026-12-07;09:12;09:12;DEMO 50503635;D30EUR;E1_ORB_DAX;saltato;;;;;;;si;si;no;;;;esempio: segnale visto ma saltato (anche i saltati si segnano)
