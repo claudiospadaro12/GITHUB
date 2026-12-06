@@ -1,0 +1,34 @@
+MAX-MIN notte oro | giorni 5724 2004-06-11 2026-11-18
+periodi {'IS': ('2004-01-01', '2014-12-31'), 'OOS': ('2015-01-01', '2022-12-31'), 'HO': ('2023-01-01', '2026-12-31')} | costo 0,03% del prezzo
+boxB stop=S30 scala       | IS n 774  -1134.8 PF0.90 | OOS n 863  -3695.9 PF0.66 | tot t-4.14 vinc46% lordoPF1.06 costo2 PF0.58 anni+25% 
+boxB stop=S30 single      | IS n 774  -2344.6 PF0.79 | OOS n 863  -3441.2 PF0.69 | tot t-5.65 vinc46% lordoPF1.01 costo2 PF0.54 anni+12% 
+boxB stop=OPP scala       | IS n 774  -1375.6 PF0.89 | OOS n 863  -3327.7 PF0.70 | tot t-3.39 vinc50% lordoPF1.06 costo2 PF0.60 anni+25% 
+boxB stop=OPP single      | IS n 774  -2888.1 PF0.76 | OOS n 863  -2968.8 PF0.73 | tot t-4.66 vinc50% lordoPF1.00 costo2 PF0.56 anni+19% 
+boxA stop=S30 scala       | IS n 852  -1296.0 PF0.89 | OOS n 935  -2866.1 PF0.75 | tot t-3.38 vinc47% lordoPF1.11 costo2 PF0.61 anni+25% 
+boxA stop=S30 single      | IS n 852  -2537.3 PF0.79 | OOS n 935  -3080.1 PF0.73 | tot t-5.26 vinc47% lordoPF1.04 costo2 PF0.55 anni+12% 
+boxA stop=OPP scala       | IS n 852   -658.5 PF0.95 | OOS n 935  -2275.2 PF0.80 | tot t-2.02 vinc52% lordoPF1.16 costo2 PF0.66 anni+31% 
+boxA stop=OPP single      | IS n 852  -2288.0 PF0.82 | OOS n 935  -2355.3 PF0.79 | tot t-3.58 vinc52% lordoPF1.08 costo2 PF0.60 anni+19% 
+passano (serie realistica/pessimistica): 0 []
+P2: box B ha PF IS piu alto di A in 1 coppie su 4
+P3: win rate massimo fra i set 52%MAX-MIN notte gbpusd | giorni 5706 2004-12-01 2026-11-24
+periodi {'IS': ('2005-01-01', '2015-12-31'), 'OOS': ('2016-01-01', '2022-12-31'), 'HO': ('2023-01-01', '2026-12-31')} | costo 1,2 pip
+boxB stop=S30 scala  PESS | IS n1216 -11058.4 PF0.47 | OOS n 948  -5069.2 PF0.62 | tot t-13.01 vinc38% lordoPF0.59 costo2 PF0.48 anni+6% 
+boxB stop=S30 scala  OTT  | IS n1216 -10913.7 PF0.40 | OOS n 948  -5757.1 PF0.53 | tot t-15.89 vinc44% lordoPF0.51 costo2 PF0.39 anni+0% 
+boxB stop=S30 single PESS | IS n1216 -11803.7 PF0.44 | OOS n 948  -5561.1 PF0.58 | tot t-15.17 vinc38% lordoPF0.55 costo2 PF0.44 anni+0% 
+boxB stop=S30 single OTT  | IS n1216  -5711.3 PF0.68 | OOS n 948  -3250.6 PF0.73 | tot t-7.54 vinc44% lordoPF0.78 costo2 PF0.64 anni+6% 
+boxB stop=OPP scala  PESS | IS n1216  -1800.2 PF0.90 | OOS n 948  -1009.9 PF0.91 | tot t-1.88 vinc51% lordoPF0.99 costo2 PF0.82 anni+33% 
+boxB stop=OPP scala  OTT  | IS n1216  -6874.8 PF0.57 | OOS n 948  -3454.0 PF0.69 | tot t-8.15 vinc53% lordoPF0.70 costo2 PF0.54 anni+6% 
+boxB stop=OPP single PESS | IS n1216  -3055.4 PF0.82 | OOS n 948  -1620.7 PF0.86 | tot t-3.40 vinc51% lordoPF0.92 costo2 PF0.76 anni+33% 
+boxB stop=OPP single OTT  | IS n1216   -765.1 PF0.95 | OOS n 948   -798.9 PF0.93 | tot t-1.14 vinc53% lordoPF1.04 costo2 PF0.85 anni+33% 
+boxA stop=S30 scala  PESS | IS n1382 -13291.9 PF0.46 | OOS n1040  -6224.9 PF0.58 | tot t-14.84 vinc35% lordoPF0.56 costo2 PF0.46 anni+0% 
+boxA stop=S30 scala  OTT  | IS n1382 -13081.2 PF0.38 | OOS n1040  -6993.0 PF0.49 | tot t-18.16 vinc42% lordoPF0.48 costo2 PF0.37 anni+0% 
+boxA stop=S30 single PESS | IS n1382 -14517.9 PF0.41 | OOS n1040  -6583.9 PF0.55 | tot t-17.46 vinc35% lordoPF0.52 costo2 PF0.42 anni+0% 
+boxA stop=S30 single OTT  | IS n1382  -7380.7 PF0.65 | OOS n1040  -4103.5 PF0.70 | tot t-9.12 vinc42% lordoPF0.74 costo2 PF0.60 anni+6% 
+boxA stop=OPP scala  PESS | IS n1382   -559.8 PF0.97 | OOS n1040   -803.8 PF0.93 | tot t-0.87 vinc51% lordoPF1.05 costo2 PF0.87 anni+39% 
+boxA stop=OPP scala  OTT  | IS n1382  -6380.7 PF0.63 | OOS n1040  -3486.5 PF0.70 | tot t-7.50 vinc53% lordoPF0.75 costo2 PF0.58 anni+0% 
+boxA stop=OPP single PESS | IS n1382  -2295.5 PF0.88 | OOS n1040  -1211.9 PF0.90 | tot t-2.44 vinc51% lordoPF0.98 costo2 PF0.80 anni+28% 
+boxA stop=OPP single OTT  | IS n1382   +441.6 PF1.03 | OOS n1040   -252.1 PF0.98 | tot t+0.13 vinc53% lordoPF1.11 costo2 PF0.91 anni+56% 
+--- GBPUSD: set che passano solo con la serie OTTIMISTICA (servirebbe M1): nessuno
+passano (serie realistica/pessimistica): 0 []
+P2: box B ha PF IS piu alto di A in 2 coppie su 4
+P3: win rate massimo fra i set 51%
