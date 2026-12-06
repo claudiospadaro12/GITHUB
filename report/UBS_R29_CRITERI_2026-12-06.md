@@ -19,7 +19,7 @@ Lotti v1 provvisori PROP 2,5 / MEDIO 4,0 / ALTO 5,0 (DD ~950 per lotto misurato 
 ## Cancelli (soglie non toccate)
 1. **Controllo:** CTRL 1 minuto: 270-330 operazioni e PF >= 3,0 (R14 anno per anno: 301 / 3,79); CTRL_T: PF >= 1,5 con >= 50 operazioni (R13: 2,33 / 103).
 2. **Linearita dei lotti:** netto di MEDIO_N pari a 40 volte il CTRL entro +-5% (e lotto mediano nel report = StartLots).
-3. **Hard SL:** una distanza e' accettabile se PF >= 0,85 x PF(MEDIO_N) e operazioni >= 90% di MEDIO_N; si sceglie la PIU STRETTA accettabile e la perdita al hard SL con ALTO (5 lotti) deve essere <= 4% di 80.000 (=640 punti a 5 lotti: 60000 e 90000 punti passano per 600/900 punti solo se la perdita a 5 lotti e' <= 3.200: 600 pt = 3.000 si, 900 pt = 4.500 no -> 90000 ammesso solo a MEDIO).
+3. **Hard SL:** una distanza e' accettabile se PF >= 0,85 x PF(MEDIO_N), operazioni >= 90% di MEDIO_N E la perdita al hard SL (distanza in punti x lotti x 1 USD) e' <= 4% di 80.000 al lotto del profilo: 60000 punti (600 pt) = PROP 1.500 (1,9%), MEDIO 2.400 (3,0%), ALTO 3.000 (3,75%) ammesso; 90000 (900 pt) = PROP 2.250 (2,8%) ammesso, MEDIO 3.600 (4,5%) e ALTO 4.500 (5,6%) NON ammesso: la passata H90 serve solo a vedere l'effetto sul PF. Si sceglie la distanza piu stretta accettabile.
 4. **Venerdi:** MEDIO_F0 e MEDIO_F60: PF >= 1,5, operazioni >= 90% di MEDIO_N/MEDIO_H60, 0 posizioni oltre il venerdi (fuori dai festivi).
 5. **DD su 80.000 (equity del report / 80.000):** PROP 0,5-1,6 x 3%, MEDIO 0,5-1,6 x 6%, ALTO 0,5-1,6 x 10%; peggior giorno (somma chiusa del giorno) <= 5% per tutti, ALTO segnalato se > 4%.
 6. **Tick:** MEDIO_F60_T PF >= 1,5, >= 50 operazioni, rapporto con CTRL_T >= 0,75.
