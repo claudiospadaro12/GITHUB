@@ -16,7 +16,7 @@
 #property script_show_inputs
 #property version "1.00"
 
-input string InpCoppie = "U30USD>U30USD_T,SPXUSD>SPXUSD_T,NASUSD>NASUSD_T,NASUSD_EXT>NASUSD_EXT_T,SPXUSD_EXT>SPXUSD_EXT_T";
+input string InpCoppie = "SPXUSD>SPXUSD_T,NASUSD>NASUSD_T,D30EUR>D30EUR_T"; // R30-prep (06/12/2026): indici per i set di Wim US500/USTEC/DE40 (U30USD e gli _EXT erano gia stati clonati il 22/11)
 input double InpTickSize = 0.01;      // nuovo passo prezzo del clone
 input string InpDaNativi = "2024.09.20"; // inizio della copia per i simboli nativi del broker (la serie caricata puo partire piu tardi)
 input string InpDaEXT = "2010.01.01"; // inizio della copia per i simboli _EXT (la serie caricata parte piu tardi)
