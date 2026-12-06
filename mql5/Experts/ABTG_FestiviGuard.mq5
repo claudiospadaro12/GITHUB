@@ -118,7 +118,7 @@ int OnInit()
    trade.SetDeviationInPoints(50);
    LoadCalendar();
    EventSetTimer(MathMax(1, InpSecondi));
-   Print("FESTIVI: avviato v1.00. SoloLog=", InpSoloLog, " ToccaManuali=", InpTocca_Manuali);
+   Print("FESTIVI: avviato v1.01. SoloLog=", InpSoloLog, " ToccaManuali=", InpTocca_Manuali);
    return INIT_SUCCEEDED;
 }
 void OnDeinit(const int r) { EventKillTimer(); Comment(""); }
