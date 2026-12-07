@@ -1,0 +1,33 @@
+{
+  "_leggimi": "Compila i percorsi. Il terminale deve essere CHIUSO durante i test. Dopo il primo giro controlla un report a mano.",
+  "terminal_exe": "C:\\Program Files\\BCM Markets MT5 Terminal\\terminal64.exe",
+  "portable": false,
+  "data_dir": "C:\\Users\\Master\\AppData\\Roaming\\MetaQuotes\\Terminal\\215D85D7XXXXXXXXXXXXXXXXXXXXXXXX",
+  "expert": "WIM\\Ultimate_Breakout_EA_WSC_V9.5.ex5",
+  "symbol": "XAUUSD",
+  "timeframe": "H1",
+  "modello": 1,
+  "_modello": "0 ogni tick, 1 OHLC a 1 minuto, 2 prezzi di apertura, 4 tick reali",
+  "date_inizio": "2024.09.26",
+  "date_fine": "2026.11.01",
+  "deposito": 80000,
+  "valuta": "USD",
+  "leva": 100,
+  "timeout_minuti": 180,
+  "controlla_terminale_aperto": true,
+  "per_set": {
+    "_esempio_NomeSet.set": {"symbol": "USTEC", "timeframe": "H1", "expert": "WIM\\Ultimate_Breakout_EA_WSC_V9.5.ex5"}
+  },
+  "soglie": {
+    "diversity_min_pct": 15,
+    "diversity_max_pct": 35,
+    "tolleranza_trade_pct": 20,
+    "pf_min_ratio": 0.90,
+    "dd_max_ratio": 1.15,
+    "min_trade": 30,
+    "qualita_storico_min_pct": 90,
+    "max_ingressi_comuni_pct": 30,
+    "finestra_match_minuti": 5,
+    "min_corr_frequenza_mensile": 0.5
+  }
+}
