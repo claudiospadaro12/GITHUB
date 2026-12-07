@@ -13,7 +13,7 @@ Fonte: note di progetto (`CLAUDE.md`) e report. Stato "non collaudata" = riga no
 | 6 | `RIGA_UBS_R34C.txt` | 17 set gia misurati col preset del pacchetto TMGM | 30 / 6-10 h | idem | `..._UBSR34C_...` |
 | 7 | **DA PREPARARE da me dopo R35: R37** | set PROP/MEDIO/ALTO di OGNI set utilizzabile di R34A (10) con magic/commento propri, venerdi, hard SL | da definire | nuovo zip | - |
 | 8 | **IN CODA (07/12, Claudio: "sta ancora girando, metti in coda"): prova nel tester dei set nostri ReapKiraGold e MaxBotOro** (`forward_demo/REAPER_SET_NOSTRI/`, `forward_demo/GOLDBOT_SET_NOSTRI/`: PROP/MEDIO/ALTO, DD per profilo non misurato, FridayStopHour 19, nome parametro magic/commento del Reaper da verificare) | riga R38 DA PREPARARE da me; parte solo dopo R35A (un tester alla volta) | - | - | - |
-| 9 | **IN CODA: set PROP/MEDIO/ALTO di Gold Trade Pro e Phantom** (set nel repo; Daytrade Pro escluso/senza set) | da preparare, nome da scegliere (Claudio) | - | - | - |
+| 9 | **Gold Trade Pro: FATTI i set dei 2 D1 misurati (GTP9001, GTPv7; `forward_demo/GTP_SET_NOSTRI/`, nomi da scegliere, lotti da misurare in R38); IN CODA: baseline degli altri 8 set dello zip, e set PROP/MEDIO/ALTO di Phantom** (set nel repo; Daytrade Pro escluso/senza set) | da preparare, nome da scegliere (Claudio) | - | - | - |
 Se un file esce troppo grande: riga che divide lo zip in 2 (`report/` o in chat). Se compare "PIN DI ZERI" la riga e quella vecchia: usare il file ripubblicato (commit 2d15384d).
 
 ## B. RIGHE E INSTALLAZIONI GIA PRONTE, DA LANCIARE O CONTROLLARE (non collaudate; stato di molte da riconfermare)
