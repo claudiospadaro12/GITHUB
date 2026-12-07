@@ -1,0 +1,9 @@
+GOLD REAPER - SET NOSTRI PROP / MEDIO / ALTO (07/12/2026) - PROVVISORI
+Base: set_ftmo_trial/GoldReaper_FTMO80K.set (Wim, V5.6, XAUUSD H1). Cambiano SOLO:
+  MaxAllowedDD   3 (PROP) / 9 (MEDIO) / 15 (ALTO)  -> e' il dimensionamento del lotto, NON una misura del DD reale
+  FridayStopHour 25 -> 19 (BCM, cartella principale) / 20 (FTMO, cartella FTMO)  [GMT del server da verificare]
+  ST1_MagicNumber 987011 / 987012 / 987013 (riga aggiunta in fondo)
+Invariati: PropFirmMaxDailyDD 4, Randomization 0 (i set di Wim hanno 50: decide Claudio).
+DA VERIFICARE SUL PC: nome esatto del parametro magic (letto da un report, non dal set), eventuale parametro commento (F7 Input), nome definitivo (PRIMA dell'uso: mai cambiare magic/commento a set attivo).
+NON provati nel tester con questi set. DD 3/6/10% su 80.000 NON misurato per il Reaper. ALTO (L1) da solo fallisce la challenge nel tester (47-70%).
+Venerdi: la chiusura costa circa -7/-12% (misura precedente). Solo oro: stessa famiglia di GoldenZoe/Artu per il rischio di mercato.
