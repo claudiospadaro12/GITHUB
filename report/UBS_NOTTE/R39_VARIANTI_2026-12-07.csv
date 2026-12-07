@@ -1,0 +1,14 @@
+variante;descrizione;parametri
+V0;controllo NasLory MEDIO v2;
+V1;L/R x0,5;ST1_HL_strength_L=14:i|ST1_HL_strength_R=12:i
+V2;L/R x1,5;ST1_HL_strength_L=40:i|ST1_HL_strength_R=37:i
+V3;countback 100;ST1_countback=100:i
+V4;countback 300;ST1_countback=300:i
+V5;timeframe struttura H2;ST1_Timeframe=16386:i
+V6;timeframe struttura H4;ST1_Timeframe=16388:i
+V7;offset ingresso x0,5;ST1_UpDiff=820:i|ST1_DownDiff=-380:i
+V8;offset ingresso x2;ST1_UpDiff=3280:i|ST1_DownDiff=-1520:i
+V9;MinDist_to_HL x3;ST1_MinDist_to_HL=180:i
+V10;combinata A (L/R x0,6, countback 100, offset x0,6);ST1_HL_strength_L=16:i|ST1_HL_strength_R=15:i|ST1_countback=100:i|ST1_UpDiff=984:i|ST1_DownDiff=-456:i
+V11;combinata B (L/R x1,4, countback 300, offset x1,5, MinDist x2);ST1_HL_strength_L=38:i|ST1_HL_strength_R=35:i|ST1_countback=300:i|ST1_UpDiff=2460:i|ST1_DownDiff=-1140:i|ST1_MinDist_to_HL=120:i
+V12;combinata C (H2, L/R x0,7, offset x1,3);ST1_Timeframe=16386:i|ST1_HL_strength_L=19:i|ST1_HL_strength_R=18:i|ST1_UpDiff=2132:i|ST1_DownDiff=-988:i
