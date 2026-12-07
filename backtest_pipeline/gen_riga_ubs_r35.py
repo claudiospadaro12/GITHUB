@@ -3,7 +3,7 @@
 Uso: python3 gen_riga_ubs_r34.py A|B|C   -> righe/RIGA_LANCIA_UBS_R34<tag>.txt (poi PIN/SHA a mano come per le altre righe)."""
 import sys, os, re, csv
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
-tag = sys.argv[1]; assert tag in 'ABC'
+tag = sys.argv[1]; assert tag in 'ABC'; TAG35 = tag
 N = len(list(csv.DictReader(open('../report/UBS_NOTTE/JOBS_R35%s.csv' % tag, encoding='utf-8'), delimiter=';')))
 s = open('gen_riga_ubs_r26.py', encoding='utf-8').read()
 lines = s.split('\n')
@@ -23,7 +23,7 @@ sys.argv = [sys.argv[0]] + sys.argv[2:]
 exec(compile(s, 'gen_riga_ubs_r34_tmp', 'exec'))
 
 # --- patch R35: il testo informativo diceva 150 minuti, il timeout reale e 240
-_p35 = 'righe/RIGA_LANCIA_UBS_R35%s.txt' % tag
+_p35 = 'righe/RIGA_LANCIA_UBS_R35%s.txt' % TAG35
 _t35 = open(_p35, encoding='ascii').read()
 assert _t35.count('timeout 150 minuti') == 1
 _t35 = _t35.replace('timeout 150 minuti', 'timeout 240 minuti')
