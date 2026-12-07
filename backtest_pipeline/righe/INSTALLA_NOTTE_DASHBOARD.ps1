@@ -9,7 +9,7 @@ foreach($o in @(Get-ChildItem -LiteralPath $baseT -Directory -ErrorAction Silent
 if(-not $DATI){ Write-Host 'MI FERMO: non trovo la cartella dati del terminale BCM principale.' -ForegroundColor Red; return }
 $exp=Join-Path $DATI 'MQL5\Indicators'; if(-not (Test-Path -LiteralPath $exp)){ Write-Host ('MI FERMO: non esiste ' + $exp) -ForegroundColor Red; return }
 [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
-$PIN='a6e14e15855455f5cdc157c96f315c15c6e26ae6'; $SHA='D6A280441A12707BC8ECD8707B9B2EB8AFC63FFB2BA3F6D1DDE0EA857A340997'; $W=Join-Path $env:TEMP 'notte_dashboard'; New-Item -ItemType Directory -Force -Path $W | Out-Null
+$PIN='8c6ab3bc0c25d4fc00781b8598e6fc13ae0616a8'; $SHA='2A721AB27FCAEF4F7E98B153A59A2DA166C000B2F2E50E173E060F03783F002A'; $W=Join-Path $env:TEMP 'notte_dashboard'; New-Item -ItemType Directory -Force -Path $W | Out-Null
 $tmp=Join-Path $W 'ABTG_NotteDashboard.mq5'; Remove-Item -LiteralPath $tmp -Force -ErrorAction SilentlyContinue
 irm ('https://raw.githubusercontent.com/claudiospadaro12/GITHUB/' + $PIN + '/mql5/Indicators/ABTG_NotteDashboard.mq5?cb=' + [Guid]::NewGuid().ToString('N')) -OutFile $tmp
 $H=(Get-FileHash -LiteralPath $tmp -Algorithm SHA256).Hash.ToUpperInvariant(); if($H -ne $SHA){ Write-Host ('MI FERMO: SHA256 diverso: ' + $H) -ForegroundColor Red; return }
