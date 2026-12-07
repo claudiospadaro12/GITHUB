@@ -1,8 +1,8 @@
-PHANTOMX (Gold Phantom di Wim) - SET NOSTRI PROP / MEDIO / ALTO (07/12/2026). NOME PROVVISORIO 'PhantomX': Claudio lo sceglie PRIMA dell'uso (mai cambiare magic/commento a set attivo). Randomization 0 (gia 0 nel set base).
+TOMMYPHANTOM (Gold Phantom di Wim) - SET NOSTRI PROP / MEDIO / ALTO (07/12/2026). NOME DEFINITIVO: TommyPhantom (Claudio, 07/12); mai cambiare magic/commento a set attivo. Randomization 0 (gia 0 nel set base).
 Base: set_ftmo_trial/GoldPhantom_combo_FTMO80K.set (UTF-16, XAUUSD H1, TradeFrequency 5 auto). Cambiano SOLO:
   MaxAllowedDD   3 (PROP) / 9 (MEDIO) / 15 (ALTO)  [il set base ha 4; il set prop originale di Wim, P1, ha 9] -> e' il dimensionamento del lotto, NON una misura del DD reale
   FridayStopHour 25 -> 19 (BCM, cartella principale) / 20 (FTMO, cartella FTMO)  [GMT del server da verificare]
-  ST1_MagicNumber 990011 / 990012 / 990013 ; ST1_Comment 'PhantomX PROP/MEDIO/ALTO'
+  ST1_MagicNumber 990011 / 990012 / 990013 ; ST1_Comment 'TommyPhantom PROP/MEDIO/ALTO'
 Invariati: PropFirmMaxDailyDD 4, Risk 1234, StartLots 0,01, RemoveCommentSuffix false (il commento puo avere un suffisso: da vedere nel tester).
 NON provati nel tester con questi set. DD 3/6/10% su 80.000 NON misurato per il Phantom (misure del 09/11: Phantom L1 + GTP DD realizzato 8,8%). Stesso oro di Zoe/Artu/Reaper: stesso rischio di mercato.
 Prossimo: riga R38 (tester PROP/MEDIO/ALTO, DD, venerdi) in coda dopo R35A/B/C, R36, R34B/C.
