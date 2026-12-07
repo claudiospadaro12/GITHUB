@@ -6,7 +6,7 @@
 |---|---|---|
 | ReapKiraGold, TommyPhantom (H1), MaxBotOro (D1) | `REAPER_SET_NOSTRI`, `PHANTOM_SET_NOSTRI`, `GOLDBOT_SET_NOSTRI` (magic 987011-13, 990011-13, 988011-13) | 3 EA x 3 profili x 4 anni interi (2013, 2018, 2020, 2025), 1 minuto = 36 |
 | GinoLeoPro, GinoLeoRush (oro D1, motore UBS 9.5) | `GTP_SET_NOSTRI` (989011-13, 989021-23) | 6 set x (A 2013-2015, B 2020-2026.11 a 1 minuto; T tick 2025-2026.11) = 18 |
-| DtpEur, DtpJpy (Daytrade Pro EURUSD V2 e USDJPY V3, set NOSTRI nuovi) | `DAYTRADEPRO_SET_NOSTRI` (991011-13, 991021-23; nomi PROVVISORI) | 2 x (PROP, MEDIO, ALTO + MEDIO solo hard SL) x (A, B, T) = 24 |
+| EuroNiky, YenStefy (Daytrade Pro EURUSD V2 e USDJPY V3, set NOSTRI nuovi) | `DAYTRADEPRO_SET_NOSTRI` (991011-13, 991021-23; nomi definitivi EuroNiky e YenStefy) | 2 x (PROP, MEDIO, ALTO + MEDIO solo hard SL) x (A, B, T) = 24 |
 
 Set Daytrade Pro: base `DTP_EURUSD_V2` e `DTP_USDJPY_V3` (varianti R10-R12), cambiano solo magic, commento, `StartLots` (v1 = 0,01 x obiettivo DD / DD misurato in R11 a 0,01: 1,28% EURUSD, 0,87% USDJPY; USDJPY ALTO limitato a 0,1), `VirtualSL_Safety_Hardstop_dist` = 1,5 x Exit_stop (UNITA E SIGNIFICATO DA VERIFICARE nel report), `UseTradingTimeZones=true`, `KillOpen=true`, `FridayEnd` 20:30 BCM (21:30 nella cartella FTMO, non provata). I file `TEST_*_MEDIO_H` hanno solo l'hard SL (controllo, mai da usare dal vivo).
 
