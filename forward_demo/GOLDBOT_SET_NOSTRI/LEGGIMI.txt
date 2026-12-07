@@ -1,8 +1,8 @@
-GOLDBOT ONE (Wim, V3.5, XAUUSD D1) - SET NOSTRI PROP / MEDIO / ALTO (07/12/2026) - NOME PROVVISORIO "GoldbotOne"
+GOLDBOT ONE (Wim, V3.5, XAUUSD D1) - SET NOSTRI PROP / MEDIO / ALTO (07/12/2026) - NOME DEFINITIVO: MaxBotoro (Claudio 07/12)
 Base: set_ftmo_trial/Goldbot_PropFirm_5_2.5_FTMO80K.set. Cambiano SOLO:
   MaxRiskPerStrategy  0,3 (PROP) / 0,6 (MEDIO) / 1,0 (ALTO = valore del set originale)
   ST1_MagicNumber     988011 / 988012 / 988013  (era 2000; il nome del parametro ESISTE nel set di Wim)
-  ST1_Comment         "GoldbotOne PROP/MEDIO/ALTO"  (era GoldBot_One) -> sostituire col nome scelto da Claudio PRIMA dell'uso
+  ST1_Comment         "MaxBotoro PROP/MEDIO/ALTO"  (era GoldBot_One)
   FridayStopHour      19 (BCM, cartella principale) / 20 (FTMO, cartella FTMO)  (era 25 = mai). Significato esatto (stop ingressi o chiusura) NON verificato.
 Invariati: Randomization 0, PropFirmMaxDailyDD 2, Risk 3, 8 strategie accese, NFP filter.
 DD: il set originale (MaxRiskPerStrategy 1,0) ha dato nel tester DD 10,7% (P1) e 7,7% (P2) su 80.000, PF 1,53 / 1,86. 0,3 / 0,6 sono SCALATI A MANO (proporzione lineare ASSUNTA: attesi circa 3 / 6 / 8-11%): NON misurati. Il lotto scala col prezzo e col saldo.
