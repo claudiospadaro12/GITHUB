@@ -1,0 +1,41 @@
+n,ok,fail_d,fail_t,open,med,worst_day,lab,x,base,scen,chiusure_guardiano,sc,fail
+39,29,0,0,10,305.0,1.1843454443059453,base 4 EA,-,0.5/0.9/0.5/0.15,senza guardiano,0,no,0
+39,29,0,0,10,305.0,1.1843454443059453,base 4 EA,-,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,0
+39,0,0,0,39,,1.0155125000000045,NasLory da solo,NasLory:PROP,0/0/0/0,senza guardiano,0,no,0
+39,0,0,0,39,,1.0155125000000045,NasLory da solo,NasLory:PROP,0/0/0/0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,0
+39,15,0,0,24,144.0,2.031012499999997,NasLory da solo,NasLory:MEDIO,0/0/0/0,senza guardiano,0,no,0
+39,15,0,0,24,144.0,2.031012499999997,NasLory da solo,NasLory:MEDIO,0/0/0/0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,0
+39,20,0,9,10,80.5,3.4121000000000095,NasLory da solo,NasLory:ALTO,0/0/0/0,senza guardiano,0,no,9
+39,20,0,10,9,80.5,3.4121000000000095,NasLory da solo,NasLory:ALTO,0/0/0/0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,10
+39,30,0,0,9,142.0,1.344728952140358,base+NasLory,NasLory:PROP,0.5/0.9/0.5/0.15,senza guardiano,0,no,0
+39,30,0,0,9,142.0,1.344728952140358,base+NasLory,NasLory:PROP,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,0
+39,31,0,0,8,84.0,2.359830833524229,base+NasLory,NasLory:MEDIO,0.5/0.9/0.5/0.15,senza guardiano,0,no,0
+39,31,0,0,8,84.0,2.359830833524229,base+NasLory,NasLory:MEDIO,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,0
+39,32,0,6,1,63.5,3.7319446878167217,base+NasLory,NasLory:ALTO,0.5/0.9/0.5/0.15,senza guardiano,0,no,6
+39,32,0,6,1,63.5,3.7319446878167217,base+NasLory,NasLory:ALTO,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,6
+39,39,0,0,0,179.0,2.1420750032287286,base+Emily+YenZoe MEDIO (riferimento),Emily+YenZoe:MEDIO,0.5/0.9/0.5/0.15,senza guardiano,0,no,0
+39,39,0,0,0,179.0,2.1420750032287286,base+Emily+YenZoe MEDIO (riferimento),Emily+YenZoe:MEDIO,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,0
+39,39,0,0,0,106.0,2.601646058842434,base+Emily+YenZoe MEDIO+NasLory,Emily+YenZoe:MEDIO+NasLory:PROP,0.5/0.9/0.5/0.15,senza guardiano,0,no,0
+39,39,0,0,0,106.0,2.601646058842434,base+Emily+YenZoe MEDIO+NasLory,Emily+YenZoe:MEDIO+NasLory:PROP,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,0
+39,39,0,0,0,78.0,3.155451404344494,base+Emily+YenZoe MEDIO+NasLory,Emily+YenZoe:MEDIO+NasLory:MEDIO,0.5/0.9/0.5/0.15,senza guardiano,0,no,0
+39,39,0,0,0,78.0,3.155451404344494,base+Emily+YenZoe MEDIO+NasLory,Emily+YenZoe:MEDIO+NasLory:MEDIO,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,0
+39,35,0,4,0,60.0,3.8312528610433585,base+Emily+YenZoe MEDIO+NasLory,Emily+YenZoe:MEDIO+NasLory:ALTO,0.5/0.9/0.5/0.15,senza guardiano,0,no,4
+39,32,0,7,0,58.0,3.8312528610433585,base+Emily+YenZoe MEDIO+NasLory,Emily+YenZoe:MEDIO+NasLory:ALTO,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,7
+39,39,0,0,0,115.0,2.1458010233318237,base+Emily+YenZoe MEDIO+DowCla MEDIO,Emily+YenZoe:MEDIO+DowCla:MEDIO,0.5/0.9/0.5/0.15,senza guardiano,0,no,0
+39,39,0,0,0,115.0,2.1458010233318237,base+Emily+YenZoe MEDIO+DowCla MEDIO,Emily+YenZoe:MEDIO+DowCla:MEDIO,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,0
+39,39,0,0,0,88.0,2.601646058842434,base+Emily+YenZoe MEDIO+DowCla MEDIO+NasLory,Emily+YenZoe:MEDIO+DowCla:MEDIO+NasLory:PROP,0.5/0.9/0.5/0.15,senza guardiano,0,no,0
+39,39,0,0,0,88.0,2.601646058842434,base+Emily+YenZoe MEDIO+DowCla MEDIO+NasLory,Emily+YenZoe:MEDIO+DowCla:MEDIO+NasLory:PROP,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,0
+39,39,0,0,0,71.0,3.155451404344494,base+Emily+YenZoe MEDIO+DowCla MEDIO+NasLory,Emily+YenZoe:MEDIO+DowCla:MEDIO+NasLory:MEDIO,0.5/0.9/0.5/0.15,senza guardiano,0,no,0
+39,39,0,0,0,71.0,3.155451404344494,base+Emily+YenZoe MEDIO+DowCla MEDIO+NasLory,Emily+YenZoe:MEDIO+DowCla:MEDIO+NasLory:MEDIO,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,0
+39,15,0,0,24,549.0,2.0922337320473345,YenZoe MEDIO + NasLory,YenZoe:MEDIO+NasLory:PROP,0/0/0/0,senza guardiano,0,no,0
+39,15,0,0,24,549.0,2.0922337320473345,YenZoe MEDIO + NasLory,YenZoe:MEDIO+NasLory:PROP,0/0/0/0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,0
+39,20,0,0,19,122.5,2.6426751849316497,YenZoe MEDIO + NasLory,YenZoe:MEDIO+NasLory:MEDIO,0/0/0/0,senza guardiano,0,no,0
+39,20,0,0,19,122.5,2.6426751849316497,YenZoe MEDIO + NasLory,YenZoe:MEDIO+NasLory:MEDIO,0/0/0/0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,0
+39,25,0,0,14,182.0,2.046284705647231,DowCla MEDIO + NasLory,DowCla:MEDIO+NasLory:PROP,0/0/0/0,senza guardiano,0,no,0
+39,25,0,0,14,182.0,2.046284705647231,DowCla MEDIO + NasLory,DowCla:MEDIO+NasLory:PROP,0/0/0/0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,0
+39,27,0,0,12,129.0,2.363925727591959,DowCla MEDIO + NasLory,DowCla:MEDIO+NasLory:MEDIO,0/0/0/0,senza guardiano,0,no,0
+39,27,0,0,12,129.0,2.363925727591959,DowCla MEDIO + NasLory,DowCla:MEDIO+NasLory:MEDIO,0/0/0/0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,0
+39,32,0,0,7,203.5,2.0922337320473345,YenZoe MEDIO + DowCla MEDIO + NasLory,YenZoe:MEDIO+DowCla:MEDIO+NasLory:PROP,0/0/0/0,senza guardiano,0,no,0
+39,32,0,0,7,203.5,2.0922337320473345,YenZoe MEDIO + DowCla MEDIO + NasLory,YenZoe:MEDIO+DowCla:MEDIO+NasLory:PROP,0/0/0/0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,0
+39,39,0,0,0,206.0,2.6426751849316497,YenZoe MEDIO + DowCla MEDIO + NasLory,YenZoe:MEDIO+DowCla:MEDIO+NasLory:MEDIO,0/0/0/0,senza guardiano,0,no,0
+39,39,0,0,0,206.0,2.6426751849316497,YenZoe MEDIO + DowCla MEDIO + NasLory,YenZoe:MEDIO+DowCla:MEDIO+NasLory:MEDIO,0/0/0/0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0,G47,0
