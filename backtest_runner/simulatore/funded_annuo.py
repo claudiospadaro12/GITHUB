@@ -115,7 +115,7 @@ def phase(start,hor,rz,ra,rg,ri):
 
 import sys
 HOR=365
-SB=[str(x.date()) for x in pd.date_range('2020-01-01','2025-07-31',freq='MS')]
+SB=[str(x.date()) for x in (pd.date_range('2020-01-01','2025-01-01',freq='YS') if os.environ.get('ANNI')=='1' else pd.date_range('2020-01-01','2025-07-31',freq='MS'))]
 BASE=(0.5,0.9,0.5,0.15)
 def one(names,base):
     global XD,GUARD_D,GUARD_T,GUARD_GAP,GUARD_OV
