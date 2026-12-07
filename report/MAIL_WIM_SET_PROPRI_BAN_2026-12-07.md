@@ -1,6 +1,6 @@
 # Bozza mail a Wim: come avere set "propri" per le prop (07/12/2026) - la invia Claudio
 
-**Subject:** UBS on prop firms: what makes a set truly "our own"? (3 short questions)
+**Subject:** UBS on prop firms: what makes a set truly "our own"? (4 short questions)
 
 Hi Wim,
 
@@ -13,6 +13,10 @@ I understand nobody can guarantee anything and that the prop decides. I'm only a
 2) From what you have seen, what do users who were flagged have in common (same public set files, same entries/exit times as many others, same lot sizes), and what do users who have kept their accounts for many payouts do differently?
 
 3) The portfolio randomization you are adding to the App: what exactly will it randomize (which sets are picked, parameter ranges, entry/exit timing), and roughly when will it be available? Is it meant to replace the entry randomization, which you said to avoid on scalp sets?
+
+4) The UBS Optimizer App (the external program): what does it do that the built-in MT5 Strategy Tester optimization cannot? For example the scoring/ranking of sets, the plateau/robustness checks, the walk-forward, the portfolio building with limits on drawdown, or the creation of unique portfolios for prop firms? And when I optimize on MT5 alone, which of those steps am I missing?
+
+Also, a technical note: on my Windows 11 PC the installer is blocked by Smart App Control (installer.dll is not signed: "Bad Image"). Is there a signed build, or a known way around this, other than turning Smart App Control off?
 
 For context: we measured that +-20% variations of the same set keep about 80-99% of the original entries (same direction, within one hour), so we don't consider this enough to make a set different, and we'd like to understand what you consider "different enough" in practice.
 
