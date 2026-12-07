@@ -1,4 +1,4 @@
-GOLD REAPER - SET NOSTRI PROP / MEDIO / ALTO (07/12/2026) - PROVVISORI
+REAPKIRAGOLD (Gold Reaper di Wim) - SET NOSTRI PROP / MEDIO / ALTO (07/12/2026) - NOME DEFINITIVO: ReapKiraGold (Claudio 07/12). ALTO TENUTO (decisione di Claudio). Randomization 0 (unici).
 Base: set_ftmo_trial/GoldReaper_FTMO80K.set (Wim, V5.6, XAUUSD H1). Cambiano SOLO:
   MaxAllowedDD   3 (PROP) / 9 (MEDIO) / 15 (ALTO)  -> e' il dimensionamento del lotto, NON una misura del DD reale
   FridayStopHour 25 -> 19 (BCM, cartella principale) / 20 (FTMO, cartella FTMO)  [GMT del server da verificare]
@@ -7,3 +7,5 @@ Invariati: PropFirmMaxDailyDD 4, Randomization 0 (i set di Wim hanno 50: decide 
 DA VERIFICARE SUL PC: nome esatto del parametro magic (letto da un report, non dal set), eventuale parametro commento (F7 Input), nome definitivo (PRIMA dell'uso: mai cambiare magic/commento a set attivo).
 NON provati nel tester con questi set. DD 3/6/10% su 80.000 NON misurato per il Reaper. ALTO (L1) da solo fallisce la challenge nel tester (47-70%).
 Venerdi: la chiusura costa circa -7/-12% (misura precedente). Solo oro: stessa famiglia di GoldenZoe/Artu per il rischio di mercato.
+
+NOTA: il set base NON contiene parametri di commento ne di magic (grep vuoto): la riga ST1_MagicNumber e aggiunta da me e il nome parametro non e verificato; il commento "ReapKiraGold PROP/MEDIO/ALTO" va impostato dopo aver visto gli Input (F7) o il vero zip di Wim. Non usare prima.
