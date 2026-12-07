@@ -57,9 +57,9 @@ enum ENUM_SLMODE
   };
 
 input bool            InpForex        = true;      // Mostra FOREX
-input string          InpSymForex     = "EURUSD,GBPUSD,AUDUSD,NZDUSD,USDCAD,USDCHF,USDJPY,EURGBP,EURJPY,GBPJPY,AUDJPY,CADJPY"; // Lista forex (virgola)
+input string          InpSymForex     = "EURUSD,GBPUSD,AUDUSD,NZDUSD,USDCAD,USDCHF,USDJPY,EURGBP,EURAUD,EURNZD,EURCAD,EURCHF,EURJPY,GBPAUD,GBPNZD,GBPCAD,GBPCHF,GBPJPY,AUDNZD,AUDCAD,AUDCHF,AUDJPY,NZDCAD,NZDCHF,NZDJPY,CADCHF,CADJPY,CHFJPY"; // Lista forex: tutti i 28 cross (virgola)
 input bool            InpIndici       = true;      // Mostra INDICI
-input string          InpSymIndici    = "D30EUR,F40EUR,U30USD,NASUSD,SPXUSD,225JPY"; // Lista indici (nomi BCM)
+input string          InpSymIndici    = "D30EUR,F40EUR,U30USD,NASUSD,SPXUSD,200AUD,225JPY"; // Lista indici (nomi BCM)
 input bool            InpMetalli      = true;      // Mostra METALLI
 input string          InpSymMetalli   = "XAUUSD,XAGUSD"; // Lista metalli
 input string          InpSuffix       = "";        // Suffisso broker (se serve)
