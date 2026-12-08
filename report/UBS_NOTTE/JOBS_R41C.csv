@@ -1,0 +1,7 @@
+job;zip;file;simbolo;tf;anno;fine;gruppo;imp;mod;ea
+R41C_V0W;UBS_R41_SET.zip;TV_NasLory_breakout.set;NASUSD_T;H1;2024;2026.11.13;R41C_V0W;EntryModel=1:i;1;Ultimate_Breakout_EA_TestVersion.ex5
+R41C_V0T;UBS_R41_SET.zip;TV_NasLory_breakout.set;NASUSD_T;H1;2025;2026.11.13;R41C_V0T;EntryModel=1:i;4;Ultimate_Breakout_EA_TestVersion.ex5
+R41C_R150W;UBS_R41_SET.zip;TV_NasLory_breakout.set;NASUSD_T;H1;2024;2026.11.13;R41C_R150W;EntryModel=2:i|RetestTrigger=150:d|LimitOrderExpiration=0:i;1;Ultimate_Breakout_EA_TestVersion.ex5
+R41C_R500W;UBS_R41_SET.zip;TV_NasLory_breakout.set;NASUSD_T;H1;2024;2026.11.13;R41C_R500W;EntryModel=2:i|RetestTrigger=500:d|LimitOrderExpiration=0:i;1;Ultimate_Breakout_EA_TestVersion.ex5
+R41C_R500E2W;UBS_R41_SET.zip;TV_NasLory_breakout.set;NASUSD_T;H1;2024;2026.11.13;R41C_R500E2W;EntryModel=2:i|RetestTrigger=500:d|LimitOrderExpiration=2:i;1;Ultimate_Breakout_EA_TestVersion.ex5
+R41C_R500T;UBS_R41_SET.zip;TV_NasLory_breakout.set;NASUSD_T;H1;2025;2026.11.13;R41C_R500T;EntryModel=2:i|RetestTrigger=500:d|LimitOrderExpiration=0:i;4;Ultimate_Breakout_EA_TestVersion.ex5
