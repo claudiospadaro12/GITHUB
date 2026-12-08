@@ -1,5 +1,5 @@
 {
- "candidati": 179,
+ "candidati": 180,
  "famiglie": {
   "donchian_XAUUSD": 10,
   "ibs_NASUSD": 1,
@@ -34,7 +34,8 @@
   "thrust_CMD_Grano": 2,
   "thrust_CMD_Mais": 2,
   "thrust_CMD_Petrolio_Brent": 2,
-  "thrust_CMD_Petrolio_WTI": 2
+  "thrust_CMD_Petrolio_WTI": 2,
+  "thrust_CMD_Rame": 1
  },
  "_nota": "08/12: allineato ai conteggi dei verdetti del 01/12 (138) + 20 leve di screening + 2 vicini di D4; famiglie RSI USDCAD/Nasdaq portate a 22 (valore piu severo dei documenti) piu 5 leve ciascuna"
 }
