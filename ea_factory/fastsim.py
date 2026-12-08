@@ -22,6 +22,12 @@ def _d1_registro():
         nome = os.path.basename(f)[3:-4].upper()
         MERCATI.setdefault('D1_' + nome, dict(tipo='d1csv', path=f, cost_abs=0.0, cost_pct=0.0002, swap_long=0.05, periodi=((1990, 2007), (2008, 2016), (2017, 2026))))
 _d1_registro()
+# campagna FX / materie prime (08/12/2026): FX D1 ricostruito dai H1 (fxcom_prep.py), swap conservativo 1,5% annuo su ENTRAMBI i lati; materie prime D1 Yahoo ripulite
+for _s, _c in _FX.items():
+    MERCATI['FXD_' + _s] = dict(tipo='d1csv', path='/tmp/claude-0/fxcom/FXD_%s.csv' % _s, cost_abs=_c, cost_pct=0.0, swap_long=0.015, swap_short=0.015, periodi=((2004, 2014), (2015, 2022), (2023, 2026)))
+_CMD = {'Rame': 0.0006, 'Petrolio_Brent': 0.00074, 'Petrolio_WTI': 0.00089, 'Gas_naturale': 0.002, 'Gasolio_riscaldamento': 0.001, 'Benzina': 0.001, 'Mais': 0.001, 'Grano': 0.001, 'Soia': 0.001, 'Zucchero': 0.0012}
+for _s, _c in _CMD.items():
+    MERCATI['CMD_' + _s] = dict(tipo='d1csv', path='/tmp/claude-0/fxcom/CMD_%s.csv' % _s, cost_abs=0.0, cost_pct=_c, swap_long=0.05, swap_short=0.02, periodi=((2004, 2014), (2015, 2022), (2023, 2026)))
 
 def carica_mercato(nome):
     m = MERCATI[nome]; cp = os.path.join(CACHE, nome + '.pkl')
@@ -60,6 +66,12 @@ def segnali(spec, r, d1=None, ov=None):
         v = _rsi(C, int(g('n', 2))); sig[v < g('p1', 10)] = 1; sig[v > g('p2', 90)] = -1
     elif e['type'] == 'ibs':
         v = (C - L) / np.where(H > L, H - L, np.nan); sig[v < g('p1', 0.2)] = 1; sig[v > g('p2', 1.1)] = -1
+    elif e['type'] == 'zscore':   # reversione: z della chiusura rispetto a media e dev. std. di N barre
+        N = int(g('n', 20)); zz = float(g('z', 2.0)); mu = pd.Series(C).rolling(N).mean(); sdv = pd.Series(C).rolling(N).std(ddof=0); zv = ((pd.Series(C) - mu) / sdv).values
+        sig[zv < -zz] = 1; sig[zv > zz] = -1
+    elif e['type'] == 'thrust':   # spinta: variazione chiusura-chiusura > k ATR(14) precedente; mode +1 continuazione, -1 inversione
+        k = float(g('k', 1.2)); mode = int(g('mode', 1)); pc = np.r_[C[0], C[:-1]]; tr = np.maximum(H - L, np.maximum(abs(H - pc), abs(L - pc))); A = pd.Series(tr).rolling(14).mean().shift(1).values
+        dC = C - pc; up = dC > k * A; dn = dC < -k * A; sig[up] = mode; sig[dn] = -mode
     sd = spec.get('sides', {'long': True, 'short': False}); 
     if not sd.get('long', True): sig[sig > 0] = 0
     if not sd.get('short', False): sig[sig < 0] = 0
@@ -76,6 +88,9 @@ def segnali(spec, r, d1=None, ov=None):
         elif f['type'] == 'hour':   # maschera bit 0..23 = ore server ammesse della barra di ENTRATA (barra successiva a quella del segnale)
             mask = int(ov.get(pre + 'p1', f.get('p1', 16777215))); he = np.roll(r.index.hour.values, -1)
             ok = ((mask >> he) & 1) == 1; sig[~ok] = 0
+        elif f['type'] == 'er':   # regime: rapporto di efficienza di Kaufman su 'period' barre <= p1 (mercato non direzionale)
+            per2 = per or 20; net = pd.Series(C).diff(per2).abs(); path = pd.Series(C).diff().abs().rolling(per2).sum(); er = (net / path).values
+            ok = er <= float(ov.get(pre + 'p1', f.get('p1', 0.3))); sig[~ok] = 0
         elif f['type'] == 'dow':
             mask = int(ov.get(pre + 'p1', f.get('p1', 62))); dw = ((r.index.dayofweek.values + 1) % 7)   # 0 = domenica come MQL5
             ok = ((mask >> dw) & 1) == 1; sig[~ok] = 0
@@ -131,7 +146,7 @@ def simula(spec, d, m, ov=None, rand=None, periodo=None):
     df = pd.DataFrame(out, columns=['t_in', 't_out', 'Rlordo', 'side', 'ent', 'dist', 'dur'])
     if len(df):
         giorni = df.dur.dt.total_seconds() / 86400.0
-        costo = (m['cost_abs'] + m['cost_pct'] * df.ent) / df.dist; sw = np.where(df.side > 0, m['swap_long'] / 360.0 * giorni * df.ent / df.dist, 0.0)
+        costo = (m['cost_abs'] + m['cost_pct'] * df.ent) / df.dist; sw = np.where(df.side > 0, m['swap_long'], m.get('swap_short', 0.0)) / 360.0 * giorni * df.ent / df.dist
         df['R'] = df.Rlordo - costo - sw; df['costo_R'] = costo + sw
     return df
 

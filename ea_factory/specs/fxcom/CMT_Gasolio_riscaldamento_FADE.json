@@ -1,0 +1,40 @@
+{
+ "name": "CMT_Gasolio_riscaldamento_FADE",
+ "version": "1.00",
+ "magic": 978010,
+ "comment": "CMT_Gasolio_risc",
+ "main": {
+  "tf": "D1",
+  "atr_period": 14
+ },
+ "entry": {
+  "type": "thrust",
+  "k": 1.2,
+  "mode": -1
+ },
+ "sides": {
+  "long": true,
+  "short": true
+ },
+ "exit": {
+  "stop_atr": 1.5,
+  "trail_atr": 0.0,
+  "tp_r": 0.0,
+  "time_bars": 3
+ },
+ "filters": [],
+ "reentry": 0,
+ "tunable": [
+  "entry.k",
+  "exit.stop_atr",
+  "exit.time_bars"
+ ],
+ "shield": {
+  "risk_pct": 0.5,
+  "daily_dd_pct": 4.0,
+  "total_dd_pct": 8.0
+ },
+ "note": "Famiglia B: spinta D1 > 1,2 ATR, inversione, hold 3 barre",
+ "wait_after_exit": false,
+ "market": "CMD_Gasolio_riscaldamento"
+}

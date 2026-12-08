@@ -1,0 +1,67 @@
+{
+ "name": "EAF_RSIPB_GBPUSD_H_A2",
+ "version": "1.00",
+ "magic": 976302,
+ "comment": "EAF RSIPB H",
+ "main": {
+  "tf": "H4",
+  "atr_period": 14
+ },
+ "entry": {
+  "type": "rsi",
+  "n": 14,
+  "p1": 30,
+  "p2": 70
+ },
+ "sides": {
+  "long": true,
+  "short": true
+ },
+ "exit": {
+  "stop_atr": 2.0,
+  "trail_atr": 0.0,
+  "tp_r": 1.0,
+  "time_bars": 18
+ },
+ "filters": [
+  {
+   "type": "trend_ema",
+   "tf": "D1",
+   "period": 200,
+   "lookback": 0,
+   "p1": 0.0,
+   "p2": 0.0
+  },
+  {
+   "type": "hour",
+   "tf": "H4",
+   "period": 0,
+   "lookback": 0,
+   "p1": 16773119.0,
+   "p2": 0.0
+  },
+  {
+   "type": "volrel",
+   "tf": "H4",
+   "period": 14,
+   "lookback": 50,
+   "p1": 0.8,
+   "p2": 2.0
+  }
+ ],
+ "reentry": 0,
+ "tunable": [
+  "entry.n",
+  "entry.p1",
+  "exit.stop_atr",
+  "exit.time_bars"
+ ],
+ "shield": {
+  "risk_pct": 0.5,
+  "daily_dd_pct": 4.0,
+  "total_dd_pct": 8.0
+ },
+ "note": "M6: come EAF_RSIPB_GBPUSD ma senza entrate alla barra H4 delle 12:00 server (leva del triage, scelta su IS)",
+ "wait_after_exit": false,
+ "market": "FX_GBPUSD"
+}

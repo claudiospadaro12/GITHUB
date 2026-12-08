@@ -29,11 +29,11 @@ def pooled(df, periodi, col='R'):
     s = df[(df.t_in.dt.year >= periodi[0][0]) & (df.t_in.dt.year <= periodi[1][1])]; return s
 def main():
     spec = json.load(open(sys.argv[1])); nome = spec['name']; mk = spec['market']; d, m = F.carica_mercato(mk); per = m['periodi']
-    pattern = spec['entry']['type'] in ('ibs', 'rsi'); fam = spec['entry']['type'] + '_' + mk
+    pattern = spec['entry']['type'] in ('ibs', 'rsi', 'zscore', 'thrust'); fam = spec['entry']['type'] + '_' + mk   # 08/12: zscore e thrust = sistemi a pattern (cancello duro)
     cont, prev = contatore(fam)
     base = F.simula(spec, d, m); mi = [F.metriche(base, a, b) for a, b in per]
     # costi x2
-    m2 = dict(m); m2['cost_abs'] *= 2; m2['cost_pct'] *= 2; m2['swap_long'] *= 2; b2 = F.simula(spec, d, m2); pool = lambda df: pooled(df, per)
+    m2 = dict(m); m2['cost_abs'] *= 2; m2['cost_pct'] *= 2; m2['swap_long'] *= 2; m2['swap_short'] = m2.get('swap_short', 0.0) * 2; b2 = F.simula(spec, d, m2); pool = lambda df: pooled(df, per)
     pf2 = F.pf(pool(b2).R.values); pfb = F.pf(pool(base).R.values); npool = len(pool(base))
     ap = float((pool(base).groupby(pool(base).t_in.dt.year).R.sum() > 0).mean())
     # plateau

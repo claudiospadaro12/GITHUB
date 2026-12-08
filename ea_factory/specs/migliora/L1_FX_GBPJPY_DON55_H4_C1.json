@@ -1,0 +1,49 @@
+{
+ "name": "L1_FX_GBPJPY_DON55_H4_C1",
+ "version": "1.00",
+ "magic": 976020,
+ "comment": "L1 DON",
+ "main": {
+  "tf": "H4",
+  "atr_period": 14
+ },
+ "entry": {
+  "type": "donchian",
+  "n": 55,
+  "p1": 0.0,
+  "p2": 0.0
+ },
+ "sides": {
+  "long": true,
+  "short": true
+ },
+ "exit": {
+  "stop_atr": 3.0,
+  "trail_atr": 3.0,
+  "tp_r": 0.0,
+  "time_bars": 0
+ },
+ "filters": [
+  {
+   "type": "trend_ema",
+   "tf": "D1",
+   "period": 200,
+   "lookback": 0,
+   "p1": 0.0,
+   "p2": 0.0
+  }
+ ],
+ "reentry": 0,
+ "tunable": [
+  "entry.n",
+  "exit.stop_atr",
+  "exit.trail_atr"
+ ],
+ "shield": {
+  "risk_pct": 0.5,
+  "daily_dd_pct": 4.0,
+  "total_dd_pct": 8.0
+ },
+ "note": "Lotto 1: donchian H4 N=55, stop/trail 3 ATR, nessun parametro ritoccato.",
+ "market": "FX_GBPJPY"
+}

@@ -1,0 +1,50 @@
+{
+ "name": "FXZ_GBPUSD_V1",
+ "version": "1.00",
+ "magic": 977004,
+ "comment": "FXZ_GBPUSD_V1",
+ "main": {
+  "tf": "D1",
+  "atr_period": 14
+ },
+ "entry": {
+  "type": "zscore",
+  "n": 20,
+  "z": 2.0
+ },
+ "sides": {
+  "long": true,
+  "short": true
+ },
+ "exit": {
+  "stop_atr": 2.0,
+  "trail_atr": 0.0,
+  "tp_r": 1.0,
+  "time_bars": 5
+ },
+ "filters": [
+  {
+   "type": "er",
+   "period": 20,
+   "lookback": 0,
+   "p1": 0.3,
+   "p2": 0.0
+  }
+ ],
+ "reentry": 0,
+ "tunable": [
+  "entry.n",
+  "entry.z",
+  "exit.stop_atr",
+  "exit.time_bars",
+  "filters.f0.p1"
+ ],
+ "shield": {
+  "risk_pct": 0.5,
+  "daily_dd_pct": 4.0,
+  "total_dd_pct": 8.0
+ },
+ "note": "Famiglia A: z-score D1 N20 |z|>2, con regime ER20<=0,30",
+ "wait_after_exit": false,
+ "market": "FXD_GBPUSD"
+}
