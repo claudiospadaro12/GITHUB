@@ -27,7 +27,7 @@ Parser `backtest_pipeline/ubs_r39_parse.py`. Controllo V0: PF 1,56, 184 op, DD 5
 - Un set di Wim con PF decente non diventa "unico" cambiando la sua struttura: l'edge sta nei livelli che il mercato offre, e chi li cambia o perde l'edge o resta sovrapposto.
 
 ## Previsioni scritte prima (`UBS_R39_CRITERI_2026-12-07.md`)
-P1 (>= 1 variante <= 30%) 55%: **sbagliata** (minimo 37%). P2 (>= 1 unica+PF) 30%: **sbagliata**. P3 (H2/H4 le meno sovrapposte) 60%: **sbagliata** (V1, V10 piu basse). P4 (V1, V10 PF sotto il controllo) 65%: **giusta**. P5 (mediana sovrapposizione < 60%) 70%: **sbagliata** (mediana 78,5%). P6 (>= 6 varianti con op +-25%) 60%: **sbagliata** (5). Giuste 1 su 6.
+P1 (>= 1 variante <= 30%) 55%: **sbagliata** (minimo 37%). P2 (>= 1 unica+PF) 30%: **giusta** (non e avvenuto; corretto il 08/12: prima l'avevo contata sbagliata). P3 (H2/H4 le meno sovrapposte) 60%: **sbagliata** (V1, V10 piu basse). P4 (V1, V10 PF sotto il controllo) 65%: **giusta**. P5 (mediana sovrapposizione < 60%) 70%: **sbagliata** (mediana 78,5%). P6 (>= 6 varianti con op +-25%) 60%: **sbagliata** (5). Regola di conteggio: giusta se un evento con p >= 50% avviene o se uno con p < 50% non avviene. **Giuste 2 su 6** (P2 e P4).
 
 ## Conclusione e limiti
 - Il generatore di varianti strutturali NON produce set "unici e redditizi" su NasLory: non si estende ai ~100 set (nessuna ottimizzazione corta di parametri strutturali giustificata da questo pilota).
