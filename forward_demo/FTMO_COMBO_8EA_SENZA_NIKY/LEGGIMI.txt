@@ -1,0 +1,23 @@
+COMBINAZIONE FTMO 80k - 8 EA (senza Niky) - 08/12/2026
+Mix simulato: base x1 (Zoe 0,5 / Artu 0,9 / ClauBigben 0,5 / GoldichiClau 0,15) + GoldenEmily PROP + GoldenLory PROP + YenZoe PROP + DowCla PROP.
+Simulazione challenge (92 partenze 2020-25, set venerdi-safe, Guardian 4,7%): 92/92 passate, 0 fallite, mediana circa 220 giorni, giorno peggiore 3,4% (report/CHALLENGE_MIX_6GAMBE_DATI_2026-12-08.csv, riga 'senza Niky'). Finestra con oro in rialzo; saldo di partenza simulato 77.600.
+Orari in ORA SERVER FTMO. NIENTE di questa cartella e provato sul feed FTMO (i set 'FTMO' dei Golden/YenZoe/DowCla hanno chiusura venerdi 21:30; provati solo sul feed BCM).
+
+N  EA                      simbolo/TF       rischio/lotti        magic   commento
+1  GoldenZoe_H4 v1.14      XAUUSD H4        0,5%                 972321  GoldenZoe
+2  GoldenArtu v1.03        XAUUSD H1        0,9%                 974311  GoldenArtu
+3  ClauBigben              GBPUSD H4        0,5% (era 0,9)       976302  ClauBigben
+4  GoldichiClau v3.11      XAUUSD H1        0,15%                979101  GoldichiClau
+5  Guardian v1.18          (qualsiasi)      giorn. 4,7% / tot. 9,5%  -   -   attaccare DOPO le 01:00 server
+6  GoldenEmily (UBS)       XAUUSD H1        StartLots 0,2        982061  GoldenEmily PROP
+7  GoldenLory (UBS)        XAUUSD H1        StartLots 0,13       982041  GoldenLory PROP
+8  YenZoe (UBS)            USDJPY D1        StartLots 0,04       983011  YenZoe PROP
+9  DowCla (UBS)            US30.cash M15    StartLots 2,5        984011  DowCla PROP
+
+Note:
+- I set 6-9 sono sul motore UBS di Wim (Ultimate Breakout, .ex5 di Wim): serve la licenza/EA sul terminale FTMO (aperto, non verificato). Si caricano da Input > Carica. ForceSymbol gia nel set (DowCla = US30.cash; verificare il simbolo e il tick size sul feed FTMO).
+- Il set 3 e nuovo: stesso di 3_ClauBigben_FTMO_rischio0.9.set con solo InpShRiskPct=0.5. Se ClauBigben e gia attaccato col 0,9, ricaricare il set SENZA posizioni aperte (magic invariato).
+- Magic: mai cambiarli a EA attivi. Ogni EA su un grafico NUOVO. FestiviGuard (v1.03) con i magic 976302, 983011-983013, 984011-984013 e Golden 982xxx per i giorni festivi.
+- Il Guardian non e letto da Zoe e Artu: vale il lockdown che chiude tutto.
+- Challenge: il weekend e ammesso (FTMO, 05/12 e 08/12); sul funded Standard no: le chiusure del venerdi servono per dopo.
+- Quattro gambe oro (Zoe, Artu, GoldichiClau, Emily, Lory = cinque con il base): stesso mercato. Nessun consiglio su taglie.
