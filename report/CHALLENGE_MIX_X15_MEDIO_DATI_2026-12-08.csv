@@ -1,0 +1,25 @@
+n,ok,fail_d,fail_t,open,med,worst_day,lab,x,base,scen,chiusure_guardiano
+92,90,0,2,0,124.0,4.2952650143083515,"TUA base x1,5 + Max,Emily,Yen,Dow MEDIO",GoldenMax:MEDIO+GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.75/1.35/0.75/0.225,senza guardiano,0
+92,89,0,3,0,121.0,4.2952650143083515,"TUA base x1,5 + Max,Emily,Yen,Dow MEDIO",GoldenMax:MEDIO+GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.75/1.35/0.75/0.225,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,89,0,3,0,121.0,4.2952650143083515,"TUA base x1,5 + Max,Emily,Yen,Dow MEDIO",GoldenMax:MEDIO+GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.75/1.35/0.75/0.225,"guardiano 4,7% con slittamento fino a 4,9%",0
+92,89,0,3,0,121.0,4.2952650143083515,"TUA base x1,5 + Max,Emily,Yen,Dow MEDIO",GoldenMax:MEDIO+GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.75/1.35/0.75/0.225,"guardiano 4,7% ma non ferma oltre -6% (gap)",0
+92,91,0,1,0,136.0,4.084063924500606,"base x1 + Max,Emily,Yen,Dow MEDIO",GoldenMax:MEDIO+GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.5/0.9/0.5/0.15,senza guardiano,0
+92,90,0,2,0,136.0,4.084063924500606,"base x1 + Max,Emily,Yen,Dow MEDIO",GoldenMax:MEDIO+GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,90,0,2,0,136.0,4.084063924500606,"base x1 + Max,Emily,Yen,Dow MEDIO",GoldenMax:MEDIO+GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.5/0.9/0.5/0.15,"guardiano 4,7% con slittamento fino a 4,9%",0
+92,90,0,2,0,136.0,4.084063924500606,"base x1 + Max,Emily,Yen,Dow MEDIO",GoldenMax:MEDIO+GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.5/0.9/0.5/0.15,"guardiano 4,7% ma non ferma oltre -6% (gap)",0
+92,91,0,1,0,158.0,4.281061371152464,"base x1,5 + Emily,Yen,Dow MEDIO (senza Max)",GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.75/1.35/0.75/0.225,senza guardiano,0
+92,88,0,4,0,157.5,4.281061371152464,"base x1,5 + Emily,Yen,Dow MEDIO (senza Max)",GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.75/1.35/0.75/0.225,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,88,0,4,0,157.5,4.281061371152464,"base x1,5 + Emily,Yen,Dow MEDIO (senza Max)",GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.75/1.35/0.75/0.225,"guardiano 4,7% con slittamento fino a 4,9%",0
+92,88,0,4,0,157.5,4.281061371152464,"base x1,5 + Emily,Yen,Dow MEDIO (senza Max)",GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.75/1.35/0.75/0.225,"guardiano 4,7% ma non ferma oltre -6% (gap)",0
+92,88,0,4,0,199.0,2.6948638435262544,"base x1,5 + Emily,Yen,Dow PROP",GoldenEmily:PROP+YenZoe:PROP+DowNostro:PROP,0.75/1.35/0.75/0.225,senza guardiano,0
+92,87,0,5,0,198.0,2.6948638435262544,"base x1,5 + Emily,Yen,Dow PROP",GoldenEmily:PROP+YenZoe:PROP+DowNostro:PROP,0.75/1.35/0.75/0.225,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,87,0,5,0,198.0,2.6948638435262544,"base x1,5 + Emily,Yen,Dow PROP",GoldenEmily:PROP+YenZoe:PROP+DowNostro:PROP,0.75/1.35/0.75/0.225,"guardiano 4,7% con slittamento fino a 4,9%",0
+92,87,0,5,0,198.0,2.6948638435262544,"base x1,5 + Emily,Yen,Dow PROP",GoldenEmily:PROP+YenZoe:PROP+DowNostro:PROP,0.75/1.35/0.75/0.225,"guardiano 4,7% ma non ferma oltre -6% (gap)",0
+92,92,0,0,0,173.5,4.040857571902107,"base x1 + Emily,Yen,Dow MEDIO",GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.5/0.9/0.5/0.15,senza guardiano,0
+92,92,0,0,0,173.5,4.040857571902107,"base x1 + Emily,Yen,Dow MEDIO",GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,173.5,4.040857571902107,"base x1 + Emily,Yen,Dow MEDIO",GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.5/0.9/0.5/0.15,"guardiano 4,7% con slittamento fino a 4,9%",0
+92,92,0,0,0,173.5,4.040857571902107,"base x1 + Emily,Yen,Dow MEDIO",GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.5/0.9/0.5/0.15,"guardiano 4,7% ma non ferma oltre -6% (gap)",0
+92,78,0,14,0,256.0,2.419735984021045,"base x1,5 da sola",,0.75/1.35/0.75/0.225,senza guardiano,0
+92,77,0,15,0,256.0,2.419735984021045,"base x1,5 da sola",,0.75/1.35/0.75/0.225,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,77,0,15,0,256.0,2.419735984021045,"base x1,5 da sola",,0.75/1.35/0.75/0.225,"guardiano 4,7% con slittamento fino a 4,9%",0
+92,77,0,15,0,256.0,2.419735984021045,"base x1,5 da sola",,0.75/1.35/0.75/0.225,"guardiano 4,7% ma non ferma oltre -6% (gap)",0
