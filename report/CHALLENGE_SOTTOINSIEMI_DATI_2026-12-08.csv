@@ -1,0 +1,29 @@
+n,ok,fail_d,fail_t,open,med,worst_day,lab,x,base,scen,chiusure_guardiano
+92,76,0,4,12,423.5,1.6293843765142628,full base + nulla,,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,291.0,1.8220574912502345,full base + GoldenEmily,GoldenEmily:PROP,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,301.0,1.9023071229544803,full base + GoldenLory,GoldenLory:PROP,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,82,0,3,7,383.5,1.6376327412905993,full base + YenZoe,YenZoe:PROP,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,80,0,12,0,283.5,1.7681042499742217,full base + DowNostro,DowNostro:PROP,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,266.0,2.6509123443538556,"full base + GoldenEmily,GoldenLory",GoldenEmily:PROP+GoldenLory:PROP,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,269.5,1.9574821390067154,"full base + GoldenEmily,YenZoe",GoldenEmily:PROP+YenZoe:PROP,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,247.0,2.3757338265864383,"full base + GoldenEmily,DowNostro",GoldenEmily:PROP+DowNostro:PROP,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,282.5,1.8964232397384146,"full base + GoldenLory,YenZoe",GoldenLory:PROP+YenZoe:PROP,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,91,0,1,0,270.0,2.223905323427607,"full base + GoldenLory,DowNostro",GoldenLory:PROP+DowNostro:PROP,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,88,0,4,0,276.5,1.772134544321125,"full base + YenZoe,DowNostro",YenZoe:PROP+DowNostro:PROP,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,251.0,2.630564895643638,"full base + GoldenEmily,GoldenLory,YenZoe",GoldenEmily:PROP+GoldenLory:PROP+YenZoe:PROP,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,228.5,3.3624476843869893,"full base + GoldenEmily,GoldenLory,DowNostro",GoldenEmily:PROP+GoldenLory:PROP+DowNostro:PROP,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,235.0,2.3771734031045706,"full base + GoldenEmily,YenZoe,DowNostro",GoldenEmily:PROP+YenZoe:PROP+DowNostro:PROP,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,260.5,2.2253448999457213,"full base + GoldenLory,YenZoe,DowNostro",GoldenLory:PROP+YenZoe:PROP+DowNostro:PROP,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,220.0,3.363887260905121,"full base + GoldenEmily,GoldenLory,YenZoe,DowNostro",GoldenEmily:PROP+GoldenLory:PROP+YenZoe:PROP+DowNostro:PROP,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,239.0,3.369947538700617,"senza GoldichiClau + Emily,Lory,Yen,Dow",GoldenEmily:PROP+GoldenLory:PROP+YenZoe:PROP+DowNostro:PROP,0.5/0.9/0.5/0.0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,263.0,2.3816915105157204,"senza GoldichiClau + Emily,Yen,Dow",GoldenEmily:PROP+YenZoe:PROP+DowNostro:PROP,0.5/0.9/0.5/0.0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,223.0,3.36268753168295,"senza ClauBigben + Emily,Lory,Yen,Dow",GoldenEmily:PROP+GoldenLory:PROP+YenZoe:PROP+DowNostro:PROP,0.5/0.9/0.0/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,243.0,2.375945249796314,"senza ClauBigben + Emily,Yen,Dow",GoldenEmily:PROP+YenZoe:PROP+DowNostro:PROP,0.5/0.9/0.0/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,241.0,3.3607300932242103,"senza Artu + Emily,Lory,Yen,Dow",GoldenEmily:PROP+GoldenLory:PROP+YenZoe:PROP+DowNostro:PROP,0.5/0.0/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,260.0,2.373995190190635,"senza Artu + Emily,Yen,Dow",GoldenEmily:PROP+YenZoe:PROP+DowNostro:PROP,0.5/0.0/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,248.0,2.891652193304071,"senza Zoe + Emily,Lory,Yen,Dow",GoldenEmily:PROP+GoldenLory:PROP+YenZoe:PROP+DowNostro:PROP,0.0/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,272.0,2.026701507808393,"senza Zoe + Emily,Yen,Dow",GoldenEmily:PROP+YenZoe:PROP+DowNostro:PROP,0.0/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,270.0,3.365240935462061,"solo Zoe + Emily,Lory,Yen,Dow",GoldenEmily:PROP+GoldenLory:PROP+YenZoe:PROP+DowNostro:PROP,0.5/0/0/0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,318.0,2.3745578883637246,"solo Zoe + Emily,Yen,Dow",GoldenEmily:PROP+YenZoe:PROP+DowNostro:PROP,0.5/0/0/0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,248.5,3.371131082998054,"Zoe+Artu + Emily,Lory,Yen,Dow",GoldenEmily:PROP+GoldenLory:PROP+YenZoe:PROP+DowNostro:PROP,0.5/0.9/0/0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,277.0,2.38042132408078,"Zoe+Artu + Emily,Yen,Dow",GoldenEmily:PROP+YenZoe:PROP+DowNostro:PROP,0.5/0.9/0/0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
