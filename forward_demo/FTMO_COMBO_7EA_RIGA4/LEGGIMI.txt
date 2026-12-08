@@ -11,7 +11,7 @@ N  EA                      simbolo/TF       rischio/lotti            magic   com
 5  Guardian v1.18          (qualsiasi)      giorn. 4,7% / tot. 9,5%  -       attaccare DOPO le 01:00 server
 6  GoldenEmily MEDIO (UBS) XAUUSD H1        StartLots 0,41           982062  GoldenEmily MEDIO
 7  YenZoe MEDIO (UBS)      USDJPY D1        StartLots 0,09           983012  YenZoe MEDIO
-8  DowCla MEDIO (UBS)      US30.cash M15    StartLots 4              984012  DowCla MEDIO
+8  DowCla MEDIO (UBS)      US30.cash M15    StartLots 40             984012  DowCla MEDIO
 
 Note:
 - I set 6-8 sono sul motore UBS di Wim: serve la licenza/EA sul terminale FTMO (non verificato). Si caricano da Input > Carica. Verificare simbolo e tick size di USDJPY e US30.cash sul feed FTMO.

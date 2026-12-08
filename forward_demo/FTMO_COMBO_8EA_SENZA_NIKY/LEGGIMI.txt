@@ -12,7 +12,7 @@ N  EA                      simbolo/TF       rischio/lotti        magic   comment
 6  GoldenEmily (UBS)       XAUUSD H1        StartLots 0,2        982061  GoldenEmily PROP
 7  GoldenLory (UBS)        XAUUSD H1        StartLots 0,13       982041  GoldenLory PROP
 8  YenZoe (UBS)            USDJPY D1        StartLots 0,04       983011  YenZoe PROP
-9  DowCla (UBS)            US30.cash M15    StartLots 2,5        984011  DowCla PROP
+9  DowCla (UBS)            US30.cash M15    StartLots 25         984011  DowCla PROP
 
 Note:
 - I set 6-9 sono sul motore UBS di Wim (Ultimate Breakout, .ex5 di Wim): serve la licenza/EA sul terminale FTMO (aperto, non verificato). Si caricano da Input > Carica. ForceSymbol gia nel set (DowCla = US30.cash; verificare il simbolo e il tick size sul feed FTMO).
