@@ -20,4 +20,4 @@ Note:
 - Magic: mai cambiarli a EA attivi. Ogni EA su un grafico NUOVO. FestiviGuard (v1.03) con i magic 976302, 983011-983013, 984011-984013 e Golden 982xxx per i giorni festivi.
 - Il Guardian non e letto da Zoe e Artu: vale il lockdown che chiude tutto.
 - Challenge: il weekend e ammesso (FTMO, 05/12 e 08/12); sul funded Standard no: le chiusure del venerdi servono per dopo.
-- Quattro gambe oro (Zoe, Artu, GoldichiClau, Emily, Lory = cinque con il base): stesso mercato. Nessun consiglio su taglie.
+- Cinque EA su oro (Zoe, Artu, GoldichiClau, Emily, Lory): stesso mercato. Nessun consiglio su taglie.
