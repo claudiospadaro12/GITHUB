@@ -25,7 +25,7 @@ $of=Join-Path $DATI 'origin.txt'; if(Test-Path -LiteralPath $of){ Dire ('termina
 # ---------- A) copia dei set ----------
 Dire '' White
 Dire 'A) COPIA DEI SET in MQL5\Presets' Cyan
-$PIN='dcf14ca3f3c8b962882d1d8bd4a7da2d67a47f23'
+$PIN='f0549cd547632e1cddcbf2695907a547fc422b09'
 $SET=@(
  @('1_GoldenZoe_FTMO_rischio0.5.set','2C11B52F98CD023A6FC266D8EDA9A2DA69B89AE20EF71FAAF2B244E2485D259A'),
  @('2_GoldenArtu_FTMO_rischio0.9.set','42E5E544B96F172CF3D26BDE407C6350E2903D648F793B4AA828A5FCFF1A756E'),
