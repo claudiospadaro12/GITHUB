@@ -17,3 +17,6 @@ Config e soglie: `config/factory.json` (stesse di `ea_triage_routine/config/sogl
 - `fastsim.py`: simulatore Python che esegue la specifica JSON con la stessa logica di `Engine.mqh` (verificato: GoldenZoeF 232/170/98 operazioni, PF 1,26 / 1,23 / 2,02 contro la replica separata 230/171/96, 1,27 / 1,20 / 2,17). Mercati: `XAUUSD`, `NASUSD`, `SPXUSD` e i 33 D1 lunghi (`D1_*`).
 - `tribunale.py specs/NOME.json`: tribunale automatico (PF IS/OOS, operazioni, anni positivi, costi x2, plateau dei vicini +-20/40%, controllo ingressi casuali, contatore prove) -> `verdetti/NOME_<data>.md`. Circa 45 secondi per specifica.
 - `trial_counter.json`: contatore dei candidati valutati (il rango casuale richiesto sale col numero di candidati della famiglia).
+
+## Campagna FX / materie prime (08/12/2026)
+`fxcom_prep.py` (dati D1: FX da H1 BCM, materie prime Yahoo ripulite), `fxcom_specs.py` (40 specifiche in `specs/fxcom/`), `fxcom_ratio.py` + `fxcom_ratio_lever.py` (rapporti a reversione), `fxcom_season.py` (stagionalita'), `fxcom_common.py`. `fastsim.py` ora ha gli ingressi `zscore` e `thrust`, il filtro `er`, `swap_short` e i mercati `FXD_*` / `CMD_*`; `tribunale.py` tratta `zscore`/`thrust` come pattern. Esiti: 0 candidati (`report/FACTORY_FX_COMMODITIES_RISULTATI_2026-12-08.md`).

@@ -19,9 +19,9 @@ def trades(A, B, a, b, N=60, zt=2.0, mult=1.0, tmax=20, zstop=4.0):
             if xi is None: break
             ra = CA[xi] / CA[e] - 1; rb = CB[xi] / CB[e] - 1; g = s * (ra - rb); days = (T[xi] - T[e]).days
             sw = days / 360.0 * ((SW_L + SW_S) if True else 0.0) * mult   # una gamba long e una short: swap 5% + 2% annuo
-            out.append((T[e], T[xi], g - ca - cb - sw, g, xi - e, s)); i = xi
+            out.append((T[e], T[xi], g - ca - cb - sw, g, xi - e, s, sd.values[i])); i = xi
         else: i += 1
-    return pd.DataFrame(out, columns=['t_in', 't_out', 'ret', 'gross', 'dur', 'side'])
+    return pd.DataFrame(out, columns=['t_in', 't_out', 'ret', 'gross', 'dur', 'side', 'sdlr'])
 def null_rank(A, B, real, rng, reps=500):
     df = pd.concat([A, B], axis=1, join='inner').dropna(); df.columns = ['A', 'B']; CA, CB = df.A.values, df.B.values; T = df.index; yrs = T.year.values; ra, rb = COST[real.attrs['a']], COST[real.attrs['b']]; ranks = []
     for (y0, y1) in PER[:2]:

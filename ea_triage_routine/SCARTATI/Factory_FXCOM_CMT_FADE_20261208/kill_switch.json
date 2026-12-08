@@ -1,0 +1,174 @@
+{
+ "esito": "SCARTA",
+ "motivo": "nessuna leva porta il PF OOS a >= 1.05 con almeno 100 trade OOS; movimento lordo medio (-0.019R) inferiore ai costi (0.038R)",
+ "baseline_pf": 0.8465545651849118,
+ "baseline_oos_pf": 0.8511358488377444,
+ "n_leve_testate": 15,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long",
+   "n_is": 1207,
+   "pf_is": 0.8660201926135985,
+   "n_oos": 842,
+   "pf_oos": 0.9197752453657824,
+   "lordo_medio_R": 0.0026902405062209636,
+   "costo_medio_R": 0.04065294124193971,
+   "passa": false
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short [NON scelta su IS: solo informativa]",
+   "n_is": 1406,
+   "pf_is": 0.8266631442549873,
+   "n_oos": 898,
+   "pf_oos": 0.7961607408133898,
+   "lordo_medio_R": -0.03769935932022398,
+   "costo_medio_R": 0.034956476004166036,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Mais_FADE",
+   "descrizione": "solo segmento CMT_Mais_FADE [NON scelta su IS: solo informativa]",
+   "n_is": 298,
+   "pf_is": 0.8826334704474211,
+   "n_oos": 180,
+   "pf_oos": 0.8339235608726894,
+   "lordo_medio_R": -0.003431843005107553,
+   "costo_medio_R": 0.046143334500815744,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Rame_FADE",
+   "descrizione": "solo segmento CMT_Rame_FADE [NON scelta su IS: solo informativa]",
+   "n_is": 399,
+   "pf_is": 0.9023259783812816,
+   "n_oos": 285,
+   "pf_oos": 0.9873545071542331,
+   "lordo_medio_R": 0.013001727535414433,
+   "costo_medio_R": 0.03808533292766816,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Petrolio_WTI_FADE",
+   "descrizione": "solo segmento CMT_Petrolio_WTI_FADE [NON scelta su IS: solo informativa]",
+   "n_is": 208,
+   "pf_is": 0.8722512596229587,
+   "n_oos": 149,
+   "pf_oos": 0.9562002020736818,
+   "lordo_medio_R": -0.0012816503389228167,
+   "costo_medio_R": 0.028828549524075327,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Gasolio_riscaldamento_FADE",
+   "descrizione": "solo segmento CMT_Gasolio_riscaldamento_FADE",
+   "n_is": 249,
+   "pf_is": 0.978169490049238,
+   "n_oos": 152,
+   "pf_oos": 0.8378678217991508,
+   "lordo_medio_R": 0.006216592841092905,
+   "costo_medio_R": 0.03259917699013014,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Soia_FADE",
+   "descrizione": "solo segmento CMT_Soia_FADE [NON scelta su IS: solo informativa]",
+   "n_is": 329,
+   "pf_is": 0.7999699413175702,
+   "n_oos": 194,
+   "pf_oos": 0.9748602165904483,
+   "lordo_medio_R": -0.004805853253021623,
+   "costo_medio_R": 0.05084617594112925,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Zucchero_FADE",
+   "descrizione": "solo segmento CMT_Zucchero_FADE [NON scelta su IS: solo informativa]",
+   "n_is": 269,
+   "pf_is": 0.6854480619671451,
+   "n_oos": 149,
+   "pf_oos": 0.6834130176862132,
+   "lordo_medio_R": -0.0824340126521547,
+   "costo_medio_R": 0.04039243592739386,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Gas_naturale_FADE",
+   "descrizione": "solo segmento CMT_Gas_naturale_FADE [NON scelta su IS: solo informativa]",
+   "n_is": 242,
+   "pf_is": 0.8348660647405116,
+   "n_oos": 159,
+   "pf_oos": 0.7346686616779132,
+   "lordo_medio_R": -0.0364105676172609,
+   "costo_medio_R": 0.03679888291506266,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Grano_FADE",
+   "descrizione": "solo segmento CMT_Grano_FADE [NON scelta su IS: solo informativa]",
+   "n_is": 221,
+   "pf_is": 0.7783247149459745,
+   "n_oos": 164,
+   "pf_oos": 0.8055179620910001,
+   "lordo_medio_R": -0.043926522826881406,
+   "costo_medio_R": 0.034017640807336394,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Benzina_FADE",
+   "descrizione": "solo segmento CMT_Benzina_FADE [NON scelta su IS: solo informativa]",
+   "n_is": 183,
+   "pf_is": 0.9089366432046857,
+   "n_oos": 160,
+   "pf_oos": 0.7208438506219644,
+   "lordo_medio_R": -0.03166751267976447,
+   "costo_medio_R": 0.030168663818206157,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Petrolio_Brent_FADE",
+   "descrizione": "solo segmento CMT_Petrolio_Brent_FADE [NON scelta su IS: solo informativa]",
+   "n_is": 215,
+   "pf_is": 0.8185125013478403,
+   "n_oos": 148,
+   "pf_oos": 0.8602021321413851,
+   "lordo_medio_R": -0.03110165845909926,
+   "costo_medio_R": 0.02944647346283857,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [1] (server, scelta su IS)",
+   "n_is": 2613,
+   "pf_is": 0.8435054926623649,
+   "n_oos": 1740,
+   "pf_oos": 0.8511358488377444,
+   "lordo_medio_R": -0.01868757663141496,
+   "costo_medio_R": 0.03763785833180174,
+   "passa": false
+  },
+  {
+   "leva": "senza_terzile_vol_peggiore",
+   "descrizione": "togliere il terzile di volatilita 0 (0=bassa,2=alta), scelto su IS",
+   "n_is": 1775,
+   "pf_is": 0.921037045922938,
+   "n_oos": 1123,
+   "pf_oos": 0.8655590005850847,
+   "lordo_medio_R": -0.004733557157923964,
+   "costo_medio_R": 0.03074304624671789,
+   "passa": false
+  },
+  {
+   "leva": "tp_a_0.5R",
+   "descrizione": "take profit a 0.5R da MAE/MFE (scelto su IS, stima prudente)",
+   "n_is": 2613,
+   "pf_is": 0.8435054926623649,
+   "n_oos": 1740,
+   "pf_oos": 0.8511358488377444,
+   "lordo_medio_R": null,
+   "costo_medio_R": null,
+   "passa": false
+  }
+ ]
+}

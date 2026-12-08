@@ -1,0 +1,130 @@
+{
+ "esito": "PROCEDI",
+ "motivo": "Leve che reggono sull'OOS: lato:solo_short, senza_terzile_vol_peggiore",
+ "baseline_pf": 0.9824525812982394,
+ "baseline_oos_pf": 0.9433575713676247,
+ "n_leve_testate": 11,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long [NON scelta su IS: solo informativa]",
+   "n_is": 184,
+   "pf_is": 0.8397484148839472,
+   "n_oos": 130,
+   "pf_oos": 0.7329235092113185,
+   "lordo_medio_R": 0.006279498429073565,
+   "costo_medio_R": 0.11249223402163473,
+   "passa": false
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short",
+   "n_is": 187,
+   "pf_is": 1.209240944556793,
+   "n_oos": 118,
+   "pf_oos": 1.2298313543529715,
+   "lordo_medio_R": 0.2002560123413122,
+   "costo_medio_R": 0.1076335300822202,
+   "passa": true
+  },
+  {
+   "leva": "segmento:RATIO_Rame_Oro",
+   "descrizione": "solo segmento RATIO_Rame_Oro [NON scelta su IS: solo informativa]",
+   "n_is": 83,
+   "pf_is": 0.9405700212801619,
+   "n_oos": 55,
+   "pf_oos": 1.704167318822031,
+   "lordo_medio_R": 0.17511974303355884,
+   "costo_medio_R": 0.08908436125526017,
+   "passa": false
+  },
+  {
+   "leva": "segmento:RATIO_Mais_Grano",
+   "descrizione": "solo segmento RATIO_Mais_Grano [NON scelta su IS: solo informativa]",
+   "n_is": 78,
+   "pf_is": 1.2910657259600062,
+   "n_oos": 48,
+   "pf_oos": 1.5384883990355105,
+   "lordo_medio_R": 0.2637779766430248,
+   "costo_medio_R": 0.10918995617117593,
+   "passa": false
+  },
+  {
+   "leva": "segmento:RATIO_Argento_Oro",
+   "descrizione": "solo segmento RATIO_Argento_Oro [NON scelta su IS: solo informativa]",
+   "n_is": 69,
+   "pf_is": 0.8403456653823848,
+   "n_oos": 50,
+   "pf_oos": 0.5918015532543185,
+   "lordo_medio_R": -0.02588985156559082,
+   "costo_medio_R": 0.1259801357348207,
+   "passa": false
+  },
+  {
+   "leva": "segmento:RATIO_Soia_Mais",
+   "descrizione": "solo segmento RATIO_Soia_Mais",
+   "n_is": 80,
+   "pf_is": 1.411893632933004,
+   "n_oos": 46,
+   "pf_oos": 0.6135479532167354,
+   "lordo_medio_R": 0.11472099870606614,
+   "costo_medio_R": 0.11524962986062562,
+   "passa": false
+  },
+  {
+   "leva": "segmento:RATIO_Platino_Palladio",
+   "descrizione": "solo segmento RATIO_Platino_Palladio [NON scelta su IS: solo informativa]",
+   "n_is": 61,
+   "pf_is": 0.6496538534513427,
+   "n_oos": 49,
+   "pf_oos": 0.7084980679598815,
+   "lordo_medio_R": -0.052060516595290575,
+   "costo_medio_R": 0.11441929374721727,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [1] (server, scelta su IS)",
+   "n_is": 371,
+   "pf_is": 1.0111619781123442,
+   "n_oos": 248,
+   "pf_oos": 0.9433575713676247,
+   "lordo_medio_R": 0.10185758686725255,
+   "costo_medio_R": 0.11009820380916069,
+   "passa": false
+  },
+  {
+   "leva": "solo_simboli_pf_is_ge_1",
+   "descrizione": "solo simboli con PF IS>=1: ['Mais/Grano', 'Soia/Mais']",
+   "n_is": 158,
+   "pf_is": 1.3443387920554868,
+   "n_oos": 94,
+   "pf_oos": 0.9712561318036707,
+   "lordo_medio_R": 0.18924948767454555,
+   "costo_medio_R": 0.11221979301590077,
+   "passa": false
+  },
+  {
+   "leva": "senza_terzile_vol_peggiore",
+   "descrizione": "togliere il terzile di volatilita 1 (0=bassa,2=alta), scelto su IS",
+   "n_is": 237,
+   "pf_is": 1.104392066339647,
+   "n_oos": 177,
+   "pf_oos": 1.09216706287047,
+   "lordo_medio_R": 0.151649369857162,
+   "costo_medio_R": 0.10926504631003613,
+   "passa": true
+  },
+  {
+   "leva": "tp_a_0.5R",
+   "descrizione": "take profit a 0.5R da MAE/MFE (scelto su IS, stima prudente)",
+   "n_is": 371,
+   "pf_is": 1.0111619781123442,
+   "n_oos": 248,
+   "pf_oos": 0.9433575713676247,
+   "lordo_medio_R": null,
+   "costo_medio_R": null,
+   "passa": false
+  }
+ ]
+}

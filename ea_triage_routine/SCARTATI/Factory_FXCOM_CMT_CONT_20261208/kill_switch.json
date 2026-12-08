@@ -1,0 +1,185 @@
+{
+ "esito": "PROCEDI",
+ "motivo": "Leve che reggono sull'OOS: segmento:CMT_Zucchero_CONT",
+ "baseline_pf": 0.9609041588842929,
+ "baseline_oos_pf": 0.9459817770710828,
+ "n_leve_testate": 16,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long",
+   "n_is": 1346,
+   "pf_is": 0.9983295694512472,
+   "n_oos": 875,
+   "pf_oos": 0.994818303373595,
+   "lordo_medio_R": 0.04365183857783495,
+   "costo_medio_R": 0.04472923059467974,
+   "passa": false
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short [NON scelta su IS: solo informativa]",
+   "n_is": 1220,
+   "pf_is": 0.939226152280883,
+   "n_oos": 835,
+   "pf_oos": 0.8946890559573165,
+   "lordo_medio_R": 0.005135959594071755,
+   "costo_medio_R": 0.032074058921650335,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Mais_CONT",
+   "descrizione": "solo segmento CMT_Mais_CONT [NON scelta su IS: solo informativa]",
+   "n_is": 298,
+   "pf_is": 1.0338128538547016,
+   "n_oos": 183,
+   "pf_oos": 0.9784176887016367,
+   "lordo_medio_R": 0.05157502944870972,
+   "costo_medio_R": 0.047380181762314316,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Gasolio_riscaldamento_CONT",
+   "descrizione": "solo segmento CMT_Gasolio_riscaldamento_CONT [NON scelta su IS: solo informativa]",
+   "n_is": 248,
+   "pf_is": 0.7963693941973768,
+   "n_oos": 143,
+   "pf_oos": 0.9194134641314409,
+   "lordo_medio_R": -0.023091260704622477,
+   "costo_medio_R": 0.03320921927312625,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Petrolio_WTI_CONT",
+   "descrizione": "solo segmento CMT_Petrolio_WTI_CONT [NON scelta su IS: solo informativa]",
+   "n_is": 202,
+   "pf_is": 0.9715753665275283,
+   "n_oos": 143,
+   "pf_oos": 0.872765646668539,
+   "lordo_medio_R": 0.006357844274542553,
+   "costo_medio_R": 0.02941794786396276,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Rame_CONT",
+   "descrizione": "solo segmento CMT_Rame_CONT [NON scelta su IS: solo informativa]",
+   "n_is": 393,
+   "pf_is": 1.0075089601429186,
+   "n_oos": 287,
+   "pf_oos": 0.8808422372958616,
+   "lordo_medio_R": 0.02043994720833319,
+   "costo_medio_R": 0.03925341068606705,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Soia_CONT",
+   "descrizione": "solo segmento CMT_Soia_CONT [NON scelta su IS: solo informativa]",
+   "n_is": 312,
+   "pf_is": 1.035179134688267,
+   "n_oos": 189,
+   "pf_oos": 0.7943017260579343,
+   "lordo_medio_R": 0.02957328424402092,
+   "costo_medio_R": 0.05209776292659186,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Zucchero_CONT",
+   "descrizione": "solo segmento CMT_Zucchero_CONT",
+   "n_is": 266,
+   "pf_is": 1.0951071231662874,
+   "n_oos": 150,
+   "pf_oos": 1.0918013584886457,
+   "lordo_medio_R": 0.07065473405236654,
+   "costo_medio_R": 0.04164148286274774,
+   "passa": true
+  },
+  {
+   "leva": "segmento:CMT_Gas_naturale_CONT",
+   "descrizione": "solo segmento CMT_Gas_naturale_CONT [NON scelta su IS: solo informativa]",
+   "n_is": 235,
+   "pf_is": 0.9187634101452039,
+   "n_oos": 166,
+   "pf_oos": 0.9475176304530626,
+   "lordo_medio_R": 0.016141704726300582,
+   "costo_medio_R": 0.037931122694448816,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Grano_CONT",
+   "descrizione": "solo segmento CMT_Grano_CONT [NON scelta su IS: solo informativa]",
+   "n_is": 218,
+   "pf_is": 0.9191460849069827,
+   "n_oos": 154,
+   "pf_oos": 1.0320467942388507,
+   "lordo_medio_R": 0.023825837973143662,
+   "costo_medio_R": 0.03633608265348509,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Benzina_CONT",
+   "descrizione": "solo segmento CMT_Benzina_CONT [NON scelta su IS: solo informativa]",
+   "n_is": 183,
+   "pf_is": 0.8025538790997081,
+   "n_oos": 151,
+   "pf_oos": 1.1525283932525254,
+   "lordo_medio_R": 0.011173723966288199,
+   "costo_medio_R": 0.029904158120688827,
+   "passa": false
+  },
+  {
+   "leva": "segmento:CMT_Petrolio_Brent_CONT",
+   "descrizione": "solo segmento CMT_Petrolio_Brent_CONT [NON scelta su IS: solo informativa]",
+   "n_is": 211,
+   "pf_is": 1.0409681555396721,
+   "n_oos": 144,
+   "pf_oos": 0.9771647464765408,
+   "lordo_medio_R": 0.03480833786886748,
+   "costo_medio_R": 0.029578594182283823,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [1] (server, scelta su IS)",
+   "n_is": 2566,
+   "pf_is": 0.9712257295455174,
+   "n_oos": 1710,
+   "pf_oos": 0.9459817770710828,
+   "lordo_medio_R": 0.02514151787820133,
+   "costo_medio_R": 0.03864729004555078,
+   "passa": false
+  },
+  {
+   "leva": "solo_simboli_pf_is_ge_1",
+   "descrizione": "solo simboli con PF IS>=1: ['CMD_Mais', 'CMD_Rame', 'CMD_Soia', 'CMD_Zucchero', 'CMD_Petrolio_Brent']",
+   "n_is": 1480,
+   "pf_is": 1.0369559268013229,
+   "n_oos": 953,
+   "pf_oos": 0.9227497006709127,
+   "lordo_medio_R": 0.03915836333003816,
+   "costo_medio_R": 0.042501612711070745,
+   "passa": false
+  },
+  {
+   "leva": "senza_terzile_vol_peggiore",
+   "descrizione": "togliere il terzile di volatilita 1 (0=bassa,2=alta), scelto su IS",
+   "n_is": 1718,
+   "pf_is": 1.0036772474422837,
+   "n_oos": 1136,
+   "pf_oos": 0.9922198607789062,
+   "lordo_medio_R": 0.03908103316389902,
+   "costo_medio_R": 0.03941640051624268,
+   "passa": false
+  },
+  {
+   "leva": "tp_a_0.5R",
+   "descrizione": "take profit a 0.5R da MAE/MFE (scelto su IS, stima prudente)",
+   "n_is": 2566,
+   "pf_is": 0.9712257295455174,
+   "n_oos": 1710,
+   "pf_oos": 0.9459817770710828,
+   "lordo_medio_R": null,
+   "costo_medio_R": null,
+   "passa": false
+  }
+ ]
+}

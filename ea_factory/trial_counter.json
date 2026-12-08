@@ -1,5 +1,5 @@
 {
- "candidati": 180,
+ "candidati": 222,
  "famiglie": {
   "donchian_XAUUSD": 10,
   "ibs_NASUSD": 1,
@@ -35,7 +35,21 @@
   "thrust_CMD_Mais": 2,
   "thrust_CMD_Petrolio_Brent": 2,
   "thrust_CMD_Petrolio_WTI": 2,
-  "thrust_CMD_Rame": 1
+  "thrust_CMD_Rame": 2,
+  "thrust_CMD_Soia": 2,
+  "thrust_CMD_Zucchero": 2,
+  "zscore_FXD_AUDUSD": 2,
+  "zscore_FXD_EURGBP": 2,
+  "zscore_FXD_EURJPY": 2,
+  "zscore_FXD_EURUSD": 2,
+  "zscore_FXD_GBPJPY": 2,
+  "zscore_FXD_GBPUSD": 2,
+  "zscore_FXD_NZDUSD": 2,
+  "zscore_FXD_USDCAD": 2,
+  "zscore_FXD_USDCHF": 2,
+  "zscore_FXD_USDJPY": 2,
+  "ratio_pair": 16,
+  "season_cmd": 1
  },
  "_nota": "08/12: allineato ai conteggi dei verdetti del 01/12 (138) + 20 leve di screening + 2 vicini di D4; famiglie RSI USDCAD/Nasdaq portate a 22 (valore piu severo dei documenti) piu 5 leve ciascuna"
 }

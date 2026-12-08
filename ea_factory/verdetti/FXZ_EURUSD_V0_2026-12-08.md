@@ -2,7 +2,7 @@
 
 **ESITO: SCARTA**
 
-Periodi (IS / OOS / HO): ((2004, 2014), (2015, 2022), (2023, 2026)). Contatore prove: candidato n. 166 in totale, n. 1 della famiglia `zscore_FXD_EURUSD` (rango casuale richiesto 95.0).
+Periodi (IS / OOS / HO): ((2004, 2014), (2015, 2022), (2023, 2026)). Contatore prove: candidato n. 192 in totale, n. 1 della famiglia `zscore_FXD_EURUSD` (rango casuale richiesto 95.0).
 
 | Periodo | Operazioni | PF | R totale | Anni positivi |
 |---|---|---|---|---|
