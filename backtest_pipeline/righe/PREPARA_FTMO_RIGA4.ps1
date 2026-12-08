@@ -1,4 +1,4 @@
-# MARCATORE_PREPARA_FTMO_RIGA4_v1
+# MARCATORE_PREPARA_FTMO_RIGA4_v2
 # PER IL VPS (terminale FTMO della challenge, di solito C:\FTMO_P4). Fa DUE cose:
 #  A) copia in MQL5\Presets gli 8 set della "riga 4" (SHA256 verificati sul commit inchiodato; copia .bak se esiste un file diverso con lo stesso nome);
 #  B) CONTROLLA (sola lettura): motore UBS presente, simboli, EA attaccati (input contro il preset), Guardian, FestiviGuard, giornale Esperti.
@@ -7,7 +7,7 @@ $ErrorActionPreference='Continue'
 [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
 $R=New-Object System.Collections.Generic.List[string]
 function Dire($t,$c){ $script:R.Add($t); Write-Host $t -ForegroundColor $c }
-function Leggi($p){ $b=[IO.File]::ReadAllBytes($p); if($b.Length -ge 2 -and $b[0] -eq 255 -and $b[1] -eq 254){ $t=[Text.Encoding]::Unicode.GetString($b) } else { $t=[Text.Encoding]::UTF8.GetString($b) }; return $t.Replace([string][char]0,'').Replace([string][char]0xFEFF,'') }
+function Leggi($p){ try { $fs=New-Object IO.FileStream($p,[IO.FileMode]::Open,[IO.FileAccess]::Read,[IO.FileShare]::ReadWrite); try { $ms=New-Object IO.MemoryStream; $fs.CopyTo($ms); $b=$ms.ToArray() } finally { $fs.Dispose() } } catch { return '' }; if($b.Length -ge 2 -and $b[0] -eq 255 -and $b[1] -eq 254){ $t=[Text.Encoding]::Unicode.GetString($b) } else { $t=[Text.Encoding]::UTF8.GetString($b) }; if($null -eq $t){ return '' }; return $t.Replace([string][char]0,'').Replace([string][char]0xFEFF,'') }
 function Uguale($a,$b){ $x=0.0; $y=0.0; $ci=[Globalization.CultureInfo]::InvariantCulture; if([double]::TryParse($a,[Globalization.NumberStyles]::Float,$ci,[ref]$x) -and [double]::TryParse($b,[Globalization.NumberStyles]::Float,$ci,[ref]$y)){ return ([Math]::Abs($x-$y) -lt 0.000000001) }; return ($a.Trim().Trim('"') -ieq $b.Trim().Trim('"')) }
 function LeggiSet($p){ $h=@{}; foreach($l in ((Leggi $p) -split "`r?`n")){ $l=$l.Trim(); if($l.Length -eq 0 -or $l.StartsWith(';')){ continue }; $i=$l.IndexOf('='); if($i -gt 0){ $h[$l.Substring(0,$i)]=$l.Substring($i+1).Split('|')[0] } }; return $h }
 function InLista($lista,$m){ foreach($p in ($lista -split ',')){ $p=$p.Trim().Trim('"'); if($p -match '^(\d+)-(\d+)$'){ if($m -ge [int64]$Matches[1] -and $m -le [int64]$Matches[2]){ return $true } } elseif($p -match '^\d+$'){ if([int64]$p -eq $m){ return $true } } }; return $false }
