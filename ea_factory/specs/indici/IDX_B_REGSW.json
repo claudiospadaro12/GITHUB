@@ -1,0 +1,33 @@
+{
+ "version": "1.00",
+ "market": "D1 paniere indici (Yahoo cash)",
+ "periodi": {
+  "IS": "2004-2014",
+  "OOS": "2015-2022",
+  "HO": "2023-2026"
+ },
+ "costi": {
+  "cost_pct": 0.0002,
+  "swap_long": 0.05,
+  "swap_short": 0.02
+ },
+ "shield": {
+  "risk_pct": 0.5,
+  "daily_dd_pct": 4.0,
+  "total_dd_pct": 8.0
+ },
+ "esecuzione": "segnale a chiusura t, ingresso apertura t+1 (D: al livello), stop fisico, chiusura all ultima barra della settimana (niente weekend)",
+ "runner": "ea_factory/indici_famiglie.py <FAM>",
+ "nota": "specifica descrittiva: fastsim.py non esegue queste famiglie (motore dedicato indici_famiglie.py). Criteri: report/FACTORY_INDICI_CRITERI_2026-12-08.md",
+ "name": "IDX_B_REGSW",
+ "entry": "lunedi: long se C>SMA100 e pct vol<50; short se C<SMA100 e pct vol>=70",
+ "exit": "stop 3 ATR; ultima barra settimana",
+ "tunable": [
+  "sma",
+  "vl",
+  "vs",
+  "stop_atr"
+ ],
+ "paniere": "6 indici",
+ "esito": "SCARTA"
+}

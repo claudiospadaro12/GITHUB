@@ -1,0 +1,53 @@
+{
+ "esito": "PROCEDI",
+ "motivo": "Leve che reggono sull'OOS: solo_simboli_pf_is_ge_1",
+ "baseline_pf": 0.9401879235652637,
+ "baseline_oos_pf": 0.9221642262662967,
+ "n_leve_testate": 4,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long",
+   "n_is": 1916,
+   "pf_is": 1.013037727676894,
+   "n_oos": 1400,
+   "pf_oos": 0.9870176954752353,
+   "lordo_medio_R": 0.022496755626215614,
+   "costo_medio_R": 0.022139054926887385,
+   "passa": false
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short [NON scelta su IS: solo informativa]",
+   "n_is": 1002,
+   "pf_is": 0.8381171776769784,
+   "n_oos": 544,
+   "pf_oos": 0.7621871208612588,
+   "lordo_medio_R": -0.035569275149810266,
+   "costo_medio_R": 0.006373750078978071,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [1] (server, scelta su IS)",
+   "n_is": 2918,
+   "pf_is": 0.9531793997578754,
+   "n_oos": 1944,
+   "pf_oos": 0.9221642262662967,
+   "lordo_medio_R": 0.0040331432075122004,
+   "costo_medio_R": 0.01712606412169039,
+   "passa": false
+  },
+  {
+   "leva": "solo_simboli_pf_is_ge_1",
+   "descrizione": "solo simboli con PF IS>=1: ['Nikkei225', 'Nasdaq100', 'HangSeng']",
+   "n_is": 1398,
+   "pf_is": 1.041271744548081,
+   "n_oos": 912,
+   "pf_oos": 1.076954869577697,
+   "lordo_medio_R": 0.02717215241166086,
+   "costo_medio_R": 0.015664735942973178,
+   "passa": true
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "candidati": 167,
+ "candidati": 179,
  "famiglie": {
   "donchian_XAUUSD": 10,
   "ibs_NASUSD": 1,
@@ -7,7 +7,7 @@
   "donchian_FX_EURGBP": 2,
   "donchian_FX_EURJPY": 2,
   "donchian_FX_EURUSD": 2,
-  "donchian_FX_GBPJPY": 7,
+  "donchian_FX_GBPJPY": 8,
   "donchian_FX_GBPUSD": 2,
   "donchian_FX_NZDUSD": 2,
   "donchian_FX_USDCAD": 2,
@@ -25,13 +25,16 @@
   "rsi_FX_USDCAD": 28,
   "rsi_FX_USDCHF": 1,
   "rsi_FX_USDJPY": 1,
-  "rsi_NASUSD": 29,
+  "rsi_NASUSD": 30,
   "rsi_SPXUSD": 11,
   "idx_A": 1,
-  "idx_B": 1,
-  "idx_C": 1,
-  "idx_D": 1,
-  "idx_E": 1
+  "thrust_CMD_Benzina": 2,
+  "thrust_CMD_Gas_naturale": 2,
+  "thrust_CMD_Gasolio_riscaldamento": 2,
+  "thrust_CMD_Grano": 2,
+  "thrust_CMD_Mais": 2,
+  "thrust_CMD_Petrolio_Brent": 2,
+  "thrust_CMD_Petrolio_WTI": 2
  },
  "_nota": "08/12: allineato ai conteggi dei verdetti del 01/12 (138) + 20 leve di screening + 2 vicini di D4; famiglie RSI USDCAD/Nasdaq portate a 22 (valore piu severo dei documenti) piu 5 leve ciascuna"
 }

@@ -1,0 +1,53 @@
+{
+ "esito": "SCARTA",
+ "motivo": "nessuna leva porta il PF OOS a >= 1.05 con almeno 100 trade OOS; movimento lordo medio (+0.011R) inferiore ai costi (0.012R)",
+ "baseline_pf": 0.9996157445469755,
+ "baseline_oos_pf": 0.87481390227127,
+ "n_leve_testate": 4,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long",
+   "n_is": 511,
+   "pf_is": 1.1060468531797074,
+   "n_oos": 340,
+   "pf_oos": 0.87481390227127,
+   "lordo_medio_R": 0.01147119475415495,
+   "costo_medio_R": 0.011539578860242867,
+   "passa": false
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short [NON scelta su IS: solo informativa]",
+   "n_is": 0,
+   "pf_is": NaN,
+   "n_oos": 0,
+   "pf_oos": NaN,
+   "lordo_medio_R": NaN,
+   "costo_medio_R": NaN,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [1] (server, scelta su IS)",
+   "n_is": 511,
+   "pf_is": 1.1060468531797074,
+   "n_oos": 340,
+   "pf_oos": 0.87481390227127,
+   "lordo_medio_R": 0.01147119475415495,
+   "costo_medio_R": 0.011539578860242867,
+   "passa": false
+  },
+  {
+   "leva": "solo_simboli_pf_is_ge_1",
+   "descrizione": "solo simboli con PF IS>=1: ['Dow30', 'DAX', 'CAC40', 'Nasdaq100', 'Nikkei225']",
+   "n_is": 418,
+   "pf_is": 1.1289237678435184,
+   "n_oos": 297,
+   "pf_oos": 0.9937855949706644,
+   "lordo_medio_R": 0.02341655467238775,
+   "costo_medio_R": 0.011618801337231375,
+   "passa": false
+  }
+ ]
+}

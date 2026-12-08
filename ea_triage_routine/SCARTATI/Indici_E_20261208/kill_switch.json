@@ -1,0 +1,53 @@
+{
+ "esito": "PROCEDI",
+ "motivo": "Leve che reggono sull'OOS: lato:solo_long",
+ "baseline_pf": 1.0160979258065115,
+ "baseline_oos_pf": 0.9534579921163772,
+ "n_leve_testate": 4,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long",
+   "n_is": 866,
+   "pf_is": 1.09177275602282,
+   "n_oos": 575,
+   "pf_oos": 1.074292526095238,
+   "lordo_medio_R": 0.033773809093303464,
+   "costo_medio_R": 0.016429563232059644,
+   "passa": true
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short [NON scelta su IS: solo informativa]",
+   "n_is": 860,
+   "pf_is": 1.0325441804201756,
+   "n_oos": 575,
+   "pf_oos": 0.8428290289387171,
+   "lordo_medio_R": -0.001053806135362742,
+   "costo_medio_R": 0.009601454705116572,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [1] (server, scelta su IS)",
+   "n_is": 1726,
+   "pf_is": 1.0621314308029255,
+   "n_oos": 1150,
+   "pf_oos": 0.9534579921163772,
+   "lordo_medio_R": 0.01639633070208788,
+   "costo_medio_R": 0.013022631474005645,
+   "passa": false
+  },
+  {
+   "leva": "solo_simboli_pf_is_ge_1",
+   "descrizione": "solo simboli con PF IS>=1: ['HangSeng', 'CAC40', 'Nikkei225']",
+   "n_is": 984,
+   "pf_is": 1.1592939374122417,
+   "n_oos": 675,
+   "pf_oos": 0.9662810187004749,
+   "lordo_medio_R": 0.027935229512867758,
+   "costo_medio_R": 0.012813091454626406,
+   "passa": false
+  }
+ ]
+}
