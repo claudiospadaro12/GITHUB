@@ -1,0 +1,22 @@
+COMBINAZIONE FTMO 80k - 7 EA, "riga 4" - 08/12/2026
+Mix: base x1 (Zoe 0,5 / Artu 0,9 / ClauBigben 0,5 / GoldichiClau 0,15) + GoldenEmily MEDIO + YenZoe MEDIO + DowCla MEDIO.
+Simulazione challenge (92 partenze 2020-25, set venerdi-safe, Guardian 4,7%, saldo di partenza 77.600): 92/92 passate, 0 fallite, mediana 174 giorni, giorno peggiore 4,0% (report/CHALLENGE_MIX_X15_MEDIO_DATI_2026-12-08.csv, riga 'base x1 + Emily,Yen,Dow MEDIO'). Una sola finestra con oro in rialzo.
+Orari in ORA SERVER FTMO. NIENTE e provato sul feed FTMO (i set 6-8 hanno chiusura venerdi 21:30, provata solo sul feed BCM).
+
+N  EA                      simbolo/TF       rischio/lotti            magic   commento
+1  GoldenZoe_H4 v1.14      XAUUSD H4        0,5%                     972321  GoldenZoe
+2  GoldenArtu v1.03        XAUUSD H1        0,9%                     974311  GoldenArtu
+3  ClauBigben              GBPUSD H4        0,5% (sul VPS ora 0,9)   976302  ClauBigben
+4  GoldichiClau v3.11      XAUUSD H1        0,15%                    979101  GoldichiClau
+5  Guardian v1.18          (qualsiasi)      giorn. 4,7% / tot. 9,5%  -       attaccare DOPO le 01:00 server
+6  GoldenEmily MEDIO (UBS) XAUUSD H1        StartLots 0,41           982062  GoldenEmily MEDIO
+7  YenZoe MEDIO (UBS)      USDJPY D1        StartLots 0,09           983012  YenZoe MEDIO
+8  DowCla MEDIO (UBS)      US30.cash M15    StartLots 4              984012  DowCla MEDIO
+
+Note:
+- I set 6-8 sono sul motore UBS di Wim: serve la licenza/EA sul terminale FTMO (non verificato). Si caricano da Input > Carica. Verificare simbolo e tick size di USDJPY e US30.cash sul feed FTMO.
+- Il set 3 ha rischio 0,5 (come nella simulazione); se ClauBigben e attaccato col 0,9, ricaricare il set senza posizioni aperte (magic invariato).
+- Magic: non cambiarli a EA attivi. Ogni EA su un grafico NUOVO.
+- FestiviGuard v1.03: aggiungere i magic 976302, 982062, 983012, 984012 (e 982xxx oro).
+- Zoe e Artu non leggono il Guardian: vale il lockdown che chiude tutto.
+- I profili MEDIO delle gambe 6-8 hanno rischio doppio dei PROP; giorno peggiore simulato 4,0% contro limite FTMO 5% (Guardian 4,7%). Challenge: weekend ammesso; sul funded Standard no. Quattro EA su oro (Zoe, Artu, Goldichi, Emily). Nessun consiglio su taglie.
