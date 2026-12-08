@@ -70,4 +70,11 @@ _t4 = _t4.replace("[int]$nfail[$n] -ge 2", "[int]$nfail[$n] -ge 99")
 open('righe/RIGA_LANCIA_UBS_R42.txt', 'w', encoding='ascii').write(_t4)
 print('skip-dopo-2-KO disattivato')
 
+# --- FIX 08/12: la riga usava il nome ANNO80K_WIM_TESTER.ps1 con SHA/pin dello script _SEL (IMPRONTA DIVERSA al lancio): come R38/R41c lo script e ANNO80K_WIM_TESTER_SEL.ps1
+_t5 = open('righe/RIGA_LANCIA_UBS_R42.txt', encoding='ascii').read()
+assert _t5.count("ANNO80K_WIM_TESTER.ps1") == 1, _t5.count("ANNO80K_WIM_TESTER.ps1")
+_t5 = _t5.replace("ANNO80K_WIM_TESTER.ps1", "ANNO80K_WIM_TESTER_SEL.ps1")
+open('righe/RIGA_LANCIA_UBS_R42.txt', 'w', encoding='ascii').write(_t5)
+print('nome script tester -> _SEL')
+
 print('R42 pronta')
