@@ -1,0 +1,12 @@
+job;zip;file;simbolo;tf;anno;fine;gruppo;imp;mod;ea
+R41_V0W;UBS_R41_SET.zip;TV_NasLory_breakout.set;NASUSD_T;H1;2024;2026.11.13;R41_V0;EntryModel=1:i;1;Ultimate_Breakout_EA_TestVersion.ex5
+R41_V0T;UBS_R41_SET.zip;TV_NasLory_breakout.set;NASUSD_T;H1;2025;2026.11.13;R41_V0;EntryModel=1:i;4;Ultimate_Breakout_EA_TestVersion.ex5
+R41_V1W;UBS_R41_SET.zip;TV_NasLory_breakout.set;NASUSD_T;H1;2024;2026.11.13;R41_V1;EntryModel=2:i|RetestTrigger=50:d|LimitOrderExpiration=0:i;1;Ultimate_Breakout_EA_TestVersion.ex5
+R41_V1T;UBS_R41_SET.zip;TV_NasLory_breakout.set;NASUSD_T;H1;2025;2026.11.13;R41_V1;EntryModel=2:i|RetestTrigger=50:d|LimitOrderExpiration=0:i;4;Ultimate_Breakout_EA_TestVersion.ex5
+R41_V2W;UBS_R41_SET.zip;TV_NasLory_breakout.set;NASUSD_T;H1;2024;2026.11.13;R41_V2;EntryModel=2:i|RetestTrigger=150:d|LimitOrderExpiration=0:i;1;Ultimate_Breakout_EA_TestVersion.ex5
+R41_V2T;UBS_R41_SET.zip;TV_NasLory_breakout.set;NASUSD_T;H1;2025;2026.11.13;R41_V2;EntryModel=2:i|RetestTrigger=150:d|LimitOrderExpiration=0:i;4;Ultimate_Breakout_EA_TestVersion.ex5
+R41_V3W;UBS_R41_SET.zip;TV_NasLory_breakout.set;NASUSD_T;H1;2024;2026.11.13;R41_V3;EntryModel=2:i|RetestTrigger=500:d|LimitOrderExpiration=0:i;1;Ultimate_Breakout_EA_TestVersion.ex5
+R41_V3T;UBS_R41_SET.zip;TV_NasLory_breakout.set;NASUSD_T;H1;2025;2026.11.13;R41_V3;EntryModel=2:i|RetestTrigger=500:d|LimitOrderExpiration=0:i;4;Ultimate_Breakout_EA_TestVersion.ex5
+R41_V4W;UBS_R41_SET.zip;TV_NasLory_breakout.set;NASUSD_T;H1;2024;2026.11.13;R41_V4;EntryModel=2:i|RetestTrigger=50:d|LimitOrderExpiration=2:i;1;Ultimate_Breakout_EA_TestVersion.ex5
+R41_V5W;UBS_R41_SET.zip;TV_NasLory_breakout.set;NASUSD_T;H1;2024;2026.11.13;R41_V5;EntryModel=2:i|RetestTrigger=150:d|LimitOrderExpiration=2:i;1;Ultimate_Breakout_EA_TestVersion.ex5
+R41_V6W;UBS_R41_SET.zip;TV_NasLory_breakout.set;NASUSD_T;H1;2024;2026.11.13;R41_V6;EntryModel=2:i|RetestTrigger=500:d|LimitOrderExpiration=2:i;1;Ultimate_Breakout_EA_TestVersion.ex5
