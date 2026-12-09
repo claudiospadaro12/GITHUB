@@ -1,0 +1,13 @@
+n,ok,fail_d,fail_t,open,med,p25,p75,p90,worst_day,lab,x,base,scen,chiusure_guardiano
+92,92,0,0,0,178.5,120.25,234.0,398.5000000000001,4.039930931958079,riga 4 x1.0,GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.5/0.9/0.5/0.15,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,178.5,120.25,234.0,398.5000000000001,4.039930931958079,riga 4 x1.0,GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.5/0.9/0.5/0.15,"guardiano 4,7% con slittamento fino a 4,9%",0
+92,92,0,0,0,178.5,120.25,234.0,398.5000000000001,4.039930931958079,riga 4 x1.0,GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.5/0.9/0.5/0.15,"guardiano 4,7% ma non ferma oltre -6% (gap)",0
+92,86,0,6,0,144.0,89.25,180.0,286.5,5.034449287001117,riga 4 x1.25,GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.625/1.125/0.625/0.1875,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",6
+92,86,0,6,0,144.0,89.25,180.0,286.5,5.034449287001117,riga 4 x1.25,GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.625/1.125/0.625/0.1875,"guardiano 4,7% con slittamento fino a 4,9%",6
+92,86,0,6,0,144.0,89.25,180.0,286.5,5.034449287001117,riga 4 x1.25,GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.625/1.125/0.625/0.1875,"guardiano 4,7% ma non ferma oltre -6% (gap)",6
+92,77,0,15,0,126.0,73.0,162.0,217.4,6.045209587192785,riga 4 x1.5,GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.75/1.35/0.75/0.225,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",21
+92,77,0,15,0,126.0,73.0,162.0,217.4,6.045209587192785,riga 4 x1.5,GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.75/1.35/0.75/0.225,"guardiano 4,7% con slittamento fino a 4,9%",21
+92,75,2,15,0,126.0,72.5,158.0,208.60000000000008,6.045209587192785,riga 4 x1.5,GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,0.75/1.35/0.75/0.225,"guardiano 4,7% ma non ferma oltre -6% (gap)",17
+92,70,0,22,0,85.0,52.25,130.0,144.0,8.00186676686335,riga 4 x2.0,GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,1.0/1.8/1.0/0.3,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",45
+92,70,0,22,0,85.0,52.25,130.0,144.0,7.999948536242318,riga 4 x2.0,GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,1.0/1.8/1.0/0.3,"guardiano 4,7% con slittamento fino a 4,9%",45
+92,61,19,12,0,73.0,49.0,116.0,137.0,8.00186676686335,riga 4 x2.0,GoldenEmily:MEDIO+YenZoe:MEDIO+DowNostro:MEDIO,1.0/1.8/1.0/0.3,"guardiano 4,7% ma non ferma oltre -6% (gap)",25
