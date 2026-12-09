@@ -1,0 +1,98 @@
+
+### oro:Cla: 898 operazioni, PF 2.39, netto 51503, DD 3546, giorno peggiore -2594
+  V1-E tolte  119 (13.3%) | PF 2.39 (-0.00) | netto -14.7% | DD 3975 (+429) | giorno peggiore -2594 (+0) | meta1 -0.01 meta2 +0.01 | percentile caso 52 | neutro
+  V1-O tolte  195 (21.7%) | PF 5.58 (+3.19) | netto +12.5% | DD 1895 (-1651) | giorno peggiore -1416 (+1178) | meta1 +2.81 meta2 +3.42 | percentile caso 100 | MIGLIORATIVO
+  V2-E tolte  156 (17.4%) | PF 2.40 (+0.01) | netto -20.0% | DD 4267 (+721) | giorno peggiore -2594 (+0) | meta1 +0.09 meta2 -0.13 | percentile caso 52 | neutro
+  V2-O tolte  229 (25.5%) | PF 5.70 (+3.31) | netto +5.3% | DD 1895 (-1651) | giorno peggiore -1416 (+1178) | meta1 +3.35 meta2 +3.10 | percentile caso 100 | MIGLIORATIVO
+  V3-E tolte   49 ( 5.5%) | PF 2.39 (-0.00) | netto -8.1% | DD 3943 (+397) | giorno peggiore -2594 (+0) | meta1 +0.05 meta2 -0.06 | percentile caso 54 | neutro
+  V3-O tolte   71 ( 7.9%) | PF 2.87 (+0.47) | netto +1.5% | DD 3943 (+397) | giorno peggiore -2594 (+0) | meta1 +0.62 meta2 +0.27 | percentile caso 99 | MIGLIORATIVO
+  V4-E tolte  189 (21.0%) | PF 2.37 (-0.02) | netto -24.3% | DD 4055 (+510) | giorno peggiore -2594 (+0) | meta1 +0.03 meta2 -0.08 | percentile caso 48 | neutro
+
+### oro:Max: 1187 operazioni, PF 3.19, netto 75568, DD 4951, giorno peggiore -3315
+  V1-E tolte  179 (15.1%) | PF 3.28 (+0.09) | netto -14.1% | DD 3421 (-1530) | giorno peggiore -2218 (+1097) | meta1 -0.28 meta2 +0.39 | percentile caso 67 | neutro
+  V1-O tolte  276 (23.3%) | PF 8.91 (+5.72) | netto +3.2% | DD 1591 (-3360) | giorno peggiore -1140 (+2176) | meta1 +5.50 meta2 +5.85 | percentile caso 100 | MIGLIORATIVO
+  V2-E tolte  216 (18.2%) | PF 3.27 (+0.08) | netto -17.5% | DD 3421 (-1530) | giorno peggiore -2218 (+1097) | meta1 -0.16 meta2 +0.26 | percentile caso 64 | neutro
+  V2-O tolte  310 (26.1%) | PF 8.53 (+5.34) | netto -1.8% | DD 1591 (-3360) | giorno peggiore -1140 (+2176) | meta1 +5.10 meta2 +5.48 | percentile caso 100 | MIGLIORATIVO
+  V3-E tolte   68 ( 5.7%) | PF 3.20 (+0.01) | netto -6.6% | DD 4261 (-690) | giorno peggiore -3315 (+0) | meta1 +0.10 meta2 -0.04 | percentile caso 57 | neutro
+  V3-O tolte   88 ( 7.4%) | PF 3.91 (+0.72) | netto +0.1% | DD 2333 (-2619) | giorno peggiore -2333 (+983) | meta1 +0.75 meta2 +0.71 | percentile caso 100 | MIGLIORATIVO
+  V4-E tolte  268 (22.6%) | PF 3.37 (+0.19) | netto -20.5% | DD 3651 (-1300) | giorno peggiore -2218 (+1097) | meta1 -0.21 meta2 +0.52 | percentile caso 75 | neutro
+
+### oro:Tommy: 577 operazioni, PF 2.01, netto 88564, DD 3747, giorno peggiore -1285
+  V1-E tolte   97 (16.8%) | PF 2.07 (+0.06) | netto -10.7% | DD 3108 (-639) | giorno peggiore -1285 (+0) | meta1 -0.10 meta2 +0.22 | percentile caso 71 | neutro
+  V1-O tolte  283 (49.0%) | PF 1.11 (-0.90) | netto -93.5% | DD 10450 (+6703) | giorno peggiore -1125 (+160) | meta1 -1.24 meta2 -0.52 | percentile caso 0 | PEGGIORATIVO
+  V2-E tolte  122 (21.1%) | PF 2.09 (+0.07) | netto -14.1% | DD 3365 (-382) | giorno peggiore -1285 (+0) | meta1 -0.08 meta2 +0.22 | percentile caso 71 | neutro
+  V2-O tolte  292 (50.6%) | PF 1.12 (-0.89) | netto -93.3% | DD 10351 (+6604) | giorno peggiore -1125 (+160) | meta1 -1.25 meta2 -0.50 | percentile caso 0 | PEGGIORATIVO
+  V3-E tolte   35 ( 6.1%) | PF 2.08 (+0.07) | netto -0.0% | DD 2870 (-877) | giorno peggiore -1285 (+0) | meta1 -0.00 meta2 +0.15 | percentile caso 88 | neutro
+  V3-O tolte   63 (10.9%) | PF 1.92 (-0.10) | netto -18.2% | DD 3149 (-598) | giorno peggiore -1285 (+0) | meta1 -0.24 meta2 +0.05 | percentile caso 11 | neutro
+  V4-E tolte  130 (22.5%) | PF 2.10 (+0.09) | netto -14.3% | DD 3108 (-639) | giorno peggiore -1285 (+0) | meta1 +0.02 meta2 +0.15 | percentile caso 75 | neutro
+
+### oro:Lory: 917 operazioni, PF 1.65, netto 41298, DD 4210, giorno peggiore -1279
+  V1-E tolte  125 (13.6%) | PF 1.71 (+0.05) | netto -10.0% | DD 3024 (-1186) | giorno peggiore -1041 (+238) | meta1 +0.01 meta2 +0.14 | percentile caso 78 | neutro
+  V1-O tolte  191 (20.8%) | PF 1.88 (+0.23) | netto -5.9% | DD 2937 (-1273) | giorno peggiore -1041 (+238) | meta1 +0.25 meta2 +0.18 | percentile caso 99 | MIGLIORATIVO
+  V2-E tolte  153 (16.7%) | PF 1.79 (+0.14) | netto -6.4% | DD 2950 (-1259) | giorno peggiore -1041 (+238) | meta1 +0.12 meta2 +0.18 | percentile caso 95 | MIGLIORATIVO
+  V2-O tolte  215 (23.4%) | PF 1.94 (+0.29) | netto -4.6% | DD 2864 (-1346) | giorno peggiore -1041 (+238) | meta1 +0.32 meta2 +0.23 | percentile caso 100 | MIGLIORATIVO
+  V3-E tolte   43 ( 4.7%) | PF 1.69 (+0.04) | netto -0.9% | DD 4381 (+171) | giorno peggiore -1279 (+0) | meta1 +0.02 meta2 +0.09 | percentile caso 82 | neutro
+  V3-O tolte   46 ( 5.0%) | PF 1.71 (+0.06) | netto +0.5% | DD 4381 (+171) | giorno peggiore -1279 (+0) | meta1 +0.04 meta2 +0.10 | percentile caso 91 | neutro
+  V4-E tolte  186 (20.3%) | PF 1.70 (+0.05) | netto -16.1% | DD 2680 (-1530) | giorno peggiore -1041 (+238) | meta1 +0.06 meta2 +0.03 | percentile caso 71 | neutro
+
+### oro:Niky: 876 operazioni, PF 1.67, netto 47264, DD 3638, giorno peggiore -1255
+  V1-E tolte  123 (14.0%) | PF 1.69 (+0.02) | netto -13.9% | DD 2568 (-1070) | giorno peggiore -1255 (+0) | meta1 +0.09 meta2 -0.08 | percentile caso 63 | neutro
+  V1-O tolte  198 (22.6%) | PF 1.72 (+0.05) | netto -21.3% | DD 3072 (-566) | giorno peggiore -1255 (+0) | meta1 +0.01 meta2 +0.08 | percentile caso 71 | neutro
+  V2-E tolte  156 (17.8%) | PF 1.78 (+0.11) | netto -11.1% | DD 2568 (-1070) | giorno peggiore -1255 (+0) | meta1 +0.21 meta2 -0.04 | percentile caso 92 | neutro
+  V2-O tolte  224 (25.6%) | PF 1.75 (+0.08) | netto -22.8% | DD 3474 (-164) | giorno peggiore -1255 (+0) | meta1 +0.07 meta2 +0.06 | percentile caso 79 | neutro
+  V3-E tolte   44 ( 5.0%) | PF 1.68 (+0.01) | netto -4.1% | DD 3741 (+103) | giorno peggiore -1255 (+0) | meta1 +0.00 meta2 +0.01 | percentile caso 59 | neutro
+  V3-O tolte   53 ( 6.1%) | PF 1.67 (+0.00) | netto -6.1% | DD 3741 (+103) | giorno peggiore -1255 (+0) | meta1 -0.01 meta2 +0.02 | percentile caso 53 | neutro
+  V4-E tolte  177 (20.2%) | PF 1.73 (+0.06) | netto -16.7% | DD 2568 (-1070) | giorno peggiore -1255 (+0) | meta1 +0.22 meta2 -0.15 | percentile caso 78 | neutro
+
+### oro:Emily: 1028 operazioni, PF 1.80, netto 62929, DD 3795, giorno peggiore -1828
+  V1-E tolte  157 (15.3%) | PF 1.83 (+0.03) | netto -13.6% | DD 3267 (-528) | giorno peggiore -1716 (+112) | meta1 +0.08 meta2 -0.13 | percentile caso 67 | neutro
+  V1-O tolte  217 (21.1%) | PF 1.99 (+0.20) | netto -10.0% | DD 3097 (-697) | giorno peggiore -1716 (+112) | meta1 +0.18 meta2 +0.16 | percentile caso 98 | MIGLIORATIVO
+  V2-E tolte  190 (18.5%) | PF 1.92 (+0.12) | netto -9.9% | DD 2920 (-875) | giorno peggiore -1716 (+112) | meta1 +0.21 meta2 -0.12 | percentile caso 93 | neutro
+  V2-O tolte  246 (23.9%) | PF 2.05 (+0.26) | netto -9.2% | DD 2811 (-984) | giorno peggiore -1716 (+112) | meta1 +0.27 meta2 +0.13 | percentile caso 99 | MIGLIORATIVO
+  V3-E tolte   58 ( 5.6%) | PF 1.79 (-0.00) | netto -5.0% | DD 3446 (-348) | giorno peggiore -1828 (+0) | meta1 +0.01 meta2 -0.04 | percentile caso 51 | neutro
+  V3-O tolte   63 ( 6.1%) | PF 1.82 (+0.02) | netto -3.4% | DD 3446 (-348) | giorno peggiore -1828 (+0) | meta1 +0.03 meta2 -0.00 | percentile caso 69 | neutro
+  V4-E tolte  228 (22.2%) | PF 1.82 (+0.03) | netto -20.7% | DD 3688 (-107) | giorno peggiore -1716 (+112) | meta1 +0.12 meta2 -0.20 | percentile caso 62 | neutro
+
+### yen: 255 operazioni, PF 1.99, netto 42282, DD 3774, giorno peggiore -1130
+  V1-E tolte   27 (10.6%) | PF 1.91 (-0.08) | netto -17.2% | DD 3452 (-322) | giorno peggiore -1130 (+0) | meta1 -0.01 meta2 -0.15 | percentile caso 24 | neutro
+  V1-O tolte   56 (22.0%) | PF 1.85 (-0.14) | netto -30.3% | DD 3971 (+198) | giorno peggiore -1130 (+0) | meta1 +0.05 meta2 -0.32 | percentile caso 22 | neutro
+  V2-E tolte   35 (13.7%) | PF 2.00 (+0.01) | netto -13.6% | DD 3452 (-322) | giorno peggiore -1130 (+0) | meta1 +0.18 meta2 -0.15 | percentile caso 53 | neutro
+  V2-O tolte   63 (24.7%) | PF 1.93 (-0.06) | netto -27.0% | DD 3452 (-322) | giorno peggiore -1130 (+0) | meta1 +0.29 meta2 -0.34 | percentile caso 37 | neutro
+  V3-E tolte   13 ( 5.1%) | PF 2.05 (+0.06) | netto -0.3% | DD 3774 (+0) | giorno peggiore -1130 (+0) | meta1 +0.13 meta2 -0.01 | percentile caso 80 | neutro
+  V3-O tolte   14 ( 5.5%) | PF 2.06 (+0.07) | netto -0.1% | DD 3774 (+0) | giorno peggiore -1130 (+0) | meta1 +0.13 meta2 +0.00 | percentile caso 79 | neutro
+  V4-E tolte   49 (19.2%) | PF 1.94 (-0.05) | netto -22.6% | DD 3225 (-549) | giorno peggiore -1130 (+0) | meta1 +0.21 meta2 -0.28 | percentile caso 39 | neutro
+
+### dow: 295 operazioni, PF 2.76, netto 26510, DD 3465, giorno peggiore -2267
+  V1-E tolte  101 (34.2%) | PF 2.74 (-0.02) | netto -30.1% | DD 2392 (-1073) | giorno peggiore -2118 (+148) | meta1 -0.17 meta2 -0.41 | percentile caso 49 | neutro
+  V1-O tolte  120 (40.7%) | PF 4.57 (+1.81) | netto -20.0% | DD 2082 (-1383) | giorno peggiore -1732 (+535) | meta1 +0.89 meta2 +5.59 | percentile caso 94 | neutro
+  V2-E tolte  112 (38.0%) | PF 2.63 (-0.13) | netto -35.6% | DD 2392 (-1073) | giorno peggiore -2118 (+148) | meta1 -0.24 meta2 -0.63 | percentile caso 45 | neutro
+  V2-O tolte  131 (44.4%) | PF 4.43 (+1.67) | netto -25.5% | DD 2082 (-1383) | giorno peggiore -1732 (+535) | meta1 +0.81 meta2 +5.33 | percentile caso 90 | neutro
+  V3-E tolte   42 (14.2%) | PF 2.85 (+0.10) | netto -11.7% | DD 3470 (+5) | giorno peggiore -2267 (+0) | meta1 -0.18 meta2 +3.33 | percentile caso 62 | neutro
+  V3-O tolte   45 (15.3%) | PF 2.90 (+0.14) | netto -11.3% | DD 3622 (+157) | giorno peggiore -2267 (+0) | meta1 -0.19 meta2 +4.88 | percentile caso 65 | neutro
+  V4-E tolte  142 (48.1%) | PF 2.34 (-0.42) | netto -50.2% | DD 2694 (-771) | giorno peggiore -2118 (+148) | meta1 -0.36 meta2 -0.94 | percentile caso 31 | neutro
+
+### nas: 184 operazioni, PF 1.56, netto 13706, DD 4330, giorno peggiore -1673
+  V1-E tolte   20 (10.9%) | PF 1.69 (+0.13) | netto +7.8% | DD 4326 (-5) | giorno peggiore -1673 (+0) | meta1 +0.46 meta2 -0.04 | percentile caso 87 | neutro
+  V1-O tolte   43 (23.4%) | PF 1.55 (-0.01) | netto -17.7% | DD 4345 (+15) | giorno peggiore -1673 (+0) | meta1 +0.41 meta2 -0.25 | percentile caso 48 | neutro
+  V2-E tolte   21 (11.4%) | PF 1.70 (+0.15) | netto +8.8% | DD 4326 (-5) | giorno peggiore -1673 (+0) | meta1 +0.46 meta2 -0.03 | percentile caso 89 | neutro
+  V2-O tolte   44 (23.9%) | PF 1.56 (+0.00) | netto -16.7% | DD 4326 (-5) | giorno peggiore -1673 (+0) | meta1 +0.41 meta2 -0.24 | percentile caso 52 | neutro
+  V3-E tolte    5 ( 2.7%) | PF 1.53 (-0.02) | netto -5.2% | DD 4330 (+0) | giorno peggiore -1673 (+0) | meta1 -0.01 meta2 -0.04 | percentile caso 35 | neutro
+  V3-O tolte   10 ( 5.4%) | PF 1.51 (-0.05) | netto -10.4% | DD 4330 (+0) | giorno peggiore -1673 (+0) | meta1 -0.02 meta2 -0.08 | percentile caso 27 | neutro
+  V4-E tolte   41 (22.3%) | PF 1.55 (-0.01) | netto -19.8% | DD 4326 (-5) | giorno peggiore -1673 (+0) | meta1 +0.15 meta2 -0.10 | percentile caso 48 | neutro
+
+### oro:TUTTI: 5483 operazioni, PF 1.99, netto 367125, DD 9926, giorno peggiore -3529
+  V1-E tolte  800 (14.6%) | PF 2.03 (+0.04) | netto -12.8% | DD 7597 (-2329) | giorno peggiore -3529 (+0) | meta1 +0.02 meta2 +0.06 | percentile caso 84 | neutro
+  V1-O tolte 1360 (24.8%) | PF 2.21 (+0.23) | netto -25.2% | DD 6321 (-3605) | giorno peggiore -2987 (+542) | meta1 +0.05 meta2 +0.44 | percentile caso 100 | neutro
+  V2-E tolte  993 (18.1%) | PF 2.09 (+0.10) | netto -13.6% | DD 8027 (-1899) | giorno peggiore -3529 (+0) | meta1 +0.12 meta2 +0.05 | percentile caso 98 | neutro
+  V2-O tolte 1516 (27.6%) | PF 2.25 (+0.26) | netto -27.2% | DD 7294 (-2632) | giorno peggiore -2895 (+634) | meta1 +0.11 meta2 +0.42 | percentile caso 100 | neutro
+  V3-E tolte  297 ( 5.4%) | PF 2.01 (+0.02) | netto -4.0% | DD 9705 (-220) | giorno peggiore -3529 (+0) | meta1 +0.01 meta2 +0.04 | percentile caso 84 | neutro
+  V3-O tolte  384 ( 7.0%) | PF 2.05 (+0.06) | netto -5.5% | DD 9846 (-80) | giorno peggiore -3529 (+0) | meta1 +0.02 meta2 +0.12 | percentile caso 98 | neutro
+  V4-E tolte 1178 (21.5%) | PF 2.04 (+0.06) | netto -18.6% | DD 5666 (-4260) | giorno peggiore -3529 (+0) | meta1 +0.11 meta2 -0.03 | percentile caso 86 | neutro
+
+### RIEPILOGO
+celle 70 | MIGLIORATIVO 11 | PEGGIORATIVO 2 | neutro 57
+P1 neutre >= 80%: 81 %
+P2 oro:TUTTI migliorative: 0 | P3 peggiorative (tutte): 2
+P4 modo O toglie piu di E in tutti i casi: True | netto cambia di piu: 47 %
+P5 V3 oro:TUTTI tolte % modo E: 5.4
+P6 giorno peggiore migliora (wd > base) in 39% delle celle
