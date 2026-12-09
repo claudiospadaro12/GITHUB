@@ -1,0 +1,45 @@
+# oro: 5550 giorni 2004-06-11..2026-11-18
+# eur: 1599 giorni 2014-11-03..2020-12-31
+oro M5 k1 m1 | n IS 1127 OOS 1454 HO 691 | PF netto IS 0.24 OOS 0.20 HO 0.57 | lordo IS 1.05 OOS 0.98 | costi x2 IS 0.03 OOS 0.03 | anni+ 0% | rango casuale IS 89 OOS 72
+oro M5 k1 m2 | n IS 1127 OOS 1454 HO 691 | PF netto IS 0.48 OOS 0.40 HO 0.72 | lordo IS 1.16 OOS 1.02 | costi x2 IS 0.19 OOS 0.15 | anni+ 0% | rango casuale IS 97 OOS 77
+oro M5 k2 m1 | n IS 1127 OOS 1454 HO 691 | PF netto IS 0.56 OOS 0.51 HO 0.73 | lordo IS 1.09 OOS 1.04 | costi x2 IS 0.25 OOS 0.21 | anni+ 0% | rango casuale IS 100 OOS 99
+oro M5 k2 m2 | n IS 1127 OOS 1454 HO 691 | PF netto IS 0.75 OOS 0.65 HO 0.85 | lordo IS 1.18 OOS 1.05 | costi x2 IS 0.49 OOS 0.41 | anni+ 10% | rango casuale IS 100 OOS 70
+oro M15 k1 m1 | n IS 829 OOS 1031 HO 480 | PF netto IS 0.49 OOS 0.46 HO 0.70 | lordo IS 1.08 OOS 1.10 | costi x2 IS 0.17 OOS 0.15 | anni+ 0% | rango casuale IS 100 OOS 100
+oro M15 k1 m2 | n IS 829 OOS 1031 HO 480 | PF netto IS 0.65 OOS 0.62 HO 0.75 | lordo IS 1.09 OOS 1.12 | costi x2 IS 0.39 OOS 0.35 | anni+ 5% | rango casuale IS 100 OOS 100
+oro M15 k2 m1 | n IS 829 OOS 1031 HO 480 | PF netto IS 0.75 OOS 0.77 HO 0.76 | lordo IS 1.09 OOS 1.18 | costi x2 IS 0.50 OOS 0.48 | anni+ 0% | rango casuale IS 100 OOS 100
+oro M15 k2 m2 | n IS 829 OOS 1031 HO 480 | PF netto IS 0.88 OOS 0.82 HO 0.86 | lordo IS 1.15 OOS 1.12 | costi x2 IS 0.67 OOS 0.61 | anni+ 29% | rango casuale IS 100 OOS 100
+eur M5 k1 m1 | n IS 389 OOS 360 HO 404 | PF netto IS 0.63 OOS 0.51 HO 0.39 | lordo IS 1.08 OOS 0.96 | costi x2 IS 0.34 OOS 0.24 | anni+ 0% | rango casuale IS 91 OOS 36
+eur M5 k1 m2 | n IS 389 OOS 360 HO 404 | PF netto IS 0.81 OOS 0.73 HO 0.59 | lordo IS 1.19 OOS 1.12 | costi x2 IS 0.57 OOS 0.49 | anni+ 14% | rango casuale IS 96 OOS 52
+eur M5 k2 m1 | n IS 389 OOS 360 HO 404 | PF netto IS 0.90 OOS 0.84 HO 0.69 | lordo IS 1.17 OOS 1.14 | costi x2 IS 0.68 OOS 0.61 | anni+ 14% | rango casuale IS 100 OOS 92
+eur M5 k2 m2 | n IS 389 OOS 360 HO 404 | PF netto IS 1.10 OOS 0.94 HO 0.78 | lordo IS 1.34 OOS 1.17 | costi x2 IS 0.91 OOS 0.77 | anni+ 43% | rango casuale IS 100 OOS 82
+eur M15 k1 m1 | n IS 283 OOS 243 HO 283 | PF netto IS 0.68 OOS 0.68 HO 0.55 | lordo IS 0.95 OOS 1.02 | costi x2 IS 0.48 OOS 0.44 | anni+ 0% | rango casuale IS 82 OOS 60
+eur M15 k1 m2 | n IS 283 OOS 243 HO 283 | PF netto IS 0.85 OOS 0.88 HO 0.67 | lordo IS 1.08 OOS 1.18 | costi x2 IS 0.68 OOS 0.67 | anni+ 0% | rango casuale IS 90 OOS 95
+eur M15 k2 m1 | n IS 283 OOS 243 HO 283 | PF netto IS 0.92 OOS 0.92 HO 0.74 | lordo IS 1.09 OOS 1.13 | costi x2 IS 0.78 OOS 0.75 | anni+ 0% | rango casuale IS 99 OOS 100
+eur M15 k2 m2 | n IS 283 OOS 243 HO 283 | PF netto IS 0.79 OOS 0.87 HO 0.71 | lordo IS 0.90 OOS 1.01 | costi x2 IS 0.70 OOS 0.75 | anni+ 0% | rango casuale IS 76 OOS 94
+
+### CANCELLI
+oro M5 k1 m1: NO cadute: PF_IS,PF_OOS,anni,costi2,rango,plateau
+oro M5 k1 m2: NO cadute: PF_IS,PF_OOS,anni,costi2,rango,plateau
+oro M5 k2 m1: NO cadute: PF_IS,PF_OOS,anni,costi2,plateau
+oro M5 k2 m2: NO cadute: PF_IS,PF_OOS,anni,costi2,rango,plateau
+oro M15 k1 m1: NO cadute: PF_IS,PF_OOS,anni,costi2,plateau
+oro M15 k1 m2: NO cadute: PF_IS,PF_OOS,anni,costi2,plateau
+oro M15 k2 m1: NO cadute: PF_IS,PF_OOS,anni,costi2,plateau
+oro M15 k2 m2: NO cadute: PF_IS,PF_OOS,anni,costi2,plateau
+eur M5 k1 m1: NO cadute: PF_IS,PF_OOS,anni,costi2,rango,plateau
+eur M5 k1 m2: NO cadute: PF_IS,PF_OOS,anni,costi2,rango,plateau
+eur M5 k2 m1: NO cadute: PF_IS,PF_OOS,anni,costi2,rango,plateau
+eur M5 k2 m2: NO cadute: PF_IS,PF_OOS,anni,costi2,rango,plateau
+eur M15 k1 m1: NO cadute: PF_IS,PF_OOS,anni,costi2,rango,plateau
+eur M15 k1 m2: NO cadute: PF_IS,PF_OOS,anni,costi2,rango,plateau
+eur M15 k2 m1: NO cadute: PF_IS,PF_OOS,anni,costi2,plateau
+eur M15 k2 m2: NO cadute: PF_IS,PF_OOS,anni,costi2,rango,plateau
+Celle candidate: 0 su 16
+
+### PREVISIONI
+P1 nessuna cella passa: GIUSTA
+P2 PF lordo (IS e OOS) tra 0,95 e 1,15 in tutte le celle: SBAGLIATA
+P3 almeno una cella EURUSD con PF IS >= 1,15 e OOS < 1,10: SBAGLIATA
+P4 oro: PF netto OOS < 1,0 in almeno 6 celle su 8: GIUSTA (8/8)
+P5 rango casuale mediano < 90: SBAGLIATA (96)
+P6 costi doppi portano < 1,0 almeno meta celle (IS o OOS): GIUSTA (16/16)
