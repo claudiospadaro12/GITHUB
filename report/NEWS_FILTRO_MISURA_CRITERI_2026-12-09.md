@@ -39,3 +39,32 @@ P1 la maggior parte delle celle e NEUTRA (>= 80%): 70%. P2 nessun filtro e MIGLI
 **Previsioni (prima dei numeri):** P1 PF cambia entro +-0,10 per almeno 3 EA su 4 con F3 modo E: 80%. P2 R totale perde tra 3% e 12% con F3-E in tutti gli EA: 65%. P3 nessun EA 'PIU CONVENIENTE' con F3-E: 80%. P4 il DD non scende oltre il caso (percentile < 95) per almeno 3 EA su 4: 70%. P5 F3L toglie piu operazioni di F3 per lo stesso EA solo in 1 caso su 4 o meno: 30%.
 
 **Correzione di metodo (stesso giorno, prima del risultato definitivo):** il primo giro includeva anche le operazioni precedenti al 03/01/2013, quando il calendario storico non esiste: li' il filtro non poteva togliere nulla e diluiva l'effetto (ClauBigben risultava dal 1993). Il test e rifatto sulle sole operazioni dal 03/01/2013, per tutti e 4 gli EA. Nessuna soglia cambiata.
+
+## AGGIUNTA 3 (09/12, scritta PRIMA dei risultati): GoldenArtu, piu anni, finestre diverse, piu celle
+
+**Perche:** nella misura del 09/12 solo GoldenArtu mostra un DD dimezzato col filtro NFP+IPC+FOMC (modo E: 19 operazioni tolte su 217, DD 5,2 -> 2,6 R, percentile 100, R -13,1%). Sospetto: un solo episodio. Claudio: "allarga il test dell'Artu con piu anni e finestre diverse". Nessuna integrazione nell'EA.
+
+**Dati:** simulatore Artu (`motore_breakout_d1_v2.py`, oro M1 FTMO 2004-06..2026-11, costo 0,35, gap realistico), orologio FTMO. Calendario storico solo dal 03/01/2013: per gli anni 2004-2012 si usa SOLO l'NFP con una REGOLA (venerdi che segue di 3 settimane la fine, sabato, della settimana che contiene il 12; ore 08:30 New York; ora UTC con ora legale USA). La regola e validata contro le date NFP del calendario 2013-2026 (percentuale di coincidenza dichiarata; sotto il 90% il test pre-2013 non si usa). IPC e FOMC pre-2013 NON disponibili: dichiarato.
+
+**Prove (tutte modo E = si tolgono le entrate in finestra; modo O non rilevante per un EA intraday che chiude entro il giorno, solo riportato per la cella di riferimento):**
+- T1 finestre, cella di riferimento (P3, filtro compressione, SL 1 ATR, TP 3R), dal 2013: A = F3 (come il 09/12: NFP 50/30, IPC 60/120, FOMC 60/30, conferenza 30/30), B = tutte le notizie USA High 15/15, C 30/30, D 60/60, E 120/120, F 240/240, G solo NFP 50/30, H solo IPC 60/120, I solo FOMC.
+- T2 anni, regola NFP: solo NFP con 50/30, 30/30, 60/60, 120/120 su 2004-2012, 2013-2026, tutto; cella di riferimento.
+- T3 celle: kind {N10, N20, P2, P3} x SL {1,0; 1,5} x TP {2R; 3R} = 16 celle (filtro compressione sempre), F3 dal 2013 e NFP-regola 50/30 su tutto il periodo.
+- T4 episodio: per la cella di riferimento F3-E: finestra del DD massimo di base, operazioni tolte dentro/fuori quella finestra, DD per blocchi di 3 anni (base contro filtrato), leave-one-out (DD togliendo UNA sola operazione fra quelle tolte).
+- Controllo casuale: 2.000 rimozioni di pari numero, percentile del PF e del DD (DD: quota di estrazioni con DD piu alto del filtrato).
+
+**Regola di verdetto (scritta prima, nessuna soglia cambiata):**
+- Una cella e "DD CONVENIENTE" se DD filtrato < base, percentile DD >= 95 e R totale non peggio di -15%.
+- "DD ROBUSTO" per Artu solo se TUTTE: (a) DD CONVENIENTE in >= 60% delle celle di T3 (F3); (b) DD CONVENIENTE nella cella di riferimento sia dal 2013 sia nei test pre-2013 NFP-regola (stesso segno del DD, perc >= 90 nel pre-2013 perche con meno operazioni tolte); (c) nel T4 nessun singolo episodio spiega > 50% della riduzione di DD (leave-one-out: nessuna singola operazione tolta riduce il DD di piu della meta della riduzione totale); (d) il costo in R resta <= 15% in A.
+- Altrimenti: "EPISODIO / NON ROBUSTO": nessuna integrazione, il filtro resta spento.
+- "PIU CONVENIENTE" sul PF: come regola del 09/12 (DeltaPF >= +0,10, R >= -15%, perc >= 95, entrambe le meta con segno +).
+
+**Previsioni (scritte prima):**
+- P1 (60%): il DD ridotto del 09/12 e spiegato da 1-2 operazioni tolte (leave-one-out: una sola operazione fa > 50% della riduzione).
+- P2 (65%): nel pre-2013 NFP-regola il percentile DD < 90 nella cella di riferimento.
+- P3 (65%): DD CONVENIENTE in meno del 40% delle 16 celle di T3.
+- P4 (70%): finestre larghe (120/120 e 240/240) costano R oltre -25% senza ridurre il DD con perc >= 95.
+- P5 (55%): la regola NFP combacia con il calendario >= 90% dei mesi 2013-2026.
+- Verdetto atteso: EPISODIO / NON ROBUSTO (70%).
+
+**Limiti dichiarati prima:** poche operazioni tolte in ogni cella (potenza bassa); il vantaggio vero dell'evitare le news (slippage, gap, allargamento dello spread) non e misurabile in un simulatore a 1 minuto con stop esatto; le celle di T3 sono varianti dello stesso motore (non indipendenti); Artu 2004-2012 con spread 0 nei dati FTMO (costo fisso 0,35); la regola FTMO sulle news in challenge/funded NON e verificata.
