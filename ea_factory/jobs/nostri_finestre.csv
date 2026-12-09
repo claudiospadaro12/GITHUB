@@ -1,0 +1,13 @@
+name;expert;symbol;period;from;to;model;deposit;inputs
+NF_ZOE_A;EAF\GoldenZoe_H4.ex5;XAUUSD;H4;2013.01.01;2015.12.31;1;80000;InpRiskPercent=0.5|InpFridayClose=true|InpFridayCloseHour=20|InpFridayReentry=1|InpMagic=972321
+NF_ARTU_A;GoldenArtu.ex5;XAUUSD;H1;2013.01.01;2015.12.31;1;80000;InpLotMode=1|InpRiskPercent=0.9|InpFridayCloseHour=20|InpFridayCloseMin=30|InpFridayNoEntryHour=19|InpFridayNoEntryMin=30|InpMagic=974311
+NF_BIGB_A;EAF\EAF_RSIPB_GBPUSD_H.ex5;GBPUSD;H4;2013.01.01;2015.12.31;1;80000;InpShRiskPct=0.5|InpShDailyDDPct=99|InpShTotalDDPct=99|InpShFridayCloseHr=19
+NF_ICHI_A;Gold_Ichimoku_TK_ATR_EA.ex5;XAUUSD;H1;2013.01.01;2015.12.31;1;80000;InpRiskPercent=0.15|InpUsaGuardian=false|InpFridayCloseHour=20|InpFridayCloseMin=30|InpFridayNoEntryHour=19|InpFridayNoEntryMin=30|InpMagic=979101
+NF_ZOE_B;EAF\GoldenZoe_H4.ex5;XAUUSD;H4;2020.01.01;2026.11.01;1;80000;InpRiskPercent=0.5|InpFridayClose=true|InpFridayCloseHour=20|InpFridayReentry=1|InpMagic=972321
+NF_ARTU_B;GoldenArtu.ex5;XAUUSD;H1;2020.01.01;2026.11.01;1;80000;InpLotMode=1|InpRiskPercent=0.9|InpFridayCloseHour=20|InpFridayCloseMin=30|InpFridayNoEntryHour=19|InpFridayNoEntryMin=30|InpMagic=974311
+NF_BIGB_B;EAF\EAF_RSIPB_GBPUSD_H.ex5;GBPUSD;H4;2020.01.01;2026.11.01;1;80000;InpShRiskPct=0.5|InpShDailyDDPct=99|InpShTotalDDPct=99|InpShFridayCloseHr=19
+NF_ICHI_B;Gold_Ichimoku_TK_ATR_EA.ex5;XAUUSD;H1;2020.01.01;2026.11.01;1;80000;InpRiskPercent=0.15|InpUsaGuardian=false|InpFridayCloseHour=20|InpFridayCloseMin=30|InpFridayNoEntryHour=19|InpFridayNoEntryMin=30|InpMagic=979101
+NF_ZOE_T;EAF\GoldenZoe_H4.ex5;XAUUSD;H4;2025.01.01;2026.11.01;4;80000;InpRiskPercent=0.5|InpFridayClose=true|InpFridayCloseHour=20|InpFridayReentry=1|InpMagic=972321
+NF_ARTU_T;GoldenArtu.ex5;XAUUSD;H1;2025.01.01;2026.11.01;4;80000;InpLotMode=1|InpRiskPercent=0.9|InpFridayCloseHour=20|InpFridayCloseMin=30|InpFridayNoEntryHour=19|InpFridayNoEntryMin=30|InpMagic=974311
+NF_BIGB_T;EAF\EAF_RSIPB_GBPUSD_H.ex5;GBPUSD;H4;2025.01.01;2026.11.01;4;80000;InpShRiskPct=0.5|InpShDailyDDPct=99|InpShTotalDDPct=99|InpShFridayCloseHr=19
+NF_ICHI_T;Gold_Ichimoku_TK_ATR_EA.ex5;XAUUSD;H1;2025.01.01;2026.11.01;4;80000;InpRiskPercent=0.15|InpUsaGuardian=false|InpFridayCloseHour=20|InpFridayCloseMin=30|InpFridayNoEntryHour=19|InpFridayNoEntryMin=30|InpMagic=979101
