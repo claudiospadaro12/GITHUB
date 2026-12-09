@@ -1,0 +1,9 @@
+set;tf;ddP;ddM;ddA;G1;pfMA;pfMB;G2;wk_tot;wk_nofest;G3;tickPF;tickOp;G5;wdALTO;costoPF_A;costoPF_B;costoNet_B;lot;PASS
+ArtuGolden;D1;1.08;1.08;1.09;True;1.93;1.89;True;1;0;True;2.18;73;True;-4.2343125;-0.025;-0.05;-0.108;0.46;True
+GoldNewC;D1;1.01;1.01;1.02;True;1.53;2.13;True;3;0;True;3.26;81;True;-3.4113875;-0.05;0.054;0.019;0.38;True
+StefyGold;H1;0.87;0.85;0.85;True;1.39;1.7;True;1;0;True;2.53;202;True;-3.1592125000000006;-0.061;-0.05;-0.085;0.45;True
+LiveportD;D1;1.01;0.99;1.0;True;1.53;2.19;True;1;0;True;2.76;77;True;-3.8228;-0.019;-0.084;-0.145;0.45;True
+MaxGold;H1;1.01;1.01;1.0;True;1.28;1.81;True;1;0;True;2.34;222;True;-2.0246999999999997;-0.015;-0.062;-0.085;0.2;True
+ClauOro;D1;0.98;1.03;1.03;True;1.58;1.41;True;0;0;True;1.91;118;True;-3.7083375000000003;-0.042;-0.021;-0.083;0.43;True
+GoldReap05;H1;0.86;0.86;0.84;True;1.1;2.0;False;1;0;True;1.97;208;True;-2.6640375;-0.043;-0.038;-0.053;0.36;False
+DtpMain;D1;1.06;1.06;1.05;True;1.67;1.93;True;0;0;True;2.76;90;True;-4.0679875;-0.04;-0.054;-0.09;0.78;True
