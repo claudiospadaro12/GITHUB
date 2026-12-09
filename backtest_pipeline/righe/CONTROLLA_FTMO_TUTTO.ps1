@@ -1,4 +1,4 @@
-# MARCATORE_CONTROLLA_FTMO_TUTTO_v1
+# MARCATORE_CONTROLLA_FTMO_TUTTO_v2
 # SOLA LETTURA. CONTROLLO COMPLETO: input di tutti gli EA contro i preset, FestiviGuard (liste magic che coprono la flotta, calendario), Guardian vivo nel giornale, licenze UBS, opzioni del terminale. Legge i modelli .tpl scritti dallo script ABTG_DumpCharts (un file per grafico, con EA e input attuali) e confronta ogni EA con il suo preset in MQL5\Presets: Zoe, Artu, ClauBigben, GoldichiClau, Guardian, GoldenEmily (motore UBS su XAUUSD), YenZoe (USDJPY), DowCla (US30.cash). Non tocca ordini, grafici ne file del terminale.
 $ErrorActionPreference='Continue'
 $DATI=$env:FTMO_DATI; if(-not $DATI){ $DATI=Join-Path $env:APPDATA 'MetaQuotes\Terminal\59EF0F89033F6F9CFF5584BD0E143756' }
@@ -21,9 +21,13 @@ $MAP=@(
  @{ea='ClauBigben';set='3_ClauBigben_FTMO_rischio0.5.set'},
  @{ea='GoldichiClau';set='4_GoldichiClau_FTMO_rischio0.15.set'},
  @{ea='ABTG_Guardian_v118';set='5_Guardian_v118_FTMO.set'},
- @{ea='Ultimate_Breakout';sim='XAUUSD';set='6_GoldenEmily_MEDIO_FTMO.set'},
- @{ea='Ultimate_Breakout';sim='USDJPY';set='7_YenZoe_MEDIO_FTMO.set'},
- @{ea='Ultimate_Breakout';sim='US30.cash';set='8_DowCla_MEDIO_FTMO.set'})
+ @{ea='Ultimate_Breakout';sim='XAUUSD';mg='982062';set='6_GoldenEmily_MEDIO_FTMO.set'},
+ @{ea='Ultimate_Breakout';sim='USDJPY';mg='983012';set='7_YenZoe_MEDIO_FTMO.set'},
+ @{ea='Ultimate_Breakout';sim='US30.cash';mg='984012';set='8_DowCla_MEDIO_FTMO.set'},
+ @{ea='Ultimate_Breakout';sim='XAUUSD';mg='992031';set='9_StefyGold_PROP_FTMO.set'},
+ @{ea='Ultimate_Breakout';sim='XAUUSD';mg='992032';set='10_StefyGold_MEDIO_FTMO.set'},
+ @{ea='Ultimate_Breakout';sim='US100.cash';mg='985011';set='11_NasLory_PROP_FTMO.set'},
+ @{ea='Ultimate_Breakout';sim='US100.cash';mg='985012';set='12_NasLory_MEDIO_FTMO.set'})
 $trovati=@(); $ch=@()
 foreach($riga in ($righe | Select-Object -Skip 1)){ $f=$riga -split ';'; if($f.Count -lt 6){ continue }
   $tp=$null; foreach($d in $dirT){ $c=Join-Path $d $f[4]; if(Test-Path -LiteralPath $c){ $tp=$c; break } }
@@ -38,11 +42,12 @@ Dire '' White
 Dire ('GRAFICI LETTI: ' + $ch.Count) Cyan
 foreach($c in $ch){ if($c.Ea -eq ''){ Dire ('  ' + $c.Sim.PadRight(10) + $c.Tf.PadRight(12) + ' nessun EA attaccato') Gray } else { Dire ('  ' + $c.Sim.PadRight(10) + $c.Tf.PadRight(12) + $c.Ea + '  (' + $c.N + ' input letti)') Gray } }
 Dire '' White
-$nOk=0
+$nOk=0; $nTrov=0
 foreach($m in $MAP){
-  $cand=@($ch | Where-Object { $_.Ea -like ($m.ea + '*') -and ((-not $m.sim) -or $_.Sim -like ($m.sim + '*')) })
+  $cand=@($ch | Where-Object { $_.Ea -like ($m.ea + '*') -and ((-not $m.sim) -or $_.Sim -like ($m.sim + '*')) -and ((-not $m.mg) -or ([string]$_.Inp['EA_MagicNumber'] -eq $m.mg)) })
   $et=$m.set; Dire ('--- ' + $et) Cyan
-  if($cand.Count -eq 0){ Dire ('  NON TROVATO sui grafici: ' + $m.ea + $(if($m.sim){' su ' + $m.sim}else{''})) Yellow; continue }
+  if($cand.Count -eq 0){ Dire ('  NON TROVATO sui grafici: ' + $m.ea + $(if($m.sim){' su ' + $m.sim}else{''}) + $(if($m.mg){' magic ' + $m.mg}else{''}) + '  (normale se non lo hai caricato)') Yellow; continue }
+  $nTrov++
   if($cand.Count -gt 1){ Dire ('  ATTENZIONE: ' + $cand.Count + ' grafici con questo EA/simbolo') Red }
   $c=$cand[0]; $pS=Join-Path $DATI ('MQL5\Presets\' + $m.set)
   if(-not (Test-Path -LiteralPath $pS)){ Dire ('  preset ' + $m.set + ' non trovato in MQL5\Presets') Yellow; continue }
@@ -59,7 +64,7 @@ Dire '' White
 Dire '=== FESTIVIGUARD ===' Cyan
 function Espandi($txt){ $o=New-Object System.Collections.Generic.List[long]; foreach($p in ($txt -split ',')){ $p=$p.Trim(); if($p -match '^(\d+)-(\d+)$'){ for($q=[long]$matches[1];$q -le [long]$matches[2];$q++){ $o.Add($q) } } elseif($p -match '^\d+$'){ $o.Add([long]$p) } }; return ,$o }
 $fg=@($ch | Where-Object { $_.Ea -like 'ABTG_FestiviGuard*' })
-$flotta=@{972321='GoldenZoe';974311='GoldenArtu';976302='ClauBigben';979101='GoldichiClau';982062='GoldenEmily';983012='YenZoe';984012='DowCla'}
+$flotta=@{972321='GoldenZoe';974311='GoldenArtu';976302='ClauBigben';979101='GoldichiClau';982062='GoldenEmily';983012='YenZoe';984012='DowCla';985011='NasLory PROP';985012='NasLory MEDIO';992031='StefyGold PROP';992032='StefyGold MEDIO'}
 if($fg.Count -eq 0){ Dire '  NON TROVATO sui grafici (FestiviGuard non attaccato, o fotografia vecchia)' Yellow }
 else { $f0=$fg[0]; Dire ('  FestiviGuard su ' + $f0.Sim + ' ' + $f0.Tf + '  (' + $f0.N + ' input)') Green
   if($fg.Count -gt 1){ Dire ('  ATTENZIONE: ' + $fg.Count + ' grafici con FestiviGuard') Red }
@@ -88,7 +93,7 @@ Dire '=== OPZIONI DEL TERMINALE ===' Cyan
 $ini2=Join-Path $DATI 'config\common.ini'
 if(Test-Path -LiteralPath $ini2){ $sz=''; foreach($ln in ((Leggi $ini2) -split "`r?`n")){ $tt=$ln.Trim(); if($tt.StartsWith('[')){ $sz=$tt; continue }; if(($sz -eq '[Charts]' -and $tt -like 'MaxBars=*') -or ($sz -eq '[Experts]' -and ($tt -like 'Enabled=*' -or $tt -like 'WebRequest=*'))){ Dire ('  ' + $sz + ' ' + $tt) Gray } } }
 Dire '' White
-Dire ('RIEPILOGO: ' + $nOk + ' EA su 8 con tutti gli input uguali al preset') Cyan
+Dire ('RIEPILOGO: ' + $nOk + ' EA su ' + $nTrov + ' trovati sui grafici con tutti gli input uguali al preset (i set non caricati sono saltati)') Cyan
 $od=Join-Path ([Environment]::GetFolderPath('Desktop')) 'ABTG_RISULTATI'; New-Item -ItemType Directory -Force -Path $od | Out-Null
 $out=Join-Path $od ('FTMO_TUTTO_' + (Get-Date).ToString('yyyyMMdd_HHmm') + '.txt'); Set-Content -LiteralPath $out -Value $R -Encoding UTF8
 Write-Host ''
