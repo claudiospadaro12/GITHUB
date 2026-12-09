@@ -1,0 +1,75 @@
+# oro: 5550 giorni 2004-06-11..2026-11-18
+# eur: 1599 giorni 2014-11-03..2020-12-31
+# nas: 4051 giorni 2010-11-15..2026-07-31
+# spx: 4051 giorni 2010-11-15..2026-07-31
+# dow: 1784 giorni 2020-01-01..2026-11-20
+### oro M5  eventi 7367 (giorni 3275), controllo barre 113416
+  + 30min: media +0.247 ATR t +9.2 (giorni 3275) | controllo +0.186 | meta1 +0.328 t +6.8 (ctrl +0.217) | meta2 +0.190 t +6.2 (ctrl +0.163)
+  + 60min: media +0.350 ATR t +8.8 (giorni 3275) | controllo +0.273 | meta1 +0.464 t +6.6 (ctrl +0.301) | meta2 +0.271 t +5.8 (ctrl +0.254)
+  +120min: media +0.417 ATR t +7.2 (giorni 3275) | controllo +0.405 | meta1 +0.463 t +4.6 (ctrl +0.458) | meta2 +0.386 t +5.5 (ctrl +0.367)
+  +240min: media +0.448 ATR t +5.1 (giorni 3275) | controllo +0.438 | meta1 +0.424 t +2.7 (ctrl +0.509) | meta2 +0.464 t +4.6 (ctrl +0.388)
+  primo bordo entro 240min: a favore 43.3% contro 41.1% nessuno 15.5% (n 7362) | controllo 50.1% / 32.8% / 17.0%
+  CANCELLO (60 min, t>=3 in entrambe le meta, > controllo +0,05, rottura a favore +5pt): NO
+### eur M5  eventi 2473 (giorni 1153), controllo barre 31479
+  + 30min: media +0.218 ATR t +3.8 (giorni 1153) | controllo +0.149 | meta1 +0.232 t +3.0 (ctrl +0.205) | meta2 +0.205 t +2.5 (ctrl +0.093)
+  + 60min: media +0.402 ATR t +4.7 (giorni 1153) | controllo +0.202 | meta1 +0.455 t +4.0 (ctrl +0.252) | meta2 +0.353 t +2.8 (ctrl +0.153)
+  +120min: media +0.472 ATR t +4.0 (giorni 1153) | controllo +0.181 | meta1 +0.472 t +2.9 (ctrl +0.250) | meta2 +0.472 t +2.8 (ctrl +0.113)
+  +240min: media +0.444 ATR t +2.9 (giorni 1153) | controllo +0.163 | meta1 +0.242 t +1.1 (ctrl +0.160) | meta2 +0.634 t +2.9 (ctrl +0.165)
+  primo bordo entro 240min: a favore 49.3% contro 44.9% nessuno 5.8% (n 2473) | controllo 55.6% / 37.4% / 6.9%
+  CANCELLO (60 min, t>=3 in entrambe le meta, > controllo +0,05, rottura a favore +5pt): NO
+### nas M5  eventi 2198 (giorni 1470), controllo barre 29416
+  + 30min: media +0.082 ATR t +1.4 (giorni 1470) | controllo +0.063 | meta1 +0.045 t +0.6 (ctrl +0.058) | meta2 +0.120 t +1.5 (ctrl +0.069)
+  + 60min: media +0.180 ATR t +2.3 (giorni 1470) | controllo +0.072 | meta1 +0.129 t +1.2 (ctrl +0.098) | meta2 +0.233 t +2.0 (ctrl +0.045)
+  +120min: media +0.243 ATR t +2.3 (giorni 1470) | controllo +0.051 | meta1 +0.174 t +1.3 (ctrl +0.080) | meta2 +0.315 t +1.9 (ctrl +0.021)
+  +240min: media +0.205 ATR t +1.3 (giorni 1230) | controllo +0.062 | meta1 +0.150 t +0.7 (ctrl +0.042) | meta2 +0.262 t +1.1 (ctrl +0.082)
+  primo bordo entro 240min: a favore 51.0% contro 43.1% nessuno 5.0% (n 2177) | controllo 52.1% / 40.5% / 6.9%
+  CANCELLO (60 min, t>=3 in entrambe le meta, > controllo +0,05, rottura a favore +5pt): NO
+### spx M5  eventi 1659 (giorni 1064), controllo barre 23932
+  + 30min: media +0.138 ATR t +2.4 (giorni 1064) | controllo -0.030 | meta1 +0.033 t +0.3 (ctrl -0.095) | meta2 +0.180 t +2.5 (ctrl -0.003)
+  + 60min: media +0.225 ATR t +2.7 (giorni 1064) | controllo +0.010 | meta1 +0.055 t +0.4 (ctrl -0.070) | meta2 +0.294 t +2.8 (ctrl +0.043)
+  +120min: media +0.237 ATR t +2.1 (giorni 1064) | controllo +0.009 | meta1 -0.050 t -0.3 (ctrl -0.061) | meta2 +0.353 t +2.6 (ctrl +0.039)
+  +240min: media +0.439 ATR t +2.6 (giorni 851) | controllo +0.120 | meta1 -0.200 t -0.7 (ctrl +0.003) | meta2 +0.685 t +3.4 (ctrl +0.169)
+  primo bordo entro 240min: a favore 47.7% contro 45.3% nessuno 6.9% (n 1658) | controllo 49.1% / 42.3% / 8.4%
+  CANCELLO (60 min, t>=3 in entrambe le meta, > controllo +0,05, rottura a favore +5pt): NO
+### dow M5  eventi 891 (giorni 602), controllo barre 11817
+  + 30min: media +0.254 ATR t +3.0 (giorni 602) | controllo +0.058 | meta1 +0.248 t +2.2 (ctrl +0.057) | meta2 +0.260 t +2.0 (ctrl +0.059)
+  + 60min: media +0.311 ATR t +2.8 (giorni 602) | controllo +0.115 | meta1 +0.258 t +1.8 (ctrl +0.097) | meta2 +0.371 t +2.3 (ctrl +0.135)
+  +120min: media +0.359 ATR t +2.5 (giorni 602) | controllo +0.208 | meta1 +0.192 t +1.1 (ctrl +0.080) | meta2 +0.548 t +2.5 (ctrl +0.342)
+  +240min: media +0.426 ATR t +2.1 (giorni 504) | controllo +0.289 | meta1 +0.151 t +0.5 (ctrl +0.034) | meta2 +0.722 t +2.4 (ctrl +0.567)
+  primo bordo entro 240min: a favore 48.7% contro 43.5% nessuno 7.0% (n 884) | controllo 49.3% / 42.0% / 8.3%
+  CANCELLO (60 min, t>=3 in entrambe le meta, > controllo +0,05, rottura a favore +5pt): NO
+### oro M15  eventi 3219 (giorni 2342), controllo barre 36680
+  + 30min: media +0.157 ATR t +6.9 (giorni 2342) | controllo +0.218 | meta1 +0.175 t +4.7 (ctrl +0.244) | meta2 +0.143 t +5.0 (ctrl +0.199)
+  + 60min: media +0.225 ATR t +7.0 (giorni 2342) | controllo +0.347 | meta1 +0.284 t +5.1 (ctrl +0.371) | meta2 +0.183 t +4.9 (ctrl +0.330)
+  +120min: media +0.300 ATR t +6.6 (giorni 2342) | controllo +0.475 | meta1 +0.358 t +4.3 (ctrl +0.505) | meta2 +0.259 t +5.1 (ctrl +0.454)
+  +240min: media +0.363 ATR t +5.0 (giorni 2342) | controllo +0.524 | meta1 +0.443 t +3.3 (ctrl +0.599) | meta2 +0.307 t +3.9 (ctrl +0.470)
+  primo bordo entro 240min: a favore 52.5% contro 29.4% nessuno 17.8% (n 3210) | controllo 60.7% / 22.2% / 16.8%
+  CANCELLO (60 min, t>=3 in entrambe le meta, > controllo +0,05, rottura a favore +5pt): NO
+### eur M15  eventi 1097 (giorni 809), controllo barre 10118
+  + 30min: media +0.150 ATR t +3.2 (giorni 809) | controllo +0.144 | meta1 +0.162 t +2.5 (ctrl +0.185) | meta2 +0.137 t +2.0 (ctrl +0.105)
+  + 60min: media +0.144 ATR t +2.0 (giorni 809) | controllo +0.229 | meta1 +0.146 t +1.4 (ctrl +0.318) | meta2 +0.142 t +1.4 (ctrl +0.142)
+  +120min: media +0.118 ATR t +1.2 (giorni 809) | controllo +0.352 | meta1 +0.129 t +0.9 (ctrl +0.506) | meta2 +0.107 t +0.8 (ctrl +0.203)
+  +240min: media +0.238 ATR t +1.7 (giorni 809) | controllo +0.286 | meta1 +0.452 t +2.3 (ctrl +0.532) | meta2 +0.022 t +0.1 (ctrl +0.047)
+  primo bordo entro 240min: a favore 62.9% contro 31.0% nessuno 5.7% (n 1092) | controllo 63.6% / 28.9% / 7.1%
+  CANCELLO (60 min, t>=3 in entrambe le meta, > controllo +0,05, rottura a favore +5pt): NO
+### nas M15  eventi 1108 (giorni 1001), controllo barre 9351
+  + 30min: media +0.102 ATR t +2.2 (giorni 1001) | controllo +0.045 | meta1 +0.114 t +1.7 (ctrl +0.038) | meta2 +0.090 t +1.4 (ctrl +0.052)
+  + 60min: media +0.208 ATR t +3.2 (giorni 1001) | controllo +0.040 | meta1 +0.215 t +2.5 (ctrl +0.070) | meta2 +0.202 t +2.0 (ctrl +0.009)
+  +120min: media +0.123 ATR t +1.4 (giorni 1001) | controllo +0.027 | meta1 +0.082 t +0.7 (ctrl +0.062) | meta2 +0.165 t +1.3 (ctrl -0.009)
+  +240min: media +0.212 ATR t +1.7 (giorni 777) | controllo -0.071 | meta1 +0.083 t +0.5 (ctrl -0.122) | meta2 +0.351 t +1.9 (ctrl -0.019)
+  primo bordo entro 240min: a favore 53.2% contro 38.4% nessuno 4.3% (n 1063) | controllo 51.4% / 38.3% / 7.5%
+  CANCELLO (60 min, t>=3 in entrambe le meta, > controllo +0,05, rottura a favore +5pt): NO
+### spx M15  eventi 879 (giorni 748), controllo barre 7589
+  + 30min: media +0.016 ATR t +0.3 (giorni 748) | controllo +0.074 | meta1 -0.037 t -0.4 (ctrl +0.058) | meta2 +0.040 t +0.6 (ctrl +0.080)
+  + 60min: media +0.134 ATR t +1.9 (giorni 748) | controllo +0.086 | meta1 +0.182 t +1.5 (ctrl +0.068) | meta2 +0.111 t +1.2 (ctrl +0.093)
+  +120min: media +0.145 ATR t +1.6 (giorni 748) | controllo +0.100 | meta1 +0.031 t +0.2 (ctrl +0.012) | meta2 +0.198 t +1.8 (ctrl +0.137)
+  +240min: media +0.250 ATR t +1.7 (giorni 576) | controllo +0.048 | meta1 -0.159 t -0.7 (ctrl +0.007) | meta2 +0.450 t +2.4 (ctrl +0.066)
+  primo bordo entro 240min: a favore 49.0% contro 43.5% nessuno 6.0% (n 866) | controllo 52.3% / 37.0% / 9.0%
+  CANCELLO (60 min, t>=3 in entrambe le meta, > controllo +0,05, rottura a favore +5pt): NO
+### dow M15  eventi 436 (giorni 380), controllo barre 3767
+  + 30min: media -0.025 ATR t -0.4 (giorni 380) | controllo +0.077 | meta1 +0.015 t +0.2 (ctrl +0.129) | meta2 -0.072 t -0.7 (ctrl +0.019)
+  + 60min: media -0.048 ATR t -0.6 (giorni 380) | controllo +0.116 | meta1 -0.017 t -0.1 (ctrl +0.167) | meta2 -0.085 t -0.7 (ctrl +0.060)
+  +120min: media -0.056 ATR t -0.5 (giorni 380) | controllo +0.179 | meta1 -0.085 t -0.6 (ctrl +0.256) | meta2 -0.021 t -0.1 (ctrl +0.094)
+  +240min: media -0.104 ATR t -0.5 (giorni 283) | controllo +0.246 | meta1 -0.177 t -0.8 (ctrl +0.299) | meta2 -0.010 t -0.0 (ctrl +0.186)
+  primo bordo entro 240min: a favore 49.5% contro 43.3% nessuno 4.8% (n 426) | controllo 52.2% / 36.5% / 9.1%
+  CANCELLO (60 min, t>=3 in entrambe le meta, > controllo +0,05, rottura a favore +5pt): NO
