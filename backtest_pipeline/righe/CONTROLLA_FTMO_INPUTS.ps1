@@ -1,4 +1,4 @@
-# MARCATORE_CONTROLLA_FTMO_INPUTS_v1
+# MARCATORE_CONTROLLA_FTMO_INPUTS_v2
 # SOLA LETTURA. Legge i modelli .tpl scritti dallo script ABTG_DumpCharts (un file per grafico, con EA e input attuali) e confronta ogni EA con il suo preset in MQL5\Presets: Zoe, Artu, ClauBigben, GoldichiClau, Guardian, GoldenEmily (motore UBS su XAUUSD), YenZoe (USDJPY), DowCla (US30.cash). Non tocca ordini, grafici ne file del terminale.
 $ErrorActionPreference='Continue'
 $DATI=$env:FTMO_DATI; if(-not $DATI){ $DATI=Join-Path $env:APPDATA 'MetaQuotes\Terminal\59EF0F89033F6F9CFF5584BD0E143756' }
@@ -23,7 +23,7 @@ $MAP=@(
  @{ea='Ultimate_Breakout';sim='USDJPY';set='7_YenZoe_MEDIO_FTMO.set'},
  @{ea='Ultimate_Breakout';sim='US30.cash';set='8_DowCla_MEDIO_FTMO.set'})
 $trovati=@(); $ch=@()
-foreach($r in ($righe | Select-Object -Skip 1)){ $f=$r -split ';'; if($f.Count -lt 6){ continue }
+foreach($riga in ($righe | Select-Object -Skip 1)){ $f=$riga -split ';'; if($f.Count -lt 6){ continue }
   $tp=$null; foreach($d in $dirT){ $c=Join-Path $d $f[4]; if(Test-Path -LiteralPath $c){ $tp=$c; break } }
   if(-not $tp){ Dire ('  grafico ' + $f[2] + ' ' + $f[3] + ': file ' + $f[4] + ' NON trovato (esito script ' + $f[5] + ')') Yellow; continue }
   $tx=Leggi $tp; $inE=$false; $inI=$false; $nm=''; $inp=@{}
