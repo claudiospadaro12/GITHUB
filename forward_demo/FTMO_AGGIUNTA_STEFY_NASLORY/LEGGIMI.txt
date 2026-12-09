@@ -1,0 +1,5 @@
+Aggiunta alla riga 4 (09/12/2026): StefyGold (oro H1, magic 992031/992032) e NasLory (Nasdaq H1, magic 985011/985012). Orari in ORA SERVER FTMO, venerdi 21:30.
+StefyGold: XAUUSD, lotti PROP 0,23 / MEDIO 0,45 (identici al tester; oro = contratto 100 su BCM e FTMO, verificato oggi sul report FTMO: 0,33 lotti, 0,59 USD x 33 oz = 19,5 USD = 17,77 EUR).
+NasLory: simbolo US100.cash (corretto da USTEC), lotti PROP 2,1 / MEDIO 4,2 come nel tester. PRIMA di caricarlo serve il contratto di US100.cash (Specifiche): nel tester il profitto e 0,86 EUR per punto per lotto (contratto 1) e il lotto reale e ~1,0 x StartLots a ~28.800. Se US100.cash ha contratto 1 il lotto e quello del set; se ha contratto diverso, si ricalcola (errore DowCla 08/12: 10x).
+FestiviGuard: aggiungere 992031-992033 a InpMagicOro (default nel sorgente aggiornato, ma l'EA sul VPS e quello compilato prima: modifica a mano l'input).
+Nessun set ALTO. NON provati sul feed FTMO.

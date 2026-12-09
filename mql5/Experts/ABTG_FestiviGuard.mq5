@@ -14,7 +14,7 @@
 #include <Trade\Trade.mqh>
 
 input string InpCalendario    = "abtg_festivi_calendario.csv"; // file in Common\Files
-input string InpMagicOro      = "972321-972323,974311,979101,982011-982063,984011-984013,985011-985013"; // magic dell'ambito ORO (liste e intervalli)
+input string InpMagicOro      = "972321-972323,974311,979101,982011-982063,984011-984013,985011-985013,992011-992083"; // magic dell'ambito ORO (liste e intervalli)
 input string InpMagicTutti    = "976302,983011-983013";         // magic aggiuntivi dell'ambito TUTTI (forex): ClauBigben, YenZoe
 input bool   InpTocca_Manuali = false;                          // true = chiude anche le posizioni senza magic (manuali)
 input int    InpSecondi       = 5;                              // controllo ogni N secondi
