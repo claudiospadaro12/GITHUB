@@ -1,0 +1,101 @@
+### Validazione regola NFP 2013-2026: calendario 166 date NFP, regola 167, coincidenti (stesso giorno) 149 = 89.8% del calendario; solo regola: [datetime.date(2013, 10, 4), datetime.date(2013, 11, 1), datetime.date(2014, 1, 3), datetime.date(2014, 7, 4), datetime.date(2015, 1, 2), datetime.date(2015, 7, 3), datetime.date(2016, 1, 1), datetime.date(2020, 1, 3)]; solo calendario: [datetime.date(2013, 10, 22), datetime.date(2013, 11, 8), datetime.date(2014, 1, 10), datetime.date(2014, 7, 3), datetime.date(2015, 1, 9), datetime.date(2015, 7, 2), datetime.date(2016, 1, 8), datetime.date(2020, 1, 10)]
+
+### Cella di riferimento P3/filtro/SL1/TP3: 346 operazioni tutto il periodo (2004-09-28..2026-11-16), 217 dal 2013, PF 1.84 dal 2013, 1.95 tutto, DD 5.2 R
+
+### T1 finestre, cella di riferimento, dal 2013, modo E
+  A F3 (NFP50/30 IPC60/120 FOMC60/30 PC30/30) n 217 tolte  19 ( 8.8%) | PF 1.84 -> 1.83 (perc  49) | R -13.1% | DD 5.2 -> 2.6 (perc 100) DD CONV
+  B tutte USA High 15/15             n 217 tolte  13 ( 6.0%) | PF 1.84 -> 1.82 (perc  40) | R -11.9% | DD 5.2 -> 3.6 (perc  98) DD CONV
+  C tutte USA High 30/30             n 217 tolte  15 ( 6.9%) | PF 1.84 -> 1.79 (perc  26) | R -15.0% | DD 5.2 -> 3.6 (perc  97) 
+  D tutte USA High 60/60             n 217 tolte  18 ( 8.3%) | PF 1.84 -> 1.86 (perc  58) | R -11.0% | DD 5.2 -> 2.6 (perc 100) DD CONV
+  E tutte USA High 120/120           n 217 tolte  23 (10.6%) | PF 1.84 -> 1.84 (perc  51) | R -13.7% | DD 5.2 -> 2.6 (perc 100) DD CONV
+  F tutte USA High 240/240           n 217 tolte  28 (12.9%) | PF 1.84 -> 1.95 (perc  83) | R  -8.9% | DD 5.2 -> 2.6 (perc  99) DD CONV
+  G solo NFP 50/30                   n 217 tolte   9 ( 4.1%) | PF 1.84 -> 1.83 (perc  46) | R  -6.8% | DD 5.2 -> 4.6 (perc  83) 
+  H solo IPC 60/120                  n 217 tolte   6 ( 2.8%) | PF 1.84 -> 1.87 (perc  71) | R  -2.2% | DD 5.2 -> 3.2 (perc 100) DD CONV
+  I solo FOMC 60/30+PC 30/30         n 217 tolte   4 ( 1.8%) | PF 1.84 -> 1.81 (perc  28) | R  -4.2% | DD 5.2 -> 5.2 (perc   2) 
+
+### T2 anni, regola NFP (calendario assente prima del 2013), cella di riferimento, modo E
+  NFP-regola 50/30 2004-2012         n 129 tolte   2 ( 1.6%) | PF 2.20 -> 2.12 (perc   6) | R  -7.1% | DD 2.8 -> 2.8 (perc   4) 
+  NFP-regola 50/30 2013-2026         n 217 tolte   8 ( 3.7%) | PF 1.84 -> 1.84 (perc  55) | R  -5.3% | DD 5.2 -> 4.6 (perc  87) 
+  NFP-regola 50/30 tutto             n 346 tolte  10 ( 2.9%) | PF 1.95 -> 1.93 (perc  36) | R  -6.0% | DD 5.2 -> 4.6 (perc  88) 
+  NFP-regola 30/30 2004-2012         n 129 tolte   1 ( 0.8%) | PF 2.20 -> 2.12 (perc   2) | R  -6.9% | DD 2.8 -> 2.8 (perc   2) 
+  NFP-regola 30/30 2013-2026         n 217 tolte   8 ( 3.7%) | PF 1.84 -> 1.84 (perc  59) | R  -5.3% | DD 5.2 -> 4.6 (perc  86) 
+  NFP-regola 30/30 tutto             n 346 tolte   9 ( 2.6%) | PF 1.95 -> 1.93 (perc  36) | R  -5.9% | DD 5.2 -> 4.6 (perc  90) 
+  NFP-regola 60/60 2004-2012         n 129 tolte   3 ( 2.3%) | PF 2.20 -> 2.04 (perc   1) | R -13.4% | DD 2.8 -> 2.8 (perc   6) 
+  NFP-regola 60/60 2013-2026         n 217 tolte   9 ( 4.1%) | PF 1.84 -> 1.86 (perc  64) | R  -4.3% | DD 5.2 -> 4.6 (perc  86) 
+  NFP-regola 60/60 tutto             n 346 tolte  12 ( 3.5%) | PF 1.95 -> 1.92 (perc  29) | R  -7.8% | DD 5.2 -> 4.6 (perc  86) 
+  NFP-regola 120/120 2004-2012       n 129 tolte   3 ( 2.3%) | PF 2.20 -> 2.04 (perc   0) | R -13.4% | DD 2.8 -> 2.8 (perc   7) 
+  NFP-regola 120/120 2013-2026       n 217 tolte  10 ( 4.6%) | PF 1.84 -> 1.87 (perc  67) | R  -3.8% | DD 5.2 -> 4.6 (perc  83) 
+  NFP-regola 120/120 tutto           n 346 tolte  13 ( 3.8%) | PF 1.95 -> 1.92 (perc  35) | R  -7.5% | DD 5.2 -> 4.6 (perc  85) 
+
+### T3 celle (kind x SL x TP, filtro compressione), F3 dal 2013 e NFP-regola 50/30 tutto
+  N10 k1.0 m2 F3 2013+               n 396 tolte  35 ( 8.8%) | PF 1.38 -> 1.35 (perc  30) | R -18.4% | DD 7.1 -> 5.8 (perc  82) 
+  N10 k1.0 m2 NFPreg tutto           n 650 tolte  14 ( 2.2%) | PF 1.46 -> 1.46 (perc  54) | R  -2.7% | DD 7.1 -> 4.9 (perc 100) DD CONV
+  N10 k1.0 m3 F3 2013+               n 396 tolte  35 ( 8.8%) | PF 1.40 -> 1.37 (perc  31) | R -17.7% | DD 7.1 -> 5.8 (perc  81) 
+  N10 k1.0 m3 NFPreg tutto           n 650 tolte  14 ( 2.2%) | PF 1.47 -> 1.47 (perc  54) | R  -2.7% | DD 7.1 -> 4.9 (perc 100) DD CONV
+  N10 k1.5 m2 F3 2013+               n 396 tolte  35 ( 8.8%) | PF 1.35 -> 1.34 (perc  41) | R -15.5% | DD 5.9 -> 4.5 (perc  89) 
+  N10 k1.5 m2 NFPreg tutto           n 650 tolte  14 ( 2.2%) | PF 1.41 -> 1.42 (perc  63) | R  -1.9% | DD 5.9 -> 4.3 (perc 100) DD CONV
+  N10 k1.5 m3 F3 2013+               n 396 tolte  35 ( 8.8%) | PF 1.35 -> 1.34 (perc  43) | R -15.5% | DD 5.9 -> 4.5 (perc  89) 
+  N10 k1.5 m3 NFPreg tutto           n 650 tolte  14 ( 2.2%) | PF 1.41 -> 1.42 (perc  65) | R  -1.9% | DD 5.9 -> 4.3 (perc 100) DD CONV
+  N20 k1.0 m2 F3 2013+               n 243 tolte  20 ( 8.2%) | PF 1.46 -> 1.30 (perc   1) | R -38.8% | DD 4.3 -> 3.5 (perc  80) 
+  N20 k1.0 m2 NFPreg tutto           n 413 tolte   7 ( 1.7%) | PF 1.37 -> 1.33 (perc   4) | R -11.6% | DD 5.0 -> 5.0 (perc  17) 
+  N20 k1.0 m3 F3 2013+               n 243 tolte  20 ( 8.2%) | PF 1.48 -> 1.32 (perc   1) | R -37.0% | DD 4.3 -> 3.5 (perc  80) 
+  N20 k1.0 m3 NFPreg tutto           n 413 tolte   7 ( 1.7%) | PF 1.38 -> 1.34 (perc   4) | R -11.2% | DD 5.0 -> 5.0 (perc   9) 
+  N20 k1.5 m2 F3 2013+               n 243 tolte  20 ( 8.2%) | PF 1.47 -> 1.30 (perc   1) | R -38.1% | DD 2.7 -> 2.5 (perc  66) 
+  N20 k1.5 m2 NFPreg tutto           n 413 tolte   7 ( 1.7%) | PF 1.35 -> 1.31 (perc   4) | R -11.8% | DD 4.3 -> 4.3 (perc  66) 
+  N20 k1.5 m3 F3 2013+               n 243 tolte  20 ( 8.2%) | PF 1.46 -> 1.30 (perc   1) | R -38.1% | DD 2.7 -> 2.5 (perc  66) 
+  N20 k1.5 m3 NFPreg tutto           n 413 tolte   7 ( 1.7%) | PF 1.35 -> 1.31 (perc   4) | R -11.8% | DD 4.3 -> 4.3 (perc  66) 
+  P2 k1.0 m2 F3 2013+                n 298 tolte  24 ( 8.1%) | PF 1.55 -> 1.60 (perc  76) | R  -4.3% | DD 3.8 -> 3.2 (perc  92) 
+  P2 k1.0 m2 NFPreg tutto            n 478 tolte  11 ( 2.3%) | PF 1.73 -> 1.74 (perc  65) | R  -1.9% | DD 3.8 -> 3.2 (perc  96) DD CONV
+  P2 k1.0 m3 F3 2013+                n 298 tolte  24 ( 8.1%) | PF 1.57 -> 1.62 (perc  75) | R  -4.2% | DD 3.8 -> 3.2 (perc  92) 
+  P2 k1.0 m3 NFPreg tutto            n 478 tolte  11 ( 2.3%) | PF 1.74 -> 1.76 (perc  65) | R  -1.9% | DD 3.8 -> 3.2 (perc  97) DD CONV
+  P2 k1.5 m2 F3 2013+                n 298 tolte  24 ( 8.1%) | PF 1.50 -> 1.58 (perc  85) | R  -0.2% | DD 3.3 -> 2.6 (perc  95) DD CONV
+  P2 k1.5 m2 NFPreg tutto            n 478 tolte  11 ( 2.3%) | PF 1.63 -> 1.64 (perc  73) | R  -1.1% | DD 3.3 -> 2.9 (perc  93) 
+  P2 k1.5 m3 F3 2013+                n 298 tolte  24 ( 8.1%) | PF 1.50 -> 1.58 (perc  86) | R  -0.2% | DD 3.3 -> 2.6 (perc  95) DD CONV
+  P2 k1.5 m3 NFPreg tutto            n 478 tolte  11 ( 2.3%) | PF 1.63 -> 1.64 (perc  72) | R  -1.1% | DD 3.3 -> 2.9 (perc  94) 
+  P3 k1.0 m2 F3 2013+                n 217 tolte  19 ( 8.8%) | PF 1.81 -> 1.81 (perc  47) | R -13.5% | DD 5.2 -> 2.6 (perc 100) DD CONV
+  P3 k1.0 m2 NFPreg tutto            n 346 tolte  10 ( 2.9%) | PF 1.93 -> 1.91 (perc  34) | R  -6.1% | DD 5.2 -> 4.6 (perc  88) 
+  P3 k1.0 m3 F3 2013+                n 217 tolte  19 ( 8.8%) | PF 1.84 -> 1.83 (perc  49) | R -13.1% | DD 5.2 -> 2.6 (perc 100) DD CONV
+  P3 k1.0 m3 NFPreg tutto            n 346 tolte  10 ( 2.9%) | PF 1.95 -> 1.93 (perc  35) | R  -6.0% | DD 5.2 -> 4.6 (perc  88) 
+  P3 k1.5 m2 F3 2013+                n 217 tolte  19 ( 8.8%) | PF 1.75 -> 1.79 (perc  70) | R -10.0% | DD 4.3 -> 2.1 (perc 100) DD CONV
+  P3 k1.5 m2 NFPreg tutto            n 346 tolte  10 ( 2.9%) | PF 1.80 -> 1.80 (perc  47) | R  -5.5% | DD 4.3 -> 3.9 (perc  90) 
+  P3 k1.5 m3 F3 2013+                n 217 tolte  19 ( 8.8%) | PF 1.75 -> 1.79 (perc  67) | R -10.0% | DD 4.3 -> 2.1 (perc 100) DD CONV
+  P3 k1.5 m3 NFPreg tutto            n 346 tolte  10 ( 2.9%) | PF 1.80 -> 1.80 (perc  47) | R  -5.5% | DD 4.3 -> 3.9 (perc  89) 
+  celle con DD CONVENIENTE: F3 6/16, NFP-regola 6/16 | DD piu basso (senza soglia): F3 16/16, NFP-regola 14/16
+
+### T4 episodio, cella di riferimento, F3, dal 2013
+  DD massimo di base 5.2 R: dal picco del 2021-09-03 (operazione 144) al minimo del 2022-06-30 (operazione 153)
+  operazioni tolte: 19, dentro la finestra del DD massimo: 3
+    2013-03-08 15:32:00 R -0.63
+    2013-06-18 17:09:00 R -0.13
+    2013-10-22 15:30:00 R +0.47
+    2015-02-06 15:30:00 R +0.82
+    2015-03-06 15:31:00 R +1.40
+    2015-08-19 16:44:00 R +0.47
+    2016-12-14 21:00:00 R +0.88
+    2018-10-11 15:41:00 R +1.30
+    2019-03-20 20:04:00 R +0.07
+    2019-09-18 21:44:00 R -0.39
+    2019-12-06 15:30:00 R -1.03
+    2021-09-03 15:00:00 R +0.23
+    2021-09-14 14:52:00 R -1.02  <== nella finestra del DD massimo
+    2021-10-08 15:30:00 R -0.59  <== nella finestra del DD massimo
+    2022-06-10 15:30:00 R -1.02  <== nella finestra del DD massimo
+    2024-02-13 15:34:00 R +1.07
+    2024-06-07 15:31:00 R +0.59
+    2024-07-05 15:31:00 R +0.86
+    2024-12-18 21:47:00 R +0.74
+  riduzione totale del DD 2.63 R; effetto singolo di ogni operazione tolta (DD base - DD senza quella sola):
+    +0.00 -0.00 +0.00 +0.00 +0.00 -0.00 +0.00 +0.00 -0.00 -0.00 +0.00 +0.00 +1.02 +0.59 +1.02 +0.00 +0.00 +0.00 +0.00 | massimo singolo 1.02 = 39% della riduzione totale
+  blocco 2013-2015: 59 op, tolte 6, DD base 1.3 -> filtrato 1.5, R base 9.3 -> 6.9
+  blocco 2016-2018: 46 op, tolte 2, DD base 1.4 -> filtrato 1.7, R base 6.1 -> 4.0
+  blocco 2019-2021: 46 op, tolte 6, DD base 3.7 -> filtrato 2.0, R base 3.5 -> 6.2
+  blocco 2022-2026: 66 op, tolte 5, DD base 1.6 -> filtrato 2.0, R base 12.4 -> 10.2
+
+### VERDETTO (regole scritte prima)
+(a) DD CONVENIENTE in >= 60% delle celle T3 (F3): 38% -> NO
+(b) riferimento NFP-regola: 2013-26 DD 5.2->4.6 perc 87; 2004-12 DD 2.8->2.8 perc 4 (tolte 2) -> NO
+(c) nessuna singola operazione spiega > 50% della riduzione: massimo 39% -> SI
+(d) costo in R in A <= 15%: -13.1% -> SI
+VERDETTO: EPISODIO / NON ROBUSTO
+P4 (finestre 120/120 e 240/240): R [-13.7, -8.9], DD conv [True, True]
+P2 pre-2013 perc DD cella rif NFP 50/30: 4 | P3 celle conv F3 38%
