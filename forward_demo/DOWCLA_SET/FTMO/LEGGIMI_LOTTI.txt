@@ -1,7 +1,6 @@
-DowCla su FTMO (US30.cash): StartLots PROP 25 / MEDIO 40 / ALTO 50 (08/12/2026).
-Motivo: contratto U30USD su BCM = 10, US30.cash su FTMO = 1 (stesso prezzo, stesso punto 0,01, stesse cifre decimali).
-Per avere gli stessi USD per punto dei set provati in R29 (StartLots 2,5 / 4 / 5 su BCM) servono 10x i lotti.
-Il lotto reale e circa 0,8 x StartLots e scala col prezzo (R29): MEDIO a circa 32 lotti FTMO (circa 25 con i prezzi 2026).
-NON PROVATO sul feed FTMO. Da controllare al primo ordine pendente: lotto x contratto (1) = circa 25-32 USD/punto per MEDIO.
-Da verificare: volume massimo di US30.cash (MaxLots del set = 99), margine, Specifiche del simbolo.
+DowCla su FTMO (US30.cash): StartLots PROP 2,5 / MEDIO 4 / ALTO 5 = STESSI valori dei set provati su BCM (R29). CORRETTO il 09/12/2026.
+ERRORE DEL 08/12 (mio): avevo scritto 25 / 40 / 50 (10x) credendo che il contratto del tester BCM fosse 10. Non e vero: nei report del tester il profitto per lotto per punto e circa 0,9 EUR (contratto 1, come US30.cash su FTMO).
+Prova dal vivo (09/12, report FTMO 510359516): StartLots 1 ha aperto 0,59 lotti a prezzo 50.500; nel tester R29 a prezzo 50.500 il lotto reale e 0,575 x StartLots (2,3 lotti con StartLots 4). Quindi StartLots 4 su FTMO = circa 2,4 lotti = lo stesso rischio provato.
+Il lotto reale scala col prezzo e col saldo: non e StartLots.
 Parametri in punti (Exit_stop 60000, hard SL 60000, ecc.) invariati: point = 0,01 su entrambi i simboli.
+Da verificare ancora: margine e volume massimo di US30.cash (Specifiche del simbolo).
