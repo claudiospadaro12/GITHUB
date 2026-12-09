@@ -6,8 +6,8 @@ import csv, os, re, zipfile
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 S = '/tmp/claude-0/r34/s/'
 SETS = [('ArtuGolden', 'XAUUSD_D1_up2k_kp_goldnew_a_32401'), ('GoldNewC', 'XAUUSD_D1_22y2k_kp_goldnew_c_32403'), ('StefyGold', 'XAUUSD_H1_ndre_h'),
-        ('LiveportD', 'XAUUSD_D1_v7_liveport_d'), ('MaxGold', 'XAUUSD_H1_up2k_kp_goldreaper_8006'), ('ClauOro', 'XAUUSD_Zairex_c'),
-        ('GoldReap05', 'XAUUSD_H1_22y2k_kp_goldreaper_8005'), ('DtpMain', 'XAUUSD_D1_daytradepro_main')]
+        ('GoldHarbor', 'XAUUSD_D1_v7_liveport_d'), ('MaxGold', 'XAUUSD_H1_up2k_kp_goldreaper_8006'), ('ClauOro', 'XAUUSD_Zairex_c'),
+        ('GoldReap05', 'XAUUSD_H1_22y2k_kp_goldreaper_8005'), ('DayGoldie', 'XAUUSD_D1_daytradepro_main')]
 COMM = {'ArtuGolden': 'Art\u00f9Golden'}  # commento con accento (scelta di Claudio 08/12); nomi file ASCII
 R = {r['set']: r for r in csv.DictReader(open('report/UBS_NOTTE/RISULTATI_R34A_2026-12-07.csv'), delimiter=';')}
 def setv(t, key, val):
