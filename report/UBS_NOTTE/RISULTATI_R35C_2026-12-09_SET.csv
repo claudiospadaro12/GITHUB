@@ -1,0 +1,5 @@
+sid;set;tf;ctrl_T_pf;ctrl_T_op;rif_T_pf;rif_T_op;riprodotto;utilizzabili;mancanti;promosso;mediana_T_varianti;cadute_A;cadute_B;cadute_T;cadute_rel
+7;XAUUSD_D1_22y2k_kp_goldnew_c_32403;D1;3.54;82;3.58;82;False;6;0;True;3.3600000000000003;0;0;0;0
+8;XAUUSD_D1_v7_goldtradepro_a;D1;2.51;104;2.51;104;True;5;0;True;2.45;0;0;0;1
+9;XAUUSD_H1_22y2k_kp_goldreaper_8005;H1;2.04;211;2.07;211;True;2;0;False;2.34;0;4;0;0
+10;XAUUSD_D1_daytradepro_main;D1;2.94;92;2.94;92;True;6;0;True;2.785;0;0;0;0
