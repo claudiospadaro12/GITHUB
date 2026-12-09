@@ -1,4 +1,4 @@
-# MARCATORE_CONTROLLA_FTMO_EMILY_v1
+# MARCATORE_CONTROLLA_FTMO_EMILY_v2
 # SOLA LETTURA. Controlla sul terminale FTMO: opzioni (URL WebRequest, barre, algo trading) dal common.ini, quali EA hanno scritto oggi nel giornale Esperti e da quale grafico (compreso il motore UBS di GoldenEmily), righe su licenza/errori, profili salvati. Non tocca ordini, grafici ne file del terminale.
 $ErrorActionPreference='Continue'
 $DATI=$env:FTMO_DATI; if(-not $DATI){ $DATI=Join-Path $env:APPDATA 'MetaQuotes\Terminal\59EF0F89033F6F9CFF5584BD0E143756' }
@@ -14,8 +14,8 @@ if(Test-Path -LiteralPath $ini){
   $righeIni=@((Leggi $ini) -split "`r?`n"); $sez=''
   foreach($l in $righeIni){ $t=$l.Trim(); if($t.StartsWith('[')){ $sez=$t; continue }
     if($sez -eq '[Experts]' -or $sez -eq '[Charts]'){ if($t.Length -gt 0){ Dire ('  ' + $sez + ' ' + $t) Gray } } }
-  $tutto=($righeIni -join ' ').ToLowerInvariant()
-  foreach($u in @('forexeasolutions.org','forexeasolutions.services','worldtimeserver.com','nfs.faireconomy.media','tradewithwim.com')){ if($tutto.Contains($u)){ Dire ('  URL  OK     ' + $u) Green } else { Dire ('  URL  MANCA  ' + $u + '  (tradewithwim.com serve solo se la licenza e diretta da Wim)') Yellow } }
+  $wr=@($righeIni | Where-Object { $_.Trim().StartsWith('WebRequestUrl=') })
+  if($wr.Count -gt 0 -and $wr[0].Trim().Length -gt 40){ Dire '  URL WebRequest: elenco presente ma CIFRATO nel file (gli indirizzi non si leggono da qui: controllali nel pannello Opzioni > Expert Advisor)' Gray } else { Dire '  URL WebRequest: elenco VUOTO nel file (se li hai inseriti, il terminale non li ha ancora scritti)' Yellow }
 } else { Dire '  common.ini non trovato' Yellow }
 Dire '' White
 Dire '2) GIORNALE ESPERTI DI OGGI: quali EA hanno scritto e da quale grafico' Cyan
