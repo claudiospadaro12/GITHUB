@@ -1,4 +1,4 @@
-# MARCATORE_CONTROLLA_FTMO_COMBO_v1
+# MARCATORE_CONTROLLA_FTMO_COMBO_v2
 # SOLA LETTURA. Controlla sul terminale FTMO: EA compilati, preset (SHA256), EA attaccati ai grafici (nome, simbolo, TF, input contro il preset), doppioni, vecchi nomi, ultimi messaggi del giornale Esperti. Non tocca ordini, grafici ne file del terminale.
 $ErrorActionPreference='Continue'
 $DATI=$env:FTMO_DATI; if(-not $DATI){ $DATI=Join-Path $env:APPDATA 'MetaQuotes\Terminal\59EF0F89033F6F9CFF5584BD0E143756' }
@@ -12,7 +12,7 @@ Dire ('CONTROLLO FTMO COMBO  ' + (Get-Date).ToString('yyyy-MM-dd HH:mm') + '   d
 $ATT=@(
  @{ea='GoldenZoe_H4';  ex='GoldenZoe_H4.ex5'; set='1_GoldenZoe_FTMO_rischio0.5.set';        sha='2C11B52F98CD023A6FC266D8EDA9A2DA69B89AE20EF71FAAF2B244E2485D259A'; sim='XAUUSD'; tf='H4'},
  @{ea='GoldenArtu';    ex='GoldenArtu.ex5';   set='2_GoldenArtu_FTMO_rischio0.9.set';       sha='42E5E544B96F172CF3D26BDE407C6350E2903D648F793B4AA828A5FCFF1A756E'; sim='XAUUSD'; tf='H1'},
- @{ea='ClauBigben';    ex='ClauBigben.ex5';   set='3_ClauBigben_FTMO_rischio0.9.set';       sha='D2DFB0815DC6183DAD245409C443926F46BC5316C284D536BB33C9039B1972E3'; sim='GBPUSD'; tf='H4'},
+ @{ea='ClauBigben';    ex='ClauBigben.ex5';   set='3_ClauBigben_FTMO_rischio0.5.set';       sha='BF6F49DDA0844D28AD5C0ABF206222B7BE9AFD2D4632E75363A648BC9654F7C1'; sim='GBPUSD'; tf='H4'},
  @{ea='GoldichiClau';  ex='GoldichiClau.ex5'; set='4_GoldichiClau_FTMO_rischio0.15.set';    sha='53C723E71A67DAAF10F2F391D687B7AA80C25714C65B94A8105893F6855EF3E7'; sim='XAUUSD'; tf='H1'})
 Dire '' White
 Dire '1) EA COMPILATI (Experts\FTMO_COMBO)' Cyan
@@ -44,9 +44,10 @@ foreach($a in $ATT){ $m=@($ch | Where-Object { $_.Ea -eq $a.ea })
   $c=$m[0]; $ok=$true
   if($c.Sim -ne $a.sim){ Dire ('  SIMBOLO SBAGLIATO  ' + $a.ea + ' su ' + $c.Sim + ' (atteso ' + $a.sim + ')') Red; $ok=$false }
   if($a.ea -ne 'GoldenZoe_H4' -and $c.Tf -ne $a.tf){ Dire ('  TIMEFRAME  ' + $a.ea + ' su ' + $c.Tf + ' (atteso ' + $a.tf + ')') Red; $ok=$false }
-  $pS=Join-Path $DATI ('MQL5\Presets\' + $a.set); if(Test-Path -LiteralPath $pS){ $S=LeggiSet $pS
+  $pS=Join-Path $DATI ('MQL5\Presets\' + $a.set); if(-not (Test-Path -LiteralPath $pS)){ $pS=Join-Path $env:TEMP ('CTRL_' + $a.set); try{ irm ('https://raw.githubusercontent.com/claudiospadaro12/GITHUB/a90b6aa227720d1c773ce6cf2ab3e0890a953318/forward_demo/FTMO_COMBO_7EA_RIGA4/' + $a.set) -OutFile $pS; Dire ('  info     preset ' + $a.set + ' non in MQL5\Presets: confronto con la copia di GitHub') Gray }catch{ } }; if(Test-Path -LiteralPath $pS){ $S=LeggiSet $pS
     foreach($k in $S.Keys){ if(-not $c.Inp.ContainsKey($k)){ Dire ('  INPUT MANCANTE  ' + $a.ea + ': ' + $k + ' (preset ' + $S[$k] + ')') Yellow; $ok=$false } elseif(-not (Uguale $c.Inp[$k] $S[$k])){ Dire ('  INPUT DIVERSO   ' + $a.ea + ': ' + $k + ' = ' + $c.Inp[$k] + '  (preset ' + $S[$k] + ')') Red; $ok=$false } } }
   if($ok){ Dire ('  OK  ' + $a.ea + ' su ' + $c.Sim + ' ' + $c.Tf + ': tutti gli input uguali al preset ' + $a.set) Green; $script:nAtt++ } }
+foreach($n in @('ABTG_Guardian_v118','ABTG_FestiviGuard')){ if(@($ch | Where-Object { $_.Ea -like ($n + '*') }).Count -gt 0){ Dire ('  OK  ' + $n + ' attaccato') Green } else { Dire ('  NON ATTACCATO  ' + $n) Yellow } }
 foreach($c in $ch){ if(@('Gold_Ichimoku_TK_ATR_EA','EAF_RSIPB_GBPUSD_H') -contains $c.Ea){ Dire ('  VECCHIO NOME ancora attaccato: ' + $c.Ea + ' su ' + $c.Sim + ' ' + $c.Tf + ' -> toglilo (c e il nuovo al suo posto?)') Red } }
 Dire '' White
 Dire '4) GIORNALE ESPERTI (ultimo file in MQL5\Logs)' Cyan
