@@ -1,0 +1,29 @@
+
+### GoldenZoe (oro H4, FTMO): 280 operazioni 2013-01-17..2026-11-05 | PF 1.43 | R totale 34.4 | DD 11.0 R | giorno peggiore -1.0 R
+  F3-E tolte   12 ( 4.3%) | PF 1.50 (+0.07, perc. 94) | R +8.2% | DD 10.6 (-0.4, perc. 58) | g.peggiore -1.0 (+0.0) | R medio tolte -0.235 vs tenute +0.139 | meta1 +0.03 meta2 +0.10 | neutro
+  F3-O tolte   74 (26.4%) | PF 1.11 (-0.33, perc.  1) | R -79.7% | DD 17.7 (+6.7, perc.  0) | g.peggiore -1.0 (+0.0) | R medio tolte +0.370 vs tenute +0.034 | meta1 -0.26 meta2 -0.40 | NON CONVENIENTE
+  F3L-E tolte    0 ( 0.0%) | PF 1.43 (+0.00, perc.  0) | R +0.0% | DD 11.0 (+0.0, perc.  0) | g.peggiore -1.0 (+0.0) | R medio tolte +nan vs tenute +0.123 | meta1 +0.00 meta2 +0.00 | neutro
+  F3L-O tolte   61 (21.8%) | PF 1.06 (-0.38, perc.  0) | R -88.6% | DD 18.9 (+7.8, perc.  0) | g.peggiore -1.0 (+0.0) | R medio tolte +0.499 vs tenute +0.018 | meta1 -0.28 meta2 -0.48 | NON CONVENIENTE
+
+### ClauBigben (GBPUSD H4, FTMO): 227 operazioni 2013-02-08..2026-10-16 | PF 1.41 | R totale 33.3 | DD 7.1 R | giorno peggiore -2.0 R
+  F3-E tolte   17 ( 7.5%) | PF 1.41 (-0.00, perc. 49) | R -6.9% | DD 6.0 (-1.0, perc. 75) | g.peggiore -2.0 (+0.0) | R medio tolte +0.135 vs tenute +0.147 | meta1 +0.01 meta2 -0.01 | NON CONVENIENTE
+  F3-O tolte   45 (19.8%) | PF 1.39 (-0.02, perc. 42) | R -21.0% | DD 7.0 (-0.1, perc. 34) | g.peggiore -2.0 (+0.0) | R medio tolte +0.155 vs tenute +0.144 | meta1 +0.06 meta2 -0.09 | NON CONVENIENTE
+  F3L-E tolte    0 ( 0.0%) | PF 1.41 (+0.00, perc.  0) | R +0.0% | DD 7.1 (+0.0, perc.  0) | g.peggiore -2.0 (+0.0) | R medio tolte +nan vs tenute +0.146 | meta1 +0.00 meta2 +0.00 | neutro
+  F3L-O tolte   32 (14.1%) | PF 1.43 (+0.01, perc. 55) | R -10.3% | DD 8.0 (+0.9, perc. 13) | g.peggiore -2.0 (+0.0) | R medio tolte +0.107 vs tenute +0.153 | meta1 +0.07 meta2 -0.03 | NON CONVENIENTE
+
+### GoldichiClau (oro H1, tester BCM): 1095 operazioni 2013-01-08..2026-10-27 | PF 1.18 | R totale 117.6 | DD 37.4 R | giorno peggiore -2.1 R
+  F3-E tolte   22 ( 2.0%) | PF 1.17 (-0.00, perc. 34) | R -4.4% | DD 33.7 (-3.7, perc. 94) | g.peggiore -2.1 (+0.0) | R medio tolte +0.236 vs tenute +0.105 | meta1 -0.01 meta2 +0.00 | neutro
+  F3-O tolte  115 (10.5%) | PF 0.97 (-0.20, perc.  0) | R -113.1% | DD 78.1 (+40.7, perc.  0) | g.peggiore -2.1 (+0.0) | R medio tolte +1.157 vs tenute -0.016 | meta1 -0.17 meta2 -0.25 | NON CONVENIENTE
+  F3L-E tolte   10 ( 0.9%) | PF 1.18 (-0.00, perc. 45) | R -1.1% | DD 35.8 (-1.6, perc. 84) | g.peggiore -2.1 (+0.0) | R medio tolte +0.127 vs tenute +0.107 | meta1 -0.02 meta2 +0.02 | neutro
+  F3L-O tolte  104 ( 9.5%) | PF 0.98 (-0.19, perc.  0) | R -108.0% | DD 72.0 (+34.5, perc.  0) | g.peggiore -2.1 (+0.0) | R medio tolte +1.221 vs tenute -0.009 | meta1 -0.17 meta2 -0.23 | NON CONVENIENTE
+
+### GoldenArtu (oro, FTMO): 217 operazioni 2013-01-17..2026-11-16 | PF 1.84 | R totale 31.3 | DD 5.2 R | giorno peggiore -1.0 R
+  F3-E tolte   19 ( 8.8%) | PF 1.83 (-0.00, perc. 48) | R -13.1% | DD 2.6 (-2.6, perc. 100) | g.peggiore -1.0 (+0.0) | R medio tolte +0.215 vs tenute +0.137 | meta1 -0.22 meta2 +0.28 | CONVENIENTE SUL DD
+  F3-O tolte   35 (16.1%) | PF 1.96 (+0.12, perc. 80) | R -17.1% | DD 2.8 (-2.5, perc. 98) | g.peggiore -1.0 (+0.0) | R medio tolte +0.153 vs tenute +0.143 | meta1 -0.14 meta2 +0.50 | neutro
+  F3L-E tolte   14 ( 6.5%) | PF 1.81 (-0.03, perc. 36) | R -12.7% | DD 3.6 (-1.6, perc. 98) | g.peggiore -1.0 (+0.0) | R medio tolte +0.283 vs tenute +0.135 | meta1 -0.20 meta2 +0.19 | CONVENIENTE SUL DD
+  F3L-O tolte   32 (14.7%) | PF 1.99 (+0.16, perc. 86) | R -13.7% | DD 2.8 (-2.5, perc. 99) | g.peggiore -1.0 (+0.0) | R medio tolte +0.134 vs tenute +0.146 | meta1 -0.12 meta2 +0.56 | CONVENIENTE SUL DD
+
+### RIEPILOGO (modo E, F3)
+P1 PF entro +-0,10: 4 /4 | P2 R totale tra -3% e -12%: 2 /4 | P3 PIU CONVENIENTE: 0 | P4 DD con perc. < 95: 3 /4
+P5 F3L toglie piu di F3 in 0 EA su 4
+verdetti E: {'neutro': 5, 'CONVENIENTE SUL DD': 2, 'NON CONVENIENTE': 1}
