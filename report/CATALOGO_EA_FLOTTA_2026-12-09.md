@@ -17,7 +17,7 @@ Stato = esito dei cancelli scritti prima. Magic = PROP/MEDIO/ALTO. Regola: ogni 
 | DowCla | US30 M15 | 984011-13 | R29 passato; FTMO StartLots x10 da verificare |
 | NasLory | Nasdaq H1 | 985011-13 | R33 passato |
 | ArtuGolden | oro D1 | 992011-13 | R37 passa |
-| GoldNewC (nome provvisorio) | oro D1 | 992021-23 | R37 passa |
+| ZoeGoldie (ex GoldNewC) | oro D1 | 992021-23 | R37 passa |
 | StefyGold | oro H1 | 992031-33 | R37 passa |
 | GoldHarbor | oro D1 | 992041-43 | R37 passa (non promosso in R35A) |
 | MaxGold | oro H1 | 992051-53 | R37 passa |
