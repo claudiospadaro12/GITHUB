@@ -25,7 +25,7 @@ $of=Join-Path $DATI 'origin.txt'; if(Test-Path -LiteralPath $of){ Dire ('termina
 # ---------- A) copia dei set ----------
 Dire '' White
 Dire 'A) COPIA DEI SET in MQL5\Presets' Cyan
-$PIN='f0549cd547632e1cddcbf2695907a547fc422b09'
+$PIN='d9de295be6877b54ccfe2e3bd8baf8437a12bd68'
 $SET=@(
  @('1_GoldenZoe_FTMO_rischio0.5.set','2C11B52F98CD023A6FC266D8EDA9A2DA69B89AE20EF71FAAF2B244E2485D259A'),
  @('2_GoldenArtu_FTMO_rischio0.9.set','42E5E544B96F172CF3D26BDE407C6350E2903D648F793B4AA828A5FCFF1A756E'),
@@ -34,7 +34,7 @@ $SET=@(
  @('5_Guardian_v118_FTMO.set','915B75EEF47362C17167D17D9B4954BA15D86A711FE89B468DEE0EDEB232E812'),
  @('6_GoldenEmily_MEDIO_FTMO.set','B74F190A77C76210DAAEEC75B4410B95B13D23725BA5A9CE219308439616A814'),
  @('7_YenZoe_MEDIO_FTMO.set','160375ED3EB3B0C8B74387DF496E8C66D2271D5BFD6E700DE55E00B4DA7C5D5C'),
- @('8_DowCla_MEDIO_FTMO.set','04953ABB3405AF978E019246BA1850260856FBAA022368F1BE5F0D7704F168EF'))
+ @('8_DowCla_MEDIO_FTMO.set','4E3856E14EA732FE6C0AB697FC92B7473E88C5ADE8B84340C318E93EF97CDCCD'))
 $W=Join-Path $env:TEMP 'ftmo_riga4'; New-Item -ItemType Directory -Force -Path $W | Out-Null; $okDl=$true
 foreach($f in $SET){ $tmp=Join-Path $W $f[0]; Remove-Item -LiteralPath $tmp -Force -ErrorAction SilentlyContinue
   try { irm ('https://raw.githubusercontent.com/claudiospadaro12/GITHUB/' + $PIN + '/forward_demo/FTMO_COMBO_7EA_RIGA4/' + $f[0] + '?cb=' + [Guid]::NewGuid().ToString('N')) -OutFile $tmp } catch { Dire ('  ERRORE scaricando ' + $f[0] + ': ' + $_.Exception.Message) Red; $okDl=$false; continue }
