@@ -4,8 +4,10 @@
 //| parametri liberi (max 6): InpEntryN, InpEntryP1, InpStopAtr, InpTimeBars
 //+------------------------------------------------------------------+
 #property copyright "Claudio - EA Factory (proprietario)"
-#property version   "1.00"
+#property version   "1.01"
 #include <EAF/Engine.mqh>
+#include <ABTG/ABTG_StatusPanel.mqh>   // v1.01: specchietto di stato (sola lettura)
+input bool InpPanel = true;                    // mostra lo specchietto di stato sul grafico
 
 input long   InpMagic = 976302;   // magic univoco
 input int    InpEntryN = 14;
@@ -28,7 +30,10 @@ int OnInit()
   g_eng.SetFilter(0,EAF_F_TREND_EMA,PERIOD_D1,200,0,0.0,0.0);
   g_eng.SetFilter(1,EAF_F_HOUR,PERIOD_H4,0,0,16773119.0,0.0);
   if(!g_eng.Init(GetPointer(g_shield),"ClauBigben")) return INIT_FAILED;
+  if(InpPanel) SpInit("ClauBigben","1.01",InpMagic,"ClauBigben","RSI pullback H4 GBPUSD | rischio "+DoubleToString(InpShRiskPct,2)+"% saldo",
+                      InpShFridayCloseHr,0,InpShFridayCloseHr,0);
   return INIT_SUCCEEDED;
  }
-void OnDeinit(const int reason){ g_eng.Deinit(); }
+void OnTimer(){ if(InpPanel) SpUpdate(); }
+void OnDeinit(const int reason){ SpDeinit(); g_eng.Deinit(); }
 void OnTick(){ g_eng.OnTick(); }

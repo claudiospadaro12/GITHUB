@@ -11,10 +11,12 @@
 //|  v1.03 (01/12/2026): venerdi chiusura 20:30 e niente ingressi dopo 19:30 |
 //+------------------------------------------------------------------+
 #property copyright "Progetto EA Aperture Mercati"
-#property version   "1.03"
+#property version   "1.04"
 #property strict
 
 #include <Trade/Trade.mqh>
+#include <ABTG/ABTG_StatusPanel.mqh>   // v1.04: specchietto di stato (sola lettura)
+input bool InpPanel = true;                    // mostra lo specchietto di stato sul grafico
 CTrade gTrade;
 
 //==================== INPUT ====================
@@ -369,8 +371,15 @@ int OnInit()
    gTrade.SetTypeFillingBySymbol(_Symbol);
    gTrade.SetDeviationInPoints(100);
    gDay=0;
+   if(InpPanel) SpInit("GoldenArtu","1.04",InpMagic,InpComment,
+                       "Breakout compressione oro | "+(InpLotMode==0?("lotti fissi "+DoubleToString(InpLots,2)):("rischio "+DoubleToString(InpRiskPercent,2)+"%")),
+                       InpFridayNoEntryHour,InpFridayNoEntryMin,InpFridayCloseHour,InpFridayCloseMin);
    return INIT_SUCCEEDED;
   }
+
+void OnTimer(){ if(InpPanel) SpUpdate(); }
+
+void OnDeinit(const int reason){ SpDeinit(); }
 
 void OnTick()
   {

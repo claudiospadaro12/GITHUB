@@ -26,9 +26,11 @@
 //|  simulatore Python usava la media di Wilder): differenza piccola.  |
 //+------------------------------------------------------------------+
 #property copyright "Claudio - GoldenZoe (strategia propria)"
-#property version   "1.14"
+#property version   "1.15"
 #property strict
 #include <Trade/Trade.mqh>
+#include <ABTG/ABTG_StatusPanel.mqh>   // v1.15: specchietto di stato (sola lettura)
+input bool InpPanel = true;                    // mostra lo specchietto di stato sul grafico
 
 input ENUM_TIMEFRAMES InpTF          = PERIOD_H4;
 input int    InpDonchianN            = 55;     // candele precedenti per il massimo/minimo
@@ -135,10 +137,14 @@ int OnInit()
    if(hAtr==INVALID_HANDLE) return INIT_FAILED;
    if(InpTrendEMA>0){ hEma = iMA(_Symbol,InpTF,InpTrendEMA,0,MODE_EMA,PRICE_CLOSE); if(hEma==INVALID_HANDLE) return INIT_FAILED; }
    if(InpNewsFilter && InpNewsSource==0 && !LoadNews()) return INIT_FAILED;   // filtro acceso ma senza notizie: non parto in silenzio senza filtro
+   if(InpPanel) SpInit("GoldenZoe","1.15",InpMagic,InpComment,"Trend H4 oro long | rischio "+DoubleToString(InpRiskPercent,2)+"% equity",
+                       InpFridayClose?InpFridayCloseHour:-1,0,InpFridayClose?InpFridayCloseHour:-1,0);
    return INIT_SUCCEEDED;
   }
 
-void OnDeinit(const int reason){ if(hAtr!=INVALID_HANDLE) IndicatorRelease(hAtr); if(hEma!=INVALID_HANDLE) IndicatorRelease(hEma); if(InpNewsFilter) Print("[GoldenZoe] ingressi bloccati dal filtro news: ",gNewsBlocked); }
+void OnTimer(){ if(InpPanel) SpUpdate(); }
+
+void OnDeinit(const int reason){ SpDeinit(); if(hAtr!=INVALID_HANDLE) IndicatorRelease(hAtr); if(hEma!=INVALID_HANDLE) IndicatorRelease(hEma); if(InpNewsFilter) Print("[GoldenZoe] ingressi bloccati dal filtro news: ",gNewsBlocked); }
 
 bool SelectMyPosition()
   {

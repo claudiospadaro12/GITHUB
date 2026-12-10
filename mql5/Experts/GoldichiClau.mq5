@@ -31,11 +31,13 @@
 //|   esplicita). Avvia stampa e avvisa gli Input effettivi.         |
 //+------------------------------------------------------------------+
 #property copyright "Progetto EA Oro - Claudio"
-#property version   "3.11"
+#property version   "3.12"
 #property strict
 
 #include <Trade/Trade.mqh>
 #include <ABTG_PausaGuardian.mqh>
+#include <ABTG/ABTG_StatusPanel.mqh>   // v3.12: specchietto di stato (sola lettura)
+input bool InpPanel = true;                    // mostra lo specchietto di stato sul grafico
 //--- GUARDIAN DEL CONTO -- firme B1 (pausa morbida giornaliera) e C1
 //    (cap sul rischio aperto simultaneo) del 18/08/2026.
 //    Verbale: report/FIRME_2026-08-18.md
@@ -203,14 +205,19 @@ int OnInit()
          EnumToString((ENUM_TIMEFRAMES)_Period),
          " | ExitMode=", EnumToString(InpExitMode),
          " | Dir=", EnumToString(InpTradeDirection));
+   if(InpPanel) SpInit("GoldichiClau","3.12",InpMagic,"GoldichiClau","Ichimoku TK oro H1 long | rischio "+DoubleToString(InpRiskPercent,2)+"% saldo",
+                       InpFridayNoEntryHour,InpFridayNoEntryMin,InpFridayCloseHour,InpFridayCloseMin);
    return(INIT_SUCCEEDED);
   }
 
 //+------------------------------------------------------------------+
 //| Deinizializzazione (rilascio handle)                             |
 //+------------------------------------------------------------------+
+void OnTimer(){ if(InpPanel) SpUpdate(); }
+
 void OnDeinit(const int reason)
   {
+   SpDeinit();
    if(hATR != INVALID_HANDLE) IndicatorRelease(hATR);
    if(hADX != INVALID_HANDLE) IndicatorRelease(hADX);
   }
