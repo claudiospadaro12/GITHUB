@@ -1,5 +1,5 @@
 {
- "candidati": 222,
+ "candidati": 239,
  "famiglie": {
   "donchian_XAUUSD": 10,
   "ibs_NASUSD": 1,
@@ -49,7 +49,12 @@
   "zscore_FXD_USDCHF": 2,
   "zscore_FXD_USDJPY": 2,
   "ratio_pair": 16,
-  "season_cmd": 1
+  "season_cmd": 1,
+  "lotto3_A_zscore_H1": 4,
+  "lotto3_B_thrust_H1": 4,
+  "lotto3_E_rsi_H1": 4,
+  "lotto3_C_ora_giorno": 1,
+  "lotto3_C2_ora_tenuta": 4
  },
  "_nota": "08/12: allineato ai conteggi dei verdetti del 01/12 (138) + 20 leve di screening + 2 vicini di D4; famiglie RSI USDCAD/Nasdaq portate a 22 (valore piu severo dei documenti) piu 5 leve ciascuna"
 }
