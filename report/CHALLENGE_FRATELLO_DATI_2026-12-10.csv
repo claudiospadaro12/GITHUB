@@ -1,0 +1,15 @@
+n,ok,fail_d,fail_t,open,med,p25,p75,worst_day,K,lab,x,base,scen,chiusure_guardiano
+92,92,0,0,0,246.0,228.0,298.25,3.634238157895797,1.0,F1 Max+Lory MEDIO,GoldenMax:MEDIO+GoldenLory:MEDIO,0.0/0.0/0.0/0.0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,246.0,228.0,298.25,3.634238157895797,1.0,F1 Max+Lory MEDIO,GoldenMax:MEDIO+GoldenLory:MEDIO,0.0/0.0/0.0/0.0,"guardiano 4,7% ma non ferma oltre -6% (gap)",0
+92,86,0,6,0,216.0,187.25,233.5,4.605724260119805,1.0,F2 Max+Lory+ClauOro MEDIO,GoldenMax:MEDIO+GoldenLory:MEDIO+ClauOro:MEDIO,0.0/0.0/0.0/0.0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,86,0,6,0,216.0,187.25,233.5,4.605724260119805,1.0,F2 Max+Lory+ClauOro MEDIO,GoldenMax:MEDIO+GoldenLory:MEDIO+ClauOro:MEDIO,0.0/0.0/0.0/0.0,"guardiano 4,7% ma non ferma oltre -6% (gap)",0
+92,73,0,19,0,312.0,256.0,360.0,6.032628383433476,1.0,F3 Lory+Niky+ClauOro MEDIO,GoldenLory:MEDIO+GoldenNiky:MEDIO+ClauOro:MEDIO,0.0/0.0/0.0/0.0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",55
+92,70,13,9,0,309.5,255.25,352.0,6.032628383433476,1.0,F3 Lory+Niky+ClauOro MEDIO,GoldenLory:MEDIO+GoldenNiky:MEDIO+ClauOro:MEDIO,0.0/0.0/0.0/0.0,"guardiano 4,7% ma non ferma oltre -6% (gap)",36
+92,71,0,21,0,179.0,116.0,230.5,6.914808153170597,1.0,F4 Max+Lory+Niky+ClauOro MEDIO,GoldenMax:MEDIO+GoldenLory:MEDIO+GoldenNiky:MEDIO+ClauOro:MEDIO,0.0/0.0/0.0/0.0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",54
+92,66,14,12,0,161.5,114.5,213.75,6.914808153170597,1.0,F4 Max+Lory+Niky+ClauOro MEDIO,GoldenMax:MEDIO+GoldenLory:MEDIO+GoldenNiky:MEDIO+ClauOro:MEDIO,0.0/0.0/0.0/0.0,"guardiano 4,7% ma non ferma oltre -6% (gap)",24
+92,69,0,23,0,132.0,98.0,165.0,8.183832625112592,1.0,F5 Max+Lory+Niky+Cla+ClauOro MEDIO,GoldenMax:MEDIO+GoldenLory:MEDIO+GoldenNiky:MEDIO+GoldenCla:MEDIO+ClauOro:MEDIO,0.0/0.0/0.0/0.0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",55
+92,63,13,16,0,129.0,97.0,164.0,8.183832625112592,1.0,F5 Max+Lory+Niky+Cla+ClauOro MEDIO,GoldenMax:MEDIO+GoldenLory:MEDIO+GoldenNiky:MEDIO+GoldenCla:MEDIO+ClauOro:MEDIO,0.0/0.0/0.0/0.0,"guardiano 4,7% ma non ferma oltre -6% (gap)",30
+92,92,0,0,0,424.5,358.5,539.0,2.1914108921174553,1.0,F6 Max+Lory+ClauOro PROP,GoldenMax:PROP+GoldenLory:PROP+ClauOro:PROP,0.0/0.0/0.0/0.0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,424.5,358.5,539.0,2.1914108921174553,1.0,F6 Max+Lory+ClauOro PROP,GoldenMax:PROP+GoldenLory:PROP+ClauOro:PROP,0.0/0.0/0.0/0.0,"guardiano 4,7% ma non ferma oltre -6% (gap)",0
+92,92,0,0,0,325.0,305.0,378.5,3.3383407431509298,1.0,F7 Max+Lory+Niky+ClauOro PROP,GoldenMax:PROP+GoldenLory:PROP+GoldenNiky:PROP+ClauOro:PROP,0.0/0.0/0.0/0.0,"guardiano 4,7% (chiude esatto, stop totale 9,5%)",0
+92,92,0,0,0,325.0,305.0,378.5,3.3383407431509298,1.0,F7 Max+Lory+Niky+ClauOro PROP,GoldenMax:PROP+GoldenLory:PROP+GoldenNiky:PROP+ClauOro:PROP,0.0/0.0/0.0/0.0,"guardiano 4,7% ma non ferma oltre -6% (gap)",0
