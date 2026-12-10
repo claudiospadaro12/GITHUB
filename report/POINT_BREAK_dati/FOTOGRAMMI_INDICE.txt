@@ -1,0 +1,6 @@
+﻿01_PRESENTAZIONE | file TI PRESENTO CRISTIAN BERTACCHI.mp4 | durata s 244 | passo s 30 | fogli 2 | ogni foglio = 4 fotogrammi (sinistra-destra, alto-basso): il foglio k parte al secondo (k-1)*4*passo
+02_STRATEGIA | file LA STRATEGIA POINT BREAK.mp4 | durata s 299 | passo s 20 | fogli 4 | ogni foglio = 4 fotogrammi (sinistra-destra, alto-basso): il foglio k parte al secondo (k-1)*4*passo
+03_PATTERN | file I 6 PATTERN DELLA POINT BREAK.mp4 | durata s 376 | passo s 10 | fogli 10 | ogni foglio = 4 fotogrammi (sinistra-destra, alto-basso): il foglio k parte al secondo (k-1)*4*passo
+04_INGRESSO_STOP | file PUNTI DI INGRESSO E STOP LOSS.mp4 | durata s 447 | passo s 12 | fogli 10 | ogni foglio = 4 fotogrammi (sinistra-destra, alto-basso): il foglio k parte al secondo (k-1)*4*passo
+05_SETTING | file IL SETTING DELLA PIATTAFORMA.mp4 | durata s 283 | passo s 15 | fogli 5 | ogni foglio = 4 fotogrammi (sinistra-destra, alto-basso): il foglio k parte al secondo (k-1)*4*passo
+06_BACKTEST | file IL BACKTEST DELLA STRATEGIA.mp4 | durata s 236 | passo s 10 | fogli 6 | ogni foglio = 4 fotogrammi (sinistra-destra, alto-basso): il foglio k parte al secondo (k-1)*4*passo
