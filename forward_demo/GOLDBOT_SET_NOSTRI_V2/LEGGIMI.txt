@@ -1,0 +1,1 @@
+V2 (10/12/2026): come GOLDBOT_SET_NOSTRI, cambia SOLO MaxRiskPerStrategy: PROP 0,8 / MEDIO 1,5 / ALTO 2,5 (v1: 0,3 / 0,6 / 1,0). Motivo: in R38 il DD reale era 0,14-0,40x l'obiettivo 3/6/10% (fattori 2,5-2,7). Magic 988011-13 e commento invariati (set mai usati dal vivo). Da provare con R45 prima di qualunque uso; v1 sostituita. Cartella FTMO: FridayStopHour 20.

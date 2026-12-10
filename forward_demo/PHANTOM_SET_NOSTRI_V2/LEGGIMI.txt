@@ -1,0 +1,1 @@
+V2 (10/12/2026): come PHANTOM_SET_NOSTRI, cambia SOLO MaxAllowedDD: PROP 9 / MEDIO 16 / ALTO 23 (v1: 3 / 9 / 15). Motivo: in R38 il DD reale era 0,2-0,64x l'obiettivo 3/6/10% (fattori 3,0 / 1,75 / 1,55). Magic 990011-13 e commento invariati (set mai usati dal vivo). Da provare con R45 prima di qualunque uso; v1 sostituita. Cartella FTMO: FridayStopHour 20.
