@@ -1,0 +1,1 @@
+V3 (10/12/2026, solo MEDIO, IN PROVA con R46): come V2 (GOLDBOT_SET_NOSTRI_V2/MaxBotOro_MEDIO.set), cambia SOLO MaxRiskPerStrategy 1,5 -> 1,4. Magic 988012 e commento 'MaxBotOro MEDIO' invariati (sostituisce la v2 MEDIO, non gira insieme). Non usare prima del risultato di R46 (criteri: report/UBS_R46_CRITERI_2026-12-10.md).
