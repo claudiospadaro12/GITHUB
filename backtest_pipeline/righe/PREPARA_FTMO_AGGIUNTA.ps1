@@ -15,7 +15,7 @@ if(-not $DATI -or -not (Test-Path -LiteralPath (Join-Path $DATI 'MQL5'))){ Write
 Dire ('AGGIUNTA FTMO (StefyGold + NasLory)  ' + (Get-Date).ToString('yyyy-MM-dd HH:mm') + '   dati: ' + $DATI) Cyan
 $of=Join-Path $DATI 'origin.txt'; if(Test-Path -LiteralPath $of){ Dire ('terminale: ' + (((Get-Content -LiteralPath $of -Raw -Encoding Unicode) -replace "[\r\n\0]",'').Trim())) Gray }
 
-$PIN='97940be84e692aeefe833903fec6ec1be190681a'
+$PIN='934efa5ddb4a4873961c5326705ba176ff5fdc1e'
 $SET=@(
  @('9_StefyGold_PROP_FTMO.set','3BC80422D651805516401F56763DFF1A9DF1CDFF2A7F4FA9A2FA498F7C73BB30'),
  @('10_StefyGold_MEDIO_FTMO.set','538A7D72F98DEA4B8C795772AE973BE53BF1896F57A128D093598A471DF9B4AB'),
