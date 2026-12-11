@@ -1,1 +1,6 @@
-V3 (10/12/2026, solo MEDIO, IN PROVA con R46): come V2 (GOLDBOT_SET_NOSTRI_V2/MaxBotOro_MEDIO.set), cambia SOLO MaxRiskPerStrategy 1,5 -> 1,4. Magic 988012 e commento 'MaxBotOro MEDIO' invariati (sostituisce la v2 MEDIO, non gira insieme). Non usare prima del risultato di R46 (criteri: report/UBS_R46_CRITERI_2026-12-10.md).
+MaxBotOro v3 (11/12/2026): rispetto ai V2 (GOLDBOT_SET_NOSTRI_V2) cambia SOLO la riga MaxRiskPerStrategy, scalata di 14/15 (come il MEDIO provato in R46):
+  PROP  0,80 -> 0,75   (magic 988011, commento 'MaxBotOro PROP')
+  MEDIO 1,50 -> 1,40   (magic 988012, commento 'MaxBotOro MEDIO')  [PROVATO in R46: UBS_R46_RISULTATI_2026-12-11.md]
+  ALTO  2,50 -> 2,33   (magic 988013, commento 'MaxBotOro ALTO')
+Cartella principale = orari BCM (FridayStopHour 19); cartella FTMO/ = FridayStopHour 20 (ora server FTMO). Magic e commento NON cambiano: ogni profilo sostituisce il suo v2, non gira insieme.
+NON PROVATI nel tester: PROP e ALTO v3 (valori per scala, non misurati); R45 aveva DD peggior anno 1,12x/1,05x per PROP/ALTO v2 su 3/10%. ALTO: giorno peggiore v2 -4,33% (R45) = vicino al 5% giornaliero FTMO, usare solo con Guardian. Randomization 0 (decisione 07/12). Set di Wim in campione. Nessun consiglio su taglie.
