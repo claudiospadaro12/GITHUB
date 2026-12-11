@@ -1,6 +1,6 @@
 import glob,re,sys,collections,statistics,datetime as D
 import pandas as pd
-B=sys.argv[1]; J=pd.read_csv('report/UBS_NOTTE/JOBS_R49.csv',sep=';')
+B=sys.argv[1]; J=pd.read_csv('report/UBS_NOTTE/JOBS_R49.csv',sep=';',keep_default_na=False)
 def num(x): return float(x.replace(' ','').replace('\xa0','').replace('%',''))
 row=re.compile(r'<td>(\d{4}\.\d\d\.\d\d \d\d:\d\d:\d\d)</td><td>\d+</td><td>[A-Za-z0-9_.]+</td><td>(buy|sell)</td><td>(in|out)</td><td>([\d.]+)</td><td>[\d.]+</td><td>\d+</td><td>(-?[\d. ]+)</td><td>(-?[\d. ]+)</td><td>(-?[\d. ]+)</td>')
 rows=[]
