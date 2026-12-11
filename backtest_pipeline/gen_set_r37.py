@@ -28,14 +28,14 @@ for i, (nome, f) in enumerate(SETS, 1):
     for j, (prof, tgt) in enumerate((('PROP', 3), ('MEDIO', 6), ('ALTO', 10)), 1):
         lots = round(0.1 * tgt / dd80, 2); lots = max(lots, 0.01)
         x = setv(t, 'EA_MagicNumber', 992000 + 10 * i + j); x = setv(x, 'EA_Comment', '%s %s' % (COMM.get(nome, nome), prof))
-        x = setv(x, 'StartLots', '%.2f' % lots); x = setv(x, 'VirtualSL_Safety_Hardstop_dist', '%d.00000000' % hard)
+        x = setv(x, 'Risk', '0'); x = setv(x, 'StartLots', '%.2f' % lots); x = setv(x, 'VirtualSL_Safety_Hardstop_dist', '%d.00000000' % hard)
         for k in ('UseTradingTimeZones', 'KillPending', 'KillOpen'): x = setv(x, k, 'true')
         assert get(x, 'Time_Source') == '2'
         wr('forward_demo/R37_SET_NOSTRI/%s_%s.set' % (nome, prof), setv(x, 'FridayEnd', '20:30'))
         wr('forward_demo/R37_SET_NOSTRI/FTMO/%s_%s.set' % (nome, prof), setv(x, 'FridayEnd', '21:30'))
         if prof == 'MEDIO':   # controllo: solo hard SL, senza chiusura del venerdi (le altre regole come l'originale)
             h = setv(t, 'EA_MagicNumber', 992000 + 10 * i + j); h = setv(h, 'EA_Comment', '%s %s' % (COMM.get(nome, nome), prof))
-            h = setv(h, 'StartLots', '%.2f' % lots); h = setv(h, 'VirtualSL_Safety_Hardstop_dist', '%d.00000000' % hard)
+            h = setv(h, 'Risk', '0'); h = setv(h, 'StartLots', '%.2f' % lots); h = setv(h, 'VirtualSL_Safety_Hardstop_dist', '%d.00000000' % hard)
             wr('%s/TEST_%s_MEDIO_H.set' % (test, nome), h)
         rows.append((nome, prof, 992000 + 10 * i + j, '%.2f' % lots, hard))
 with open('report/UBS_NOTTE/R37_SET_NOSTRI_PROFILI_2026-12-07.csv', 'w', newline='\n') as fo:
