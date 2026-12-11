@@ -28,7 +28,7 @@ for _,r in J.iterrows():
     rows.append(dict(job=r.job,pf=num(g('Fattore di Profitto')),op=int(g('Numero di Operazioni di Trading Totali')),net=num(g('Profitto Totale Netto')),
       dd_usd=dd_usd,dd_pct_eq=dd_pct,dd80=dd_usd/80000*100,qual=float(re.search(r'(\d+)',g('Qualità dello Storico')).group(1)),lot_med=statistics.median(lots),lot_max=max(lots),
       worst_day_pct=min(day.values())/80000*100,wk_n=len(wk),wk_list=' | '.join(wk)))
-R=pd.DataFrame(rows); R.to_csv('report/UBS_NOTTE/RISULTATI_R49_2026-12-07.csv',sep=';',index=False)
+R=pd.DataFrame(rows); R.to_csv('report/UBS_NOTTE/RISULTATI_R49_2026-12-11.csv',sep=';',index=False)
 pd.set_option('display.width',250)
 print(R.drop(columns='wk_list').round(2).to_string(index=False))
 for _,x in R.iterrows(): print(x.job,x.wk_list)
