@@ -1,0 +1,10 @@
+set;chiave;base;K115;K115_fattore_effettivo;K115_RIT;K115_RIT_fattore_effettivo
+1_GoldenZoe;InpRiskPercent;0.50;0.575;1.150;0.2875;0.575
+2_GoldenArtu;InpRiskPercent;0.90;1.035;1.150;0.5175;0.575
+3_ClauBigben;InpShRiskPct;0.5;0.575;1.150;0.2875;0.575
+4_GoldichiClau;InpRiskPercent;0.15;0.1725;1.150;0.0862;0.575
+6_GoldenEmily_MEDIO;StartLots;0.41;0.47;1.146;0.24;0.585
+7_YenZoe_MEDIO;StartLots;0.09;0.1;1.111;0.05;0.556
+8_DowCla_MEDIO;StartLots;4;4.6;1.150;2.3;0.575
+9_StefyGold_PROP;StartLots;0.23;0.26;1.130;0.13;0.565
+12_NasLory_MEDIO;StartLots;4.2;4.83;1.150;2.42;0.576

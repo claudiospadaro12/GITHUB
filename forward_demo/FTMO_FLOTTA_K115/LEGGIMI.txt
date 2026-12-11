@@ -1,0 +1,19 @@
+FLOTTA REALE FTMO 80k - RISCHIO x1,15 (K115) E RITIRATA R76 (K115_RIT) - 11/12/2026
+Origine: simulazione `report/FLOTTA_REALE_RISCHIO_RISULTATI_2026-12-11.md` (x1,15 con ritirata: 92/92 passate, mediana 140 giorni contro 160, 0 chiusure del Guardian).
+Cambia SOLO il rischio/lotto di 9 EA. Magic, commento, simbolo, orari del venerdi e Guardian restano IDENTICI (il Guardian 4,7%/9,5% non si tocca).
+
+LIVELLI (rischio base -> K115 -> RIT): vedi RIEPILOGO.csv
+  GoldenZoe     InpRiskPercent   0,5  -> 0,575   -> 0,2875
+  GoldenArtu    InpRiskPercent   0,9  -> 1,035   -> 0,5175
+  ClauBigben    InpShRiskPct     0,5  -> 0,575   -> 0,2875
+  GoldichiClau  InpRiskPercent   0,15 -> 0,1725  -> 0,0862
+  GoldenEmily   StartLots        0,41 -> 0,47 (x1,146) -> 0,24 (x0,585)
+  YenZoe        StartLots        0,09 -> 0,10 (x1,111) -> 0,05 (x0,556)   [arrotondamento a 2 decimali: grossolano]
+  DowCla        StartLots        4    -> 4,6    -> 2,3
+  StefyGold     StartLots        0,23 -> 0,26 (x1,13)  -> 0,13 (x0,565)   [set con Risk=0 = lotto fisso come provato]
+  NasLory       StartLots        4,2  -> 4,83   -> 2,42
+
+REGOLA DI RITIRATA R76 (come simulata): se l'EQUITY CHIUDE A 76.000 O MENO, tutti gli EA passano ai set *_K115_RIT; si torna ai set *_K115 quando l'equity risale a 77.452 o piu. La simulazione assume il cambio a inizio giornata; nella pratica si fa SOLO A CONTO PIATTO (nessuna posizione, nessun pendente: dopo la chiusura del venerdi o a inizio giornata prima degli ordini). Mai toccare il magic.
+
+COME APPLICARE UN SET (per ognuno dei 9 EA, a conto piatto): grafico dell'EA -> tasto destro -> Expert Advisor -> Proprieta -> Dati in ingresso -> Carica -> scegli il file *_K115.set (o *_K115_RIT.set) -> OK. Poi controlla che il pannello/l'input mostri il valore nuovo.
+Limiti: finestre con oro quasi sempre in rialzo; nessun consiglio su taglie, decide Claudio.
