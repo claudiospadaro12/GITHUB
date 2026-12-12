@@ -1,0 +1,529 @@
+nome,provenienza,g,ST1_Timeframe,xlsx_PF,xlsx_trade,xlsx_DD_pct
+USTEC_M15_a.set,pacchetto_V9.8_di_Wim,NASDAQ,15.0,1.63,317.0,2.57
+DAX_M15_a.set,pacchetto_V9.8_di_Wim,DAX,15.0,1.49,609.0,1.78
+DAX_M15_f.set,pacchetto_V9.8_di_Wim,DAX,15.0,1.21,1687.0,3.57
+US30_M15_c.set,pacchetto_V9.8_di_Wim,DOW,15.0,1.27,345.0,6.31
+US30_M15_h.set,pacchetto_V9.8_di_Wim,DOW,15.0,1.24,497.0,2.87
+US500_M15_d.set,pacchetto_V9.8_di_Wim,SP500,15.0,1.28,441.0,4.24
+US500_M15_a.set,pacchetto_V9.8_di_Wim,SP500,15.0,1.32,595.0,3.61
+US30_M15_f.set,pacchetto_V9.8_di_Wim,DOW,15.0,1.26,418.0,3.22
+USTEC_M15_g.set,pacchetto_V9.8_di_Wim,NASDAQ,15.0,1.1,613.0,2.65
+USTEC_M15_e.set,pacchetto_V9.8_di_Wim,NASDAQ,15.0,1.21,666.0,2.77
+US500_M15_c.set,pacchetto_V9.8_di_Wim,SP500,15.0,1.64,312.0,2.8
+DAX_M15_c.set,pacchetto_V9.8_di_Wim,DAX,15.0,1.32,602.0,3.33
+nas100_H1_G.set,pacchetto_V9.8_di_Wim,NASDAQ,16385.0,1.51,755.0,3.02
+nas100_H1_C.set,pacchetto_V9.8_di_Wim,NASDAQ,16385.0,1.3,1747.0,4.16
+nas100_H1_A.set,pacchetto_V9.8_di_Wim,NASDAQ,16385.0,1.36,1280.0,3.47
+nas100_H1_L.set,pacchetto_V9.8_di_Wim,NASDAQ,16385.0,1.52,653.0,3.17
+nas100_H1_E.set,pacchetto_V9.8_di_Wim,NASDAQ,16385.0,1.33,2277.0,4.78
+eurusd_d.set,pacchetto_V9.8_di_Wim,FX_EURUSD,16408.0,1.43,96.0,2.31
+optimization.set,pacchetto_V9.8_di_Wim,ignoto,0.0,,,
+eurusd_b.set,pacchetto_V9.8_di_Wim,FX_EURUSD,16408.0,1.43,96.0,2.31
+eurusd_c.set,pacchetto_V9.8_di_Wim,FX_EURUSD,16408.0,1.37,109.0,1.86
+gbpusd_a.set,pacchetto_V9.8_di_Wim,FX_GBPUSD,16408.0,1.59,127.0,2.6
+eurusd_a.set,pacchetto_V9.8_di_Wim,FX_EURUSD,16408.0,1.25,169.0,1.56
+Optimization.set,pacchetto_V9.8_di_Wim,ignoto,0.0,,,
+BitcoinScalpPro.set,pacchetto_V9.8_di_Wim,BTC,16385.0,0.87,2612.0,54.34
+BitcoinReaper1.set,pacchetto_V9.8_di_Wim,BTC,16385.0,1.23,752.0,24.48
+BitcoinReaper8.set,pacchetto_V9.8_di_Wim,BTC,16385.0,0.96,3395.0,48.3
+BitcoinReaper7.set,pacchetto_V9.8_di_Wim,BTC,16385.0,0.87,6277.0,81.75
+BitcoinReaper5.set,pacchetto_V9.8_di_Wim,BTC,16385.0,1.17,1239.0,12.56
+BitcoinReaper2.set,pacchetto_V9.8_di_Wim,BTC,16385.0,0.76,492.0,36.35
+BitcoinReaper3.set,pacchetto_V9.8_di_Wim,BTC,16385.0,0.67,1615.0,80.26
+BitcoinReaper4.set,pacchetto_V9.8_di_Wim,BTC,16385.0,0.83,11350.0,81.2
+BitcoinReaper6.set,pacchetto_V9.8_di_Wim,BTC,16385.0,0.11,706.0,99.99
+BitcoinReaper10.set,pacchetto_V9.8_di_Wim,BTC,16385.0,0.94,2340.0,31.67
+BitcoinReaper9.set,pacchetto_V9.8_di_Wim,BTC,16385.0,0.9,634.0,30.29
+BTC_Reaper_Aggr_4.set,pacchetto_V9.8_di_Wim,BTC,16385.0,0.78,11392.0,80.04
+BTC_Reaper_Aggr_9.set,pacchetto_V9.8_di_Wim,BTC,16385.0,0.87,634.0,30.19
+BTC_Reaper_Aggr_8.set,pacchetto_V9.8_di_Wim,BTC,16385.0,0.95,3395.0,45.79
+BTC_Reaper_Aggr_1.set,pacchetto_V9.8_di_Wim,BTC,16385.0,1.23,752.0,22.28
+BTC_Reaper_Aggr_5.set,pacchetto_V9.8_di_Wim,BTC,16385.0,1.24,1239.0,11.59
+BTC_Reaper_Aggr_7.set,pacchetto_V9.8_di_Wim,BTC,16385.0,0.69,6278.0,85.92
+BTC_Reaper_Aggr_6.set,pacchetto_V9.8_di_Wim,BTC,16385.0,0.08,725.0,100.01
+BTC_Reaper_Aggr_3.set,pacchetto_V9.8_di_Wim,BTC,16385.0,0.65,1615.0,80.24
+BTC_Reaper_Aggr_2.set,pacchetto_V9.8_di_Wim,BTC,16385.0,0.73,492.0,36.36
+optimization.set,pacchetto_V9.8_di_Wim,ignoto,0.0,,,
+optimization_gold.set,pacchetto_V9.8_di_Wim,ignoto,0.0,0.0,0.0,0.0
+optimization.set,pacchetto_V9.8_di_Wim,ignoto,0.0,,,
+optimization.set,pacchetto_V9.8_di_Wim,ignoto,0.0,,,
+Optimization.set,pacchetto_V9.8_di_Wim,ignoto,0.0,,,
+usdjpy_H1_SL22.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16385.0,0.91,1360.0,14.31
+eurusd_H1_SL17.set,pacchetto_V9.8_di_Wim,FX_EURUSD,16385.0,1.17,1167.0,7.27
+eurusd_H1_SL18.set,pacchetto_V9.8_di_Wim,FX_EURUSD,16385.0,1.1,1201.0,5.87
+usdjpy_H4_SL14.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16388.0,0.78,1255.0,13.59
+usdjpy_H4_SL17.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16388.0,,,
+Optimization_set.set,pacchetto_V9.8_di_Wim,ignoto,0.0,0.0,0.0,0.0
+gbpusd_H1.set,pacchetto_V9.8_di_Wim,FX_GBPUSD,16385.0,1.22,995.0,4.82
+eurusd_H1_SL22.set,pacchetto_V9.8_di_Wim,FX_EURUSD,16385.0,1.18,1162.0,6.25
+eurusd_H1_SL14.set,pacchetto_V9.8_di_Wim,FX_EURUSD,16385.0,1.13,1138.0,7.23
+usdjpy_H1_SL30.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16385.0,,,
+DaytradePro_EURNZD.set,pacchetto_V9.8_di_Wim,FX_EURNZD,16408.0,1.66,269.0,1.73
+DaytradePro_GBPJPYold.set,pacchetto_V9.8_di_Wim,FX_GBPJPY,16408.0,,,
+DaytradePro_USDCAD.set,pacchetto_V9.8_di_Wim,FX_USDCAD,16408.0,1.13,136.0,4.55
+DaytradePro_NZDUSD.set,pacchetto_V9.8_di_Wim,FX_NZDUSD,16408.0,2.72,84.0,1.63
+optimization.set,pacchetto_V9.8_di_Wim,ignoto,0.0,,,
+DaytradePro_CHFJPY.set,pacchetto_V9.8_di_Wim,FX_CHFJPY,16408.0,1.88,209.0,1.59
+DaytradePro_AUDJPY.set,pacchetto_V9.8_di_Wim,FX_AUDJPY,16408.0,1.82,93.0,2.19
+DaytradePro_AUDUSD.set,pacchetto_V9.8_di_Wim,FX_AUDUSD,16408.0,1.31,171.0,1.21
+DaytradePro_EURJPY_old.set,pacchetto_V9.8_di_Wim,FX_EURJPY,16408.0,,,
+DaytradePro_EURUSD.set,pacchetto_V9.8_di_Wim,FX_EURUSD,16408.0,5.24,393.0,1.8
+DaytradePro_GBPUSD.set,pacchetto_V9.8_di_Wim,FX_GBPUSD,16408.0,3.01,195.0,1.92
+DaytradePro_EURJPY.set,pacchetto_V9.8_di_Wim,FX_EURJPY,16408.0,1.22,80.0,2.76
+DaytradePro_USDJPY.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16408.0,1.14,218.0,1.78
+DaytradePro_GBPJPY.set,pacchetto_V9.8_di_Wim,FX_GBPJPY,16408.0,1.37,82.0,4.29
+DaytradePro_EURAUD.set,pacchetto_V9.8_di_Wim,FX_EURAUD,16408.0,1.37,49.0,1.7
+US30_3.set,pacchetto_V9.8_di_Wim,DOW,16408.0,1.4,457.0,1.85
+US30_1.set,pacchetto_V9.8_di_Wim,DOW,16408.0,1.44,305.0,1.83
+US30_4.set,pacchetto_V9.8_di_Wim,DOW,16408.0,1.21,878.0,2.57
+optimization.set,pacchetto_V9.8_di_Wim,ignoto,0.0,,,
+US30_2.set,pacchetto_V9.8_di_Wim,DOW,16408.0,1.6,344.0,1.66
+IND_US30_3.set,pacchetto_V9.8_di_Wim,DOW,16408.0,1.4,457.0,1.85
+IND_US30_4.set,pacchetto_V9.8_di_Wim,DOW,16408.0,1.21,878.0,2.57
+IND_US30_2.set,pacchetto_V9.8_di_Wim,DOW,16408.0,1.6,344.0,1.66
+IND_US30_1.set,pacchetto_V9.8_di_Wim,DOW,16408.0,1.44,305.0,1.83
+US500e.set,pacchetto_V9.8_di_Wim,SP500,16408.0,1.27,413.0,1.4
+US500f.set,pacchetto_V9.8_di_Wim,SP500,16408.0,1.12,451.0,1.19
+optimization.set,pacchetto_V9.8_di_Wim,ignoto,0.0,,,
+US500b.set,pacchetto_V9.8_di_Wim,SP500,15.0,1.35,493.0,3.66
+US500d.set,pacchetto_V9.8_di_Wim,SP500,16385.0,1.26,541.0,1.09
+US500a.set,pacchetto_V9.8_di_Wim,SP500,16385.0,1.24,1435.0,3.37
+US500c.set,pacchetto_V9.8_di_Wim,SP500,15.0,1.36,431.0,1.73
+US100_1.set,pacchetto_V9.8_di_Wim,NASDAQ,16385.0,,,
+US100_3.set,pacchetto_V9.8_di_Wim,NASDAQ,16385.0,1.26,1454.0,5.46
+US100_2.set,pacchetto_V9.8_di_Wim,NASDAQ,16385.0,1.42,587.0,3.01
+optimization.set,pacchetto_V9.8_di_Wim,ignoto,0.0,,,
+US100_4.set,pacchetto_V9.8_di_Wim,NASDAQ,16385.0,,,
+eurusd_p3516_d1_storyg.set,pacchetto_V9.8_di_Wim,FX_EURUSD,16408.0,,,
+TSLA_B_1H_130.set,pacchetto_V9.8_di_Wim,TESLA,0.0,,,
+TSLA_A_1H_129.set,pacchetto_V9.8_di_Wim,TESLA,0.0,,,
+US30_1H_Scalp_C.set,pacchetto_V9.8_di_Wim,DOW,16385.0,,,
+UBS-TSLA.NAS-H1-TSV02.set,pacchetto_V9.8_di_Wim,TESLA,16385.0,,,
+US30_1H_Scalp_D.set,pacchetto_V9.8_di_Wim,DOW,16385.0,,,
+UBS-TSLA.NAS-H1-TSV08.set,pacchetto_V9.8_di_Wim,TESLA,16385.0,,,
+UBS-TSLA.NAS-H1-TSV07.set,pacchetto_V9.8_di_Wim,TESLA,16385.0,,,
+eurusd_f356_d1_storyg.set,pacchetto_V9.8_di_Wim,FX_EURUSD,16408.0,,,
+UBS_SpotCrude_Daily_A_P006.set,pacchetto_V9.8_di_Wim,PETROLIO,16408.0,,,
+TSLA_D_1H_132.set,pacchetto_V9.8_di_Wim,TESLA,0.0,,,
+UBS-US30-D1-IU03_Short-1.set,pacchetto_V9.8_di_Wim,DOW,16408.0,,,
+UBS_NAS100_H1_L_P006.set,pacchetto_V9.8_di_Wim,NASDAQ,16385.0,,,
+US30_1H_Scalp_B.set,pacchetto_V9.8_di_Wim,DOW,16385.0,,,
+9637014_BK_TSLA_VOL_D1ATR.set,pacchetto_V9.8_di_Wim,TESLA,0.0,,,
+UBS_SpotCrude_Daily_G_P006.set,pacchetto_V9.8_di_Wim,PETROLIO,16408.0,,,
+UBS_US30_Daily_H_P006.set,pacchetto_V9.8_di_Wim,DOW,16408.0,,,
+UBS_NAS100_H1_A_P006.set,pacchetto_V9.8_di_Wim,NASDAQ,16385.0,,,
+UBS-XTIUSD-H4-XTW07.set,pacchetto_V9.8_di_Wim,PETROLIO,16388.0,,,
+UBS-TSLA.NAS-H1-TSV12.set,pacchetto_V9.8_di_Wim,TESLA,16385.0,,,
+UBS-XAGUSD-H2-AGA04.set,pacchetto_V9.8_di_Wim,ARGENTO,16386.0,,,
+UBS-TSLA.NAS-H1-TSV09.set,pacchetto_V9.8_di_Wim,TESLA,16385.0,,,
+eurusd_h368_h4_storyg.set,pacchetto_V9.8_di_Wim,FX_EURUSD,16388.0,,,
+UBS-TSLA.NAS-H1-TSV01.set,pacchetto_V9.8_di_Wim,TESLA,16385.0,,,
+UBS-XTIUSD-H1-XTO06.set,pacchetto_V9.8_di_Wim,PETROLIO,16385.0,,,
+9637015_BK_TSLA_VOL_M15.set,pacchetto_V9.8_di_Wim,TESLA,0.0,,,
+R3_148.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16388.0,,,
+UBS-US30-M15-U3V12.set,pacchetto_V9.8_di_Wim,DOW,15.0,,,
+9637029_Till_UBS-TSLA.NAS-H1-TSV08.set,pacchetto_V9.8_di_Wim,TESLA,16385.0,0.97,193.0,7.98
+UBS-AAPL.NAS-H1-AAPP07.set,pacchetto_V9.8_di_Wim,altro:AAPLNAS,16385.0,,,
+9637035_Till_UBS-USDJPY-D1-HJP10.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16408.0,1.67,95.0,45.26
+9637038_Till_UBS-XAGUSD-H2-AGA09.set,pacchetto_V9.8_di_Wim,ARGENTO,16386.0,1.09,1462.0,32.9
+9637032_Till_UBS-US30-D1-IU03_Short-1.set,pacchetto_V9.8_di_Wim,DOW,16408.0,1.34,130.0,1.75
+9637028_Till_UBS-TSLA.NAS-H1-TSV07.set,pacchetto_V9.8_di_Wim,TESLA,16385.0,,,
+9637044_Till_UBS-XTIUSD-H4-XTW07.set,pacchetto_V9.8_di_Wim,PETROLIO,16388.0,0.96,532.0,99.89
+9637027_Till_UBS-TSLA.NAS-H1-TSV02.set,pacchetto_V9.8_di_Wim,TESLA,16385.0,1.52,1929.0,3.98
+9637036_Till_UBS-XAGUSD-H2-AGA04.set,pacchetto_V9.8_di_Wim,ARGENTO,16386.0,1.2,1226.0,20.71
+UBS-XAGUSD-H8-AGX09.set,pacchetto_V9.8_di_Wim,ARGENTO,16392.0,,,
+9637043_Till_UBS-XTIUSD-H1-XTO06.set,pacchetto_V9.8_di_Wim,PETROLIO,16385.0,1.22,2229.0,4.74
+9637033_Till_UBS-US30-M15-U3V12.set,pacchetto_V9.8_di_Wim,DOW,15.0,1.67,371.0,2.03
+9637037_Till_UBS-XAGUSD-H2-AGA06.set,pacchetto_V9.8_di_Wim,ARGENTO,16386.0,1.22,1159.0,12.99
+9637031_Till_UBS-TSLA.NAS-H1-TSV12.set,pacchetto_V9.8_di_Wim,TESLA,16385.0,1.63,2516.0,3.04
+9637030_Till_UBS-TSLA.NAS-H1-TSV09.set,pacchetto_V9.8_di_Wim,TESLA,16385.0,2.0,325.0,6.32
+UBS-XTIUSD-H2-XT207.set,pacchetto_V9.8_di_Wim,PETROLIO,16386.0,,,
+9637026_Till_UBS-TSLA.NAS-H1-TSV01.set,pacchetto_V9.8_di_Wim,TESLA,16385.0,1.56,889.0,2.15
+9637034_Till_UBS-USDJPY-D1-HJP09.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16408.0,1.64,94.0,35.32
+UBS-US500-M15-U5W10.set,pacchetto_V9.8_di_Wim,SP500,15.0,,,
+UBS-XAGUSD-H2-AGA12.set,pacchetto_V9.8_di_Wim,ARGENTO,16386.0,,,
+UBS-US30-M15-U3V08.set,pacchetto_V9.8_di_Wim,DOW,15.0,,,
+9637025_BK_US30_1H_Scalp_E.set,pacchetto_V9.8_di_Wim,DOW,16385.0,1.06,2152.0,0.39
+9637011_BK_TSLA_D_1H.set,pacchetto_V9.8_di_Wim,TESLA,0.0,2.49,268.0,3.49
+9637004_TSLA_SC_C.set,pacchetto_V9.8_di_Wim,TESLA,0.0,,,
+9637019_BK_C__Users_basju_Documents_Projects_strategy_GER40_VT_GER40_S1.set,pacchetto_V9.8_di_Wim,DAX,0.0,1.17,1231.0,2.3
+9637024_BK_US30_1H_Scalp_D.set,pacchetto_V9.8_di_Wim,DOW,16385.0,1.14,1216.0,0.35
+9637003_TSLA_SC_A.set,pacchetto_V9.8_di_Wim,TESLA,0.0,,,
+9637022_BK_US30_1H_Scalp_B.set,pacchetto_V9.8_di_Wim,DOW,16385.0,1.27,393.0,0.17
+9637014_BK_TSLA_VOL_D1ATR.set,pacchetto_V9.8_di_Wim,TESLA,0.0,,,
+9637009_BK_TSLA_B_1H.set,pacchetto_V9.8_di_Wim,TESLA,0.0,1.73,724.0,5.36
+9637013_BK_TSLA_SR_D1.set,pacchetto_V9.8_di_Wim,TESLA,16408.0,,,
+9637021_BK_US30_1H_Scalp_A.set,pacchetto_V9.8_di_Wim,DOW,16385.0,1.11,378.0,0.32
+9637010_BK_TSLA_C_1H.set,pacchetto_V9.8_di_Wim,TESLA,0.0,1.75,652.0,8.73
+9637008_BK_TSLA_A_1H.set,pacchetto_V9.8_di_Wim,TESLA,0.0,1.53,792.0,4.78
+9637012_BK_TSLA_SR_H4.set,pacchetto_V9.8_di_Wim,TESLA,16388.0,,,
+9637023_BK_US30_1H_Scalp_C.set,pacchetto_V9.8_di_Wim,DOW,16385.0,1.27,487.0,0.3
+9637020_BK_C__Users_basju_Documents_Projects_strategy_GER40_VT_GER40_S5.set,pacchetto_V9.8_di_Wim,DAX,0.0,1.17,1156.0,2.81
+9637005_TSLA_SC_B.set,pacchetto_V9.8_di_Wim,TESLA,0.0,,,
+9637015_BK_TSLA_VOL_M15.set,pacchetto_V9.8_di_Wim,TESLA,0.0,,,
+9637006_TSLA_SC_D.set,pacchetto_V9.8_di_Wim,TESLA,0.0,,,
+BTC_2H_A.set,pacchetto_V9.8_di_Wim,BTC,16386.0,,,
+BTC_30M_A.set,pacchetto_V9.8_di_Wim,BTC,30.0,,,
+BTC_1H_A.set,pacchetto_V9.8_di_Wim,BTC,16385.0,,,
+BTC_4H_A.set,pacchetto_V9.8_di_Wim,BTC,16388.0,,,
+BTC_30M_B.set,pacchetto_V9.8_di_Wim,BTC,30.0,,,
+BTC_4H_B.set,pacchetto_V9.8_di_Wim,BTC,16388.0,,,
+BTC_6H_A.set,pacchetto_V9.8_di_Wim,BTC,16390.0,,,
+BTC_1H_B.set,pacchetto_V9.8_di_Wim,BTC,16385.0,,,
+BTC_12H_A.set,pacchetto_V9.8_di_Wim,BTC,16396.0,,,
+BTC_1H_C.set,pacchetto_V9.8_di_Wim,BTC,16385.0,,,
+BTC_15M_A.set,pacchetto_V9.8_di_Wim,BTC,15.0,,,
+BTCUSD_H1_A.set,pacchetto_V9.8_di_Wim,BTC,16385.0,,,
+BTCUSD_H4_A.set,pacchetto_V9.8_di_Wim,BTC,16388.0,,,
+BTCUSD_D1_A.set,pacchetto_V9.8_di_Wim,BTC,16408.0,,,
+BTCUSD_H12_A.set,pacchetto_V9.8_di_Wim,BTC,16396.0,,,
+BTCUSD_M15_A.set,pacchetto_V9.8_di_Wim,BTC,15.0,,,
+BTCUSD_D1_C.set,pacchetto_V9.8_di_Wim,BTC,16408.0,,,
+BTCUSD_D1_B.set,pacchetto_V9.8_di_Wim,BTC,16408.0,,,
+9637063_hangsan_bojpy3.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16408.0,1.44,40.0,3.27
+9637058_hangsan_4.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16408.0,0.95,202.0,4.96
+9637061_hangsan_b.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16408.0,1.49,76.0,2.68
+9637065_hangsan_DS.set,pacchetto_V9.8_di_Wim,ARGENTO,16408.0,1.92,127.0,13.31
+9637066_hangsan_Kg.set,pacchetto_V9.8_di_Wim,ARGENTO,16408.0,1.83,156.0,10.38
+9637064_hangsan_bojpy4.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16408.0,1.56,40.0,2.53
+9637059_hangsan_JPYc.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16408.0,1.44,102.0,2.89
+9637067_hangsan_SILVERR3.set,pacchetto_V9.8_di_Wim,ARGENTO,16388.0,1.13,456.0,17.96
+9637062_hangsan_bojpy1.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16408.0,1.44,40.0,3.27
+9637057_hangsan_1.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16408.0,1.36,272.0,3.1
+9637060_hangsan_R3.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16388.0,1.49,207.0,2.99
+9637071_storyG_eurusd o3515 d1 storyg.set,pacchetto_V9.8_di_Wim,FX_EURUSD,16408.0,2.3,94.0,2.34
+9637073_storyG_usdjpy a341 d1 storyg.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16408.0,1.12,132.0,2.17
+9637070_storyG_eurusd h368 h4 storyg.set,pacchetto_V9.8_di_Wim,FX_EURUSD,16388.0,1.36,39.0,0.94
+9637068_storyG_eurusd f356 d1 storyg.set,pacchetto_V9.8_di_Wim,FX_EURUSD,16408.0,2.12,60.0,1.47
+9637074_storyG_usdjpy d343 d1 storyg.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16408.0,0.85,50.0,4.72
+9637075_storyG_usdjpy e345 d1 storyg.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16408.0,0.91,37.0,3.63
+9637072_storyG_eurusd p3516 d1 storyg.set,pacchetto_V9.8_di_Wim,FX_EURUSD,16408.0,1.87,81.0,1.14
+9637076_storyG_usdjpy g347 d1 storyg.set,pacchetto_V9.8_di_Wim,FX_USDJPY,16408.0,1.31,91.0,2.44
+9637069_storyG_eurusd g357 d1 storyg.set,pacchetto_V9.8_di_Wim,FX_EURUSD,16408.0,2.91,31.0,1.31
+Range_Optimization_EURUSD.set,pacchetto_V9.8_di_Wim,FX_EURUSD,0.0,,,
+RANGE_USDJPY.set,pacchetto_V9.8_di_Wim,FX_USDJPY,0.0,1.15,797.0,0.05
+ETH_Optimization_Set.set,pacchetto_V9.8_di_Wim,NASDAQ,0.0,1.37,460.0,3.14
+indices_optimization_set.set,pacchetto_V9.8_di_Wim,SP500,0.0,0.83,902.0,4.1
+EURUSD_l.set,pacchetto_V9.8_di_Wim,FX_EURUSD,0.0,1.4,140.0,1.58
+EURUSD_i.set,pacchetto_V9.8_di_Wim,FX_EURUSD,0.0,1.36,154.0,2.94
+EURUSD_f.set,pacchetto_V9.8_di_Wim,FX_EURUSD,0.0,1.16,143.0,2.75
+EURUSD_e.set,pacchetto_V9.8_di_Wim,FX_EURUSD,0.0,1.4,106.0,2.43
+EURUSD_m.set,pacchetto_V9.8_di_Wim,FX_EURUSD,0.0,1.45,117.0,2.17
+EURUSD_k.set,pacchetto_V9.8_di_Wim,FX_EURUSD,0.0,1.37,87.0,3.66
+EURUSD_o.set,pacchetto_V9.8_di_Wim,FX_EURUSD,0.0,1.35,160.0,3.38
+EURUSD_M15_VolBrk_C35.set,pacchetto_V9.8_di_Wim,FX_EURUSD,15.0,,,
+EURUSD_M15_VolBrk_C10.set,pacchetto_V9.8_di_Wim,FX_EURUSD,15.0,,,
+EURUSD_M15_VolBrk_C37.set,pacchetto_V9.8_di_Wim,FX_EURUSD,15.0,,,
+EURUSD_M15_VolBrk_C63.set,pacchetto_V9.8_di_Wim,FX_EURUSD,15.0,,,
+EURUSD_M15_VolBrk_C20.set,pacchetto_V9.8_di_Wim,FX_EURUSD,15.0,,,
+EURUSD_M15_VolBrk_C55.set,pacchetto_V9.8_di_Wim,FX_EURUSD,15.0,,,
+NAS_VOL_M15_B.set,pacchetto_V9.8_di_Wim,NASDAQ,0.0,1.5,471.0,4.51
+NAS_VOL_M15_E.set,pacchetto_V9.8_di_Wim,NASDAQ,0.0,1.39,544.0,4.33
+NAS_VOL_M15_D.set,pacchetto_V9.8_di_Wim,NASDAQ,0.0,1.37,441.0,3.6
+NAS_VOL_M15_A.set,pacchetto_V9.8_di_Wim,NASDAQ,0.0,1.37,460.0,3.14
+NAS_VOL_M15_C.set,pacchetto_V9.8_di_Wim,NASDAQ,0.0,1.46,475.0,4.16
+US30_VOL_M15_b.set,pacchetto_V9.8_di_Wim,DOW,0.0,5.06,178.0,1.46
+US30_VOL_M15_a.set,pacchetto_V9.8_di_Wim,DOW,0.0,1.71,268.0,2.29
+US30_VOL_M15_g.set,pacchetto_V9.8_di_Wim,DOW,0.0,4.23,319.0,1.53
+US30_VOL_M15_c.set,pacchetto_V9.8_di_Wim,DOW,0.0,1.87,324.0,1.41
+VolUS500_c.set,pacchetto_V9.8_di_Wim,SP500,0.0,1.57,229.0,2.45
+VolUS500_g.set,pacchetto_V9.8_di_Wim,SP500,0.0,1.33,1250.0,1.96
+VolUS500_a.set,pacchetto_V9.8_di_Wim,SP500,0.0,1.78,219.0,1.95
+H1_C.set,pacchetto_V9.8_di_Wim,BTC,0.0,0.9,948.0,49.39
+H1_O.set,pacchetto_V9.8_di_Wim,BTC,0.0,0.55,211.0,34.45
+H1_J.set,pacchetto_V9.8_di_Wim,BTC,0.0,0.89,1811.0,36.63
+H1_E.set,pacchetto_V9.8_di_Wim,BTC,0.0,0.75,1652.0,66.79
+H1_M.set,pacchetto_V9.8_di_Wim,BTC,0.0,1.1,788.0,12.25
+H1_F.set,pacchetto_V9.8_di_Wim,BTC,0.0,0.82,1397.0,63.5
+H1_H.set,pacchetto_V9.8_di_Wim,BTC,0.0,0.73,850.0,29.7
+H1_B.set,pacchetto_V9.8_di_Wim,BTC,0.0,1.08,241.0,34.91
+ubs_onechart_live_MainEA_Settings.set,pacchetto_V9.8_di_Wim,ignoto,0.0,0.0,0.0,0.0
+US100_1.set,pacchetto_V9.8_di_Wim,NASDAQ,16385.0,,,
+US100_4.set,pacchetto_V9.8_di_Wim,NASDAQ,16385.0,,,
+H1_K.set,pacchetto_set_di_Wim,BTC,0.0,0.83,2242.0,46.23
+H1_G.set,pacchetto_set_di_Wim,BTC,0.0,1.11,158.0,30.34
+H1_L.set,pacchetto_set_di_Wim,BTC,0.0,0.81,729.0,60.51
+H1_D.set,pacchetto_set_di_Wim,BTC,0.0,0.9,948.0,46.4
+H1_A.set,pacchetto_set_di_Wim,BTC,0.0,1.01,203.0,26.92
+H1_I.set,pacchetto_set_di_Wim,BTC,0.0,0.82,1632.0,47.13
+H1_N.set,pacchetto_set_di_Wim,BTC,0.0,0.71,462.0,43.55
+Optimization.set,pacchetto_set_di_Wim,ignoto,0.0,,,
+Optimization.set,pacchetto_set_di_Wim,ignoto,0.0,,,
+usdjpy_H4_SL17.set,pacchetto_set_di_Wim,FX_USDJPY,,,,
+usdjpy_H1_SL30.set,pacchetto_set_di_Wim,FX_USDJPY,,,,
+DaytradePro_EURJPY.set,pacchetto_set_di_Wim,FX_EURJPY,16408.0,1.22,80.0,2.76
+BitcoinReaper3Spread.set,UBSChristmas,BTC,16385.0,,,
+btcusd-h1-non-argressivesl-m-6610-balanced_3k.set,UBSChristmas,BTC,16385.0,,,
+UBS-JP225-H1-SPD-20260903-01.set,UBSChristmas,NIKKEI,16385.0,,,
+btc-h1-volbreak-j-46007-balanced_3k.set,UBSChristmas,BTC,0.0,,,
+btcusd-h1-non-argressivesl-k-6609-balanced_3k.set,UBSChristmas,BTC,16385.0,,,
+BitcoinReaper2Spread.set,UBSChristmas,BTC,16385.0,,,
+Kef_BTCReaper6_Mod.set,UBSChristmas,BTC,16388.0,,,
+btcusd-h1-argressivesl-l-6607-balanced_3k.set,UBSChristmas,BTC,16385.0,,,
+btcusd-h1-argressivesl-i-6604-balanced_3k.set,UBSChristmas,BTC,16385.0,,,
+UBS-USDJPY-H1-SPD-20260903-02.set,UBSChristmas,FX_USDJPY,16385.0,,,
+btc-h1-volbreak-m-46008-balanced_3k.set,UBSChristmas,BTC,0.0,,,
+BTCUSD_H1_A.set,UBSChristmas,BTC,16385.0,,,
+BTCUSD_H4_A.set,UBSChristmas,BTC,16388.0,,,
+BTCUSD_D1_A.set,UBSChristmas,BTC,16408.0,,,
+BTCUSD_H12_A.set,UBSChristmas,BTC,16396.0,,,
+BTCUSD_M15_A.set,UBSChristmas,BTC,15.0,,,
+BTCUSD_D1_C.set,UBSChristmas,BTC,16408.0,,,
+BTCUSD_D1_B.set,UBSChristmas,BTC,16408.0,,,
+XAUGUSD D1 G467 STORYG KillPending-Open Friday 22u50 .set,UBSChristmas,ARGENTO,16408.0,,,
+XAUGUSD D1 D464 STORYG KillPending-Open Friday 22u50 .set,UBSChristmas,ARGENTO,16408.0,,,
+XAUGUSD D1 H468 STORYG KillPending-Open Friday 22u50 .set,UBSChristmas,ARGENTO,16408.0,,,
+XAUGUSD D1 C463 STORYG KillPending-Open Friday 22u50 .set,UBSChristmas,ARGENTO,16408.0,,,
+eurusd o3515 d1 storyg.set,UBSChristmas,FX_EURUSD,16408.0,,,
+TSLA_B_1H_130.set,UBSChristmas,TESLA,0.0,,,
+TSLA_A_1H_129.set,UBSChristmas,TESLA,0.0,,,
+UBS_SpotCrude_Daily_A P006.set,UBSChristmas,PETROLIO,16408.0,,,
+Kg_150.set,UBSChristmas,ARGENTO,16408.0,,,
+UBS-TSLA.NAS-H1-TSV02.set,UBSChristmas,TESLA,16385.0,,,
+UBS-TSLA.NAS-H1-TSV08.set,UBSChristmas,TESLA,16385.0,,,
+US30_1H_Scalp_A.set,UBSChristmas,DOW,16385.0,,,
+UBS-TSLA.NAS-H1-TSV07.set,UBSChristmas,TESLA,16385.0,,,
+UBS_US30_Daily_H P006.set,UBSChristmas,DOW,16408.0,,,
+SILVERR3_151.set,UBSChristmas,ARGENTO,16388.0,,,
+TSLA_D_1H_132.set,UBSChristmas,TESLA,0.0,,,
+UBS-US30-D1-IU03_Short-1.set,UBSChristmas,DOW,16408.0,,,
+eurusd p3516 d1 storyg.set,UBSChristmas,FX_EURUSD,16408.0,,,
+UBS_NAS100_H1_L P006.set,UBSChristmas,NASDAQ,16385.0,,,
+US30_1H_Scalp_B.set,UBSChristmas,DOW,16385.0,,,
+eurusd h368 h4 storyg.set,UBSChristmas,FX_EURUSD,16388.0,,,
+9637014_BK_TSLA_VOL_D1ATR.set,UBSChristmas,TESLA,0.0,,,
+eurusd f356 d1 storyg.set,UBSChristmas,FX_EURUSD,16408.0,,,
+eurusd g357 d1 storyg.set,UBSChristmas,FX_EURUSD,16408.0,,,
+UBS_NAS100_H1_G P006.set,UBSChristmas,NASDAQ,16385.0,,,
+9637013_BK_TSLA_SR_D1.set,UBSChristmas,TESLA,16408.0,,,
+UBS_NAS100_H1_A P006.set,UBSChristmas,NASDAQ,16385.0,,,
+UBS-XTIUSD-H4-XTW07.set,UBSChristmas,PETROLIO,16388.0,,,
+UBS_SpotCrude_Daily_G P006.set,UBSChristmas,PETROLIO,16408.0,,,
+9637012_BK_TSLA_SR_H4.set,UBSChristmas,TESLA,16388.0,,,
+UBS-TSLA.NAS-H1-TSV12.set,UBSChristmas,TESLA,16385.0,,,
+UBS-XAGUSD-H2-AGA04.set,UBSChristmas,ARGENTO,16386.0,,,
+UBS-TSLA.NAS-H1-TSV09.set,UBSChristmas,TESLA,16385.0,,,
+UBS-TSLA.NAS-H1-TSV01.set,UBSChristmas,TESLA,16385.0,,,
+UBS-XTIUSD-H1-XTO06.set,UBSChristmas,PETROLIO,16385.0,,,
+DS_149.set,UBSChristmas,ARGENTO,16408.0,,,
+TSLA_C_1H_131.set,UBSChristmas,TESLA,0.0,,,
+9637015_BK_TSLA_VOL_M15.set,UBSChristmas,TESLA,0.0,,,
+R3_148.set,UBSChristmas,FX_USDJPY,16388.0,,,
+UBS-US30-M15-U3V12.set,UBSChristmas,DOW,15.0,,,
+XAG (4).set,telegram_topic_set_potential,ARGENTO,16408.0,,,
+ubs-eth-h1-c-variable-value-3.75lot.set,telegram_topic_set_potential,ignoto,0.0,,,
+k (2).set,telegram_topic_set_potential,ignoto,0.0,,,
+usdjpy g347 d1 storyg.set,telegram_topic_set_potential,FX_USDJPY,16408.0,,,
+g (2).set,telegram_topic_set_potential,ignoto,15.0,,,
+f.set,telegram_topic_set_potential,ignoto,0.0,,,
+Gold_b.set,telegram_topic_set_potential,ignoto,0.0,,,
+UBS_SpotCrude_Daily_M (3% DD).set,telegram_topic_set_potential,PETROLIO,0.0,,,
+H1_C.set,telegram_topic_set_potential,ignoto,0.0,0.9,948.0,49.39
+a (6).set,telegram_topic_set_potential,ignoto,15.0,,,
+TSLA_B_1H.set,telegram_topic_set_potential,TESLA,0.0,,,
+ceyloogoldm1.set,telegram_topic_set_potential,ignoto,0.0,,,
+h (1).set,telegram_topic_set_potential,ignoto,16408.0,,,
+US500_M15_c (1).set,telegram_topic_set_potential,ignoto,15.0,,,
+10h4xag.set,telegram_topic_set_potential,ARGENTO,16388.0,,,
+UBS_SpotCrude_Daily_A P006.set,telegram_topic_set_potential,PETROLIO,16408.0,,,
+4h4xag.set,telegram_topic_set_potential,ARGENTO,16388.0,,,
+USTEC_M15_a.set,telegram_topic_set_potential,ignoto,15.0,1.63,317.0,2.57
+BTCUSD-Set-A-ICM.set,telegram_topic_set_potential,ignoto,0.0,,,
+US30_1H_Scalp_C.set,telegram_topic_set_potential,ignoto,16385.0,,,
+c (5).set,telegram_topic_set_potential,ignoto,16408.0,,,
+ceyloo1goldm1set.set,telegram_topic_set_potential,ignoto,0.0,,,
+UBS-USDJPY-D1-HJP09.set,telegram_topic_set_potential,FX_USDJPY,16408.0,,,
+d (3).set,telegram_topic_set_potential,ignoto,16408.0,,,
+j.set,telegram_topic_set_potential,ignoto,0.0,,,
+b (7).set,telegram_topic_set_potential,ignoto,15.0,,,
+UBS-TSLA.NAS-H1-TSV02.set,telegram_topic_set_potential,TESLA,16385.0,,,
+NAS100_H1_d_ok.set,telegram_topic_set_potential,ignoto,0.0,,,
+US30_1H_Scalp_D.set,telegram_topic_set_potential,ignoto,16385.0,,,
+DAX_M15_C.set,telegram_topic_set_potential,ignoto,15.0,1.32,602.0,3.33
+ScalpH1_A.set,telegram_topic_set_potential,ignoto,0.0,,,
+e (8).set,telegram_topic_set_potential,ignoto,15.0,,,
+DAX_M15_a (1).set,telegram_topic_set_potential,ignoto,15.0,,,
+ubs-btc-h1-d-new-variable-value-0.3lot.set,telegram_topic_set_potential,ignoto,0.0,,,
+DAX_M15_c (2).set,telegram_topic_set_potential,ignoto,15.0,,,
+ScalpH1_B.set,telegram_topic_set_potential,ignoto,0.0,,,
+b (4).set,telegram_topic_set_potential,ignoto,15.0,,,
+ubs_onechart_live_MainEA_Settings.set,telegram_topic_set_potential,ignoto,0.0,0.0,0.0,0.0
+l.set,telegram_topic_set_potential,ignoto,0.0,,,
+nas100_H1_G.set,telegram_topic_set_potential,ignoto,0.0,1.51,755.0,3.02
+f (5).set,telegram_topic_set_potential,ignoto,15.0,,,
+UBS-TSLA.NAS-H1-TSV08.set,telegram_topic_set_potential,TESLA,16385.0,,,
+d (10).set,telegram_topic_set_potential,ignoto,15.0,,,
+e (3).set,telegram_topic_set_potential,ignoto,15.0,,,
+USTEC_M15_e (1).set,telegram_topic_set_potential,ignoto,15.0,,,
+US30_1H_Scalp_A.set,telegram_topic_set_potential,ignoto,16385.0,,,
+UBS-TSLA.NAS-H1-TSV07.set,telegram_topic_set_potential,TESLA,16385.0,,,
+15min_btc_scalp_C.set,telegram_topic_set_potential,BTC,15.0,,,
+XAUUSD_H4_2024_alt_pass68.set,telegram_topic_set_potential,ignoto,0.0,,,
+h.set,telegram_topic_set_potential,ignoto,0.0,,,
+5mıngrid (1).set,telegram_topic_set_potential,ignoto,0.0,,,
+US500_M15_d (1).set,telegram_topic_set_potential,ignoto,15.0,,,
+USTEC_M15_g (1).set,telegram_topic_set_potential,ignoto,15.0,,,
+usdjpy e345 d1 storyg.set,telegram_topic_set_potential,FX_USDJPY,16408.0,,,
+c (2).set,telegram_topic_set_potential,ignoto,0.0,,,
+M15_H.set,telegram_topic_set_potential,ignoto,0.0,,,
+US500BreakRetest.set,telegram_topic_set_potential,SP500,15.0,,,
+ubs-eth-h1-c2-variable-value-3.5lot.set,telegram_topic_set_potential,ignoto,0.0,,,
+JPY (6).set,telegram_topic_set_potential,FX_USDJPY,16408.0,,,
+b (1).set,telegram_topic_set_potential,ignoto,0.0,,,
+TSLA_A_1H.set,telegram_topic_set_potential,TESLA,0.0,,,
+US500_Daily_f.set,telegram_topic_set_potential,ignoto,16408.0,,,
+d (11).set,telegram_topic_set_potential,NASDAQ,0.0,,,
+c (3).set,telegram_topic_set_potential,ignoto,0.0,,,
+a (1).set,telegram_topic_set_potential,ignoto,0.0,,,
+H1_D.set,telegram_topic_set_potential,ignoto,0.0,0.9,948.0,46.4
+f (3).set,telegram_topic_set_potential,ignoto,15.0,,,
+UBS_US30_Daily_H P006.set,telegram_topic_set_potential,DOW,16408.0,,,
+M15_C.set,telegram_topic_set_potential,ignoto,0.0,,,
+XAG (2).set,telegram_topic_set_potential,ARGENTO,16408.0,,,
+a (10).set,telegram_topic_set_potential,ignoto,15.0,,,
+h (5).set,telegram_topic_set_potential,ignoto,0.0,,,
+M15_D.set,telegram_topic_set_potential,ignoto,0.0,,,
+DAX_M15_B.set,telegram_topic_set_potential,ignoto,15.0,,,
+15min_btc_scalp_a (1).set,telegram_topic_set_potential,BTC,15.0,,,
+d (8).set,telegram_topic_set_potential,ignoto,15.0,,,
+cce2.set,telegram_topic_set_potential,ignoto,0.0,,,
+RANGE_STOXX50_Optimized.set,telegram_topic_set_potential,altro:STOXX50,0.0,,,
+US30_15MIN_B .set,telegram_topic_set_potential,DOW,15.0,,,
+UBS-US30-D1-IU03_Short-1.set,telegram_topic_set_potential,DOW,16408.0,,,
+j (3).set,telegram_topic_set_potential,ignoto,0.0,,,
+8h4xag.set,telegram_topic_set_potential,ARGENTO,16388.0,,,
+2025_advscalper_eurusd_h1-tomasw-grid.set,telegram_topic_set_potential,ignoto,0.0,,,
+a (7).set,telegram_topic_set_potential,ignoto,15.0,,,
+US500_Daily_a.set,telegram_topic_set_potential,ignoto,16408.0,,,
+h (6).set,telegram_topic_set_potential,DOW,0.0,,,
+c (8).set,telegram_topic_set_potential,ignoto,15.0,,,
+US30_M15_c.set,telegram_topic_set_potential,ignoto,15.0,1.27,345.0,6.31
+f (11).set,telegram_topic_set_potential,SP500,0.0,,,
+TSLA_D_1H.set,telegram_topic_set_potential,TESLA,0.0,,,
+e (10).set,telegram_topic_set_potential,DOW,0.0,,,
+DAX_M15_f (1).set,telegram_topic_set_potential,ignoto,15.0,,,
+UBS-USDJPY-D1-HJP10.set,telegram_topic_set_potential,FX_USDJPY,16408.0,,,
+e (2).set,telegram_topic_set_potential,ignoto,0.0,,,
+e (6).set,telegram_topic_set_potential,ignoto,15.0,,,
+M15_I.set,telegram_topic_set_potential,ignoto,0.0,,,
+d (2).set,telegram_topic_set_potential,ignoto,0.0,,,
+ubs-eth-h1-a3-variable-value-3.4lot.set,telegram_topic_set_potential,ignoto,0.0,,,
+Gold_a (1).set,telegram_topic_set_potential,ignoto,0.0,,,
+c (9).set,telegram_topic_set_potential,ignoto,15.0,,,
+TSLA_C_1H.set,telegram_topic_set_potential,TESLA,0.0,,,
+nas100_H1_C.set,telegram_topic_set_potential,ignoto,0.0,1.3,1747.0,4.16
+NAS100_H1_g_ok.set,telegram_topic_set_potential,ignoto,0.0,,,
+c (13).set,telegram_topic_set_potential,NASDAQ,0.0,,,
+e.set,telegram_topic_set_potential,ignoto,0.0,,,
+UBS_NAS100_H1_L P006.set,telegram_topic_set_potential,NASDAQ,16385.0,,,
+g (1).set,telegram_topic_set_potential,ignoto,0.0,,,
+DAX_M15_F.set,telegram_topic_set_potential,ignoto,15.0,1.21,1687.0,3.57
+JPY (4).set,telegram_topic_set_potential,FX_USDJPY,16408.0,,,
+a (2).set,telegram_topic_set_potential,ignoto,0.0,,,
+NAS100_H1_c_ok.set,telegram_topic_set_potential,ignoto,0.0,,,
+son5mın.set,telegram_topic_set_potential,ignoto,0.0,,,
+b (11).set,telegram_topic_set_potential,NASDAQ,0.0,,,
+US30_M15_h.set,telegram_topic_set_potential,ignoto,15.0,1.24,497.0,2.87
+US30_1H_Scalp_E.set,telegram_topic_set_potential,ignoto,16385.0,,,
+ubs-eth-h1-b-variable-value-3.2lot.set,telegram_topic_set_potential,ignoto,0.0,,,
+4h1xag.set,telegram_topic_set_potential,ARGENTO,16385.0,,,
+S69_US100_UBS_NAS100_H1_L_P006_SIZE_2.81.set,telegram_topic_set_potential,NASDAQ,16385.0,,,
+4d1xag.set,telegram_topic_set_potential,ARGENTO,16408.0,,,
+CrudeOil_Optimization.set,telegram_topic_set_potential,ignoto,0.0,,,
+US30_1H_Scalp_B.set,telegram_topic_set_potential,ignoto,16385.0,,,
+a (11).set,telegram_topic_set_potential,NASDAQ,0.0,,,
+9637014_BK_TSLA_VOL_D1ATR.set,telegram_topic_set_potential,TESLA,0.0,,,
+ustec h1-basa-1-7701-minlot.set,telegram_topic_set_potential,NASDAQ,0.0,,,
+m.set,telegram_topic_set_potential,ignoto,0.0,,,
+H1_A.set,telegram_topic_set_potential,ignoto,0.0,1.01,203.0,26.92
+g (7).set,telegram_topic_set_potential,SP500,0.0,,,
+ustec h1-basa-10-7703-minlot.set,telegram_topic_set_potential,NASDAQ,0.0,,,
+JPY (2).set,telegram_topic_set_potential,FX_USDJPY,16408.0,,,
+UBS_SpotCrude_Daily_A (4% DD).set,telegram_topic_set_potential,PETROLIO,0.0,,,
+j (2).set,telegram_topic_set_potential,ignoto,16408.0,,,
+b (3).set,telegram_topic_set_potential,ignoto,0.0,,,
+RANGE_USTEC_Optimized.set,telegram_topic_set_potential,NASDAQ,0.0,,,
+nas100_H1_A.set,telegram_topic_set_potential,ignoto,0.0,1.36,1280.0,3.47
+a (13).set,telegram_topic_set_potential,SP500,0.0,,,
+Gold_c.set,telegram_topic_set_potential,ignoto,0.0,,,
+GER40 90% WR  1h - .set,telegram_topic_set_potential,ignoto,0.0,,,
+US500_M15_a (1).set,telegram_topic_set_potential,ignoto,15.0,,,
+5h4xag.set,telegram_topic_set_potential,ARGENTO,16388.0,,,
+nas100_H1_L.set,telegram_topic_set_potential,ignoto,0.0,1.52,653.0,3.17
+NAS100_H1_l_ok.set,telegram_topic_set_potential,ignoto,0.0,,,
+k (1).set,telegram_topic_set_potential,ignoto,0.0,,,
+d (12).set,telegram_topic_set_potential,DOW,0.0,,,
+f (10).set,telegram_topic_set_potential,DOW,0.0,,,
+ustec h1-basa-2-7702-minlot.set,telegram_topic_set_potential,NASDAQ,0.0,,,
+UBS_US30_Daily_D (7% DD).set,telegram_topic_set_potential,ignoto,16408.0,,,
+US30_M15_f.set,telegram_topic_set_potential,ignoto,15.0,1.26,418.0,3.22
+UBS_NAS100_H1_G P006.set,telegram_topic_set_potential,NASDAQ,16385.0,,,
+usdjpy d343 d1 storyg.set,telegram_topic_set_potential,FX_USDJPY,16408.0,,,
+a (3).set,telegram_topic_set_potential,ignoto,0.0,,,
+9637013_BK_TSLA_SR_D1.set,telegram_topic_set_potential,TESLA,16408.0,,,
+C__Users_basju_Documents_Projects_strategy_GER40_VT_GER40_S1.set,telegram_topic_set_potential,DAX,0.0,,,
+c (15).set,telegram_topic_set_potential,SP500,0.0,,,
+UBS_NAS100_H1_A P006.set,telegram_topic_set_potential,NASDAQ,16385.0,,,
+usdjpy17.set,telegram_topic_set_potential,FX_USDJPY,16385.0,,,
+RANGE_F40_Optimized.set,telegram_topic_set_potential,altro:F40,0.0,,,
+H1_E.set,telegram_topic_set_potential,ignoto,0.0,0.75,1652.0,66.79
+UBS-XTIUSD-H4-XTW07.set,telegram_topic_set_potential,ignoto,16388.0,,,
+f (6).set,telegram_topic_set_potential,ignoto,15.0,,,
+UBS_SpotCrude_Daily_G (5% DD).set,telegram_topic_set_potential,PETROLIO,0.0,,,
+TSLA_E_1H.set,telegram_topic_set_potential,TESLA,0.0,,,
+b (2).set,telegram_topic_set_potential,ignoto,0.0,,,
+d (7).set,telegram_topic_set_potential,ignoto,15.0,,,
+M15_B.set,telegram_topic_set_potential,ignoto,0.0,,,
+TSLA_F_1H.set,telegram_topic_set_potential,TESLA,0.0,,,
+f (9).set,telegram_topic_set_potential,NASDAQ,0.0,,,
+M15_E.set,telegram_topic_set_potential,ignoto,0.0,,,
+b (13).set,telegram_topic_set_potential,SP500,0.0,,,
+RANGE_USDJPY.set,telegram_topic_set_potential,FX_USDJPY,0.0,1.15,797.0,0.05
+UBS-XAGUSD-H2-AGA04 (3).set,telegram_topic_set_potential,ARGENTO,16386.0,,,
+k.set,telegram_topic_set_potential,ignoto,0.0,,,
+NAS100_H1_q_ok.set,telegram_topic_set_potential,ignoto,0.0,,,
+JPY (3).set,telegram_topic_set_potential,FX_USDJPY,16408.0,,,
+b (8).set,telegram_topic_set_potential,ignoto,15.0,,,
+JPY (7).set,telegram_topic_set_potential,FX_USDJPY,16408.0,,,
+US30_ORB_M1.set,telegram_topic_set_potential,ignoto,1.0,,,
+UBS_SpotCrude_Daily_G P006.set,telegram_topic_set_potential,PETROLIO,16408.0,,,
+UBS-TSLA.NAS-H1-TSV12.set,telegram_topic_set_potential,TESLA,16385.0,,,
+UBS-TSLA.NAS-H1-TSV09.set,telegram_topic_set_potential,TESLA,16385.0,,,
+CrudeOil_Optimization (1).set,telegram_topic_set_potential,ignoto,0.0,,,
+JPY (1).set,telegram_topic_set_potential,FX_USDJPY,16408.0,,,
+M15_A.set,telegram_topic_set_potential,ignoto,0.0,,,
+XAG (1).set,telegram_topic_set_potential,ARGENTO,16388.0,,,
+US30_M15_E P006.set,telegram_topic_set_potential,DOW,15.0,,,
+ETHUSD-Set-A.set,telegram_topic_set_potential,ignoto,0.0,,,
+e (5).set,telegram_topic_set_potential,ignoto,15.0,,,
+h (4).set,telegram_topic_set_potential,ignoto,0.0,,,
+M15_G.set,telegram_topic_set_potential,ignoto,0.0,,,
+g (5).set,telegram_topic_set_potential,ignoto,15.0,,,
+UBS_US30_Daily_C (7% DD).set,telegram_topic_set_potential,ignoto,16408.0,,,
+15min_btc_scalp_a.set,telegram_topic_set_potential,ignoto,0.0,,,
+H1_F.set,telegram_topic_set_potential,ignoto,0.0,0.82,1397.0,63.5
+d (5).set,telegram_topic_set_potential,ignoto,15.0,,,
+JPY (5).set,telegram_topic_set_potential,FX_USDJPY,16408.0,,,
+e (11).set,telegram_topic_set_potential,SP500,0.0,,,
+UBS-TSLA.NAS-H1-TSV01.set,telegram_topic_set_potential,TESLA,16385.0,,,
+j (4).set,telegram_topic_set_potential,ignoto,0.0,,,
+UBS_US30_Daily_H (7% DD).set,telegram_topic_set_potential,ignoto,16408.0,,,
+CrudeOil_Optimization (2).set,telegram_topic_set_potential,ignoto,0.0,,,
+UBS-XTIUSD-H1-XTO06.set,telegram_topic_set_potential,ignoto,16385.0,,,
+nas100_H1_E.set,telegram_topic_set_potential,ignoto,0.0,1.33,2277.0,4.78
+usdjpy a341 d1 storyg.set,telegram_topic_set_potential,FX_USDJPY,16408.0,,,
+XAG (3).set,telegram_topic_set_potential,ARGENTO,16408.0,,,
+a (8).set,telegram_topic_set_potential,ignoto,15.0,,,
+RANGE_US500_Optimized.set,telegram_topic_set_potential,SP500,0.0,,,
+9637015_BK_TSLA_VOL_M15.set,telegram_topic_set_potential,TESLA,0.0,,,
+d (13).set,telegram_topic_set_potential,SP500,0.0,,,
+UBS-US30-M15-U3V12.set,telegram_topic_set_potential,DOW,15.0,,,
+f (2).set,telegram_topic_set_potential,ignoto,0.0,,,
+c (10).set,telegram_topic_set_potential,ignoto,15.0,,,
+e (9).set,telegram_topic_set_potential,NASDAQ,0.0,,,
+i.set,telegram_topic_set_potential,ignoto,0.0,,,
+M15_F.set,telegram_topic_set_potential,ignoto,0.0,,,
+UBS_US30_Daily_J (8% DD).set,telegram_topic_set_potential,ignoto,16408.0,,,
+H1_B.set,telegram_topic_set_potential,ignoto,0.0,1.08,241.0,34.91
+UBS_Gold_Daily_B (6% DD).set,telegram_topic_set_potential,ignoto,0.0,,,
+C__Users_basju_Documents_Projects_strategy_GER40_VT_GER40_S5.set,telegram_topic_set_potential,DAX,0.0,,,
