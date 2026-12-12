@@ -1,0 +1,12 @@
+# R50: US100_4, leve una alla volta (12/12/2026)
+Zip `ANNO_ORO_GRADINI_UBSR50_20261212_0054`, 46/46 passate valide (qualita 100% a 1 minuto, 99% tick), parser `backtest_pipeline/ubs_r50_parse.py`, dati `report/UBS_NOTTE/RISULTATI_R50_2026-12-12.csv`. Criteri e previsioni scritti prima: `UBS_R50_CRITERI_2026-12-11.md`.
+
+**Cancello 1:** controlli riprodotti al centesimo (W 157 op PF 1,43; T 136 op PF 1,13).
+**Leve inerti (identiche al controllo):** 6 su 22 (MinDist_to_HL +-20%, UpDiff +-20%, MinDist_orders +-20%): parametri non attivi in questo set.
+**Una sola leva migliorativa: L03 `ST1_HL_strength_R` 26 -> 21 (-20%):** T PF 1,53 / 175 op (+0,40, 129% delle op), W PF 1,87 / 198 op; la direzione opposta (R 31) peggiora (T 0,94, W 1,17) = leva monotona; nessuna perdita di operazioni. Seguono L11 `DownDiff` -20% (T 1,21 / W 1,49, +0,08: sotto il +0,10) e L19..L22 neutre o peggiori. `HL_strength_L` -20% peggiora (T 0,99). Solo 2 leve su 22 lasciano il tick >= 1,15 (L03 e L11).
+**Cancello 4 (set migliorato):** L03 da sola: T 1,53 >= 1,15, W 1,87 >= 1,20, 175 e 198 operazioni (>= 100), operazioni non perse. Passa alla lettera.
+
+**Previsioni: 5/7.** P1 (>= 1 leva, 45%) sbagliata (e successo); P2 (> 3 leve, 10%) giusta; P3 (controlli, 90%) giusta; P4 (< 11 leve con T >= 1,15, 55%) giusta (2/22); P5 (Exit_limit +20% migliora il tick, 40%) giusta (1,10); P6 (MinDist -20% peggiora, 55%) sbagliata (inerte); P7 (>= 3 leve < 70% op, 40%) giusta (0).
+
+**Limiti (da leggere prima di fidarsi):** 22 leve provate, il contatore prove sale di 46; una sola leva su 22 e quasi quanto ci si aspetta dal caso con soglia +0,10, anche se il salto e grande (+0,40) e monotono; T e W si sovrappongono (stessi 26 mesi, indici in rialzo 2025), non e una conferma indipendente; si e testato il solo valore 21 (non il plateau 18-24); set di terzi, IS non noto; 1 operazione in piu o in meno cambia poco ma il motore S/R lavora su pochi pivot. Non misura unicita (ingressi in comune con l'originale probabilmente 68-99%), venerdi, hard SL, `US100.cash` FTMO, correlazione con NasLory (stesso motore e stesso mercato: attesa alta).
+**Prossimo passo (decide Claudio, non lanciato):** riga di plateau su R (18..26) + conferma su storico lungo `NASUSD_F_T` (2013-2022) con stessi cancelli, poi correlazione con NasLory; solo se regge, set PROP/MEDIO/ALTO con venerdi e nome tuo PRIMA dell'uso. Nessun consiglio su taglie.
