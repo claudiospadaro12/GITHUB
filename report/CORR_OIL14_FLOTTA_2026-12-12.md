@@ -1,0 +1,7 @@
+# Correlazione di Oil14 V04 (petrolio USOIL) con la flotta (12/12/2026)
+
+Richiesta implicita di Claudio ("mi interessa il petrolio che e una cosa scorrelata"). Profitti a chiusura di Oil14 dalle operazioni vere del tester BCM R51 (W 1 minuto: 183 giorni con operazioni, 26 mesi dal 10/2024; T tick: 166 giorni, 23 mesi dal 01/2025), contro 19 gambe della flotta (Zoe, Artu, ClauBigben, GoldichiClau, 6 Golden, ClauOro, ArtuGolden, ZoeGoldie, GoldHarbor, MaxGold, StefyGold, YenZoe, DowCla [DowNostro], NasLory). Script `backtest_runner/simulatore/corr_oil14.py`, dati `CORR_OIL14_FLOTTA_DATI_2026-12-12.csv`.
+
+**Risultato:** scorrelato. Settimanale fra -0,24 e +0,12 per tutte le gambe. Mensile fra -0,40 e +0,38: i valori piu alti sono con gambe oro (GoldenCla +0,33 / +0,38, StefyGold +0,38 / +0,34, GoldenMax +0,33 in T), i piu bassi con Artu (-0,40 / -0,34, unico intervallo che esclude lo zero: -0,68..-0,01), YenZoe (-0,27 / -0,33) e Zoe (-0,26 / -0,23). Con Dow, NasLory e ClauBigben ~0.
+
+**Limiti:** 23-26 mesi, intervalli di confidenza larghi (±0,35-0,40): nessun valore e statisticamente diverso da zero tranne Artu W; il petrolio in questo periodo e dominato da aprile 2026 (shock); 12-13% operazioni nel weekend; correlazione sui profitti realizzati, non sul flottante. Non dice che Oil14 sia un buon EA (vedi `UBS_R51_RISULTATI_2026-12-12.md`: PF 1,58/1,40 ma concentrato nel 2026, senza i 3 migliori T 1,16): dice solo che, se regge, e una gamba diversa dall'oro. Nessun consiglio su taglie.
