@@ -1,0 +1,40 @@
+COMPITO (SOLA LETTURA): analisi approfondita della prop firm iFunds (sito ifunds.io e centro assistenza help.ifunds.io), con un zip finale.
+
+REGOLE
+- Solo lettura: non fare login, non acquistare, non compilare moduli, non scrivere a nessuno, non cliccare "Compra/Start/Checkout". Nessuna password o dato personale.
+- Ogni dato va con URL esatto e, per le clausole importanti, la CITAZIONE LETTERALE tra virgolette. Se un dato non c'e', scrivi NON TROVATO (non dedurre, non inventare). Se due pagine si contraddicono, riportale entrambe con URL e data e non scegliere.
+- Leggi le pagine per intero (non solo gli snippet). Segna la data di ultima modifica/aggiornamento di ogni pagina, se c'e'.
+- Le pagine di recensioni (Trustpilot ecc.) sono testimonianze, non prove: citale come tali.
+
+DOVE ANDARE (tutto, in questo ordine)
+A) Sito ifunds.io: home, pagina programmi/piani/challenge, pagina prezzi, pagina regole ("Rules"/"Trading rules"), pagina payout, "About", footer, link legali.
+B) Termini e condizioni, Privacy, Risk disclosure, eventuale "Contractor/Trader Agreement": copia per intero le sezioni su EA/bot/software, copy trading, HFT, news, weekend/overnight, hedging, drawdown (giornaliero e totale), inattivita', conti multipli, violazioni e chiusura conto, payout, rimborsi, giurisdizione e entita' legale.
+C) CENTRO ASSISTENZA / FAQ (help.ifunds.io e qualsiasi sezione FAQ del sito): apri TUTTE le categorie e leggi TUTTI gli articoli. Per ogni articolo: titolo, URL, data, testo rilevante. Cerca in particolare gli articoli su: Expert Advisor/bot, copy trading, news trading, weekend e overnight, drawdown giornaliero, drawdown statico o trailing, consistency/best day, giorni minimi, payout (frequenza, metodi, tempi, minimo), piattaforma (MT5/MT4/cTrader/DXtrade), broker e server, simboli, leva, spread/commissioni/swap, VPS, reset/retry, scadenza conto, cambio numero di conto tra fasi.
+D) Contatti: indirizzo mail ufficiale di supporto e legale, modulo di contatto, chat, Discord/Telegram ufficiali, indirizzo della societa'. Segna da quale pagina l'hai preso.
+E) Reputazione: Trustpilot (o simili), leggi almeno 20 recensioni a 1-2 stelle e 10 a 5 stelle; per ognuna data, tema (payout, chiusura conto, EA, spread, piattaforma) e se la societa' ha risposto; non copiare nomi privati oltre lo pseudonimo pubblico.
+
+DA RISPONDERE (tabella finale, ogni cella con URL + citazione o NON TROVATO)
+1. Programmi, taglie, prezzi per taglia, sconti, scadenza delle offerte.
+2. Fasi e obiettivi di profitto; giorni minimi; tempo massimo.
+3. Drawdown giornaliero: esiste? Come si calcola (equity o saldo, flottante incluso, ora di reset)? Drawdown totale: statico o trailing, su cosa si calcola?
+4. EA e software: ammessi? Limiti (HFT, tick scalping, numero di richieste al giorno, durata minima dei trade, EA di terzi, set condivisi, strategia unica per conto)? Copy trading e conti multipli?
+5. News trading, weekend, overnight, hedging, martingala/griglia.
+6. Piattaforma, broker/server, simboli (oro XAUUSD, US30, US100, JP225, USDJPY, GBPUSD, petrolio, Bitcoin), leva, spread/commissioni/swap, VPS ammesso o no, paesi vietati.
+7. Payout: frequenza, percentuale (split), minimo, metodi, tempi dalla richiesta al pagamento, condizioni (best day rule, giorni minimi, consistency).
+8. Numero di conto: cambia fra fasi o al passaggio a funded? Come si gestisce la licenza di un EA legata al numero di conto?
+9. Violazioni e chiusura: elenco delle cause di chiusura, se la societa' decide a propria discrezione, preavviso, rimborso.
+10. Natura giuridica: conto reale o simulato, chi e' la controparte, entita' legale e paese, legge applicabile.
+11. Contraddizioni trovate fra sito, FAQ e T&C.
+12. Cosa NON ho trovato.
+
+FILE DA PRODURRE
+1. Sul Desktop, cartella `IFUNDS_LETTURA_<AAAAMMGG_HHMM>` con:
+   - `IFUNDS_LETTURA.md` = il report completo (tabella finale + sezioni A-E con URL e citazioni).
+   - sottocartella `pagine` con una copia in testo (.txt) di ogni pagina letta (T&C, regole, payout, ogni articolo FAQ), nome file = titolo, prima riga = URL e data di lettura.
+   - `FAQ_INDICE.csv` con colonne: categoria; titolo; URL; data; riassunto in una riga.
+   - `CONTATTI.txt` con gli indirizzi trovati e la pagina di origine.
+2. Crea lo ZIP della cartella con lo stesso nome (`IFUNDS_LETTURA_<AAAAMMGG_HHMM>.zip`) sul Desktop. Se non riesci a creare lo zip, scrivi in chat questa riga PowerShell da incollare:
+   $c = "$env:USERPROFILE\Desktop\IFUNDS_LETTURA_<AAAAMMGG_HHMM>"; Compress-Archive -Path $c -DestinationPath "$c.zip" -Force; Write-Host "$c.zip" -ForegroundColor Black -BackgroundColor Yellow; explorer.exe /select,"$c.zip"
+3. In chat: riassunto breve (10 righe) + il percorso completo dello zip da allegare.
+
+NON dare consigli di acquisto: solo fatti, citazioni e contraddizioni.
