@@ -1,0 +1,36 @@
+To: ops@ifunds.io
+Subject: Three questions before purchasing an Instant account - daily drawdown, EAs, weekends and news
+
+Hello,
+
+I am considering an iFunds Instant account and would like written answers to three points. I have read the Help Center (Trading Rules FAQs) and the Terms and Conditions.
+
+1) Daily drawdown. The Trading Rules FAQs say that funded accounts are not subject to a daily loss/drawdown limit, while clause 5.3 of the Terms and Conditions describes an equity limit "during any Calendar Day" (UTC+0, clause 15.1.2). Which one applies? If a daily limit exists, please state the exact amount, whether it uses equity (floating included) or balance, and the reset time. Also please confirm that the maximum drawdown is static and calculated on the initial balance, as stated in the FAQs, and not on the maximum balance of the day as in the example of clause 5.3.
+
+2) Expert Advisors. The FAQs say I may use my own EA or any third-party EA, provided there is no manipulation such as latency arbitrage or HFT, while clause 5.10 forbids "software, artificial intelligence, ultra-high speed ... which might give an unfair advantage". Please confirm in writing that the following are allowed:
+   a) commercial third-party Expert Advisors, running on MetaTrader 5 on a VPS;
+   b) parameter sets that I have optimized myself on top of a commercial EA, with my own magic numbers and comments;
+   c) automated trading with market and pending orders, with trades lasting from a few minutes to several hours.
+   Is there any limit on the number of orders, modifications or requests per day, on the minimum trade duration, or on the number of EAs or open positions at the same time? How do you define "unfair advantage" in clause 5.10?
+
+3) Weekends and news. Are positions allowed to stay open over the weekend and overnight? Is trading during high-impact news allowed (NFP, CPI, central bank decisions)? Clause 5.11 prohibits "gap trading" when major news or corporate events are scheduled, but the text I can read is incomplete: please state exactly which times and which events it covers, and whether a position opened before the news and still open during it is a violation.
+
+Thank you for a written answer.
+
+Kind regards,
+[Name]
+[Account / order number, if any]
+
+
+----------------------------------------
+
+VERSIONE ITALIANA (per leggerla; si invia quella inglese)
+
+A: ops@ifunds.io
+Oggetto: Tre domande prima dell'acquisto di un conto Instant - drawdown giornaliero, EA, weekend e news
+
+1) Drawdown giornaliero. La FAQ dice che i conti non hanno limite giornaliero, mentre la clausola 5.3 dei T&C descrive un limite sull'equity "durante ogni giorno solare" (UTC+0, 15.1.2). Quale vale? Se esiste: importo esatto, se conta equity (flottante incluso) o saldo, e ora di reset. Confermare anche che il drawdown massimo e statico sul saldo iniziale (come dice la FAQ) e non sul saldo massimo del giorno (come nell'esempio della 5.3).
+
+2) EA. La FAQ ammette EA propri e di terzi senza manipolazioni (latency arbitrage, HFT); la 5.10 vieta software/AI/alta velocita che diano un "vantaggio sleale". Confermare per iscritto che sono ammessi: a) EA commerciali di terzi su MT5 con VPS; b) set ottimizzati da me sopra un EA commerciale, con magic e commenti miei; c) trading automatico con ordini a mercato e pendenti, operazioni da pochi minuti a diverse ore. Ci sono limiti su numero di ordini/modifiche/richieste al giorno, durata minima dei trade, numero di EA o posizioni insieme? Come definite "vantaggio sleale"?
+
+3) Weekend e news. Si possono tenere posizioni nel weekend e overnight? Si puo operare durante news ad alto impatto (NFP, CPI, banche centrali)? La 5.11 vieta il "gap trading" con news o eventi programmati, ma il testo e incompleto: quali orari e quali eventi copre, e una posizione aperta prima della news e ancora aperta durante e una violazione?
