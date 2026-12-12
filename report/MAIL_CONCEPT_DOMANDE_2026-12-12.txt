@@ -1,0 +1,41 @@
+Subject: Questions before purchasing a funded program - EAs, T&C 12.24, platform, account numbers
+
+Hello,
+
+I am considering one of your programs and would like written answers to four points before I decide. I have read the Rules page and the Terms and Conditions (section 12).
+
+1) Clause 12.24 prohibits trading that is "not commercially replicable in real market environments". Could you define this in writing? Please say whether a fixed-rule automated strategy (Expert Advisor), tested on historical data, with entries and exits placed on the broker's live prices, falls inside or outside this clause, and give examples of what is considered not replicable.
+
+2) The Rules page states that EAs, HFT and copiers are allowed on all models. Does this include:
+   a) Expert Advisors written by third parties (commercial EAs) and
+   b) set files optimized by me on top of a commercial EA, run with my own magic numbers and comments?
+   Is there any limit on the number of EAs or open positions at the same time, and on the number of orders or modifications per day?
+
+3) Which trading platform and server are used for the funded accounts (MetaTrader 5, MetaTrader 4, DXtrade or other)? Is the account hedging or netting? Which symbols are available (XAUUSD, US30, US100, JP225, USDJPY, GBPUSD) and what are the contract size, swap and commission per lot? Is a VPS allowed?
+
+4) T&C 12.18 says that when the target is reached the account is closed and a new account is issued at the next level. Does the account number change? Many EAs have a license tied to the account number: how can I move the EA and its settings to the new account without interruption, and is there a gap between the closure and the new account?
+
+Also, if possible: the Rules page says payouts are weekly while 12.17 says one payout per month. Which one applies, and what is the maximum time between a payout request and payment?
+
+Thank you for a written answer.
+
+Kind regards,
+[Name]
+[Account / order number, if any]
+
+
+----------------------------------------
+
+VERSIONE ITALIANA (per leggerla; si invia quella inglese)
+
+Oggetto: Domande prima dell'acquisto di un programma - EA, T&C 12.24, piattaforma, numero di conto
+
+1) La clausola 12.24 vieta il trading "not commercially replicable in real market environments". Potete definirla per iscritto? Una strategia automatica a regole fisse (Expert Advisor), testata su storico, con ingressi e uscite sui prezzi reali del broker, rientra o no? Esempi di cio' che e' considerato non replicabile.
+
+2) La pagina Regole dice che EA, HFT e copiers sono ammessi su tutti i modelli. Sono inclusi: a) EA scritti da terzi (commerciali); b) set ottimizzati da me sopra un EA commerciale, con magic number e commenti miei? Ci sono limiti al numero di EA o posizioni aperte insieme e al numero di ordini o modifiche al giorno?
+
+3) Quale piattaforma e server per i conti finanziati (MT5, MT4, DXtrade o altro)? Conto hedging o netting? Quali simboli (XAUUSD, US30, US100, JP225, USDJPY, GBPUSD), contratto, swap e commissioni per lotto? Il VPS e' ammesso?
+
+4) T&C 12.18: al raggiungimento del target il conto si chiude e ne viene emesso uno nuovo al livello successivo. Il numero di conto cambia? Molti EA hanno una licenza legata al numero di conto: come si sposta l'EA senza interruzioni, e c'e' un intervallo fra chiusura e nuovo conto?
+
+In piu': la pagina Regole dice payout settimanale, la 12.17 dice uno al mese. Quale vale, e qual e' il tempo massimo fra richiesta e pagamento?
