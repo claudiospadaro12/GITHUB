@@ -60,3 +60,4 @@ Se un file esce troppo grande: riga che divide lo zip in 2 (`report/` o in chat)
 - Le righe nuove non sono collaudate su Windows; un tester alla volta; MT5 con aggiornamento automatico spento durante le corse.
 - Zoe e Artu non leggono il Guardian; guardiano e festivi dipendono dall'installazione corretta.
 - Il funded 80k simulato e lordo, un solo regime, 60 combinazioni; le combinazioni con il Max superano il 5% giornaliero senza guardiano.
+- [ ] PETROLIO con storico lungo: serve altro broker/feed (VPS: solo 2026, 3,5 mesi; BCM USOIL dal 2024-09). Oil14 pista debole. (Claudio 13/12)
