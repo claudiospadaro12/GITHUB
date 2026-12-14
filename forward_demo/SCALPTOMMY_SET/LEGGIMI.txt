@@ -1,0 +1,7 @@
+ScalpTommy = US30_1H_Scalp_D (Sander) variante V5 di R61. Set PROP / MEDIO / ALTO, magic 994011 / 994012 / 994013, commento "ScalpTommy PROP/MEDIO/ALTO".
+Cartella principale = BCM (ForceSymbol U30USD, venerdi 20:30 server BCM). Sottocartella FTMO = US30.cash, venerdi 21:30 server FTMO.
+Dal set originale cambiano SOLO: le 10 modifiche della variante V5, magic, commento, StartLots, hard SL 3395 (1,5 x Exit_stop 2263), UseTradingTimeZones/KillOpen true, FridayEnd, ForceSymbol.
+StartLots v1 (lotto fisso, Risk=0): 2,7 / 5,4 / 9,0 = obiettivo DD 3/6/10% su 80.000 dal DD di V5 a 0,1 lotti (88,82 sul tick 2025-26, il peggiore delle tre finestre).
+NON provati nel tester con questi valori (hard SL, venerdi, lotti): serve R62. Il peggior giorno chiuso a 0,1 lotti e -10,8 (circa -1,2% a 9 lotti).
+Il simbolo provato e il clone con punto 0,01 (US30F_T / U30USD_T = come US30.cash FTMO): sul U30USD nativo BCM (tick 0,1) le distanze in punti sarebbero 10x: usare la versione FTMO oppure provare prima.
+Mai cambiare nome/magic a set attivo. Aggiungere 994011-994013 a FestiviGuard (InpMagicOro o tutti). Operazioni < 2 minuti 9-22%: occhio a Upcomers.
