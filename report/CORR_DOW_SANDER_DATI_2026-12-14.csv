@@ -1,0 +1,49 @@
+finestra,a,b,per,n,rho,lo,hi,att_a,att_b
+2020-26 DowCla 1min,Scalp_A_M1,DowCla_M1,mensile,83,0.045,-0.17,0.26,393,263
+2020-26 DowCla 1min,Scalp_A_M1,DowCla_M1,settimanale,359,0.036,-0.07,0.14,393,263
+2020-26 DowCla 1min,Scalp_A_M1,DowCla_M1,giornaliero,1232,0.021,-0.03,0.08,393,263
+2025-26 DowCla tick,Scalp_A_T,DowCla_T,mensile,23,0.199,-0.23,0.56,113,94
+2025-26 DowCla tick,Scalp_A_T,DowCla_T,settimanale,99,0.049,-0.15,0.24,113,94
+2025-26 DowCla tick,Scalp_A_T,DowCla_T,giornaliero,377,0.054,-0.05,0.15,113,94
+2024-26 NasLory 1min,Scalp_A_M1,NasLory_M1,mensile,26,-0.094,-0.46,0.3,129,144
+2024-26 NasLory 1min,Scalp_A_M1,NasLory_M1,settimanale,112,0.116,-0.07,0.29,129,144
+2024-26 NasLory 1min,Scalp_A_M1,NasLory_M1,giornaliero,421,0.047,-0.05,0.14,129,144
+2025-26 NasLory tick,Scalp_A_T,NasLory_T,mensile,23,0.089,-0.34,0.48,113,126
+2025-26 NasLory tick,Scalp_A_T,NasLory_T,settimanale,99,0.145,-0.05,0.33,113,126
+2025-26 NasLory tick,Scalp_A_T,NasLory_T,giornaliero,377,0.025,-0.08,0.13,113,126
+2020-26 fra i 3 Dow,Scalp_A_M1,Scalp_D_M1,mensile,83,0.604,0.45,0.73,393,1020
+2020-26 fra i 3 Dow,Scalp_A_M1,Scalp_D_M1,settimanale,359,0.497,0.42,0.57,393,1020
+2020-26 fra i 3 Dow,Scalp_A_M1,Scalp_D_M1,giornaliero,1232,0.526,0.48,0.57,393,1020
+2020-26 DowCla 1min,Scalp_D_M1,DowCla_M1,mensile,83,0.154,-0.06,0.36,1020,263
+2020-26 DowCla 1min,Scalp_D_M1,DowCla_M1,settimanale,359,0.007,-0.1,0.11,1020,263
+2020-26 DowCla 1min,Scalp_D_M1,DowCla_M1,giornaliero,1232,0.047,-0.01,0.1,1020,263
+2025-26 DowCla tick,Scalp_D_T,DowCla_T,mensile,23,0.211,-0.22,0.57,269,94
+2025-26 DowCla tick,Scalp_D_T,DowCla_T,settimanale,99,0.128,-0.07,0.32,269,94
+2025-26 DowCla tick,Scalp_D_T,DowCla_T,giornaliero,377,0.093,-0.01,0.19,269,94
+2024-26 NasLory 1min,Scalp_D_M1,NasLory_M1,mensile,26,-0.13,-0.49,0.27,311,144
+2024-26 NasLory 1min,Scalp_D_M1,NasLory_M1,settimanale,112,-0.007,-0.19,0.18,311,144
+2024-26 NasLory 1min,Scalp_D_M1,NasLory_M1,giornaliero,421,-0.013,-0.11,0.08,311,144
+2025-26 NasLory tick,Scalp_D_T,NasLory_T,mensile,23,-0.002,-0.41,0.41,269,126
+2025-26 NasLory tick,Scalp_D_T,NasLory_T,settimanale,99,0.027,-0.17,0.22,269,126
+2025-26 NasLory tick,Scalp_D_T,NasLory_T,giornaliero,377,-0.038,-0.14,0.06,269,126
+2020-26 DowCla 1min,Daily_H_M1,DowCla_M1,mensile,83,0.038,-0.18,0.25,382,263
+2020-26 DowCla 1min,Daily_H_M1,DowCla_M1,settimanale,359,0.025,-0.08,0.13,382,263
+2020-26 DowCla 1min,Daily_H_M1,DowCla_M1,giornaliero,1232,0.01,-0.05,0.07,382,263
+2025-26 DowCla tick,Daily_H_T,DowCla_T,mensile,23,-0.046,-0.45,0.37,111,94
+2025-26 DowCla tick,Daily_H_T,DowCla_T,settimanale,99,0.021,-0.18,0.22,111,94
+2025-26 DowCla tick,Daily_H_T,DowCla_T,giornaliero,377,0.052,-0.05,0.15,111,94
+2024-26 NasLory 1min,Daily_H_M1,NasLory_M1,mensile,26,-0.041,-0.42,0.35,131,144
+2024-26 NasLory 1min,Daily_H_M1,NasLory_M1,settimanale,112,0.151,-0.04,0.33,131,144
+2024-26 NasLory 1min,Daily_H_M1,NasLory_M1,giornaliero,421,0.052,-0.04,0.15,131,144
+2025-26 NasLory tick,Daily_H_T,NasLory_T,mensile,23,-0.226,-0.58,0.2,111,126
+2025-26 NasLory tick,Daily_H_T,NasLory_T,settimanale,99,0.078,-0.12,0.27,111,126
+2025-26 NasLory tick,Daily_H_T,NasLory_T,giornaliero,377,0.045,-0.06,0.15,111,126
+2020-26 fra i 3 Dow,Daily_H_M1,Scalp_A_M1,mensile,83,0.387,0.19,0.56,382,393
+2020-26 fra i 3 Dow,Daily_H_M1,Scalp_A_M1,settimanale,359,0.343,0.25,0.43,382,393
+2020-26 fra i 3 Dow,Daily_H_M1,Scalp_A_M1,giornaliero,1232,0.348,0.3,0.4,382,393
+2020-26 fra i 3 Dow,Daily_H_M1,Scalp_D_M1,mensile,83,0.356,0.15,0.53,382,1020
+2020-26 fra i 3 Dow,Daily_H_M1,Scalp_D_M1,settimanale,359,0.302,0.2,0.39,382,1020
+2020-26 fra i 3 Dow,Daily_H_M1,Scalp_D_M1,giornaliero,1232,0.325,0.27,0.37,382,1020
+2024-26 DowCla-NasLory (rif.),DowCla_M1,NasLory_M1,mensile,26,0.318,-0.08,0.63,100,144
+2024-26 DowCla-NasLory (rif.),DowCla_M1,NasLory_M1,settimanale,112,0.129,-0.06,0.31,100,144
+2024-26 DowCla-NasLory (rif.),DowCla_M1,NasLory_M1,giornaliero,421,0.055,-0.04,0.15,100,144
