@@ -44,7 +44,7 @@ else {
   Dire ('  contratto ' + $ct + ' (importato: 1)   tick_size ' + $ts + ' (importato: 0,01)   volume min ' + $vmin + ' max ' + $vmax + '   stops_level ' + $sl) White
   Dire ('  ' + $sw + '   (importato: interesse % prezzo, long e short -30, triplo il venerdi)') White
   if($ct -and [double]$ct -ne 1){ Dire '  ATTENZIONE: contratto diverso da 1: lotti e DD di R52 non confrontabili' Red }
-  foreach($g in 'sab','dom'){ $r=[regex]::Match($T,'\n\s*'+$g+':([^\r\n]*)').Groups[1].Value.Trim(); Dire ('  sessione ' + $g + ' (ora server): ' + $r + '   (importato: 24 ore su 24, 7 giorni su 7)') White }
+  foreach($g in 'sab','dom'){ $rs=[regex]::Match($T,'\n\s*'+$g+':([^\r\n]*)').Groups[1].Value.Trim(); Dire ('  sessione ' + $g + ' (ora server): ' + $rs + '   (importato: 24 ore su 24, 7 giorni su 7)') White }
   Dire '  Commissione (nel tester non e nei referti): leggila dalla scheda del simbolo o da un trade chiuso e scrivila qui nella chat.' Yellow
   Dire '  Il confronto di swap, sessioni e contratto con il simbolo importato lo faccio io da questo file: allegalo.' Yellow
 }
