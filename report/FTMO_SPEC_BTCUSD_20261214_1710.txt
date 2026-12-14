@@ -1,0 +1,28 @@
+﻿SPECIFICHE BTCUSD  2026-12-14 17:10
+ABTG_SpecSimbolo 2026.12.14 17:06  ora server 2026.12.14 18:06
+conto: 510359516  FTMO-Server  valuta EUR
+simbolo: BTCUSD  |  Bitcoin vs US Dollar, Spot CFD  |  percorso Crypto I CFD\BTCUSD
+valuta base/profitto/margine: USD / USD / USD
+bid/ask: 0.00 / 0.00  spread (punti) 0
+digits 2  point 0.01000000  tick_size 0.01000000  tick_value 0.009307  contratto 1.00
+volume min/step/max: 0.01 / 0.01 / 5.00  limite totale 0.00
+stops_level 0  freeze_level 0  trade_mode 4  execution 2  filling_mask 3  expiry_mask 15
+swap: modo interesse_%_prezzo_corrente  long -30.0000  short -30.0000  giorno triplo (0=dom) 5
+OrderCalcProfit non disponibile (mercato chiuso o prezzo 0)
+SESSIONI DI TRADING (ora server):
+  dom: 01:05-23:55
+  lun: 00:05-23:55
+  mar: 00:05-23:55
+  mer: 00:05-23:55
+  gio: 00:05-23:55
+  ven: 00:05-23:55
+  sab: 00:05-23:55
+SESSIONI DI QUOTAZIONE (venerdi): 00:05-23:55
+
+=== CONFRONTO CON IL SIMBOLO IMPORTATO BTCUSD_F_T (R52) ===
+  contratto 1.00 (importato: 1)   tick_size 0.01000000 (importato: 0,01)   volume min 0.01 max 5.00   stops_level 0
+  swap: modo interesse_%_prezzo_corrente  long -30.0000  short -30.0000  giorno triplo (0=dom) 5   (importato: interesse % prezzo, long e short -30, triplo il venerdi)
+  sessione sab (ora server): 00:05-23:55   (importato: 24 ore su 24, 7 giorni su 7)
+  sessione dom (ora server): 01:05-23:55   (importato: 24 ore su 24, 7 giorni su 7)
+  Commissione (nel tester non e nei referti): leggila dalla scheda del simbolo o da un trade chiuso e scrivila qui nella chat.
+  Il confronto di swap, sessioni e contratto con il simbolo importato lo faccio io da questo file: allegalo.
