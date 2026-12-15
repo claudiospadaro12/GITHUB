@@ -1,4 +1,4 @@
-# MARCATORE_ORDINA_DESKTOP_v1
+# MARCATORE_ORDINA_DESKTOP_v2
 # Riordino del Desktop del PC dei backtest: SOLO SPOSTAMENTI (nessuna cancellazione), tutto dentro Desktop\ABTG_ORDINE, con registro per tornare indietro.
 # Modi (variabile d'ambiente ORDINA_MODO, prima del lancio): PIANO (predefinito: non sposta niente, scrive il piano), APPLICA, ANNULLA.
 $ErrorActionPreference='Continue'
@@ -17,11 +17,14 @@ if($modo -eq 'ANNULLA'){
   Write-Host ('Riportati al posto originale: ' + $ok + '   non riportati: ' + $ko) -ForegroundColor Green
   return }
 # --- classificazione dei soli elementi in cima al Desktop (file e cartelle), niente scansione del contenuto
-$protetti='^(terminal64\.exe|metaeditor64\.exe|metatester64\.exe|metaeditor\.ini|MQL5|Config|Bases|Profiles|Tester|logs|Sounds|Terminal|Presets|origin\.txt|uninstall\.exe|MetaTrader.*|.*\.dll|.*\.dat|desktop\.ini|ABTG_.*|ANNO80K.*|\$RECYCLE\.BIN|System Volume Information|.*\.lnk)$'
-$reIndic='(?i)(indic|dashboard|panel|scanner|status|lotto|notte|ema200|supertrend|bulge|band|alert|levels?|pivot|fibo|vwap|sessions?|mataf|tradingview)'
-$reEA='(?i)(_EA\b|EA_|expert|robot|golden|zoe|artu|bigben|goldichi|dowcla|naslory|yenzoe|tsla|reaper|phantom|goldbot|guardian|festivi|breakout|manager)'
+$protetti='^(terminal64\.exe|metaeditor64\.exe|metatester64\.exe|metaeditor\.ini|MQL5|Config|Bases|Profiles|Tester|logs|Sounds|Terminal|Presets|origin\.txt|uninstall\.exe|MetaTrader.*|.*\.dll|.*\.dat|desktop\.ini|ANNO80K.*|\$RECYCLE\.BIN|System Volume Information|.*\.lnk)$'
+$reZenit='(?i)(zenit|aquaservice|clienti|colorific|resina|cro\.mia|nominativ|camera commercio|mail merge|pronto_stampa|presentazione modificata)'
+$reVideoCorsi='(?i)^(VIDEO_|CONTROL_DECK_VIDEO|CERCA_VIDEO|POINT BREAK|WIM PROF)'
+$reGuardian='(?i)^(GUARDIAN_|INSTALLAZIONI|OTTIMIZZATORE)'
+$reBatch='(?i)^(BREAKOUT_BATCH|BREAKOUT_FINALISTI|DISEGNO3_BATCH|ARCHIVIO_TEST|CERCA_EXCEL|DASHBORD)'
+$reEA='(?i)(_EA\b|EA_|expert|robot|scalper|ultimate_breakout|golden|zoe|artu|bigben|goldichi|dowcla|naslory|yenzoe|reaper|phantom|goldbot|guardian|festivi|manager|PosManager)'
 $extZip=@('.zip','.rar','.7z'); $extMq=@('.mq5','.mq4','.ex5','.ex4','.mqh'); $extSet=@('.set','.ini','.chr','.tpl')
-$extDoc=@('.pdf','.doc','.docx','.xls','.xlsx','.rtf','.ppt','.pptx','.odt','.md','.html','.htm','.txt'); $extCsv=@('.csv'); $extScr=@('.ps1','.py','.js','.bat','.cmd')
+$extDoc=@('.pdf','.doc','.docx','.xls','.xlsx','.rtf','.ppt','.pptx','.odt','.md','.html','.htm','.txt'); $extCsv=@('.csv','.xml','.xla'); $extScr=@('.ps1','.py','.js','.bat','.cmd')
 $extImg=@('.png','.jpg','.jpeg','.gif','.bmp','.webp'); $extVid=@('.mp4','.mkv','.avi','.mov','.srt'); $extPrg=@('.exe','.msi')
 $reCartZip='(?i)^(ANNO|UBS|EXPORT|DUKA|IMPORT|LIVE|TG_|STORICO|CORR|COPERTURA|FTMO_|BACKUP|CONTROLLO|PETROLIO|BTC|TSLA|XAG|RISULT)|\d{8}[_-]\d{3,6}'
 $elementi=@(Get-ChildItem -LiteralPath $desk -Force -ErrorAction SilentlyContinue)
@@ -30,18 +33,22 @@ $piano=New-Object System.Collections.Generic.List[object]
 foreach($e1 in $elementi){
   $nm=$e1.Name; $ext=$e1.Extension.ToLowerInvariant(); $cat=''; $perche=''
   if($nm -match $protetti){ $cat='LASCIATO'; $perche='protetto (sistema, terminale, risultati o collegamento)' }
-  elseif($nm -eq 'ABTG_ORDINE'){ $cat='LASCIATO'; $perche='cartella del riordino' }
+  elseif($e1.PSIsContainer -and $nm -match '^ABTG_'){ $cat='LASCIATO'; $perche='cartella di output delle righe ABTG (i backup e le righe la usano)' }
   elseif(((Get-Date)-$e1.LastWriteTime).TotalMinutes -lt $minRecenti){ $cat='LASCIATO'; $perche='modificato negli ultimi ' + $minRecenti + ' minuti (forse in uso)' }
+  elseif($nm -match $reZenit){ $cat='12_Lavoro_Zenit_e_clienti'; $perche='lavoro Zenit/clienti (non trading)' }
   elseif($e1.PSIsContainer){
     if($nomiZip.ContainsKey($nm.ToLowerInvariant())){ $cat='04_Cartelle_da_zip'; $perche='esiste uno zip con lo stesso nome' }
     elseif($nm -match $reCartZip){ $cat='04_Cartelle_da_zip'; $perche='nome da risultato/estrazione' }
     elseif($nm -match '(?i)^indicat'){ $cat='01_Indicatori'; $perche='cartella degli indicatori' }
+    elseif($nm -match $reVideoCorsi){ $cat='13_Video_corsi_e_materiali'; $perche='video/corsi/materiali' }
+    elseif($nm -match $reGuardian){ $cat='14_Guardian_e_installazioni'; $perche='Guardian/installazioni' }
+    elseif($nm -match $reBatch){ $cat='15_Batch_e_test_vecchi'; $perche='batch e test vecchi' }
     else { $cat='LASCIATO'; $perche='cartella non riconosciuta: non la tocco' } }
   elseif($extZip -contains $ext){ $cat='03_ZIP'; $perche='archivio' }
   elseif($ext -eq '.pine'){ $cat='01_Indicatori'; $perche='indicatore TradingView' }
-  elseif($extMq -contains $ext){ if(($nm -match $reIndic) -and ($nm -notmatch $reEA)){ $cat='01_Indicatori'; $perche='indicatore MQL (nome)' } else { $cat='02_EA_e_script'; $perche='EA o script MQL' } }
+  elseif($extMq -contains $ext){ if($nm -match $reEA){ $cat='02_EA_e_script'; $perche='EA o script MQL (nome)' } else { $cat='01_Indicatori'; $perche='indicatore MQL (predefinito)' } }
   elseif($extSet -contains $ext){ $cat='07_Set_e_configurazioni'; $perche='set/configurazione' }
-  elseif($extCsv -contains $ext){ $cat='06_Dati_CSV'; $perche='dati CSV' }
+  elseif($extCsv -contains $ext){ $cat='06_Dati_CSV_e_report'; $perche='dati/report' }
   elseif($extScr -contains $ext){ $cat='08_Script_e_righe'; $perche='script' }
   elseif($extDoc -contains $ext){ if($ext -eq '.txt' -and $nm -match '^(RIGA_|XAG_|FTMO_|.*_CHECK_|.*_CONTROLLO_)'){ $cat='08_Script_e_righe'; $perche='riga o referto' } else { $cat='05_Documenti'; $perche='documento' } }
   elseif($extImg -contains $ext){ $cat='09_Immagini'; $perche='immagine' }
