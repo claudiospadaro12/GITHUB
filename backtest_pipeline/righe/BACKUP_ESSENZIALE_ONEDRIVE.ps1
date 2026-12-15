@@ -1,4 +1,4 @@
-# MARCATORE_BACKUP_ESSENZIALE_v1
+# MARCATORE_BACKUP_ESSENZIALE_v2
 # COPIA dell'ESSENZIALE dentro OneDrive (cartella OneDrive\ABTG_BACKUP). NON cancella e NON sposta niente (solo copia, mai /MIR).
 # Rilanciabile: copia solo i file nuovi o cambiati. Include: MQL5 (EA, indicatori, script, include, preset, librerie, files) e Profiles (layout grafici)
 # di TUTTI i terminali MT5 (cartelle dati e portatili), Common\Files, Desktop (solo file sciolti <100 MB + ABTG_LIVE_TESTI + testi/report piccoli di ABTG_RISULTATI).
@@ -57,6 +57,14 @@ New-Item -ItemType Directory -Force -Path (Join-Path $dd '_radice') | Out-Null
 & robocopy $desk (Join-Path $dd '_radice') '/COPY:DAT' '/R:1' '/W:1' '/NFL' '/NDL' '/NJH' '/NJS' '/NP' '/MAX:104857600' | Out-Null
 W ('  [ok] file sciolti sul Desktop < 100 MB (non le cartelle)  (' + [math]::Round((Dim (Join-Path $dd '_radice')) / 1MB, 1) + ' MB)')
 Copia (Join-Path $desk 'ABTG_LIVE_TESTI') (Join-Path $dd 'ABTG_LIVE_TESTI') $null
+# v2 (16/12): dopo il riordino del Desktop (ORDINA_DESKTOP) i file sciolti stanno in Desktop\ABTG_ORDINE: copia le sottocartelle utili, solo file < 100 MB, senza video, programmi, cartelle estratte dagli zip, corsi e test vecchi
+$ao = Join-Path $desk 'ABTG_ORDINE'
+if (Test-Path -LiteralPath $ao) {
+  $dao = Join-Path $dd 'ABTG_ORDINE'
+  New-Item -ItemType Directory -Force -Path $dao | Out-Null
+  & robocopy $ao $dao '/E' '/COPY:DAT' '/R:1' '/W:1' '/NFL' '/NDL' '/NJH' '/NJS' '/NP' '/XJ' '/MAX:104857600' '/XD' '04_Cartelle_da_zip' '10_Video_e_sottotitoli' '11_Programmi_e_installer' '13_Video_corsi_e_materiali' '15_Batch_e_test_vecchi' | Out-Null
+  W ('  [ok] Desktop\ABTG_ORDINE: file < 100 MB, senza video/programmi/cartelle da zip/corsi/test vecchi  (' + [math]::Round((Dim $dao) / 1MB, 1) + ' MB)')
+}
 $ar = Join-Path $desk 'ABTG_RISULTATI'
 if (Test-Path -LiteralPath $ar) {
   $da = Join-Path $dd 'ABTG_RISULTATI_testi'
