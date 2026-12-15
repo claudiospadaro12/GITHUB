@@ -28,6 +28,7 @@ B) DROPBOX_SINTESI.md in italiano con:
    7. DUPLICATI probabili (stesso nome e stessa dimensione in cartelle diverse) con spazio sprecato.
    8. File troppo grandi (> 2 GB) o particolari (non scaricabili, collegamenti, cartelle vuote).
    9. LIMITI: la cartella e solo visualizzazione? il pulsante Scarica e disattivato? c'e un tetto di dimensione per lo zip di una cartella? quanti elementi non sono riuscito a vedere.
+   11. POINT BREAK / BERTACCHI (priorita alta): trova TUTTE le cartelle e i file legati a "Point Break", "PointBreak", "Bertacchi", "Cristian", "group coaching", "coaching di gruppo". Per ogni registrazione: percorso, data (dal nome o dalla data del file), dimensione, durata se visibile, e se e una lezione, un group coaching o una sessione di domande. Elenca anche PDF, slide, documenti, schemi, file Excel, template di TradingView/MT5 e qualunque "regole", "checklist", "esempi di operazioni", "backtest", "diario". Dimmi in ordine cronologico quante sessioni di group coaching ci sono e che intervallo coprono.
    10. Dimensione TOTALE della cartella e numero totale di file.
 C) Comprimi la cartella DROPBOX_INVENTARIO_<data_ora> in uno zip sullo stesso Desktop: DROPBOX_INVENTARIO_<data_ora>.zip
 
