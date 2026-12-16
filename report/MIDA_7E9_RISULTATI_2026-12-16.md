@@ -1,0 +1,9 @@
+# Midas 07:00-09:00 IT con cicli allineati - risultati (16/12/2026)
+Criteri e previsioni scritti prima: addendum in `MIDA_FETTA_CRITERI_2026-12-16.md` (finestra scelta DOPO aver visto i dati di 06:30-09:00: post hoc, dichiarato). Oro FTMO M1 2018-2026.11, V4a (cicli M1+M5+M15 allineati, ricostruiti), costo 0,35 $, tutti i giorni. `backtest_runner/simulatore/mida_7e9.py`, dati `MIDA_7E9_RISULTATI_2026-12-16.txt`.
+PF lordo (netto), n operazioni, IS 2018-22 | OOS 2023-24 | HO 2025-26:
+- **S7 = 07:00-09:00 IT (08:00-10:00 server): 1,12 (0,35) n 101 | 1,42 (0,70) n 42 | 1,16 (0,77) n 18**; anni positivi lordi 2/5, 2/2, 1/2.
+- A 06:30-07:00: 1,22 | 2,88 | 4,20 con n 28 / 6 / 6; B 09:00-10:00: 0,65 | 1,00 | 0,16; C 07:30-09:30: 0,84 | 1,25 | 2,20; D 06:30-08:30: 1,14 | 1,81 | 1,62.
+- Senza ciclo (V4c) S7: 0,84 | 1,12 | 1,25 (n 238 / 103 / 48). Con candele HA (V4a) S7: 0,98 | 1,01 | 0,90 (il vantaggio sparisce).
+Costo (S7 V4a, informativo): a 0,35 $ PF netto 0,35 / 0,70 / 0,77; a 0,12 $ (spread dichiarato dall'altro utente) 0,77 / 1,11 / 1,01 con sumR -12,4 / +2,3 / +0,1; a costo zero 1,12 / 1,42 / 1,16 (sumR +5,5 / +7,6 / +1,3).
+Lettura: dentro 07:00-09:00 il lordo e sopra 1,05 nei tre periodi (come previsto al 35%), ma e un vantaggio di +0,05R per operazione circa (sumR +5,5 su 101): sotto qualsiasi costo realistico non resta niente; con 0,12 $ il netto IS e 0,77. Fragilita: spostando la finestra di 30 minuti (C) il lordo IS crolla a 0,84; con candele HA sparisce; la fetta 09:00-10:00 perde (0,65); 101 / 42 / 18 operazioni = non giudicabile (cancello 200). Il segno positivo nelle fasce piu presto (A, D) ha 6-28 operazioni.
+Verdetto: 0 candidate. Previsioni 5/7 (P1 e P4 sbagliate: lordo IS > 1,05 in S7; A lordo IS 1,22 non < 1,05). Contatore prove Mida 57 + 24 = 81. Midas alle 7-9 IT: non e un EA; resta routine manuale con diario (costo e stop stretto contano).
