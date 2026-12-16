@@ -1,0 +1,8 @@
+Contesto vero: sono un cliente pagante di Wim (Forex EA Solutions): ho le licenze di UBS, Gold Reaper, Gold Phantom, Goldbot One e Daytrade Pro, e sono nel server Discord ForexEASolutions con il mio account, gia collegato in questo Chrome. Voglio solo sapere quali file di set sono stati condivisi in UN canale, per confrontarli con quelli che ho gia. Non devi scaricare niente: scaricheró io, a mano, quelli che mi servono.
+
+Compito, in sola lettura (non scrivere messaggi, non cliccare reazioni, non inserire password):
+1. Apri il canale ultimate-breakout-system.
+2. Nella ricerca scrivi: has: file  e scorri i risultati dal piu recente fino a 20 pagine.
+3. Per ogni allegato .set, .zip, .rar o .7z scrivi una riga: data | autore | nome del file | dimensione | eventuale testo del messaggio con i risultati dichiarati.
+
+Poi fermati e scrivimi la tabella. Alla fine scrivi: FINE LETTURA.
