@@ -1,0 +1,53 @@
+COMPITO (Claude Desktop, SOLA LETTURA sul video, nessun trading):
+Analizza a fondo la LIVE del 10 dicembre 2026 sulla strategia "Midas" (nel corso ABTG / Bardolla; puo comparire scritta "Mida" o "Midas"). Il video e' sul Desktop di questo PC. Obiettivo di Claudio: capire se la strategia si puo AUTOMATIZZARE. A me (Claude cloud) serve un PACCHETTO con trascrizione completa e accurata, fotogrammi chiave e una scheda delle regole operative, SENZA invenzioni. Backtest, ottimizzazione e set li faro' io dopo, con criteri scritti prima: tu qui fai solo estrazione e lettura.
+
+REGOLE FISSE
+- Rispondi in italiano. Non inventare MAI regole: ogni regola deve avere citazione testuale + orario [hh:mm:ss] oppure fotogramma di riferimento. Se una cosa non e' detta ne' mostrata, scrivi "MANCANTE". Se e' solo tua deduzione, scrivi "DEDOTTA" e NON contarla come regola.
+- Non toccare nessun terminale MetaTrader (ne' BCM, ne' FTMO, ne' C:\FTMO_P4), non aprire conti, non chiedere o scrivere password/token in chat. Non cancellare nulla. Non modificare il video originale.
+- Cartella di lavoro: Desktop\ABTG_MIDAS_<data> (nuova). Output finale (zip) in Desktop\ABTG_RISULTATI.
+- Risparmia crediti: comandi lunghi in un solo passaggio, niente output enormi in chat, non leggere tutti i fotogrammi (vedi STEP 5: massimo 80 immagini lette).
+
+STEP 0 - TROVA IL VIDEO
+Cerca sul Desktop (anche nelle sottocartelle, anche ABTG_ORDINE se esiste) i video .mp4/.mkv/.mov/.mp3 con data 2026-12-10 o 10-12-2026 o 10 dicembre nel nome o come data di modifica, e/o con "midas", "mida" nel nome. Elenca i candidati (percorso, dimensione, durata con ffprobe). Se il candidato e' uno solo prosegui; se sono piu' di uno, chiedi a Claudio quale (non indovinare). Verifica con ffprobe che esistano traccia video e traccia audio.
+
+STEP 1 - FOTOGRAMMI OGNI 2 SECONDI
+Con ffmpeg estrai 1 fotogramma ogni 2 secondi, JPEG larghezza 1280 px, qualita buona (-q:v 3), in Desktop\ABTG_MIDAS_<data>\frames\ con nome fNNNNN.jpg dove NNNNN = secondo di inizio (es. f00124.jpg = 00:02:04). NON leggerli tutti: servono su disco. Calcola poi la lista dei "fotogrammi di cambio" (schermata diversa dalla precedente oltre una soglia ragionevole, es. differenza media di grigi o hash percettivo) e salvala in frames_cambio.csv (secondo, ora, punteggio). Fai un controllo spazio disco prima (serve circa 100 KB per fotogramma).
+
+STEP 2 - TRASCRIZIONE COMPLETA E ACCURATA
+Su questo PC ci sono gia Python 3.12 (py -3.12) e faster-whisper (installati per le altre live). Se mancano, installali con pip. ATTENZIONE: faster-whisper/PyAV su questo PC dava l'errore "open() got an unexpected keyword argument metadata_errors" quando decodifica da solo: decodifica l'audio con ffmpeg (16 kHz mono, array numpy) e passalo al modello.
+- Controlla se c'e una GPU Nvidia (nvidia-smi). Con GPU: modello large-v3. Senza GPU: medium (se il tempo stimato supera 3 ore, usa small e dillo).
+- Parametri: language=it, beam_size=5, vad_filter=True, word_timestamps=True, condition_on_previous_text=False (riduce le allucinazioni a ripetizione), temperature piu di una (0,0 e fallback), initial_prompt con il vocabolario: "Midas, Mida, DAX, Nasdaq, S&P 500, Dow Jones, oro, ORB, VWAP, Bulge, Breaking Band, media mobile, EMA, Supertrend, ATR, stop loss, take profit, break even, pip, punti, candela, timeframe, M1, M5, M15, H1, H4, ticker, apertura, chiusura, range, massimo, minimo, trailing".
+- Output: transcript.txt (una riga per segmento con [hh:mm:ss]), transcript.srt, transcript_words.json (parole con tempi).
+- Controllo qualita: elenca in segmenti_dubbi.csv i segmenti con avg_logprob < -1,0 oppure no_speech_prob > 0,6 oppure compressione anomala/ripetizioni; per questi segmenti RIFAI la trascrizione con un modello piu grande o con parametri diversi se possibile e tieni la versione migliore; segnala quanti restano dubbi.
+- Pulizia dei termini tecnici: NON correggere il testo "a gusto"; dove una parola tecnica e' incerta lasciala com'e e marcala [?].
+
+STEP 3 - TIMELINE UNICA
+Crea timeline.csv: per ogni segmento di parlato: inizio, fine, testo, fotogramma piu vicino (nome file), flag "cambio schermata". Serve per agganciare le frasi a cio' che si vede.
+
+STEP 4 - LETTURA INTEGRALE DEL TESTO E SCHEDA DELLE REGOLE
+Leggi TUTTA la trascrizione (a blocchi) e compila RULES_MIDAS.md con questa struttura, una voce per ogni punto, con stato DETTA / MOSTRATA / DEDOTTA / MANCANTE e citazione + orario:
+1. Mercati e simboli su cui si applica (indici? oro? forex? quali).
+2. Timeframe di lettura e di esecuzione.
+3. Orari (apertura sessioni, finestre di ingresso, fuso orario usato: italiano, server, New York).
+4. Indicatori e impostazioni numeriche (periodi, medie, livelli, range) - ogni numero con la fonte.
+5. Condizioni di setup/filtro (cosa deve succedere prima di entrare; quando NON entrare).
+6. Ingresso: tipo di ordine (mercato / pendente / limite), livello esatto, conferma, a chiusura di candela o al tocco.
+7. Stop loss: dove e come si calcola.
+8. Take profit / target / uscite parziali / break even / trailing.
+9. Uscita forzata (orario, fine giornata, venerdi) e gestione notizie.
+10. Rischio per operazione e numero massimo di operazioni al giorno.
+11. Esempi dimostrati nella live: per ognuno data, mercato, ora, ingresso, stop, target, esito (se detti o visibili).
+12. Regole che Emiliano/Paolo/Bardolla chiamano "discrezionali" o "a sensazione": elencale a parte (non automatizzabili senza una definizione).
+13. Statistiche o risultati dichiarati (win rate, rendimento): riportali come DICHIARATI, non verificati.
+Alla fine: elenco delle REGOLE MANCANTI (cosa serve ancora per scrivere un robot) e domande precise da fare a Claudio o da cercare nei materiali del corso (slide, PDF, altre live).
+
+STEP 5 - FOTOGRAMMI CHIAVE (MASSIMO 80 IMMAGINI LETTE)
+Dalla trascrizione scegli i momenti in cui si parla di ingresso, stop, target, filtri, orari, impostazioni indicatori, esempi (parole come: entro, ingresso, stop, target, tp, sl, filtro, regola, setup, esempio, livello, range, candela, chiusura, media, periodo, timeframe, orario, non entro). Per ogni momento crea un foglio di contatto 3x3 (9 fotogrammi a 2 secondi di distanza centrati sul momento) in keyframes\, leggi i fogli (massimo 80 in tutto, poi fermati e dimmi quanti ne servirebbero ancora) e annota in RULES_MIDAS.md cosa si vede: simbolo e timeframe del grafico, indicatori con le loro impostazioni, linee/livelli disegnati, ordini, numeri. Se un'immagine non e' leggibile (bassa risoluzione, condivisione schermo), scrivilo senza tirare a indovinare. Attenzione: in alcuni video LIVE compare lo schermo di Claudio e non quello della lezione: distinguilo.
+
+STEP 6 - PACCHETTO PER ME
+Crea Desktop\ABTG_RISULTATI\MIDAS_PACCHETTO_<data_ora>.zip contenente: RULES_MIDAS.md, transcript.txt, transcript.srt, timeline.csv, segmenti_dubbi.csv, frames_cambio.csv, la cartella keyframes (solo i fogli di contatto usati, in JPEG leggeri), e un file LEGGIMI.txt con: video usato (percorso, durata), modello e parametri della trascrizione, quanti segmenti dubbi restano, quante immagini lette. Il zip deve stare sotto i 25 MB (se serve riduci la qualita dei fogli o dividi in piu zip numerati). NON includere i 3.000+ fotogrammi completi.
+Alla fine STAMPA in giallo (testo nero su sfondo giallo) il percorso completo dello zip da allegare e apri Esplora file con lo zip selezionato (explorer.exe /select,"<percorso>"). Elenca nel messaggio TUTTI i file prodotti, non solo lo zip.
+In chat scrivi poi un riassunto di massimo 25 righe: cosa e' Midas (in parole semplici), regole complete, regole mancanti, esempi trovati, e il tuo giudizio: automatizzabile si / in parte / no, e perche.
+
+NOTA FINALE
+Questo e' solo il lavoro di estrazione. Non lanciare backtest ne' creare Expert Advisor: li faro' io (criteri e previsioni scritti prima, soglie invariate) quando ricevo il pacchetto.
