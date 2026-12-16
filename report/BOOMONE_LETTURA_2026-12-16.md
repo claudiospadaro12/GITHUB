@@ -1,0 +1,8 @@
+# BOOMONEstats (set UBS su Boom 300/600/1000) - lettura del 16/12/2026
+Fonte: zip `BOOMONEstats.zip` (8 pagine HTML di un report MT5 esportato, autore e origine NON indicati; "Capital Point Trading MT5-4", leva 1:500). Nessun test nostro: i simboli non esistono sul BCM.
+- **Periodo: 09/07/2026-19/11/2026 (4,3 mesi), ticks reali, deposito 1.000 USD, MaxRiskPerStrategy 15% (Risk=123, override del lotto).** 7 set UBS (Boom600 H4/Daily, Boom300 H4/H1, Boom1000 H4/H1/Daily).
+- Singoli: PF 1,29-2,25, 68-270 operazioni, DD equity 5,4-12,4%, netto +199..+748 su 1.000. OneChart (7 set insieme su EURUSD D1): 947 operazioni, PF 1,54, netto +4.607 (+461%), DD equity 15,2%, lotti 0,1-80 (composizione con tetto MaxLots 99).
+- Mesi: tutti i set positivi nella somma, ma 6 mesi su 35 celle negativi (es. Boom1000 H4 settembre -86); Boom300 H1 PF 1,29 e il piu debole.
+- **Boom/Crash sono indici SINTETICI (generatore di numeri casuali con spike medi ogni 300/600/1000 tick), non mercati reali.** Non sono su FTMO, Upcomers, The Concept, iFunds (lista non verificata simbolo per simbolo, ma sono prodotti del broker Deriv e simili); non sono su BCM. Non utilizzabili per la flotta prop. Disponibilita per un residente in Italia: NON verificata.
+- Limiti: 4,3 mesi, un solo periodo, nessun fuori campione, set scelti da chi pubblica il risultato, rischio per strategia 15% (molto alto), rendimento composto. Il vantaggio, se c'e, e una proprieta del processo generatore (drift negativo + spike), non di un mercato.
+- Conclusione: nessun test, nessuna riga. Unico interesse: scorrelazione per costruzione dai mercati reali, ma solo su conto personale presso un broker che li offre.
