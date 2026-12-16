@@ -1,0 +1,25 @@
+﻿SPREAD TSLA  2026-12-16 20:59
+ABTG_SpreadLog TSLA  avvio 2026.12.16 16:54  ora server 2026.12.16 21:54  campioni 3593  (nel tester: 13 punti fissi = circa 0,046% del prezzo)
+INSESSIONE n=3593 med_pts=30.0 med_pct=0.0825 p90_pts=44.0 p90_pct=0.1216 max_pts=87.0
+FASCE da 30 minuti (ora server), spread in punti:
+  FASCIA 16:30 n=69 med=33.0 p90=56.0 max=66.0
+  FASCIA 17:00 n=359 med=34.0 p90=52.0 max=87.0
+  FASCIA 17:30 n=359 med=32.0 p90=46.0 max=64.0
+  FASCIA 18:00 n=359 med=32.0 p90=45.0 max=61.0
+  FASCIA 18:30 n=359 med=33.0 p90=45.0 max=68.0
+  FASCIA 19:00 n=360 med=29.0 p90=41.0 max=63.0
+  FASCIA 19:30 n=359 med=31.0 p90=43.0 max=73.0
+  FASCIA 20:00 n=359 med=27.0 p90=37.0 max=63.0
+  FASCIA 20:30 n=359 med=29.0 p90=43.0 max=70.0
+  FASCIA 21:00 n=359 med=27.0 p90=37.0 max=60.0
+  FASCIA 21:30 n=292 med=24.0 p90=35.0 max=53.0
+
+=== CONFRONTO CON I TEST (13 punti fissi = 0,046% del prezzo medio 2021-26) ===
+  In sessione (16:35-22:50 server), 3593 campioni: spread MEDIANO 30 punti = 0.0825% del prezzo; 90 percentile 44 punti = 0.1216%
+  Guadagno medio per operazione nei test (gia al netto dei 13 punti): KiraTsla 0,163%, ArtuTsla 0,269%, JackTsla 0,315% del prezzo.
+  KiraTsla  con spread mediano: 0.126% per operazione (-22%)   con spread al 90 percentile: 0.087% (-46%)
+  ArtuTsla  con spread mediano: 0.232% per operazione (-14%)   con spread al 90 percentile: 0.193% (-28%)
+  JackTsla  con spread mediano: 0.278% per operazione (-12%)   con spread al 90 percentile: 0.239% (-24%)
+  Sono stime: il guadagno medio e un dato dei test a 1 minuto; il costo reale include anche lo slippage sugli stop, non misurato qui.
+  Restano da leggere a mano: commissione su un trade chiuso e volume del primo ordine.
+  Il giudizio finale lo faccio io da questo file: allegalo.
