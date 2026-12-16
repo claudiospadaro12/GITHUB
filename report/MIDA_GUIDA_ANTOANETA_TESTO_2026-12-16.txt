@@ -1,0 +1,185 @@
+Strategia Mida
+Scalping sull'oro (XAUUSD) in M1, a favore di trend
+
+
+   M15 e H1 danno la direzione, M1 il momento. Se i cicli di M1, M5 e M15 non sono allineati,
+   si aspetta.
+
+
+1. Posso entrare? Servono tutti e sei
+ Controllo                                     LONG                                    SHORT
+
+      Trend M15 e H1                           Massimi e minimi crescenti              Massimi e minimi decrescenti
+
+      Supertrend M1                            Long (verde, sotto il prezzo)           Short (rosso, sopra il prezzo)
+
+      Medie M1                                 9 sopra 21 sopra 50, aperte;            9 sotto 21 sotto 50, aperte;
+                                               prezzo sopra                            prezzo sotto
+
+      Parabolic SAR M1                         Pallino sotto il prezzo                 Pallino sopra il prezzo
+
+      Cicli M1, M5, M15                        Tutti e tre positivi                    Tutti e tre negativi
+
+      Stop vicino                              Circa 2–3 $ di distanza. 5 $ sono già troppi.
+
+
+2. Quando entro
+A mercato, alla chiusura della candela M1, in uno di questi due casi:
+    Il Supertrend si inverte a favore del trend: servono anche tre candele Heikin Ashi senza stoppino contrario*.
+    Il trend prosegue: il SAR torna a favore dopo un ritracciamento. Non si aspettano le tre candele.
+
+
+3. Come gestisco l'operazione
+ Stop iniziale                        Sul pallino del SAR, con un piccolo margine oltre
+
+ A 1:1 o poco prima                   Chiudo una parte (per esempio il 50%) e porto lo stop in pari
+
+ Dopo il parziale                     A ogni nuova candela sposto lo stop sull'ultimo pallino
+
+ Esco                                 A 3R (tre volte il rischio) o appena il SAR passa dall'altra parte
+
+
+4. Resto fuori se
+    Il segnale è contro M15 e H1                                          La media 200 è un ostacolo vicino
+    Supertrend e medie sono piatti                                        Il movimento è già partito da tempo
+    M5 è contrario: probabile ritracciamento                              Sono fuori dagli orari indicati
+
+
+
+
+* Interpretazione della trascrizione, da confermare con il docente                                                      1/4
+Come si presenta un'operazione
+Schema illustrativo con prezzi inventati. Caso: il trend prosegue dopo un ritracciamento.
+
+SHORT
+
+
+
+
+                                                                                                 Stop: 2 $ (1R)
+
+                                                                                                 Ingresso
+                                  1            2
+                                                                                                 1:1, parziale
+                                                            3
+                                                                                             4
+                                                                                                 Target 3R: 6 $
+
+
+
+                                                                                                 Ciclo M1
+                                                                                                 M5 e M15: negativi
+
+
+LONG
+
+                                                                                                 Target 3R: 6 $
+                                                                                             4
+                                                            3
+                                                                                                 1:1, parziale
+                                  1            2
+                                                                                                 Ingresso
+
+                                                                                                 Stop: 2 $ (1R)
+
+
+
+
+                                                                                                 Ciclo M1
+                                                                                                 M5 e M15: positivi
+
+
+
+ 1. Ritracciamento               Il prezzo torna verso le medie e il ciclo M1 va contro il trend. Si aspetta.
+
+ 2. Ingresso                     Il SAR torna a favore e i cicli M1, M5 e M15 sono allineati. Si entra alla chiusura.
+
+ 3. Parziale                     A 1:1 si chiude una parte e lo stop va in pari.
+
+ 4. Uscita                       Lo stop segue i pallini. Si esce a 3R, o prima se il SAR si inverte.
+
+
+       Media 9                                 Media 21                                     Media 50
+       Supertrend short / long          • • • Parabolic SAR                          - - - Stop che si sposta
+
+
+
+
+Strategia Mida, guida rapida                                                                                            2/4
+Esempio reale dalla lezione
+XAUUSD, 10 dicembre 2026. Orari e prezzi letti dagli screenshot, quindi approssimativi.
+
+M15: la direzione
+
+
+                                                                                 B
+
+
+
+
+B, circa 19:55: medie ordinate short, Supertrend rosso e ciclo appena passato rosso.
+
+M1: l'ingresso
+
+                       A          B
+
+
+
+
+A, 19:22: aspettare. M1 è short, ma il ciclo M15 è ancora verde.
+B, circa 19:55: segnale. Il Supertrend torna short, il SAR è sopra il prezzo, il ciclo M1 è rosso e ora lo è anche
+M15. Il ciclo M5 non si vede negli screenshot: a lezione era dato short.
+
+Legenda
+       Media 9                                Media 50                                 Supertrend short
+       Media 21                               Media 200                                Supertrend long
+• • • Parabolic SAR                           Candela rialzista                        Candela ribassista
+
+Strategia Mida, guida rapida                                                                                         3/4
+Preparazione e cautele
+Impostazioni
+  Grafico                                             XAUUSD, M1, candele Heikin Ashi
+
+  Supertrend                                          10 / 3.5
+
+  Medie                                               9, 21, 50 e 200
+
+  Parabolic SAR                                       Passo 0.02, massimo 0.2 (valori predefiniti di MT5)
+
+  Indicatore di ciclo                                 Dall'area riservata; la tabella mostra tutti i timeframe insieme
+
+  Orari (Italia)                                      9:30–12:30, con l'asta di Londra alle 11:30, e 14:00–17:30
+
+
+Quanti lotti
+A lezione: 0,05 lotti con 1.000 € e 0,10 con 2.000 €. Con una size fissa, però, il rischio cresce con lo stop. Questi
+sono i lotti massimi per rischiare circa l'1%:
+
+  Conto                              Stop 2 $                               Stop 3 $                     Stop 5 $
+
+  1.000 €                            0,05                                   0,03                         0,02
+
+  2.000 €                            0,10                                   0,06                         0,04
+
+Calcolo indicativo: 1 lotto = 100 once, euro e dollaro alla pari, spread e commissioni esclusi. Verifica le specifiche del tuo
+broker. Per parzializzare servono almeno 0,02 lotti.
+
+
+Prima di andare in reale
+    Obiettivo dato a lezione: 80% di operazioni in profitto su 50 operazioni in demo.
+    Gli esempi non sono una statistica: erano scelti a grafico già formato, in una giornata molto direzionale.
+    Verifica il ciclo: controlla in demo che l'indicatore non modifichi i valori passati, soprattutto su M5 e M15.
+
+
+Da chiarire con il docente
+    Tre stoppini: si intendono tre candele senza stoppino contrario?
+    Inizio del ciclo: quando la linea gira o quando passa lo zero? Nel dubbio, aspettare il cambio di colore.
+    Uscita: chiudere tutto a 3R o seguire il SAR finché non si inverte?
+    Orario del mattino: a lezione sono stati detti 9:00–11:30, 9:00–12:30 e 8:30–11:30 di Londra (9:30–12:30 in
+    Italia).
+
+
+
+
+Appunti dalla trascrizione automatica della lezione. Se il documento ufficiale è diverso, vale quello.                           4/4
+
