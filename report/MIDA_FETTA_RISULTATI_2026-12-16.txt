@@ -1,0 +1,60 @@
+
+## V4a | R orig tutti | segnali 866 scartati stop 491
+  IS 2018-22: netto {'n': 206, 'pf': np.float64(0.384), 'sumR': np.float64(-100.6), 'win': np.float64(41.7), 'avgR': np.float64(-0.489), 'yearspos': '0/5', 'costR': 0} | LORDO PF 0.988 | costi x2 PF 0.149
+  OOS 2023-24: netto {'n': 91, 'pf': np.float64(0.42), 'sumR': np.float64(-40.1), 'win': np.float64(38.5), 'avgR': np.float64(-0.441), 'yearspos': '0/2', 'costR': 0} | LORDO PF 0.785 | costi x2 PF 0.224
+  HO 2025-26: netto {'n': 48, 'pf': np.float64(0.462), 'sumR': np.float64(-18.2), 'win': np.float64(37.5), 'avgR': np.float64(-0.379), 'yearspos': '0/2', 'costR': 0} | LORDO PF 0.654 | costi x2 PF 0.326
+
+## V4a | B pome tutti | segnali 552 scartati stop 383
+  IS 2018-22: netto {'n': 103, 'pf': np.float64(0.478), 'sumR': np.float64(-36.7), 'win': np.float64(50.5), 'avgR': np.float64(-0.356), 'yearspos': '0/5', 'costR': 0} | LORDO PF 1.172 | costi x2 PF 0.168
+  OOS 2023-24: netto {'n': 29, 'pf': np.float64(0.228), 'sumR': np.float64(-18.1), 'win': np.float64(34.5), 'avgR': np.float64(-0.623), 'yearspos': '0/2', 'costR': 0} | LORDO PF 0.482 | costi x2 PF 0.095
+  HO 2025-26: netto {'n': 25, 'pf': np.float64(0.797), 'sumR': np.float64(-2.6), 'win': np.float64(52.0), 'avgR': np.float64(-0.102), 'yearspos': '1/2', 'costR': 0} | LORDO PF 1.153 | costi x2 PF 0.537
+
+## V4a | C pome mar-gio (REGOLA) | segnali 294 scartati stop 206
+  IS 2018-22: netto {'n': 55, 'pf': np.float64(0.407), 'sumR': np.float64(-21.9), 'win': np.float64(50.9), 'avgR': np.float64(-0.398), 'yearspos': '1/5', 'costR': 0} | LORDO PF 1.092 | costi x2 PF 0.125
+  OOS 2023-24: netto {'n': 16, 'pf': np.float64(0.229), 'sumR': np.float64(-8.7), 'win': np.float64(43.8), 'avgR': np.float64(-0.542), 'yearspos': '0/2', 'costR': 0} | LORDO PF 0.468 | costi x2 PF 0.089
+  HO 2025-26: netto {'n': 10, 'pf': np.float64(1.946), 'sumR': np.float64(3.2), 'win': np.float64(70.0), 'avgR': np.float64(0.321), 'yearspos': '2/2', 'costR': 0} | LORDO PF 2.59 | costi x2 PF 1.437
+
+## V4a | D orig mar-gio | segnali 460 scartati stop 261
+  IS 2018-22: netto {'n': 109, 'pf': np.float64(0.346), 'sumR': np.float64(-58.0), 'win': np.float64(42.2), 'avgR': np.float64(-0.532), 'yearspos': '0/5', 'costR': 0} | LORDO PF 0.933 | costi x2 PF 0.127
+  OOS 2023-24: netto {'n': 52, 'pf': np.float64(0.526), 'sumR': np.float64(-16.4), 'win': np.float64(44.2), 'avgR': np.float64(-0.315), 'yearspos': '0/2', 'costR': 0} | LORDO PF 0.977 | costi x2 PF 0.283
+  HO 2025-26: netto {'n': 19, 'pf': np.float64(0.361), 'sumR': np.float64(-9.1), 'win': np.float64(36.8), 'avgR': np.float64(-0.477), 'yearspos': '1/2', 'costR': 0} | LORDO PF 0.532 | costi x2 PF 0.236
+
+## V4a | E pome lun+ven | segnali 258 scartati stop 177
+  IS 2018-22: netto {'n': 48, 'pf': np.float64(0.556), 'sumR': np.float64(-14.8), 'win': np.float64(50.0), 'avgR': np.float64(-0.308), 'yearspos': '0/5', 'costR': 0} | LORDO PF 1.26 | costi x2 PF 0.218
+  OOS 2023-24: netto {'n': 13, 'pf': np.float64(0.228), 'sumR': np.float64(-9.4), 'win': np.float64(23.1), 'avgR': np.float64(-0.721), 'yearspos': '0/2', 'costR': 0} | LORDO PF 0.497 | costi x2 PF 0.1
+  HO 2025-26: netto {'n': 15, 'pf': np.float64(0.373), 'sumR': np.float64(-5.8), 'win': np.float64(40.0), 'avgR': np.float64(-0.385), 'yearspos': '0/2', 'costR': 0} | LORDO PF 0.614 | costi x2 PF 0.224
+
+## V4a | F mattina mar-gio | segnali 210 scartati stop 75
+  IS 2018-22: netto {'n': 72, 'pf': np.float64(0.341), 'sumR': np.float64(-39.8), 'win': np.float64(40.3), 'avgR': np.float64(-0.553), 'yearspos': '0/5', 'costR': 0} | LORDO PF 0.945 | costi x2 PF 0.122
+  OOS 2023-24: netto {'n': 35, 'pf': np.float64(0.735), 'sumR': np.float64(-5.5), 'win': np.float64(51.4), 'avgR': np.float64(-0.156), 'yearspos': '0/2', 'costR': 0} | LORDO PF 1.347 | costi x2 PF 0.389
+  HO 2025-26: netto {'n': 15, 'pf': np.float64(0.203), 'sumR': np.float64(-10.4), 'win': np.float64(26.7), 'avgR': np.float64(-0.692), 'yearspos': '0/2', 'costR': 0} | LORDO PF 0.317 | costi x2 PF 0.119
+
+## V4c | R orig tutti | segnali 2335 scartati stop 1353
+  IS 2018-22: netto {'n': 529, 'pf': np.float64(0.348), 'sumR': np.float64(-269.0), 'win': np.float64(40.6), 'avgR': np.float64(-0.509), 'yearspos': '0/5', 'costR': 0} | LORDO PF 0.974 | costi x2 PF 0.127
+  OOS 2023-24: netto {'n': 212, 'pf': np.float64(0.498), 'sumR': np.float64(-74.2), 'win': np.float64(42.5), 'avgR': np.float64(-0.35), 'yearspos': '0/2', 'costR': 0} | LORDO PF 0.999 | costi x2 PF 0.251
+  HO 2025-26: netto {'n': 153, 'pf': np.float64(0.53), 'sumR': np.float64(-43.7), 'win': np.float64(47.7), 'avgR': np.float64(-0.286), 'yearspos': '0/2', 'costR': 0} | LORDO PF 0.798 | costi x2 PF 0.34
+
+## V4c | B pome tutti | segnali 1495 scartati stop 1010
+  IS 2018-22: netto {'n': 270, 'pf': np.float64(0.388), 'sumR': np.float64(-119.0), 'win': np.float64(46.3), 'avgR': np.float64(-0.441), 'yearspos': '0/5', 'costR': 0} | LORDO PF 1.053 | costi x2 PF 0.13
+  OOS 2023-24: netto {'n': 81, 'pf': np.float64(0.379), 'sumR': np.float64(-36.2), 'win': np.float64(42.0), 'avgR': np.float64(-0.447), 'yearspos': '0/2', 'costR': 0} | LORDO PF 0.779 | costi x2 PF 0.184
+  HO 2025-26: netto {'n': 92, 'pf': np.float64(0.624), 'sumR': np.float64(-20.0), 'win': np.float64(50.0), 'avgR': np.float64(-0.217), 'yearspos': '1/2', 'costR': 0} | LORDO PF 0.934 | costi x2 PF 0.402
+
+## V4c | C pome mar-gio (REGOLA) | segnali 850 scartati stop 594
+  IS 2018-22: netto {'n': 140, 'pf': np.float64(0.375), 'sumR': np.float64(-62.8), 'win': np.float64(45.0), 'avgR': np.float64(-0.448), 'yearspos': '0/5', 'costR': 0} | LORDO PF 1.023 | costi x2 PF 0.128
+  OOS 2023-24: netto {'n': 42, 'pf': np.float64(0.385), 'sumR': np.float64(-16.5), 'win': np.float64(45.2), 'avgR': np.float64(-0.392), 'yearspos': '0/2', 'costR': 0} | LORDO PF 0.831 | costi x2 PF 0.179
+  HO 2025-26: netto {'n': 49, 'pf': np.float64(0.795), 'sumR': np.float64(-5.1), 'win': np.float64(57.1), 'avgR': np.float64(-0.104), 'yearspos': '1/2', 'costR': 0} | LORDO PF 1.207 | costi x2 PF 0.503
+
+## V4c | D orig mar-gio | segnali 1345 scartati stop 773
+  IS 2018-22: netto {'n': 305, 'pf': np.float64(0.358), 'sumR': np.float64(-150.2), 'win': np.float64(41.6), 'avgR': np.float64(-0.492), 'yearspos': '0/5', 'costR': 0} | LORDO PF 1.017 | costi x2 PF 0.129
+  OOS 2023-24: netto {'n': 138, 'pf': np.float64(0.534), 'sumR': np.float64(-42.1), 'win': np.float64(43.5), 'avgR': np.float64(-0.305), 'yearspos': '0/2', 'costR': 0} | LORDO PF 1.123 | costi x2 PF 0.262
+  HO 2025-26: netto {'n': 72, 'pf': np.float64(0.5), 'sumR': np.float64(-20.8), 'win': np.float64(51.4), 'avgR': np.float64(-0.288), 'yearspos': '0/2', 'costR': 0} | LORDO PF 0.79 | costi x2 PF 0.294
+
+## V4c | E pome lun+ven | segnali 645 scartati stop 416
+  IS 2018-22: netto {'n': 130, 'pf': np.float64(0.403), 'sumR': np.float64(-56.3), 'win': np.float64(47.7), 'avgR': np.float64(-0.433), 'yearspos': '0/5', 'costR': 0} | LORDO PF 1.085 | costi x2 PF 0.131
+  OOS 2023-24: netto {'n': 39, 'pf': np.float64(0.373), 'sumR': np.float64(-19.7), 'win': np.float64(38.5), 'avgR': np.float64(-0.506), 'yearspos': '0/2', 'costR': 0} | LORDO PF 0.734 | costi x2 PF 0.188
+  HO 2025-26: netto {'n': 43, 'pf': np.float64(0.474), 'sumR': np.float64(-14.9), 'win': np.float64(41.9), 'avgR': np.float64(-0.346), 'yearspos': '0/2', 'costR': 0} | LORDO PF 0.703 | costi x2 PF 0.311
+
+## V4c | F mattina mar-gio | segnali 619 scartati stop 225
+  IS 2018-22: netto {'n': 214, 'pf': np.float64(0.32), 'sumR': np.float64(-117.1), 'win': np.float64(39.3), 'avgR': np.float64(-0.547), 'yearspos': '0/5', 'costR': 0} | LORDO PF 0.944 | costi x2 PF 0.11
+  OOS 2023-24: netto {'n': 96, 'pf': np.float64(0.632), 'sumR': np.float64(-22.2), 'win': np.float64(44.8), 'avgR': np.float64(-0.232), 'yearspos': '0/2', 'costR': 0} | LORDO PF 1.317 | costi x2 PF 0.31
+  HO 2025-26: netto {'n': 48, 'pf': np.float64(0.367), 'sumR': np.float64(-20.2), 'win': np.float64(43.8), 'avgR': np.float64(-0.421), 'yearspos': '0/2', 'costR': 0} | LORDO PF 0.587 | costi x2 PF 0.209
