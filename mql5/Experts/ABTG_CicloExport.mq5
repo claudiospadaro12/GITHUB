@@ -1,18 +1,20 @@
 //+------------------------------------------------------------------+
-//| ABTG_CicloExport v1.00 - SOLA LETTURA, non apre ordini.          |
+//| ABTG_CicloExport v1.10 - SOLA LETTURA, non apre ordini.          |
 //| Carica l'indicatore PL_CICLO_HTF_V08_8 (scatola nera, input di   |
 //| default) e scrive su CSV (Common\Files) i valori di tutti i      |
 //| buffer sulle barre CHIUSE, insieme a OHLC. Alla fine scrive anche|
 //| i valori FINALI delle ultime barre per verificare il ridisegno.  |
 //+------------------------------------------------------------------+
 #property strict
-#property version   "1.00"
+#property version   "1.10"
 #property tester_indicator "PL_CICLO_HTF_V08_8.ex5"
 
 input string InpIndicatore = "PL_CICLO_HTF_V08_8";
 input string InpTag        = "X";
 input int    InpBuffers    = 12;
 input int    InpFinali     = 1500;
+input int    InpMinDa      = 0;      // finestra di scrittura: minuto del giorno (ora SERVER) di apertura barra, da (incluso)
+input int    InpMinA       = 1440;   // ... a (escluso)
 
 int      g_h = INVALID_HANDLE;
 int      g_f = INVALID_HANDLE;
@@ -46,6 +48,8 @@ void OnTick()
    g_last = t0;
    if(BarsCalculated(g_h)<=2) return;
    datetime t1 = iTime(_Symbol,PERIOD_CURRENT,1);
+   MqlDateTime dt; TimeToStruct(t1,dt); int mm = dt.hour*60+dt.min;
+   if(mm<InpMinDa || mm>=InpMinA) return;
    string s = TimeToString(t1,TIME_DATE|TIME_MINUTES)+";"+DoubleToString(iOpen(_Symbol,PERIOD_CURRENT,1),_Digits)
               +";"+DoubleToString(iHigh(_Symbol,PERIOD_CURRENT,1),_Digits)
               +";"+DoubleToString(iLow(_Symbol,PERIOD_CURRENT,1),_Digits)
@@ -63,7 +67,7 @@ void OnDeinit(const int reason)
    if(g_f!=INVALID_HANDLE){ FileClose(g_f); g_f=INVALID_HANDLE; }
    if(g_h!=INVALID_HANDLE)
    {
-      int n = MathMin(InpFinali, Bars(_Symbol,PERIOD_CURRENT)-2);
+      int n = (InpFinali>0)? MathMin(InpFinali, Bars(_Symbol,PERIOD_CURRENT)-2) : 0;
       if(n>10 && BarsCalculated(g_h)>0)
       {
          int ff = FileOpen(g_name+"_FINALE.csv",FILE_WRITE|FILE_CSV|FILE_ANSI|FILE_COMMON,';');
