@@ -1,0 +1,64 @@
+# MIDA V4 - risultati (oro FTMO M1 2018-2026.11, orologio server FTMO, costo 0,35 $/oncia a giro)
+
+## V4a sign3  segnali 866  scartati per tetto/minimo stop 491 (57%)
+  IS 2018-22: {'n': 206, 'pf': np.float64(0.384), 'sumR': np.float64(-100.6), 'win': np.float64(41.7), 'avgR': np.float64(-0.489), 'yearspos': '0/5', 'costR': 0}
+  OOS 2023-24: {'n': 91, 'pf': np.float64(0.42), 'sumR': np.float64(-40.1), 'win': np.float64(38.5), 'avgR': np.float64(-0.441), 'yearspos': '0/2', 'costR': 0}
+  HO 2025-26: {'n': 48, 'pf': np.float64(0.462), 'sumR': np.float64(-18.2), 'win': np.float64(37.5), 'avgR': np.float64(-0.379), 'yearspos': '0/2', 'costR': 0}
+  LORDO (costo 0): IS 2018-22 PF 0.988 | OOS 2023-24 PF 0.785 | HO 2025-26 PF 0.654
+  COSTI x2: IS 2018-22 PF 0.149 | OOS 2023-24 PF 0.224 | HO 2025-26 PF 0.326
+  costo/R mediano per periodo: IS 2018-22 0.433 | OOS 2023-24 0.284 | HO 2025-26 0.149  | non perdenti (r>-0,99R) 45%
+
+## V4b sign2  segnali 1301  scartati per tetto/minimo stop 772 (59%)
+  IS 2018-22: {'n': 304, 'pf': np.float64(0.391), 'sumR': np.float64(-143.7), 'win': np.float64(42.4), 'avgR': np.float64(-0.473), 'yearspos': '0/5', 'costR': 0}
+  OOS 2023-24: {'n': 113, 'pf': np.float64(0.495), 'sumR': np.float64(-41.4), 'win': np.float64(40.7), 'avgR': np.float64(-0.366), 'yearspos': '0/2', 'costR': 0}
+  HO 2025-26: {'n': 74, 'pf': np.float64(0.543), 'sumR': np.float64(-23.0), 'win': np.float64(40.5), 'avgR': np.float64(-0.31), 'yearspos': '1/2', 'costR': 0}
+  LORDO (costo 0): IS 2018-22 PF 1.003 | OOS 2023-24 PF 0.905 | HO 2025-26 PF 0.755
+  COSTI x2: IS 2018-22 PF 0.154 | OOS 2023-24 PF 0.265 | HO 2025-26 PF 0.389
+  costo/R mediano per periodo: IS 2018-22 0.420 | OOS 2023-24 0.283 | HO 2025-26 0.153  | non perdenti (r>-0,99R) 47%
+
+## V4c none  segnali 2335  scartati per tetto/minimo stop 1353 (58%)
+  IS 2018-22: {'n': 529, 'pf': np.float64(0.348), 'sumR': np.float64(-269.0), 'win': np.float64(40.6), 'avgR': np.float64(-0.509), 'yearspos': '0/5', 'costR': 0}
+  OOS 2023-24: {'n': 212, 'pf': np.float64(0.498), 'sumR': np.float64(-74.2), 'win': np.float64(42.5), 'avgR': np.float64(-0.35), 'yearspos': '0/2', 'costR': 0}
+  HO 2025-26: {'n': 153, 'pf': np.float64(0.53), 'sumR': np.float64(-43.7), 'win': np.float64(47.7), 'avgR': np.float64(-0.286), 'yearspos': '0/2', 'costR': 0}
+  LORDO (costo 0): IS 2018-22 PF 0.974 | OOS 2023-24 PF 0.999 | HO 2025-26 PF 0.798
+  COSTI x2: IS 2018-22 PF 0.127 | OOS 2023-24 PF 0.251 | HO 2025-26 PF 0.34
+  costo/R mediano per periodo: IS 2018-22 0.431 | OOS 2023-24 0.293 | HO 2025-26 0.161  | non perdenti (r>-0,99R) 48%
+
+## V4d slope3  segnali 408  scartati per tetto/minimo stop 242 (59%)
+  IS 2018-22: {'n': 87, 'pf': np.float64(0.335), 'sumR': np.float64(-47.9), 'win': np.float64(41.4), 'avgR': np.float64(-0.551), 'yearspos': '0/5', 'costR': 0}
+  OOS 2023-24: {'n': 31, 'pf': np.float64(0.474), 'sumR': np.float64(-11.9), 'win': np.float64(45.2), 'avgR': np.float64(-0.384), 'yearspos': '0/2', 'costR': 0}
+  HO 2025-26: {'n': 27, 'pf': np.float64(0.657), 'sumR': np.float64(-4.5), 'win': np.float64(59.3), 'avgR': np.float64(-0.165), 'yearspos': '0/2', 'costR': 0}
+  LORDO (costo 0): IS 2018-22 PF 0.871 | OOS 2023-24 PF 0.853 | HO 2025-26 PF 1.057
+  COSTI x2: IS 2018-22 PF 0.118 | OOS 2023-24 PF 0.26 | HO 2025-26 PF 0.373
+  costo/R mediano per periodo: IS 2018-22 0.419 | OOS 2023-24 0.270 | HO 2025-26 0.179  | non perdenti (r>-0,99R) 48%
+
+## V4e (V4a senza parziale, 3R fisso)
+  IS 2018-22: {'n': 197, 'pf': np.float64(0.673), 'sumR': np.float64(-66.7), 'win': np.float64(28.9), 'avgR': np.float64(-0.339), 'yearspos': '1/5', 'costR': 0}
+  OOS 2023-24: {'n': 86, 'pf': np.float64(0.546), 'sumR': np.float64(-39.8), 'win': np.float64(22.1), 'avgR': np.float64(-0.463), 'yearspos': '0/2', 'costR': 0}
+  HO 2025-26: {'n': 47, 'pf': np.float64(0.544), 'sumR': np.float64(-20.1), 'win': np.float64(19.1), 'avgR': np.float64(-0.427), 'yearspos': '0/2', 'costR': 0}
+  V4e LORDO: IS 2018-22 PF 1.199 | OOS 2023-24 PF 0.813 | HO 2025-26 PF 0.678
+
+## CONTROLLO in dollari FISSI (tetto 3 $, minimo 0,5 $, margine 0,10 $, costo 0,35 $, senza scalare col prezzo)
+  V4a fisso: segnali 849 scartati 281 | NETTO IS 2018-22 PF 0.527 (n 335) | OOS 2023-24 PF 0.464 (n 149) | HO 2025-26 PF 0.391 (n 50) | LORDO IS 2018-22 PF 1.021 | OOS 2023-24 PF 0.76 | HO 2025-26 PF 0.559 | costo/R IS 0.292
+  V4c fisso: segnali 2212 scartati 783 | NETTO IS 2018-22 PF 0.521 (n 850) | OOS 2023-24 PF 0.599 (n 332) | HO 2025-26 PF 0.511 (n 153) | LORDO IS 2018-22 PF 0.992 | OOS 2023-24 PF 0.988 | HO 2025-26 PF 0.768 | costo/R IS 0.271
+
+## Plateau V4a (PF netto IS / OOS)
+  ST mult 2,8: IS PF 0.375 (n 197) / OOS PF 0.414 (n 90)
+  ST mult 4,2: IS PF 0.387 (n 205) / OOS PF 0.416 (n 90)
+  ST periodo 8: IS PF 0.392 (n 204) / OOS PF 0.42 (n 91)
+  ST periodo 12: IS PF 0.381 (n 207) / OOS PF 0.42 (n 91)
+  EMA 7/17/40: IS PF 0.406 (n 202) / OOS PF 0.42 (n 91)
+  EMA 11/25/60: IS PF 0.384 (n 206) / OOS PF 0.42 (n 91)
+  SAR 0,016: IS PF 0.399 (n 156) / OOS PF 0.454 (n 68)
+  SAR 0,024: IS PF 0.343 (n 233) / OOS PF 0.453 (n 104)
+  tetto 2,4: IS PF 0.301 (n 154) / OOS PF 0.338 (n 61)
+  tetto 3,6: IS PF 0.419 (n 259) / OOS PF 0.435 (n 112)
+  vicini con PF >= 1,15 in IS e OOS: 0/10
+
+## Controllo ingressi casuali (stesso stato dei filtri, senza flip e senza ciclo, stessa gestione; 200 estrazioni)
+  V4a IS 2018-22: PF reale 0.384  casuale mediana 0.216  p95 0.285  rango 99  (192 estrazioni valide)
+  V4a OOS 2023-24: PF reale 0.42  casuale mediana 0.382  p95 0.650  rango 63  (189 estrazioni valide)
+  V4c IS 2018-22: PF reale 0.348  casuale mediana 0.225  p95 0.274  rango 100  (200 estrazioni valide)
+  V4c OOS 2023-24: PF reale 0.498  casuale mediana 0.383  p95 0.498  rango 95  (198 estrazioni valide)
+
+tempo totale 20 s
