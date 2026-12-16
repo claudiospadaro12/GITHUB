@@ -19,13 +19,15 @@
 //|  ABTG_IMPORT_PROGRESSO.txt e ABTG_IMPORT_FINE.txt (Common).      |
 //+------------------------------------------------------------------+
 #property script_show_inputs
-#property version "1.00"
+#property version "1.01"
 
 // elenco lavori: prefisso file | simbolo template | simbolo da creare ; ...   (max 255 caratteri)
+// v1.01: quarto campo facoltativo per QUEL lavoro (prefisso|template|dst|spread): numero = spread fisso in punti (vince su InpSpreadFill); "p0.0825" = spread proporzionale = 0,0825% della chiusura di ogni barra
 input string InpJobs     = "NASUSD_M1_|NASUSD_T|NASUSD_F_T;SPXUSD_M1_|SPXUSD_T|SPXUSD_F_T";
 input string InpYears    = "2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026";
 input int    InpSpreadFill = 0;           // punti; 0 = automatico (mediana dello spread del template)
 input int    InpSpreadFallback = 150;     // punti, se il template non ha spread leggibile
+input double InpVolMax = 0.0;       // v1.01: se > 0 imposta SYMBOL_VOLUME_MAX del simbolo creato (solo personalizzati)
 input bool   InpChiudiTerminale = false;
 
 const string F_PROGRESSO = "ABTG_IMPORT_PROGRESSO.txt";
@@ -90,6 +92,7 @@ int SpreadAuto(const string tpl)
    return v[n/2];
   }
 
+double g_spPct=0.0;   // v1.01: se > 0 lo spread di ogni barra = chiusura * g_spPct / 100 / punto (spread proporzionale al prezzo)
 bool LeggiAnno(const string file,const string dst,const int spread,const double punto,const int digits,long &barre,datetime &prima,datetime &ultima,long &saltate)
   {
    barre=0; prima=0; ultima=0; saltate=0;
@@ -121,7 +124,7 @@ bool LeggiAnno(const string file,const string dst,const int spread,const double 
       long tv=(long)MathRound((hi-lo)/punto);
       if(tv<1) tv=1;
       r[n].tick_volume=tv;
-      r[n].spread=spread;
+      r[n].spread=(g_spPct>0.0 ? (int)MathMax(1.0,MathRound(cl*g_spPct/100.0/punto)) : spread);
       r[n].real_volume=0;
       n++;
       if(prima==0) prima=t;
@@ -193,6 +196,8 @@ void OnStart()
       string p[];
       if(StringSplit(jobs[j],'|',p)<3) { Riga("PROBLEMI;lavoro non valido: "+jobs[j]); problemi++; continue; }
       string prefisso=p[0], tpl=p[1], dst=p[2];
+      int spJob=0; g_spPct=0.0;
+      if(ArraySize(p)>=4) { if(StringSubstr(p[3],0,1)=="p") g_spPct=StringToDouble(StringSubstr(p[3],1)); else spJob=(int)StringToInteger(p[3]); }
       Riga("=== "+dst+" (template "+tpl+", file "+prefisso+"<anno>.csv)");
       bool custom=false;
       if(!SymbolExist(tpl,custom)) { Riga("PROBLEMI;template "+tpl+" NON ESISTE"); problemi++; continue; }
@@ -212,14 +217,17 @@ void OnStart()
       int dg=(int)SymbolInfoInteger(dst,SYMBOL_DIGITS);
       double pt=SymbolInfoDouble(dst,SYMBOL_POINT);
       Riga("proprieta: digits="+IntegerToString(dg)+" point="+DoubleToString(pt,8)+" tick_size="+DoubleToString(SymbolInfoDouble(dst,SYMBOL_TRADE_TICK_SIZE),8)+" tick_value="+DoubleToString(SymbolInfoDouble(dst,SYMBOL_TRADE_TICK_VALUE),8)+" contract="+DoubleToString(SymbolInfoDouble(dst,SYMBOL_TRADE_CONTRACT_SIZE),2)+" stops_level="+IntegerToString((int)SymbolInfoInteger(dst,SYMBOL_TRADE_STOPS_LEVEL)));
-      int sp=InpSpreadFill;
+      if(InpVolMax>0.0 && !CustomSymbolSetDouble(dst,SYMBOL_VOLUME_MAX,InpVolMax)) { Riga("PROBLEMI;volume max err="+IntegerToString(GetLastError())); problemi++; }
+      Riga("volume min/step/max = "+DoubleToString(SymbolInfoDouble(dst,SYMBOL_VOLUME_MIN),2)+" / "+DoubleToString(SymbolInfoDouble(dst,SYMBOL_VOLUME_STEP),2)+" / "+DoubleToString(SymbolInfoDouble(dst,SYMBOL_VOLUME_MAX),2));
+      int sp=(spJob>0?spJob:InpSpreadFill);
+      if(g_spPct>0.0) { sp=1; Riga("spread: PROPORZIONALE al prezzo = "+DoubleToString(g_spPct,4)+"% della chiusura di ogni barra (punti = chiusura*pct/100/point)"); }
       if(sp<=0)
         {
          sp=SpreadAuto(tpl);
          if(sp<=0) { sp=InpSpreadFallback; Riga("spread: template senza dati leggibili, uso il valore di ripiego "+IntegerToString(sp)+" punti"); }
          else Riga("spread: mediana del template = "+IntegerToString(sp)+" punti ("+DoubleToString(sp*pt,2)+" unita di prezzo)");
         }
-      else Riga("spread: valore fisso da input = "+IntegerToString(sp)+" punti");
+      else if(g_spPct<=0.0) Riga("spread: valore fisso da input = "+IntegerToString(sp)+" punti");
       CustomRatesDelete(dst,D'2000.01.01',D'2035.01.01');
       int okj=0;
       for(int i=0;i<na;i++)
