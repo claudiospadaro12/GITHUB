@@ -1,0 +1,124 @@
+
+## STD V4a ciclo | W6 07:30-10:00 srv = 06:30-09:00 IT | segnali 277 scartati stop 97
+  IS 2018-22: n 100 PF netto 0.357 sumR -44.3 anni+ 0/5 | LORDO PF 1.195 sumR0 8.6 | costi x2 PF 0.093
+  OOS 2023-24: n 49 PF netto 0.704 sumR -8.3 anni+ 0/2 | LORDO PF 1.496 sumR0 10.0 | costi x2 PF 0.307
+  HO 2025-26: n 30 PF netto 0.881 sumR -1.7 anni+ 1/2 | LORDO PF 1.363 sumR0 4.4 | costi x2 PF 0.543
+
+## STD V4a ciclo | S7 08:00-10:00 srv = 07:00-09:00 IT | segnali 225 scartati stop 83
+  IS 2018-22: n 76 PF netto 0.315 sumR -35.1 anni+ 0/5 | LORDO PF 1.08 sumR0 2.7 | costi x2 PF 0.076
+  OOS 2023-24: n 43 PF netto 0.546 sumR -12.9 anni+ 0/2 | LORDO PF 1.114 sumR0 2.3 | costi x2 PF 0.265
+  HO 2025-26: n 23 PF netto 0.579 sumR -5.6 anni+ 0/2 | LORDO PF 0.887 sumR0 -1.2 | costi x2 PF 0.367
+
+## STD V4a ciclo | A 07:30-08:00 srv = 06:30-07:00 IT | segnali 56 scartati stop 14
+  IS 2018-22: n 26 PF netto 0.562 sumR -7.8 anni+ 2/5 | LORDO PF 1.9 sumR0 9.0 | costi x2 PF 0.147
+  OOS 2023-24: n 7 PF netto 3.134 sumR 2.9 anni+ 1/2 | LORDO PF 7.699 sumR0 6.7 | costi x2 PF 0.652
+  HO 2025-26: n 8 PF netto 4.079 sumR 4.0 anni+ 1/1 | LORDO PF 7.1 sumR0 6.1 | costi x2 PF 2.213
+
+## STD V4a ciclo | B 10:00-11:00 srv = 09:00-10:00 IT | segnali 92 scartati stop 41
+  IS 2018-22: n 28 PF netto 0.307 sumR -16.5 anni+ 1/5 | LORDO PF 0.835 sumR0 -2.5 | costi x2 PF 0.114
+  OOS 2023-24: n 12 PF netto 0.493 sumR -3.9 anni+ 0/2 | LORDO PF 0.917 sumR0 -0.5 | costi x2 PF 0.247
+  HO 2025-26: n 10 PF netto 0.274 sumR -5.8 anni+ 0/2 | LORDO PF 0.375 sumR0 -4.4 | costi x2 PF 0.193
+
+## STD V4a ciclo | C 08:30-10:30 srv = 07:30-09:30 IT | segnali 232 scartati stop 93
+  IS 2018-22: n 80 PF netto 0.285 sumR -41.9 anni+ 0/5 | LORDO PF 0.887 sumR0 -4.4 | costi x2 PF 0.093
+  OOS 2023-24: n 41 PF netto 0.52 sumR -12.4 anni+ 0/2 | LORDO PF 1.014 sumR0 0.3 | costi x2 PF 0.262
+  HO 2025-26: n 18 PF netto 0.488 sumR -5.3 anni+ 1/2 | LORDO PF 0.718 sumR0 -2.6 | costi x2 PF 0.316
+
+## STD V4a ciclo | D 07:30-09:30 srv = 06:30-08:30 IT | segnali 211 scartati stop 67
+  IS 2018-22: n 76 PF netto 0.374 sumR -33.5 anni+ 0/5 | LORDO PF 1.266 sumR0 8.8 | costi x2 PF 0.096
+  OOS 2023-24: n 38 PF netto 0.807 sumR -3.9 anni+ 1/2 | LORDO PF 1.822 sumR0 11.5 | costi x2 PF 0.326
+  HO 2025-26: n 29 PF netto 0.853 sumR -2.1 anni+ 1/2 | LORDO PF 1.321 sumR0 3.9 | costi x2 PF 0.526
+
+## STD V4c senza | W6 07:30-10:00 srv = 06:30-09:00 IT | segnali 783 scartati stop 236
+  IS 2018-22: n 306 PF netto 0.255 sumR -188.8 anni+ 0/5 | LORDO PF 0.866 sumR0 -20.9 | costi x2 PF 0.07
+  OOS 2023-24: n 121 PF netto 0.467 sumR -45.0 anni+ 0/2 | LORDO PF 1.015 sumR0 0.9 | costi x2 PF 0.197
+  HO 2025-26: n 64 PF netto 1.244 sumR 7.0 anni+ 2/2 | LORDO PF 1.818 sumR0 19.6 | costi x2 PF 0.831
+
+## STD V4c senza | S7 08:00-10:00 srv = 07:00-09:00 IT | segnali 631 scartati stop 198
+  IS 2018-22: n 238 PF netto 0.254 sumR -144.3 anni+ 0/5 | LORDO PF 0.844 sumR0 -19.0 | costi x2 PF 0.069
+  OOS 2023-24: n 103 PF netto 0.532 sumR -31.8 anni+ 0/2 | LORDO PF 1.119 sumR0 5.8 | costi x2 PF 0.235
+  HO 2025-26: n 48 PF netto 0.854 sumR -3.8 anni+ 0/2 | LORDO PF 1.246 sumR0 5.4 | costi x2 PF 0.574
+
+## STD V4c senza | A 07:30-08:00 srv = 06:30-07:00 IT | segnali 166 scartati stop 38
+  IS 2018-22: n 71 PF netto 0.294 sumR -43.3 anni+ 1/5 | LORDO PF 1.042 sumR0 1.5 | costi x2 PF 0.08
+  OOS 2023-24: n 22 PF netto 0.179 sumR -17.4 anni+ 0/2 | LORDO PF 0.547 sumR0 -6.8 | costi x2 PF 0.029
+  HO 2025-26: n 22 PF netto 2.637 sumR 9.8 anni+ 2/2 | LORDO PF 3.936 sumR0 14.7 | costi x2 PF 1.712
+
+## STD V4c senza | B 10:00-11:00 srv = 09:00-10:00 IT | segnali 307 scartati stop 130
+  IS 2018-22: n 100 PF netto 0.368 sumR -48.6 anni+ 1/5 | LORDO PF 1.003 sumR0 0.2 | costi x2 PF 0.146
+  OOS 2023-24: n 34 PF netto 0.613 sumR -8.9 anni+ 0/2 | LORDO PF 1.06 sumR0 1.1 | costi x2 PF 0.331
+  HO 2025-26: n 29 PF netto 0.537 sumR -8.5 anni+ 0/2 | LORDO PF 0.754 sumR0 -4.0 | costi x2 PF 0.372
+
+## STD V4c senza | C 08:30-10:30 srv = 07:30-09:30 IT | segnali 649 scartati stop 237
+  IS 2018-22: n 228 PF netto 0.319 sumR -119.2 anni+ 0/5 | LORDO PF 0.919 sumR0 -9.2 | costi x2 PF 0.108
+  OOS 2023-24: n 99 PF netto 0.506 sumR -33.3 anni+ 0/2 | LORDO PF 1.008 sumR0 0.4 | costi x2 PF 0.237
+  HO 2025-26: n 46 PF netto 0.875 sumR -3.1 anni+ 1/2 | LORDO PF 1.222 sumR0 4.7 | costi x2 PF 0.614
+
+## STD V4c senza | D 07:30-09:30 srv = 06:30-08:30 IT | segnali 621 scartati stop 181
+  IS 2018-22: n 240 PF netto 0.254 sumR -154.8 anni+ 0/5 | LORDO PF 0.872 sumR0 -15.9 | costi x2 PF 0.072
+  OOS 2023-24: n 98 PF netto 0.426 sumR -40.6 anni+ 0/2 | LORDO PF 0.957 sumR0 -2.2 | costi x2 PF 0.172
+  HO 2025-26: n 59 PF netto 1.134 sumR 3.7 anni+ 2/2 | LORDO PF 1.68 sumR0 15.6 | costi x2 PF 0.744
+
+## INFORMATIVO costo 0,12 $ (V4a vero)
+W6 07:30-10:00 srv = 06:30-09:00 IT | IS 2018-22: n 100 PF 0.816 sumR -9.6 | OOS 2023-24: n 49 PF 1.164 sumR 3.7 | HO 2025-26: n 30 PF 1.177 sumR 2.3
+S7 08:00-10:00 srv = 07:00-09:00 IT | IS 2018-22: n 76 PF 0.74 sumR -10.2 | OOS 2023-24: n 43 PF 0.872 sumR -2.9 | HO 2025-26: n 23 PF 0.769 sumR -2.7
+
+## HA V4a ciclo | W6 07:30-10:00 srv = 06:30-09:00 IT | segnali 279 scartati stop 103
+  IS 2018-22: n 106 PF netto 0.336 sumR -50.2 anni+ 0/5 | LORDO PF 1.129 sumR0 6.2 | costi x2 PF 0.086
+  OOS 2023-24: n 44 PF netto 0.584 sumR -11.6 anni+ 0/2 | LORDO PF 1.287 sumR0 5.7 | costi x2 PF 0.242
+  HO 2025-26: n 26 PF netto 0.997 sumR -0.0 anni+ 1/2 | LORDO PF 1.536 sumR0 5.4 | costi x2 PF 0.619
+
+## HA V4a ciclo | S7 08:00-10:00 srv = 07:00-09:00 IT | segnali 227 scartati stop 87
+  IS 2018-22: n 83 PF netto 0.284 sumR -42.5 anni+ 0/5 | LORDO PF 0.984 sumR0 -0.6 | costi x2 PF 0.067
+  OOS 2023-24: n 38 PF netto 0.426 sumR -16.2 anni+ 1/2 | LORDO PF 0.902 sumR0 -2.0 | costi x2 PF 0.2
+  HO 2025-26: n 19 PF netto 0.642 sumR -3.9 anni+ 0/2 | LORDO PF 0.973 sumR0 -0.2 | costi x2 PF 0.412
+
+## HA V4a ciclo | A 07:30-08:00 srv = 06:30-07:00 IT | segnali 56 scartati stop 16
+  IS 2018-22: n 25 PF netto 0.615 sumR -6.3 anni+ 2/5 | LORDO PF 2.111 sumR0 10.0 | costi x2 PF 0.158
+  OOS 2023-24: n 7 PF netto 3.134 sumR 2.9 anni+ 1/2 | LORDO PF 7.699 sumR0 6.7 | costi x2 PF 0.652
+  HO 2025-26: n 8 PF netto 4.079 sumR 4.0 anni+ 1/1 | LORDO PF 7.1 sumR0 6.1 | costi x2 PF 2.213
+
+## HA V4a ciclo | B 10:00-11:00 srv = 09:00-10:00 IT | segnali 93 scartati stop 45
+  IS 2018-22: n 26 PF netto 0.243 sumR -18.2 anni+ 0/5 | LORDO PF 0.696 sumR0 -4.6 | costi x2 PF 0.088
+  OOS 2023-24: n 12 PF netto 0.497 sumR -3.9 anni+ 0/2 | LORDO PF 0.917 sumR0 -0.5 | costi x2 PF 0.25
+  HO 2025-26: n 9 PF netto 0.154 sumR -6.7 anni+ 0/2 | LORDO PF 0.226 sumR0 -5.5 | costi x2 PF 0.096
+
+## HA V4a ciclo | C 08:30-10:30 srv = 07:30-09:30 IT | segnali 229 scartati stop 97
+  IS 2018-22: n 82 PF netto 0.263 sumR -46.8 anni+ 0/5 | LORDO PF 0.814 sumR0 -7.8 | costi x2 PF 0.087
+  OOS 2023-24: n 35 PF netto 0.454 sumR -12.4 anni+ 0/2 | LORDO PF 0.93 sumR0 -1.2 | costi x2 PF 0.216
+  HO 2025-26: n 15 PF netto 0.471 sumR -4.9 anni+ 1/2 | LORDO PF 0.682 sumR0 -2.6 | costi x2 PF 0.312
+
+## HA V4a ciclo | D 07:30-09:30 srv = 06:30-08:30 IT | segnali 219 scartati stop 75
+  IS 2018-22: n 81 PF netto 0.371 sumR -35.7 anni+ 0/5 | LORDO PF 1.269 sumR0 9.4 | costi x2 PF 0.092
+  OOS 2023-24: n 37 PF netto 0.669 sumR -7.1 anni+ 1/2 | LORDO PF 1.544 sumR0 8.2 | costi x2 PF 0.263
+  HO 2025-26: n 26 PF netto 0.997 sumR -0.0 anni+ 1/2 | LORDO PF 1.536 sumR0 5.4 | costi x2 PF 0.619
+
+## HA V4c senza | W6 07:30-10:00 srv = 06:30-09:00 IT | segnali 767 scartati stop 241
+  IS 2018-22: n 307 PF netto 0.239 sumR -194.0 anni+ 0/5 | LORDO PF 0.852 sumR0 -23.1 | costi x2 PF 0.062
+  OOS 2023-24: n 114 PF netto 0.424 sumR -46.2 anni+ 0/2 | LORDO PF 0.968 sumR0 -1.9 | costi x2 PF 0.159
+  HO 2025-26: n 59 PF netto 1.082 sumR 2.4 anni+ 2/2 | LORDO PF 1.588 sumR0 14.1 | costi x2 PF 0.719
+
+## HA V4c senza | S7 08:00-10:00 srv = 07:00-09:00 IT | segnali 621 scartati stop 200
+  IS 2018-22: n 243 PF netto 0.239 sumR -151.5 anni+ 0/5 | LORDO PF 0.822 sumR0 -22.2 | costi x2 PF 0.062
+  OOS 2023-24: n 96 PF netto 0.481 sumR -33.1 anni+ 0/2 | LORDO PF 1.067 sumR0 3.1 | costi x2 PF 0.19
+  HO 2025-26: n 45 PF netto 0.708 sumR -7.6 anni+ 0/2 | LORDO PF 1.039 sumR0 0.9 | costi x2 PF 0.47
+
+## HA V4c senza | A 07:30-08:00 srv = 06:30-07:00 IT | segnali 160 scartati stop 41
+  IS 2018-22: n 69 PF netto 0.274 sumR -42.9 anni+ 1/5 | LORDO PF 1.072 sumR0 2.4 | costi x2 PF 0.068
+  OOS 2023-24: n 22 PF netto 0.18 sumR -17.2 anni+ 0/2 | LORDO PF 0.547 sumR0 -6.8 | costi x2 PF 0.029
+  HO 2025-26: n 18 PF netto 2.957 sumR 9.6 anni+ 2/2 | LORDO PF 4.441 sumR0 13.8 | costi x2 PF 1.927
+
+## HA V4c senza | B 10:00-11:00 srv = 09:00-10:00 IT | segnali 297 scartati stop 132
+  IS 2018-22: n 91 PF netto 0.339 sumR -46.3 anni+ 1/5 | LORDO PF 0.968 sumR0 -1.4 | costi x2 PF 0.129
+  OOS 2023-24: n 32 PF netto 0.579 sumR -9.2 anni+ 0/2 | LORDO PF 1.017 sumR0 0.3 | costi x2 PF 0.307
+  HO 2025-26: n 30 PF netto 0.753 sumR -4.5 anni+ 1/2 | LORDO PF 1.02 sumR0 0.3 | costi x2 PF 0.55
+
+## HA V4c senza | C 08:30-10:30 srv = 07:30-09:30 IT | segnali 634 scartati stop 242
+  IS 2018-22: n 221 PF netto 0.272 sumR -131.1 anni+ 0/5 | LORDO PF 0.798 sumR0 -23.5 | costi x2 PF 0.09
+  OOS 2023-24: n 91 PF netto 0.46 sumR -32.8 anni+ 0/2 | LORDO PF 0.982 sumR0 -0.8 | costi x2 PF 0.189
+  HO 2025-26: n 45 PF netto 1.023 sumR 0.5 anni+ 1/2 | LORDO PF 1.406 sumR0 8.1 | costi x2 PF 0.735
+
+## HA V4c senza | D 07:30-09:30 srv = 06:30-08:30 IT | segnali 613 scartati stop 188
+  IS 2018-22: n 242 PF netto 0.246 sumR -156.1 anni+ 0/5 | LORDO PF 0.887 sumR0 -13.9 | costi x2 PF 0.066
+  OOS 2023-24: n 95 PF netto 0.395 sumR -41.2 anni+ 0/2 | LORDO PF 0.931 sumR0 -3.4 | costi x2 PF 0.14
+  HO 2025-26: n 54 PF netto 1.078 sumR 2.1 anni+ 1/2 | LORDO PF 1.597 sumR0 13.1 | costi x2 PF 0.709
