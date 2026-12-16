@@ -1,0 +1,10 @@
+# Midas alle 6:30 italiane (Alfio) - risultati (16/12/2026)
+Criteri e previsioni scritti prima: addendum in `MIDA_FETTA_CRITERI_2026-12-16.md`. Oro FTMO M1 2018-2026.11, costo 0,35 $, regole V4 invariate, tutti i giorni. Script `backtest_runner/simulatore/mida_6e30.py`, dati `MIDA_6E30_RISULTATI_2026-12-16.txt`.
+PF lordo (netto) IS 2018-22 | OOS 2023-24 | HO 2025-26, n operazioni:
+- V4a standard, riferimento finestre insegnate: 0,99 (0,38) n 206 | 0,79 (0,42) n 91 | 0,65 (0,46) n 48
+- **V4a W6 = ingressi 06:30-09:00 IT: 1,09 (0,34) n 127 | 1,64 (0,79) n 47 | 1,69 (1,05) n 23**
+- V4a W6x = 06:30-12:30 IT: 0,99 (0,34) n 258 | 1,20 (0,62) n 108 | 0,89 (0,60) n 54
+- V4a N = controllo notte 03:30-06:30 IT: 0,80 (0,20) n 133 | 0,46 (0,21) n 60 | 1,95 (1,35) n 34
+- V4c (senza ciclo) W6: 0,87 (0,26) n 306 | 1,02 (0,47) n 121 | 1,82 (1,24) n 64; con HA (V4a W6): 1,02 / 1,23 / 1,50 (netto 0,32 / 0,57 / 0,90).
+Lettura: la fascia 06:30-09:00 IT e l'unica finora con lordo sopra 1,05 in tutti e tre i periodi (V4a standard 1,09 / 1,64 / 1,69), ma: (1) in IS il lordo e appena 1,09 e il netto 0,34 (costo ~0,4R con stop da ~0,8 $); (2) con 127 operazioni IS non e giudicabile (cancello 200) e senza ciclo (V4c, piu operazioni) il lordo IS scende a 0,87; (3) l'HO e fatto di 23 operazioni e la stessa cosa succede nella notte 03:30-06:30 IT (1,95), che in IS/OOS perde (0,80 / 0,46): il 2025-26 e il regime dell'oro in salita in orario asiatico, non una finestra stabile; (4) estendendo a tutta la mattina (W6x) il vantaggio sparisce. Solo il netto HO 2025-26 supera 1,0 (1,05 V4a, 1,24 V4c) con 23-64 operazioni e costo 0,35 $.
+Verdetto: 0 candidate (netto IS 0,24-0,34 in tutte le celle). Previsioni 5/6 (P1 sbagliata: lordo IS 1,09 > 1,05). Contatore prove Mida 41 + 16 = 57. Limite: le 6:30 sono dette a voce senza regole di uscita, finestra e orario interpretati da me; Alfio non dichiara risultati. Una variante piu fine (es. solo 07:00-09:00 IT, solo con ciclo) sarebbe una nuova scelta guardando questi stessi dati: non fatta.
