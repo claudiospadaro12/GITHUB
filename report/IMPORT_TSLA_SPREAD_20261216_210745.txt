@@ -1,0 +1,172 @@
+﻿IMPORT TSLA SPREAD -- esito della corsa 20261216_210745 terminale chiuso da solo: True file di fine scritto: True 
+IMPORT M1 INDICI USA (ora New York -> BCM) - 2026.12.16 21:07:55 ora locale
+=== TSLA13_T (template TSLAD_T, file TSLA_M1_<anno>.csv)
+proprieta: digits=2 point=0.01000000 tick_size=0.01000000 tick_value=0.01000000 contract=10.00 stops_level=100
+volume min/step/max = 0.10 / 0.10 / 10000.00
+spread: valore fisso da input = 13 punti
+--- TSLA_M1_2017.csv
+  OK;TSLA_M1_2017.csv;barre=91269;prima=2017.01.26 15:30;ultima=2017.12.29 21:59;saltate=0
+--- TSLA_M1_2018.csv
+  OK;TSLA_M1_2018.csv;barre=96807;prima=2018.01.02 15:30;ultima=2018.12.28 21:59;saltate=0
+--- TSLA_M1_2019.csv
+  OK;TSLA_M1_2019.csv;barre=97168;prima=2019.01.02 15:30;ultima=2019.12.30 21:59;saltate=0
+--- TSLA_M1_2020.csv
+  OK;TSLA_M1_2020.csv;barre=97683;prima=2020.01.02 15:30;ultima=2020.12.30 21:59;saltate=0
+--- TSLA_M1_2021.csv
+  OK;TSLA_M1_2021.csv;barre=97654;prima=2021.01.04 15:31;ultima=2021.12.30 21:59;saltate=0
+--- TSLA_M1_2022.csv
+  OK;TSLA_M1_2022.csv;barre=97636;prima=2022.01.03 15:30;ultima=2022.12.30 21:58;saltate=0
+--- TSLA_M1_2023.csv
+  OK;TSLA_M1_2023.csv;barre=97057;prima=2023.01.03 15:30;ultima=2023.12.29 21:58;saltate=0
+--- TSLA_M1_2024.csv
+  OK;TSLA_M1_2024.csv;barre=97284;prima=2024.01.02 15:30;ultima=2024.12.30 21:59;saltate=0
+--- TSLA_M1_2025.csv
+  OK;TSLA_M1_2025.csv;barre=96510;prima=2025.01.02 15:30;ultima=2025.12.30 21:59;saltate=0
+--- TSLA_M1_2026.csv
+  OK;TSLA_M1_2026.csv;barre=92817;prima=2026.01.02 15:30;ultima=2026.12.14 21:59;saltate=0
+  controllo orologio 2016-1: nessuna barra
+  controllo orologio 2016-7: nessuna barra
+  controllo orologio TSLA13_T 2019-01: minuto di massima escursione = 15:30 in 6 giorni su 21 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+  controllo orologio TSLA13_T 2019-07: minuto di massima escursione = 14:30 in 7 giorni su 22 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+  controllo orologio TSLA13_T 2025-01: minuto di massima escursione = 15:30 in 2 giorni su 20 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+  controllo orologio TSLA13_T 2025-07: minuto di massima escursione = 14:30 in 8 giorni su 22 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+=== TSLAS83_T (template TSLAD_T, file TSLA_M1_<anno>.csv)
+proprieta: digits=2 point=0.01000000 tick_size=0.01000000 tick_value=0.01000000 contract=10.00 stops_level=100
+volume min/step/max = 0.10 / 0.10 / 10000.00
+spread: PROPORZIONALE al prezzo = 0.0825% della chiusura di ogni barra (punti = chiusura*pct/100/point)
+--- TSLA_M1_2017.csv
+  OK;TSLA_M1_2017.csv;barre=91269;prima=2017.01.26 15:30;ultima=2017.12.29 21:59;saltate=0
+--- TSLA_M1_2018.csv
+  OK;TSLA_M1_2018.csv;barre=96807;prima=2018.01.02 15:30;ultima=2018.12.28 21:59;saltate=0
+--- TSLA_M1_2019.csv
+  OK;TSLA_M1_2019.csv;barre=97168;prima=2019.01.02 15:30;ultima=2019.12.30 21:59;saltate=0
+--- TSLA_M1_2020.csv
+  OK;TSLA_M1_2020.csv;barre=97683;prima=2020.01.02 15:30;ultima=2020.12.30 21:59;saltate=0
+--- TSLA_M1_2021.csv
+  OK;TSLA_M1_2021.csv;barre=97654;prima=2021.01.04 15:31;ultima=2021.12.30 21:59;saltate=0
+--- TSLA_M1_2022.csv
+  OK;TSLA_M1_2022.csv;barre=97636;prima=2022.01.03 15:30;ultima=2022.12.30 21:58;saltate=0
+--- TSLA_M1_2023.csv
+  OK;TSLA_M1_2023.csv;barre=97057;prima=2023.01.03 15:30;ultima=2023.12.29 21:58;saltate=0
+--- TSLA_M1_2024.csv
+  OK;TSLA_M1_2024.csv;barre=97284;prima=2024.01.02 15:30;ultima=2024.12.30 21:59;saltate=0
+--- TSLA_M1_2025.csv
+  OK;TSLA_M1_2025.csv;barre=96510;prima=2025.01.02 15:30;ultima=2025.12.30 21:59;saltate=0
+--- TSLA_M1_2026.csv
+  OK;TSLA_M1_2026.csv;barre=92817;prima=2026.01.02 15:30;ultima=2026.12.14 21:59;saltate=0
+  controllo orologio 2016-1: nessuna barra
+  controllo orologio 2016-7: nessuna barra
+  controllo orologio TSLAS83_T 2019-01: minuto di massima escursione = 15:30 in 6 giorni su 21 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+  controllo orologio TSLAS83_T 2019-07: minuto di massima escursione = 14:30 in 7 giorni su 22 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+  controllo orologio TSLAS83_T 2025-01: minuto di massima escursione = 15:30 in 2 giorni su 20 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+  controllo orologio TSLAS83_T 2025-07: minuto di massima escursione = 14:30 in 8 giorni su 22 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+=== TSLAS122_T (template TSLAD_T, file TSLA_M1_<anno>.csv)
+proprieta: digits=2 point=0.01000000 tick_size=0.01000000 tick_value=0.01000000 contract=10.00 stops_level=100
+volume min/step/max = 0.10 / 0.10 / 10000.00
+spread: PROPORZIONALE al prezzo = 0.1216% della chiusura di ogni barra (punti = chiusura*pct/100/point)
+--- TSLA_M1_2017.csv
+  OK;TSLA_M1_2017.csv;barre=91269;prima=2017.01.26 15:30;ultima=2017.12.29 21:59;saltate=0
+--- TSLA_M1_2018.csv
+  OK;TSLA_M1_2018.csv;barre=96807;prima=2018.01.02 15:30;ultima=2018.12.28 21:59;saltate=0
+--- TSLA_M1_2019.csv
+  OK;TSLA_M1_2019.csv;barre=97168;prima=2019.01.02 15:30;ultima=2019.12.30 21:59;saltate=0
+--- TSLA_M1_2020.csv
+  OK;TSLA_M1_2020.csv;barre=97683;prima=2020.01.02 15:30;ultima=2020.12.30 21:59;saltate=0
+--- TSLA_M1_2021.csv
+  OK;TSLA_M1_2021.csv;barre=97654;prima=2021.01.04 15:31;ultima=2021.12.30 21:59;saltate=0
+--- TSLA_M1_2022.csv
+  OK;TSLA_M1_2022.csv;barre=97636;prima=2022.01.03 15:30;ultima=2022.12.30 21:58;saltate=0
+--- TSLA_M1_2023.csv
+  OK;TSLA_M1_2023.csv;barre=97057;prima=2023.01.03 15:30;ultima=2023.12.29 21:58;saltate=0
+--- TSLA_M1_2024.csv
+  OK;TSLA_M1_2024.csv;barre=97284;prima=2024.01.02 15:30;ultima=2024.12.30 21:59;saltate=0
+--- TSLA_M1_2025.csv
+  OK;TSLA_M1_2025.csv;barre=96510;prima=2025.01.02 15:30;ultima=2025.12.30 21:59;saltate=0
+--- TSLA_M1_2026.csv
+  OK;TSLA_M1_2026.csv;barre=92817;prima=2026.01.02 15:30;ultima=2026.12.14 21:59;saltate=0
+  controllo orologio 2016-1: nessuna barra
+  controllo orologio 2016-7: nessuna barra
+  controllo orologio TSLAS122_T 2019-01: minuto di massima escursione = 15:30 in 6 giorni su 21 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+  controllo orologio TSLAS122_T 2019-07: minuto di massima escursione = 14:30 in 7 giorni su 22 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+  controllo orologio TSLAS122_T 2025-01: minuto di massima escursione = 15:30 in 2 giorni su 20 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+  controllo orologio TSLAS122_T 2025-07: minuto di massima escursione = 14:30 in 8 giorni su 22 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+RIEPILOGO: anni_ok=30 problemi=0
+
+--- log MQL5 dell esecuzione (ultime righe) ---
+# 20261216.log
+ED	0	21:07:58.691	ABTG_ImportM1NY (XAUUSD,M1)	volume min/step/max = 0.10 / 0.10 / 10000.00
+NQ	0	21:07:58.691	ABTG_ImportM1NY (XAUUSD,M1)	spread: PROPORZIONALE al prezzo = 0.0825% della chiusura di ogni barra (punti = chiusura*pct/100/point)
+NE	0	21:07:58.693	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2017.csv
+QR	0	21:07:58.909	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2017.csv;barre=91269;prima=2017.01.26 15:30;ultima=2017.12.29 21:59;saltate=0
+GO	0	21:07:58.909	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2018.csv
+OK	0	21:07:59.147	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2018.csv;barre=96807;prima=2018.01.02 15:30;ultima=2018.12.28 21:59;saltate=0
+EI	0	21:07:59.147	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2019.csv
+EM	0	21:07:59.357	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2019.csv;barre=97168;prima=2019.01.02 15:30;ultima=2019.12.30 21:59;saltate=0
+KR	0	21:07:59.358	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2020.csv
+FG	0	21:07:59.567	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2020.csv;barre=97683;prima=2020.01.02 15:30;ultima=2020.12.30 21:59;saltate=0
+JL	0	21:07:59.567	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2021.csv
+JI	0	21:07:59.796	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2021.csv;barre=97654;prima=2021.01.04 15:31;ultima=2021.12.30 21:59;saltate=0
+GF	0	21:07:59.796	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2022.csv
+GR	0	21:08:00.105	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2022.csv;barre=97636;prima=2022.01.03 15:30;ultima=2022.12.30 21:58;saltate=0
+QP	0	21:08:00.105	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2023.csv
+DD	0	21:08:00.368	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2023.csv;barre=97057;prima=2023.01.03 15:30;ultima=2023.12.29 21:58;saltate=0
+PI	0	21:08:00.369	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2024.csv
+JN	0	21:08:00.602	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2024.csv;barre=97284;prima=2024.01.02 15:30;ultima=2024.12.30 21:59;saltate=0
+CS	0	21:08:00.602	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2025.csv
+IP	0	21:08:00.812	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2025.csv;barre=96510;prima=2025.01.02 15:30;ultima=2025.12.30 21:59;saltate=0
+CM	0	21:08:00.812	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2026.csv
+QI	0	21:08:01.014	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2026.csv;barre=92817;prima=2026.01.02 15:30;ultima=2026.12.14 21:59;saltate=0
+LH	0	21:08:01.262	ABTG_ImportM1NY (XAUUSD,M1)	  controllo orologio 2016-1: nessuna barra
+MM	0	21:08:01.263	ABTG_ImportM1NY (XAUUSD,M1)	  controllo orologio 2016-7: nessuna barra
+OP	0	21:08:01.289	ABTG_ImportM1NY (XAUUSD,M1)	  controllo orologio TSLAS83_T 2019-01: minuto di massima escursione = 15:30 in 6 giorni su 21 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+CQ	0	21:08:01.291	ABTG_ImportM1NY (XAUUSD,M1)	  controllo orologio TSLAS83_T 2019-07: minuto di massima escursione = 14:30 in 7 giorni su 22 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+OF	0	21:08:01.292	ABTG_ImportM1NY (XAUUSD,M1)	  controllo orologio TSLAS83_T 2025-01: minuto di massima escursione = 15:30 in 2 giorni su 20 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+EG	0	21:08:01.293	ABTG_ImportM1NY (XAUUSD,M1)	  controllo orologio TSLAS83_T 2025-07: minuto di massima escursione = 14:30 in 8 giorni su 22 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+QI	0	21:08:01.294	ABTG_ImportM1NY (XAUUSD,M1)	=== TSLAS122_T (template TSLAD_T, file TSLA_M1_<anno>.csv)
+CG	0	21:08:01.295	ABTG_ImportM1NY (XAUUSD,M1)	proprieta: digits=2 point=0.01000000 tick_size=0.01000000 tick_value=0.01000000 contract=10.00 stops_level=100
+NI	0	21:08:01.295	ABTG_ImportM1NY (XAUUSD,M1)	volume min/step/max = 0.10 / 0.10 / 10000.00
+ME	0	21:08:01.296	ABTG_ImportM1NY (XAUUSD,M1)	spread: PROPORZIONALE al prezzo = 0.1216% della chiusura di ogni barra (punti = chiusura*pct/100/point)
+QH	0	21:08:01.297	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2017.csv
+RM	0	21:08:01.499	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2017.csv;barre=91269;prima=2017.01.26 15:30;ultima=2017.12.29 21:59;saltate=0
+PR	0	21:08:01.499	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2018.csv
+JG	0	21:08:01.720	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2018.csv;barre=96807;prima=2018.01.02 15:30;ultima=2018.12.28 21:59;saltate=0
+DL	0	21:08:01.720	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2019.csv
+NH	0	21:08:01.936	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2019.csv;barre=97168;prima=2019.01.02 15:30;ultima=2019.12.30 21:59;saltate=0
+IF	0	21:08:01.936	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2020.csv
+KR	0	21:08:02.145	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2020.csv;barre=97683;prima=2020.01.02 15:30;ultima=2020.12.30 21:59;saltate=0
+GO	0	21:08:02.145	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2021.csv
+MD	0	21:08:02.389	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2021.csv;barre=97654;prima=2021.01.04 15:31;ultima=2021.12.30 21:59;saltate=0
+DI	0	21:08:02.389	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2022.csv
+FN	0	21:08:02.618	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2022.csv;barre=97636;prima=2022.01.03 15:30;ultima=2022.12.30 21:58;saltate=0
+DS	0	21:08:02.618	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2023.csv
+JG	0	21:08:02.861	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2023.csv;barre=97057;prima=2023.01.03 15:30;ultima=2023.12.29 21:58;saltate=0
+DM	0	21:08:02.862	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2024.csv
+GI	0	21:08:03.082	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2024.csv;barre=97284;prima=2024.01.02 15:30;ultima=2024.12.30 21:59;saltate=0
+MF	0	21:08:03.083	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2025.csv
+FS	0	21:08:03.290	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2025.csv;barre=96510;prima=2025.01.02 15:30;ultima=2025.12.30 21:59;saltate=0
+PP	0	21:08:03.290	ABTG_ImportM1NY (XAUUSD,M1)	--- TSLA_M1_2026.csv
+IE	0	21:08:03.540	ABTG_ImportM1NY (XAUUSD,M1)	  OK;TSLA_M1_2026.csv;barre=92817;prima=2026.01.02 15:30;ultima=2026.12.14 21:59;saltate=0
+CE	0	21:08:03.830	ABTG_ImportM1NY (XAUUSD,M1)	  controllo orologio 2016-1: nessuna barra
+NJ	0	21:08:03.831	ABTG_ImportM1NY (XAUUSD,M1)	  controllo orologio 2016-7: nessuna barra
+HN	0	21:08:03.859	ABTG_ImportM1NY (XAUUSD,M1)	  controllo orologio TSLAS122_T 2019-01: minuto di massima escursione = 15:30 in 6 giorni su 21 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+GN	0	21:08:03.860	ABTG_ImportM1NY (XAUUSD,M1)	  controllo orologio TSLAS122_T 2019-07: minuto di massima escursione = 14:30 in 7 giorni su 22 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+KQ	0	21:08:03.861	ABTG_ImportM1NY (XAUUSD,M1)	  controllo orologio TSLAS122_T 2025-01: minuto di massima escursione = 15:30 in 2 giorni su 20 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+FP	0	21:08:03.863	ABTG_ImportM1NY (XAUUSD,M1)	  controllo orologio TSLAS122_T 2025-07: minuto di massima escursione = 14:30 in 8 giorni su 22 (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)
+IO	0	21:08:03.863	ABTG_ImportM1NY (XAUUSD,M1)	RIEPILOGO: anni_ok=30 problemi=0
+MH	3	21:08:05.882	ABTG_ImportM1NY (XAUUSD,M1)	TerminalClose(0) function called
+--- log di compilazione ---
+ : information: generating code 66%
+ : information: generating code 69%
+ : information: generating code 72%
+ : information: generating code 75%
+ : information: generating code 78%
+ : information: generating code 81%
+ : information: generating code 84%
+ : information: generating code 87%
+ : information: generating code 90%
+ : information: generating code 93%
+ : information: generating code 95%
+ : information: generating code 100%
+ : information: code generated
+Result: 0 errors, 0 warnings, 2372 ms elapsed, cpu='X64 Regular'
+
