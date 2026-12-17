@@ -77,10 +77,10 @@ if($d -and $d['TROVATO'] -eq '1'){
   Dire ('U30USD (Dow, DowCla): contratto ' + $ct + '   lotto minimo ' + $vm + '   passo ' + $d['VSTEP'] + '   tick_size ' + $d['TICKSIZE'] + '   stops_level ' + $d['STOPS']) White
   Dire ('  Nei test (clone con contratto 1) 1 lotto = circa 0,9 EUR per 1,00 di prezzo (1 USD). Qui: ' + $d['VAL1PREZZO'] + ' ' + $conto['VALUTA'] + ' per 1,00 di prezzo per 1 lotto.') White
   if($ct -gt 0){
-    $f=$ct/1.0
+    $f=1.0; if($va -gt 0){ $f=[math]::Round($va/0.9,2) }
     $lotProv=[math]::Round(3.2*$KS,3)
     $lotEq=[math]::Round($lotProv/$f,4)
-    Dire ('  Fattore di rischio rispetto ai test: x' + $f + '. DowCla MEDIO a 1.409 EUR vorrebbe ' + $lotProv + ' lotti nei test = ' + $lotEq + ' lotti su questo simbolo per lo STESSO rischio.') White
+    Dire ('  Fattore di rischio rispetto ai test (valore di 1,00 di prezzo per lotto: ' + $va + ' contro 0,9): x' + $f + '. DowCla MEDIO a 1.409 EUR vorrebbe ' + $lotProv + ' lotti nei test = ' + $lotEq + ' lotti su questo simbolo per lo STESSO rischio.') White
     if($vm -gt $lotEq){ Dire ('  NON ESEGUIBILE AL RISCHIO PROVATO: il lotto minimo ' + $vm + ' ha circa ' + [math]::Round($vm/$lotEq,1) + ' volte il rischio provato (DD MEDIO ~89 EUR -> ~' + [math]::Round(89*$vm/$lotEq) + ' EUR). Non includere DowCla al lotto minimo senza ricalcolare.') Red }
     else { Dire '  Lotto eseguibile (minimo <= lotto per lo stesso rischio).' Green }
   }
