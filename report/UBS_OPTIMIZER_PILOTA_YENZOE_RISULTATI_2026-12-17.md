@@ -13,3 +13,6 @@ Previsioni (scritte prima): 1/3 (P1 'coincide entro i limiti' sbagliata per l'ut
 - Il Virtual SL: 1 = OFF nell'enum dell'app (lo conferma anche la riproduzione identica); tutti i set nostri hanno virtuale spento.
 - L'app non ha un backtest singolo da .set: serve un'ottimizzazione di 1-2 passate; richiede start < stop.
 - Contatore prove: nessuna ottimizzazione di set, solo controllo di strumento.
+
+## Aggiornamento (17/12, risposta di Claudio: 'CONTO IN USD')
+Il conto del terminale `MT5_BCM_Opt` e in **USD**, il nostro R27 sul principale BCM e in **EUR**. Il rapporto 26.315,69 / 23.410,48 = 1,124 e compatibile con il cambio EURUSD 2020-26 (medio circa 1,10-1,15; la conversione e fatta al cambio di ogni operazione, quindi non e un fattore unico: coincidenza plausibile, non verificata al centesimo). **Il cancello +-5% sull'utile era scritto confrontando importi in valute diverse: non e un confronto valido.** Verdetto: la strategia e riprodotta (131 operazioni identiche, PF 2,11 contro 2,10); l'utile in USD non e confrontabile direttamente con quello in EUR. Previsioni invariate come scritte (1/3). Per un confronto in denaro servirebbe lo stesso conto (EUR) o la conversione al cambio.
