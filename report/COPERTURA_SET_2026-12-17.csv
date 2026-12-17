@@ -1,0 +1,444 @@
+﻿simbolo;tf;Exit_stop;Exit_limit;n_file;n_nomi;nome_esempio;provenienze;pf_excel;misurato;round;via
+?;-;175.0;120.0;2;1;optimization.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+?;-;20000.0;36000.0;10;5;g (1).set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;;NO;;
+?;-;10100.0;800.0;2;1;optimization.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+?;-;1400.0;4200.0;2;1;optimization.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+?;-;1900.0;1900.0;2;1;optimization.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+?;-;850.0;650.0;2;1;Optimization.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+?;-;14.0;50.0;2;1;Optimization_set.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;0;NO;;
+?;-;450.0;290.0;1;1;optimization.set;pacchetto_V9.8_di_Wim;;NO;;
+?;-;3500.0;9000.0;2;1;optimization.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+?;-;9200.0;20000.0;2;1;optimization.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+?;-;22000.0;19000.0;2;1;optimization.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+?;-;4600.0;8200.0;4;2;ubs-eth-h1-b-variable-value-3.2lot.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;72000.0;78000.0;2;2;k (2).set;telegram_topic_set_potential;;NO;;
+?;-;74000.0;30000.0;6;3;H1_C.set;telegram_altri_topic|telegram_topic_set_potential;0.82|0.9;NO;;
+?;-;52000.0;70000.0;2;1;j.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;98000.0;72000.0;2;1;l.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;98000.0;68000.0;2;1;h.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;5600.0;9800.0;6;3;M15_H.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;9000.0;10000.0;2;1;ubs-eth-h1-c2-variable-value-3.5lot.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;9000.0;43000.0;3;2;b.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;98000.0;98000.0;4;4;c (3).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;2800.0;5200.0;2;1;M15_C.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;96000.0;78000.0;2;2;h (5).set;telegram_topic_set_potential;;NO;;
+?;-;5800.0;9800.0;2;1;M15_D.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;100.0;4000.0;1;1;cce2.set;telegram_topic_set_potential;;NO;;
+?;-;54000.0;70000.0;2;2;j (3).set;telegram_topic_set_potential;;NO;;
+?;-;36000.0;94000.0;2;2;e (2).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;4800.0;10000.0;2;1;ubs-eth-h1-a3-variable-value-3.4lot.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;500.0;4800.0;2;2;a (2).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;76000.0;38000.0;2;1;m.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;68000.0;30000.0;2;1;H1_A.set;telegram_altri_topic|telegram_topic_set_potential;1.01;NO;;
+?;-;92000.0;96000.0;2;2;b (3).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;38000.0;20000.0;2;1;H1_E.set;telegram_altri_topic|telegram_topic_set_potential;0.75;NO;;
+?;-;3200.0;9800.0;2;1;M15_B.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;4200.0;10000.0;2;1;M15_E.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;74000.0;76000.0;2;1;k.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;5000.0;10500.0;1;1;ETHUSD-Set-A.set;telegram_topic_set_potential;;NO;;
+?;-;2800.0;8400.0;2;1;M15_G.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;20000.0;54000.0;2;2;f (2).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;100000.0;100000.0;2;1;i.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;1600.0;6800.0;2;1;M15_F.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;-;78000.0;30000.0;2;1;H1_B.set;telegram_altri_topic|telegram_topic_set_potential;1.08;NO;;
+?;M15;5000.0;22000.0;5;3;g (2).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;M15;8000.0;25000.0;7;7;b (4).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;M15;6000.0;19000.0;3;3;e (3).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;M15;38000.0;30000.0;4;4;d (8).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;M15;5000.0;5000.0;2;2;a (7).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;M15;12000.0;26000.0;2;2;f (6).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;M15;24000.0;28000.0;2;2;d (7).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;M15;11000.0;24000.0;2;2;b (8).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+?;M15;39000.0;18000.0;2;2;e (5).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+AAPL;H1;20000.0;250000.0;4;1;UBS-AAPL.NAS-H1-AAPP07.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;;NO;;
+AUDJPY;D1;240.0;300.0;2;1;DaytradePro_AUDJPY.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.82;SI;R2|R1b;nome
+AUDUSD;D1;190.0;80.0;2;1;DaytradePro_AUDUSD.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.31;SI;R2|R9;nome
+BTC;-;74000.0;30000.0;11;4;H1_C.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;0.73|0.82|0.9;NO;;
+BTC;-;30000.0;56000.0;4;1;H1_O.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;0.55;NO;;
+BTC;-;66000.0;98000.0;8;2;H1_J.set;UBSChristmas|bitcoin_set|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_alt;0.89;NO;;
+BTC;-;38000.0;20000.0;3;1;H1_E.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;0.75;NO;;
+BTC;-;100000.0;100000.0;7;2;H1_M.set;UBSChristmas|bitcoin_set|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_alt;1.1;NO;;
+BTC;-;78000.0;30000.0;3;1;H1_B.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.08;NO;;
+BTC;-;60000.0;94000.0;1;1;H1_K.set;pacchetto_set_di_Wim;0.83;NO;;
+BTC;-;60000.0;100000.0;1;1;H1_G.set;pacchetto_set_di_Wim;1.11;NO;;
+BTC;-;50000.0;56000.0;1;1;H1_L.set;pacchetto_set_di_Wim;0.81;NO;;
+BTC;-;68000.0;30000.0;1;1;H1_A.set;pacchetto_set_di_Wim;1.01;NO;;
+BTC;-;66000.0;56000.0;1;1;H1_I.set;pacchetto_set_di_Wim;0.82;NO;;
+BTC;-;60000.0;64000.0;1;1;H1_N.set;pacchetto_set_di_Wim;0.71;NO;;
+BTC;D1;320000.0;480000.0;2;1;BTCUSD_D1_A.set;UBSChristmas|pacchetto_V9.8_di_Wim;;NO;;
+BTC;D1;240000.0;560000.0;2;1;BTCUSD_D1_C.set;UBSChristmas|pacchetto_V9.8_di_Wim;;NO;;
+BTC;D1;400000.0;480000.0;2;1;BTCUSD_D1_B.set;UBSChristmas|pacchetto_V9.8_di_Wim;;NO;;
+BTC;H1;20000.0;20000.0;4;2;BitcoinScalpPro.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;0.87|0.94;NO;;
+BTC;H1;96000.0;90000.0;5;2;BitcoinReaper1.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.23;NO;;
+BTC;H1;92000.0;72000.0;9;3;BitcoinReaper8.set;UBSChristmas|bitcoin_set|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_alt;0.95|0.96;NO;;
+BTC;H1;72000.0;78000.0;8;3;BitcoinReaper7.set;UBSChristmas|bitcoin_set|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_alt;0.69|0.87;NO;;
+BTC;H1;94000.0;104000.0;8;3;BitcoinReaper5.set;UBSChristmas|bitcoin_set|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_alt;1.17|1.24;NO;;
+BTC;H1;15000.0;70000.0;8;3;BitcoinReaper2.set;UBSChristmas|bitcoin_set|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_alt;0.73|0.76;NO;;
+BTC;H1;10000.0;51000.0;8;3;BitcoinReaper3.set;UBSChristmas|bitcoin_set|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_alt;0.65|0.67;NO;;
+BTC;H1;96000.0;78000.0;4;2;BitcoinReaper4.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;0.78|0.83;NO;;
+BTC;H1;54000.0;70000.0;4;2;BitcoinReaper6.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;0.08|0.11;NO;;
+BTC;H1;76000.0;38000.0;9;3;BitcoinReaper9.set;UBSChristmas|bitcoin_set|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_alt;0.87|0.9;NO;;
+BTC;H1;60000.0;150000.0;6;3;BTC_1H_A.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+BTC;H1;84000.0;78000.0;2;1;BTCUSD_H1_A.set;UBSChristmas|pacchetto_V9.8_di_Wim;;NO;;
+BTC;H12;60000.0;150000.0;2;1;BTC_12H_A.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+BTC;H12;320000.0;320000.0;2;1;BTCUSD_H12_A.set;UBSChristmas|pacchetto_V9.8_di_Wim;;NO;;
+BTC;H2;60000.0;150000.0;2;1;BTC_2H_A.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+BTC;H4;60000.0;150000.0;4;2;BTC_4H_A.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+BTC;H4;88000.0;78000.0;2;1;BTCUSD_H4_A.set;UBSChristmas|pacchetto_V9.8_di_Wim;;NO;;
+BTC;H4;54000.0;70000.0;4;1;Kef_BTCReaper6_Mod.set;UBSChristmas|bitcoin_set|telegram_altri_topic|telegram_topic_set_potential;;NO;;
+BTC;H6;60000.0;150000.0;2;1;BTC_6H_A.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+BTC;M15;60000.0;150000.0;2;1;BTC_15M_A.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+BTC;M15;84000.0;78000.0;6;3;BTCUSD_M15_A.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;;NO;;
+BTC;M30;60000.0;150000.0;4;2;BTC_30M_A.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+BTC?;-;140000.0;150000.0;1;1;BTCUSD-Set-A-ICM.set;telegram_topic_set_potential;;NO;;
+BTC?;-;96000.0;90000.0;4;3;d (2).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+BTC?;-;84000.0;78000.0;2;1;15min_btc_scalp_a.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+CHFJPY;D1;260.0;160.0;3;1;DaytradePro_CHFJPY.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.88;SI;R2|R1b;nome
+DE40;-;30000.0;30000.0;6;4;C__Users_basju_Documents_Projects_strategy_GER40_VT_GER40_S1.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_topic_set_potential;1.17;NO;;
+DE40;M15;5000.0;29000.0;2;1;DAX_M15_f.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.21;NO;;
+DE40;M15;25000.0;20000.0;2;1;DAX_M15_a.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.49;SI;R75;param
+DE40;M15;18000.0;19000.0;2;1;DAX_M15_c.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.32;SI;R75;param
+DE40?;-;30000.0;16500.0;1;1;GER40 90% WR  1h - .set;telegram_topic_set_potential;;NO;;
+DE40?;M15;19000.0;29000.0;12;12;d (9).set;telegram_altri_topic|telegram_topic_set_potential;1.32|1.49;NO;;
+DE40?;M15;5000.0;23000.0;4;4;e (8).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+DE40?;M15;25000.0;20000.0;3;3;DAX_M15_a.set;telegram_altri_topic|telegram_topic_set_potential;1.49;NO;;
+DE40?;M15;18000.0;19000.0;3;3;DAX_M15_c.set;telegram_altri_topic|telegram_topic_set_potential;1.32;NO;;
+DE40?;M15;10000.0;21000.0;4;4;b (9).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+DE40?;M15;5000.0;29000.0;7;7;f (7).set;telegram_altri_topic|telegram_topic_set_potential;1.21;NO;;
+EURAUD;D1;410.0;480.0;2;1;DaytradePro_EURAUD.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.37;SI;R1b;nome
+EURJPY;D1;120.0;180.0;2;2;DaytradePro_EURJPY.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.22;SI;R2;nome
+EURJPY;D1;110.0;160.0;1;1;DaytradePro_EURJPY.set;pacchetto_V9.8_di_Wim;1.22;SI;R2;nome
+EURNZD;D1;430.0;270.0;2;1;DaytradePro_EURNZD.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.66;SI;R1b;nome
+EURUSD;-;10000.0;30000.0;1;1;Range_Optimization_EURUSD.set;pacchetto_V9.8_di_Wim;;NO;;
+EURUSD;-;35.0;30.0;9;3;EURUSD_l.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.35|1.37|1.4;NO;;
+EURUSD;-;85.0;140.0;3;1;EURUSD_i.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.36;NO;;
+EURUSD;-;30.0;25.0;6;2;EURUSD_f.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.16|1.4;NO;;
+EURUSD;-;135.0;80.0;3;1;EURUSD_m.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.45;NO;;
+EURUSD;H1;17.0;50.0;2;1;eurusd_H1_SL17.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.17;NO;;
+EURUSD;H1;18.0;50.0;2;1;eurusd_H1_SL18.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.1;NO;;
+EURUSD;H1;22.0;50.0;2;1;eurusd_H1_SL22.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.18;NO;;
+EURUSD;H1;14.0;50.0;2;1;eurusd_H1_SL14.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.13;NO;;
+EURUSD;D1;175.0;155.0;4;2;eurusd_d.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.43;SI;R2;nome
+EURUSD;D1;165.0;155.0;2;1;eurusd_c.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.37;SI;R2;nome
+EURUSD;D1;175.0;120.0;2;1;eurusd_a.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.25;SI;R2|R34C;nome
+EURUSD;D1;300.0;100.0;4;1;DaytradePro_EURUSD.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_topic_set_potential;5.24;SI;R2|R9|R10|R11|R12|R47|nostro;nome|param
+EURUSD;D1;90.0;400.0;5;3;eurusd_p3516_d1_storyg.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;1.87;SI;R2|R1b|R73;nome|param
+EURUSD;D1;230.0;122.0;5;3;eurusd_f356_d1_storyg.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;2.12;SI;R2|R6|R1b|R73;nome|param
+EURUSD;D1;160.0;395.0;4;2;eurusd o3515 d1 storyg.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;2.3;SI;R2|R1b|R73;nome|param
+EURUSD;D1;70.0;250.0;4;3;eurusd g357 d1 storyg.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;2.91;SI;R2|R1b|R73;nome|param
+EURUSD;H4;40.0;175.0;5;3;eurusd_h368_h4_storyg.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;1.36;SI;R1b|R73;nome|param
+EURUSD;M15;60.0;60.0;1;1;EURUSD_M15_VolBrk_C35.set;pacchetto_V9.8_di_Wim;;SI;R26;nome
+EURUSD;M15;40.0;55.0;1;1;EURUSD_M15_VolBrk_C10.set;pacchetto_V9.8_di_Wim;;SI;R26|R26B;nome
+EURUSD;M15;25.0;50.0;1;1;EURUSD_M15_VolBrk_C37.set;pacchetto_V9.8_di_Wim;;SI;R26|R26B;nome
+EURUSD;M15;30.0;90.0;1;1;EURUSD_M15_VolBrk_C63.set;pacchetto_V9.8_di_Wim;;SI;R26;nome
+EURUSD;M15;40.0;60.0;1;1;EURUSD_M15_VolBrk_C20.set;pacchetto_V9.8_di_Wim;;SI;R26;nome
+EURUSD;M15;35.0;100.0;1;1;EURUSD_M15_VolBrk_C55.set;pacchetto_V9.8_di_Wim;;SI;R26;nome
+EURUSD?;-;22.0;50.0;2;1;2025_advscalper_eurusd_h1-tomasw-grid.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+F40;-;2000.0;3000.0;2;1;RANGE_F40_Optimized.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+GBPJPY;D1;340.0;300.0;2;2;DaytradePro_GBPJPY.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.37;SI;R2|R9;nome
+GBPJPY;D1;280.0;240.0;1;1;DaytradePro_GBPJPY.set;pacchetto_V9.8_di_Wim;1.37;SI;R2|R9;nome
+GBPUSD;H1;22.0;50.0;2;1;gbpusd_H1.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.22;NO;;
+GBPUSD;D1;195.0;265.0;2;1;gbpusd_a.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.59;SI;R2;nome
+GBPUSD;D1;230.0;300.0;3;1;DaytradePro_GBPUSD.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;3.01;SI;R2|R9;nome
+JP225;H1;40294.0;81774.0;3;1;UBS-JP225-H1-SPD-20260903-01.set;UBSChristmas|telegram_altri_topic|telegram_topic_set_potential;;NO;;
+NZDUSD;D1;270.0;250.0;2;1;DaytradePro_NZDUSD.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;2.72;SI;R2|R9;nome
+PETROLIO;-;95.0;185.0;1;1;UBS_SpotCrude_Daily_M (3% DD).set;telegram_topic_set_potential;;NO;;
+PETROLIO;-;170.0;130.0;1;1;UBS_SpotCrude_Daily_A (4% DD).set;telegram_topic_set_potential;;NO;;
+PETROLIO;-;185.0;200.0;1;1;UBS_SpotCrude_Daily_G (5% DD).set;telegram_topic_set_potential;;NO;;
+PETROLIO;D1;170.0;130.0;4;2;UBS_SpotCrude_Daily_A_P006.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;;NO;;
+PETROLIO;D1;185.0;200.0;4;2;UBS_SpotCrude_Daily_G_P006.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;;NO;;
+PETROLIO;H1;175.0;115.0;4;2;UBS-XTIUSD-H1-XTO06.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.22;NO;;
+PETROLIO;H2;250.0;263.0;3;1;UBS-XTIUSD-H2-XT207.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_topic_set_potential;;NO;;
+PETROLIO;H4;240.0;245.0;4;2;UBS-XTIUSD-H4-XTW07.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;0.96;NO;;
+PETROLIO?;-;105.0;175.0;2;2;CrudeOil_Optimization.set;telegram_topic_set_potential;;NO;;
+PETROLIO?;-;160.0;195.0;1;1;CrudeOil_Optimization (2).set;telegram_topic_set_potential;;NO;;
+PETROLIO?;H1;175.0;115.0;2;1;UBS-XTIUSD-H1-XTO06.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+PETROLIO?;H4;240.0;245.0;2;1;UBS-XTIUSD-H4-XTW07.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+STOXX50;-;2000.0;3000.0;2;1;RANGE_STOXX50_Optimized.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+TSLA;-;63000.0;85000.0;3;1;9637005_TSLA_SC_B.set;pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_potential;;NO;;
+TSLA;-;77000.0;73000.0;9;4;TSLA_B_1H.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;1.73;SI;R65|R66|R71;nome|param
+TSLA;-;29000.0;73000.0;11;5;TSLA_A_1H.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;1.53;SI;R65|R66|R71;nome|param
+TSLA;-;25000.0;91000.0;11;5;TSLA_D_1H.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;2.49;SI;R65|R66|R67|nostro;nome|param
+TSLA;-;30000.0;360000.0;16;4;9637015_BK_TSLA_VOL_M15.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;;SI;R65;nome|param
+TSLA;-;57000.0;89000.0;5;3;TSLA_C_1H.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;1.75;SI;R65|R66;nome|param
+TSLA;D1;60000.0;105000.0;7;2;9637013_BK_TSLA_SR_D1.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;;SI;R65|R66;nome|param
+TSLA;H1;31000.0;100000.0;6;2;UBS-TSLA.NAS-H1-TSV02.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;1.52;SI;R65|R66;nome|param
+TSLA;H1;27000.0;115000.0;12;4;UBS-TSLA.NAS-H1-TSV08.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;0.97|2;SI;R65|R66;nome|param
+TSLA;H1;31000.0;115000.0;6;2;UBS-TSLA.NAS-H1-TSV07.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;;SI;R65|R66|R67|nostro;nome|param
+TSLA;H1;35000.0;115000.0;12;4;UBS-TSLA.NAS-H1-TSV12.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;1.56|1.63;SI;R65|R66;nome|param
+TSLA;H4;60000.0;105000.0;7;2;9637012_BK_TSLA_SR_H4.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;;SI;R65|R66|R67|nostro;nome|param
+US30;-;61000.0;39000.0;2;2;h (6).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+US30;-;37000.0;5000.0;2;2;d (8).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+US30;-;91000.0;13000.0;2;2;f (7).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+US30;D1;11000.0;19000.0;3;2;US30_1.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.44;NO;;
+US30;D1;7500.0;13000.0;4;2;US30_4.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.21;NO;;
+US30;D1;39000.0;29000.0;3;2;US30_2.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.6;NO;;
+US30;D1;32500.0;14000.0;6;2;UBS-US30-D1-IU03_Short-1.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;1.34;NO;;
+US30;H1;3500.0;16000.0;3;2;US30_1H_Scalp_C.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.27;NO;;
+US30;H1;3500.0;14000.0;2;1;9637025_BK_US30_1H_Scalp_E.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.06;NO;;
+US30;M15;13000.0;27000.0;2;1;US30_M15_c.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.27;NO;;
+US30;M15;6000.0;23000.0;2;1;US30_M15_h.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.24;NO;;
+US30;M15;13000.0;30000.0;2;1;US30_M15_f.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.26;NO;;
+US30;M15;138975.0;13455.0;6;2;UBS-US30-M15-U3V12.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;1.67;NO;;
+US30;M15;108545.0;19040.0;4;1;UBS-US30-M15-U3V08.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;;NO;;
+US30;M15;6000.0;19000.0;2;1;US30_15MIN_B .set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+US30;M15;5000.0;10000.0;2;1;US30_M15_E P006.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+US30;-;99000.0;11000.0;5;3;b (8).set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;5.06;SI;R15|R16;nome
+US30;-;61000.0;11000.0;8;5;e (7).set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.71;SI;R15|R16|R17|R18;nome
+US30;-;73000.0;39000.0;5;3;g (6).set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;4.23;SI;R13|R14|R34C|nostro;nome|param
+US30;-;37000.0;11000.0;5;3;c (9).set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.87;SI;R15|R16|R17;nome
+US30;D1;10000.0;18000.0;8;4;US30_3.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;1.4;SI;R60|R61;nome|param
+US30;H1;2500.0;17000.0;3;2;US30_1H_Scalp_D.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.14;SI;R60|R61;nome
+US30;H1;8000.0;16500.0;4;2;US30_1H_Scalp_B.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.27;SI;R34C;nome
+US30;H1;2000.0;17000.0;3;2;US30_1H_Scalp_A.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.11;SI;R60|R61;nome
+US30?;D1;10000.0;18000.0;5;3;h (1).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+US30?;D1;11000.0;19000.0;5;4;c (5).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+US30?;D1;39000.0;29000.0;5;4;d (3).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+US30?;D1;7500.0;13000.0;5;3;j (2).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+US30?;H1;3500.0;16000.0;2;1;US30_1H_Scalp_C.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+US30?;H1;3500.0;14000.0;2;1;US30_1H_Scalp_E.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+US30?;M1;20000.0;10000.0;1;1;US30_ORB_M1.set;telegram_topic_set_potential;;NO;;
+US30?;M15;6000.0;23000.0;6;4;US30_M15_h.set;telegram_altri_topic|telegram_topic_set_potential;1.24|1.64;NO;;
+US30?;M15;13000.0;27000.0;7;6;b (7).set;telegram_altri_topic|telegram_topic_set_potential;1.27;NO;;
+US30?;M15;13000.0;30000.0;5;4;f (5).set;telegram_altri_topic|telegram_topic_set_potential;1.26;NO;;
+US30?;H1;2500.0;17000.0;2;1;US30_1H_Scalp_D.set;telegram_altri_topic|telegram_topic_set_potential;;SI;R60|R61;nome|param
+US30?;H1;2000.0;17000.0;2;1;US30_1H_Scalp_A.set;telegram_altri_topic|telegram_topic_set_potential;;SI;R60|R61;nome|param
+US30?;H1;8000.0;16500.0;2;1;US30_1H_Scalp_B.set;telegram_altri_topic|telegram_topic_set_potential;;SI;R34C;nome
+US500;-;5000.0;5000.0;1;1;indices_optimization_set.set;pacchetto_V9.8_di_Wim;0.83;NO;;
+US500;-;53000.0;87000.0;5;3;c (15).set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.57;NO;;
+US500;-;101000.0;81000.0;2;2;f (8).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+US500;-;101000.0;79000.0;2;2;e (8).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+US500;-;2000.0;3000.0;2;1;RANGE_US500_Optimized.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+US500;-;11000.0;9000.0;2;2;d (9).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+US500;D1;34000.0;30000.0;2;1;US500e.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.27;NO;;
+US500;D1;5000.0;19000.0;2;1;US500f.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.12;NO;;
+US500;H1;9200.0;20000.0;2;1;US500a.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.24;NO;;
+US500;M15;6000.0;17000.0;2;1;US500_M15_d.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.28;NO;;
+US500;M15;6000.0;20000.0;2;1;US500_M15_a.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.32;NO;;
+US500;M15;6000.0;22000.0;2;1;US500b.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.35;NO;;
+US500;M15;6000.0;24000.0;2;1;US500c.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.36;NO;;
+US500;M15;6498.0;13597.0;6;2;UBS-US500-M15-U5W10.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;;NO;;
+US500;M15;39000.0;27000.0;1;1;US500BreakRetest.set;telegram_topic_set_potential;;NO;;
+US500;-;13000.0;59000.0;5;3;g (7).set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.33;SI;R64;nome|param
+US500;-;43000.0;91000.0;7;5;b (9).set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.78;SI;R34C;nome
+US500;H1;32000.0;20000.0;2;1;US500d.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.26;SI;R64;nome|param
+US500;M15;6000.0;23000.0;2;1;US500_M15_c.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.64;SI;R75;param
+US500?;D1;5000.0;19000.0;3;2;US500_Daily_f.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+US500?;D1;34000.0;30000.0;3;2;US500_Daily_a.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+US500?;M15;6000.0;17000.0;3;2;US500_M15_d.set;telegram_altri_topic|telegram_topic_set_potential;1.28;NO;;
+US500?;M15;6000.0;20000.0;3;2;US500_M15_a.set;telegram_altri_topic|telegram_topic_set_potential;1.32;NO;;
+USDCAD;D1;120.0;240.0;2;1;DaytradePro_USDCAD.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.13;NO;;
+USDJPY;-;10000.0;40.0;2;1;RANGE_USDJPY.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.15;NO;;
+USDJPY;-;17.0;100.0;1;1;usdjpy_H4_SL17.set;pacchetto_set_di_Wim;;NO;;
+USDJPY;-;30.0;50.0;1;1;usdjpy_H1_SL30.set;pacchetto_set_di_Wim;;NO;;
+USDJPY;-;10000.0;30000.0;1;1;RANGE_USDJPY.set;telegram_topic_set_potential;1.15;NO;;
+USDJPY;H1;22.0;50.0;2;1;usdjpy_H1_SL22.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;0.91;NO;;
+USDJPY;H1;30.0;50.0;1;1;usdjpy_H1_SL30.set;pacchetto_V9.8_di_Wim;;NO;;
+USDJPY;H1;8500.0;750.0;2;1;usdjpy17.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+USDJPY;H4;14.0;100.0;2;1;usdjpy_H4_SL14.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;0.78;NO;;
+USDJPY;H4;17.0;100.0;1;1;usdjpy_H4_SL17.set;pacchetto_V9.8_di_Wim;;NO;;
+USDJPY;H4;800.0;4900.0;4;2;R3_148.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.49;NO;;
+USDJPY;D1;230.0;230.0;2;1;DaytradePro_USDJPY.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.14;SI;R2|R9|R10|R11|R12|nostro;nome|param
+USDJPY;D1;90.0;172.0;8;4;UBS-USDJPY-D1-HJP09.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.64|1.67;SI;R2|R7;nome
+USDJPY;D1;1350.0;3600.0;9;6;JPY (2).set;pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_potential;1.44|1.56;SI;R2|R6|R7;nome
+USDJPY;D1;600.0;3300.0;4;2;JPY (6).set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;0.95;SI;R2|R7;nome
+USDJPY;D1;650.0;4800.0;3;2;JPY (7).set;pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_potential;1.49;SI;R2|R7;nome
+USDJPY;D1;1200.0;1800.0;4;2;JPY (4).set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.44;SI;R2|R7|R27|R28|R40|R42|nostro;nome|param
+USDJPY;D1;2250.0;2100.0;4;2;JPY (5).set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.36;SI;R2|R7;nome
+USDJPY;D1;210.0;350.0;3;2;usdjpy a341 d1 storyg.set;pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_potential;1.12;SI;R2|R7|R1b|R73;nome|param
+USDJPY;D1;20.0;210.0;3;2;usdjpy d343 d1 storyg.set;pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_potential;0.85;SI;R2|R7|R1b|R73;nome|param
+USDJPY;D1;69.0;299.0;3;2;usdjpy e345 d1 storyg.set;pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_potential;0.91;SI;R2|R6|R1b|R73;nome|param
+USDJPY;D1;420.0;250.0;3;2;usdjpy g347 d1 storyg.set;pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_potential;1.31;SI;R2|R6|R1b|R73;nome|param
+USDJPY;H1;366.0;732.0;3;1;UBS-USDJPY-H1-SPD-20260903-02.set;UBSChristmas|telegram_altri_topic|telegram_topic_set_potential;;SI;R60;nome|param
+USTEC;-;31000.0;99000.0;4;2;NAS_VOL_M15_A.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.37;NO;;
+USTEC;-;17000.0;85000.0;3;1;NAS_VOL_M15_B.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.5;NO;;
+USTEC;-;17000.0;99000.0;4;1;NAS_VOL_M15_C.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.46;NO;;
+USTEC;-;37000.0;5000.0;2;2;d (7).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+USTEC;-;37000.0;11000.0;2;2;c (8).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+USTEC;-;99000.0;11000.0;2;2;b (7).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+USTEC;-;61000.0;11000.0;4;4;e (9).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+USTEC;-;29000.0;9000.0;2;1;ustec h1-basa-1-7701-minlot.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+USTEC;-;6000.0;15000.0;2;1;ustec h1-basa-10-7703-minlot.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+USTEC;-;400.0;800.0;2;1;RANGE_USTEC_Optimized.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+USTEC;-;29000.0;19500.0;2;1;ustec h1-basa-2-7702-minlot.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+USTEC;-;91000.0;13000.0;2;2;f (9).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+USTEC;H1;26000.0;43000.0;6;3;nas100_H1_G.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;1.51;NO;;
+USTEC;H1;24000.0;47000.0;2;1;nas100_H1_C.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.3;NO;;
+USTEC;H1;43000.0;42000.0;6;3;nas100_H1_A.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;1.36;NO;;
+USTEC;H1;46000.0;44000.0;2;1;nas100_H1_E.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.33;NO;;
+USTEC;H1;15000.0;20000.0;2;1;US100_3.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.26;NO;;
+USTEC;H1;22000.0;19000.0;3;1;US100_4.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+USTEC;M15;6000.0;25000.0;2;1;USTEC_M15_g.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.1;NO;;
+USTEC;-;15000.0;99000.0;3;1;NAS_VOL_M15_E.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.39;SI;R64;nome|param
+USTEC;-;31000.0;69000.0;4;1;NAS_VOL_M15_D.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.37;SI;R64;nome|param
+USTEC;H1;23000.0;18000.0;10;6;nas100_H1_L.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;1.52;SI;R32|R33|R41|nostro;param
+USTEC;H1;16000.0;20000.0;3;1;US100_1.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;SI;R64;nome|param
+USTEC;H1;9500.0;20000.0;2;1;US100_2.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.42;SI;R64;nome|param
+USTEC;M15;39000.0;27000.0;2;1;USTEC_M15_a.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.63;SI;R75;param
+USTEC;M15;5000.0;25000.0;2;1;USTEC_M15_e.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.21;SI;R64;param
+USTEC?;-;22000.0;35000.0;5;3;f.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+USTEC?;-;22000.0;42000.0;5;3;d.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+USTEC?;-;26000.0;43000.0;6;3;g.set;telegram_altri_topic|telegram_topic_set_potential;1.51;NO;;
+USTEC?;-;43000.0;42000.0;7;4;a.set;telegram_altri_topic|telegram_topic_set_potential;1.36;NO;;
+USTEC?;-;24000.0;47000.0;7;4;c.set;telegram_altri_topic|telegram_topic_set_potential;1.3;NO;;
+USTEC?;-;46000.0;44000.0;7;4;e.set;telegram_altri_topic|telegram_topic_set_potential;1.33;NO;;
+USTEC?;-;23000.0;18000.0;4;2;nas100_H1_L.set;telegram_altri_topic|telegram_topic_set_potential;1.52;NO;;
+USTEC?;-;6000.0;13500.0;2;1;NAS100_H1_q_ok.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+USTEC?;M15;6000.0;25000.0;18;17;a (6).set;telegram_altri_topic|telegram_topic_set_potential;1.1;NO;;
+USTEC?;M15;39000.0;27000.0;5;4;a (8).set;telegram_altri_topic|telegram_topic_set_potential;1.63;NO;;
+USTEC?;M15;5000.0;25000.0;5;4;e (6).set;telegram_altri_topic|telegram_topic_set_potential;1.21;NO;;
+XAGUSD;D1;3450.0;4600.0;1;1;XAUGUSD D1 G467 STORYG KillPending-Open Friday 22u50 .set;UBSChristmas;;NO;;
+XAGUSD;D1;2350.0;3760.0;1;1;XAUGUSD D1 D464 STORYG KillPending-Open Friday 22u50 .set;UBSChristmas;;NO;;
+XAGUSD;D1;4250.0;4250.0;1;1;XAUGUSD D1 H468 STORYG KillPending-Open Friday 22u50 .set;UBSChristmas;;NO;;
+XAGUSD;D1;4900.0;4400.0;1;1;XAUGUSD D1 C463 STORYG KillPending-Open Friday 22u50 .set;UBSChristmas;;NO;;
+XAGUSD;D1;2450.0;3400.0;2;1;XAG (2).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAGUSD;D1;350.0;1950.0;2;1;4d1xag.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAGUSD;H1;75.0;150.0;2;1;4h1xag.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAGUSD;H4;450.0;1350.0;2;1;10h4xag.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAGUSD;H4;200.0;1700.0;2;1;4h4xag.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAGUSD;H4;500.0;1600.0;2;1;8h4xag.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAGUSD;H4;500.0;1350.0;2;1;5h4xag.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAGUSD;D1;600.0;1700.0;4;3;DS_149.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;1.92;SI;R69;nome|param
+XAGUSD;D1;1200.0;1600.0;4;3;Kg_150.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;1.83;SI;R69;nome|param
+XAGUSD;H2;64.5;55.9;7;5;UBS-XAGUSD-H2-AGA04.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_topic_set_poten;1.2;SI;R69;nome|param
+XAGUSD;H2;172.0;51.6;4;2;9637038_Till_UBS-XAGUSD-H2-AGA09.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.09|1.22;SI;R69;nome|param
+XAGUSD;H2;129.0;55.9;4;1;UBS-XAGUSD-H2-AGA12.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;;SI;R69;nome|param
+XAGUSD;H4;800.0;4900.0;4;3;XAG (1).set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;1.13;SI;R69;nome|param
+XAGUSD;H8;193.5;51.6;4;1;UBS-XAGUSD-H8-AGX09.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;;SI;R69;nome|param
+XAUUSD;-;4600.0;4000.0;3;1;xauusd-h1-rb-2008-2018-1-146002.set;pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;-;30000.0;30000.0;3;1;RANGE_XAUUSD.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_topic_set_potential;1.48;NO;;
+XAUUSD;-;4200.0;10000.0;3;1;M5_E.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.32;NO;;
+XAUUSD;-;2800.0;5200.0;4;1;M5_C.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.3;NO;;
+XAUUSD;-;2800.0;8400.0;3;1;M5_G.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.24;NO;;
+XAUUSD;-;5600.0;9800.0;6;3;M5_H.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.05|1.08|1.12;NO;;
+XAUUSD;-;3200.0;9800.0;1;1;M5_B.set;pacchetto_set_di_Wim;1.09;NO;;
+XAUUSD;-;1600.0;6800.0;1;1;M5_F.set;pacchetto_set_di_Wim;1.17;NO;;
+XAUUSD;-;5800.0;9800.0;1;1;M5_D.set;pacchetto_set_di_Wim;1.1;NO;;
+XAUUSD;32769;2800.0;9100.0;2;1;XAUUSD ReVeRsE T5.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;D1;6100.0;1450.0;2;1;strategy1_Daily.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;1200.0;1800.0;2;1;GOLDTRADEPRO_c.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;600.0;1700.0;3;1;GOLDTRADEPRO_E.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;600.0;4900.0;3;1;GOLDTRADEPRO_H.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;1200.0;1600.0;2;1;GOLDTRADEPRO_G.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;1000.0;1900.0;2;1;GOLDTRADEPRO_F.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;3900.0;4600.0;2;1;f.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;300.0;2400.0;2;1;h.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;2900.0;2400.0;4;2;b.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;;NO;;
+XAUUSD;D1;2500.0;4600.0;2;1;e.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;2500.0;4300.0;2;1;g.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;1100.0;3800.0;2;1;c.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;2400.0;4600.0;2;1;d.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;1900.0;1900.0;2;1;a.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;850.0;650.0;2;1;dailyA.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;1300.0;3000.0;2;1;dailyI.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;500.0;2900.0;2;1;dailyE.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;1150.0;4350.0;2;1;dailyH.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;2450.0;3400.0;2;1;dailyC.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;650.0;4800.0;4;2;Gold_b.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;D1;100.0;3900.0;2;1;XAUUSD ReVeRsE T8.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;D1;1300.0;4800.0;2;1;v2-d1-d1-offsets-target-p106-r1-broker-sl.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;D1;1566.36;4264.8;2;1;v9-d1-geometry-lattice-base-broker-sl.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;H1;2250.0;1450.0;3;1;strategy7_H1.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;H1;1900.0;1200.0;2;1;strategy8_H1.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;H1;3900.0;1350.0;2;1;strategy9_H1.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;H1;6700.0;1150.0;2;1;Gold_Phantom_strat8.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;H1;7300.0;1450.0;4;2;Gold_Phantom_strat9.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;H1;500.0;1500.0;3;2;ScalpH1_A.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_topic_set_potential;;NO;;
+XAUUSD;H1;500.0;1700.0;4;3;ScalpH1_B.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_topic_set_potential;;NO;;
+XAUUSD;H1;3500.0;1500.0;5;2;UBS_MIN05.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;;NO;;
+XAUUSD;H1;1900.0;1450.0;2;1;991001_SPD_UBS-XAUUSD-H1-C1.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;H1;4500.0;1000.0;2;1;UBS-XAUUSD-H1-fbopt-1.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;H1;700.0;1050.0;2;1;991006_SPD_UBS-XAUUSD-H1-C6.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;H1;8700.0;7600.0;2;1;XAUUSD ReVeRsE T2.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;H1;100.0;6600.0;2;1;XAUUSD ReVeRsE T1.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;H1;3200.0;9400.0;2;1;XAUUSD ReVeRsE T3.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;H12;100.0;4800.0;2;1;XAUUSD ReVeRsE T7.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;H2;4000.0;2000.0;6;2;UBS-XAUUSD-H2-H2A10.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;1.75;NO;;
+XAUUSD;H2;11000.0;1600.0;4;1;UBS-XAUUSD-H2-H2T09.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;;NO;;
+XAUUSD;H2;5200.0;3300.0;2;1;XAUUSD ReVeRsE T6.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;H2;172.0;51.6;4;2;UBS-XAGUSD-H2-AGA06.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;H2;64.5;55.9;2;1;UBS-XAGUSD-H2-AGA04.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;H3;2000.0;1225.0;6;2;UBS-XAUUSD-H3-H3V113.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;1.91;NO;;
+XAUUSD;H3;1850.0;1425.0;4;1;UBS-XAUUSD-H3-H3T03.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;;NO;;
+XAUUSD;H4;1600.0;3900.0;2;1;GOLDTRADEPROH4_b.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;H4;1000.0;3900.0;2;1;A.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;H4;2200.0;4600.0;2;1;D.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;H4;700.0;4500.0;3;2;E.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_topic_set_potential;;NO;;
+XAUUSD;H4;600.0;4600.0;2;1;B.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;H4;1400.0;4200.0;2;1;C.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;H4;5200.0;3800.0;2;1;Gold_Phantom_strat5.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;H4;600.0;1800.0;2;1;Gold_Phantom_strat4.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;H4;1000.0;3000.0;2;1;UBS-XAUUSD-H4-H4A04.set;UBSChristmas|pacchetto_V9.8_di_Wim;;NO;;
+XAUUSD;H6;1400.0;1000.0;5;2;UBS X601.set;UBSChristmas|pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_poten;;NO;;
+XAUUSD;H6;4600.0;6000.0;2;1;v13-h6-coarse-trail-base-broker-sl.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;H6;500.0;4306.0;2;1;tf4-h6-h6-lifecycle-exit-p50-r1-broker-sl.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;M1;50000.0;400.0;2;1;a.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;NO;;
+XAUUSD;M15;3200.0;9400.0;2;1;XAUUSD ReVeRsE T4.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;M15;2000.0;1000.0;2;1;v10-m15-reaper-p21-r1-broker-sl.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;M5;10000.0;30000.0;4;2;XAUUSD_M5_Range_C28t6.set;pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD;-;300.0;1000.0;2;1;ScalpH1_C.set;telegram_altri_topic|telegram_topic_set_potential;1.89;SI;R2|R1b|R20;nome
+XAUUSD;D1;1000.0;4100.0;4;2;strategy2_Daily.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;2.58;SI;R2|R1b;nome
+XAUUSD;D1;600.0;3300.0;2;1;strategy3_Daily.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.74;SI;R2|R1b;nome
+XAUUSD;D1;1300.0;1700.0;9;3;GOLDTRADEPRO_a.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_topic_set_potential;1.67;SI;R2|R1b|R37|R38|nostro;nome|param
+XAUUSD;D1;1300.0;1650.0;4;2;dailyJ.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.43;SI;R2|R1b;nome
+XAUUSD;D1;2100.0;4100.0;6;3;dailyF.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;3;SI;R2|R1b;nome
+XAUUSD;D1;3300.0;1500.0;2;1;MT5_longterm_C.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.73;SI;R2|R1b;nome
+XAUUSD;D1;3900.0;1350.0;2;1;MT5_longterm_A.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;2.31;SI;R2|R1b;nome
+XAUUSD;D1;1350.0;4150.0;2;1;dailyG.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.47;SI;R2|R1b;nome
+XAUUSD;D1;1350.0;2200.0;6;2;dailyL.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_topic_set_potential;1.81;SI;R2|R1b;nome
+XAUUSD;D1;1150.0;1300.0;6;3;Gold_c.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;;SI;R37|nostro;param
+XAUUSD;D1;4250.0;4800.0;4;2;Gold_a.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;SI;R37|nostro;param
+XAUUSD;D1;2850.0;3700.0;4;2;gold d1 - sr - 2008-2024 - 14.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.94;SI;R2|R1b;nome
+XAUUSD;D1;2250.0;2100.0;4;2;gold d1 - sr - 2008-2024 - 11.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.41;SI;R2|R1b;nome
+XAUUSD;D1;4350.0;4300.0;4;2;gold d1 - sr - 2008-2024 - 9.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.63;SI;R2|R1b;nome
+XAUUSD;D1;1550.0;2900.0;5;3;XAUUSD D1 SR 5.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;2.07;SI;R2|R1b;nome
+XAUUSD;H1;10100.0;800.0;3;1;strategy6_H1.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.7;SI;R1b|R20|R37|nostro;nome|param
+XAUUSD;H1;5300.0;900.0;5;2;strategy5_H1.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.6|1.68;SI;R1b|R20|R37|nostro;nome|param
+XAUUSD;H1;1750.0;1850.0;3;1;MT5_C.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_topic_set_potential;1.02;SI;R2|R1b|R20;nome
+XAUUSD;H1;1700.0;700.0;2;1;MT5_B.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;3.01;SI;R1b;nome
+XAUUSD;H1;1900.0;1300.0;4;2;MT5_longterm_U.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.51|1.52;SI;R1b|R20;nome
+XAUUSD;H1;6000.0;800.0;4;2;MT4_F.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.31|1.79;SI;R1b|R20;nome
+XAUUSD;H1;1900.0;1050.0;4;2;MT5_longterm_T.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.54|1.63;SI;R1b|R20;nome
+XAUUSD;H1;1300.0;900.0;2;1;MT5_longterm_P.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.39;SI;R2|R1b|R20;nome
+XAUUSD;H1;2550.0;1450.0;2;1;MT5_longterm_O.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.81;SI;R1b|R20;nome
+XAUUSD;H1;2500.0;1450.0;2;1;MT5_longterm_M.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.64;SI;R1b|R20;nome
+XAUUSD;H1;2800.0;2900.0;2;1;MT4A.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.62;SI;R1b|R20|R23|R24|R25|nostro;nome|param
+XAUUSD;H1;2900.0;850.0;3;1;MT5_longterm_J.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_topic_set_potential;1.78;SI;R1b|R20;nome
+XAUUSD;H1;2800.0;1200.0;2;1;MT5_E.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.04;SI;R1b;nome
+XAUUSD;H1;2500.0;1150.0;2;1;MT5_longterm_L.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.55;SI;R1b|R20;nome
+XAUUSD;H1;5300.0;1150.0;3;1;MT5_longterm_E.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_topic_set_potential;1.93;SI;R1b|R20;nome
+XAUUSD;H1;5500.0;900.0;2;1;MT5_longterm_F.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.56;SI;R1b|R20;nome
+XAUUSD;H1;4700.0;650.0;2;1;MT5_longterm_D.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.86;SI;R2|R1b|R20;nome
+XAUUSD;H1;3000.0;1500.0;2;1;MT5_D.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.02;SI;R1b;nome
+XAUUSD;H1;2500.0;700.0;3;1;MT5_A.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_topic_set_potential;1.62;SI;R2|R1b|R20|R23|R24|R25|nostro;nome|param
+XAUUSD;H1;3100.0;1450.0;2;1;MT5_longterm_I.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;2.05;SI;R1b|R20;nome
+XAUUSD;H1;7300.0;950.0;2;1;Gold_Phantom_strat6.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;;SI;R37|nostro;param
+XAUUSD;H1;300.0;1000.0;9;6;ScalpH1_C.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.89;SI;R2|R1b|R20;nome
+XAUUSD;H1;4500.0;1600.0;7;2;UBS-XAUUSD-H1-H1E04.set;UBSChristmas|pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|tel;1.74;SI;R2|R1b|R20|R23|R24|R25|R42|R70|nostro;nome|param
+XAUUSD;H1;5500.0;3500.0;4;2;xauusd-h1-2007-2023-4.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.47;SI;R1b|R20;nome
+XAUUSD;H1;5100.0;4600.0;4;2;xauusd-h1-2007-2023-2.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.42;SI;R1b|R20;nome
+XAUUSD;H1;600.0;3000.0;4;2;xauusd h1 - sr - scalp - 2010-2020 - 1.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.1;SI;R2|R1b|R20;nome
+XAUUSD;H1;700.0;800.0;5;2;xauusd h1 - sr - scalp - 2010-2020 - 9.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.21;SI;R2|R1b|R20;nome
+XAUUSD;H1;700.0;1200.0;4;2;xauusd h1 - sr - scalp - 2010-2020 - 5.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.44;SI;R2|R1b|R20;nome
+XAUUSD;H1;700.0;1750.0;4;2;xauusd-h1-2007-2023-1.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.37;SI;R1b|R20;nome
+XAUUSD;H1;3100.0;3050.0;4;2;xauusd-h1-2007-2023-3.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.66;SI;R1b|R20|R23|R24|R25|nostro;nome|param
+XAUUSD;H1;300.0;1900.0;5;2;xauusd h1 - sr - scalp - 2010-2020 - 11.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.05;SI;R1b|R20;nome
+XAUUSD;H1;3791.0;879.3;2;1;UBS-XAUUSD-H1-G50449.set;telegram_altri_topic|telegram_topic_set_potential;;SI;R3;nome
+XAUUSD;H1;1376.8;1013.6;2;1;UBS-XAUUSD-H1-G80480.set;telegram_altri_topic|telegram_topic_set_potential;;SI;R3|R19;nome
+XAUUSD;H1;1721.8;797.6;2;1;UBS-XAUUSD-H1-G80381.set;telegram_altri_topic|telegram_topic_set_potential;;SI;R3;nome
+XAUUSD;H1;3446.0;879.3;2;1;UBS-XAUUSD-H1-G50482.set;telegram_altri_topic|telegram_topic_set_potential;;SI;R3;nome
+XAUUSD;H1;3101.0;820.3;2;1;UBS-XAUUSD-H1-G50601.set;telegram_altri_topic|telegram_topic_set_potential;;SI;R3;nome
+XAUUSD;H1;3446.0;761.3;2;1;UBS-XAUUSD-H1-G50561.set;telegram_altri_topic|telegram_topic_set_potential;;SI;R3|R58|R59|nostro;nome|param
+XAUUSD;H1;1606.8;1085.6;2;1;UBS-XAUUSD-H1-G80482.set;telegram_altri_topic|telegram_topic_set_potential;;SI;R3|R19;nome
+XAUUSD;H1;3101.0;879.3;2;1;UBS-XAUUSD-H1-G50455.set;telegram_altri_topic|telegram_topic_set_potential;;SI;R3;nome
+XAUUSD;H1;1606.8;725.6;2;1;UBS-XAUUSD-H1-G80449.set;telegram_altri_topic|telegram_topic_set_potential;;SI;R3;nome
+XAUUSD;H1;1146.8;1013.6;2;1;UBS-XAUUSD-H1-G80388.set;telegram_altri_topic|telegram_topic_set_potential;;SI;R3|R19;nome
+XAUUSD;H4;800.0;4900.0;3;1;strategy4_H4.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;1.82;SI;R2|R1b|R20|R23|R24|R25|nostro;nome|param
+XAUUSD;H4;5000.0;2500.0;4;2;UBS-XAUUSD-H4-H4A05.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim|telegram_altri_topic|telegram_topic_s;1.64;SI;R1b|R20|R23|R24|R25|nostro;nome|param
+XAUUSD?;-;1150.0;1300.0;18;14;c (2).set;pacchetto_V9.8_di_Wim|telegram_altri_topic|telegram_topic_set_potential;0;NO;;
+XAUUSD?;-;650.0;4800.0;5;5;b (2).set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD?;-;500.0;1500.0;3;2;ScalpH1_A.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD?;-;500.0;1700.0;3;2;ScalpH1_B.set;telegram_altri_topic|telegram_topic_set_potential;;NO;;
+XAUUSD?;-;150.0;2400.0;1;1;XAUUSD_H4_2024_alt_pass68.set;telegram_topic_set_potential;;NO;;
+XAUUSD?;-;4250.0;4800.0;2;2;Gold_a.set;telegram_topic_set_potential;;NO;;
+XAUUSD?;-;1300.0;1700.0;2;1;optimization_gold.set;pacchetto_V9.8_di_Wim|pacchetto_set_di_Wim;0;SI;GTPD1;param
