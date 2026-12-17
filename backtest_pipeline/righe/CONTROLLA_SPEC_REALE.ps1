@@ -17,6 +17,7 @@ if($serve){
   $HH=(Get-FileHash -LiteralPath $tmp -Algorithm SHA256).Hash.ToUpperInvariant(); if($HH -ne $SHA){ Write-Host ('MI FERMO: SHA256 diverso: ' + $HH) -ForegroundColor Red; return }
   New-Item -ItemType Directory -Force -Path (Split-Path $dst) | Out-Null; Copy-Item -LiteralPath $tmp -Destination $dst -Force
   $of=Join-Path $DATI 'origin.txt'; $INST=$null; if(Test-Path -LiteralPath $of){ $INST=((Get-Content -LiteralPath $of -Raw -Encoding Unicode) -replace "[\r\n\0]",'').Trim().TrimEnd('\') }
+  if(-not $INST -and (Test-Path -LiteralPath (Join-Path $DATI 'metaeditor64.exe'))){ $INST=$DATI }
   $MEE=''; if($INST){ $MEE=Join-Path $INST 'metaeditor64.exe' }
   if(-not $MEE -or -not (Test-Path -LiteralPath $MEE)){ Write-Host 'Script copiato ma non trovo MetaEditor: aprilo, compila ABTG_SpecMulti (F7) e rilancia la riga.' -ForegroundColor Yellow; return }
   $lg=Join-Path $env:TEMP 'ABTG_SpecMulti.log'; Remove-Item -LiteralPath $lg -Force -ErrorAction SilentlyContinue
