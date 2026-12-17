@@ -1,0 +1,9 @@
+procedi con la Fase B, ma con una prova su UN SOLO report.
+
+1) Copia (NON gli originali) in Desktop\ABTG_UBS_OPTIMIZER\PORTAFOGLIO_PILOTA\report_copie\ soltanto il report del job T12B di R25 (GoldenEmily MEDIO con venerdi, finestra 2020-26). I report stanno negli zip interni ANNO80K_*.zip dentro ANNO_ORO_GRADINI_UBSR25_*.zip in Desktop\ABTG_RISULTATI\ (i nomi nello zip possono avere barre rovesciate: estrai in una cartella nuova). Dimmi percorso, nome del file, numero di operazioni e PF che leggi dal file stesso.
+
+2) Importa SOLO quel file nel Portfolio (crea il portafoglio di prova "PILOTA_ABTG"). Poi FERMATI e dimmi: l'import e riuscito si/no; quante operazioni legge l'app (atteso circa 704); periodo; PF; netto; DD; eventuali avvisi o errori testuali. Screenshot in PORTAFOGLIO_PILOTA\fase_B\.
+
+3) Importa gli altri report solo se il primo coincide con i numeri del file originale (operazioni e PF entro il 2%). Se l'app lo rifiuta o legge numeri sbagliati: non provare altro, scrivimi l'errore esatto e fermati (il report e' in italiano e l'app dice di volere report in inglese: e' il punto da verificare).
+
+Regole invariate: niente Start/Run/Salva configurazione/Esporta/Build a portfolio for me/Live/MCP, nessuna password o licenza, nessuna modifica alle Impostazioni, originali intatti.
