@@ -1,0 +1,34 @@
+Sei Claude Desktop sul PC di Claudio. Compito: PILOTA PORTAFOGLIO dell'app UBS Optimizer 2.5 (gia installata, solo locale). Scopo: capire se la scheda Portfolio accetta i nostri report del tester MT5 e confrontare la sua matrice di correlazione con i nostri numeri. Rispondi in italiano.
+
+REGOLE (valgono sempre)
+- Non premere mai: Start, Run, Optimize, Stop, Generate, "Salva configurazione", "Salva per un altro broker", Esporta, Applica, Messa a punto, Little_Helpers. Non aprire la scheda Live. Non attivare "Assistente IA (MCP)". Non cambiare le Impostazioni.
+- Non trascrivere mai password, chiavi di licenza, numeri di conto, nomi di broker legati a conti reali.
+- Se compare Smart App Control, SmartScreen o un avviso di sicurezza: fermati e dimmelo.
+- Non toccare i terminali MT5 ne i file originali di Claudio: lavora solo su COPIE in Desktop\ABTG_UBS_OPTIMIZER\PORTAFOGLIO_PILOTA\ .
+
+FASE A - solo osservazione (fai questa, poi FERMATI e riferisci in chat)
+1. Apri la scheda Portfolio. Elenca TUTTI i modi per mettere strategie nel Portfolio (pulsanti, menu, drag and drop, "Importa", "Carica", da una ottimizzazione/backtest dell'app, da cartella). Per ognuno: etichetta esatta, formati di file accettati (.htm/.html di report MT5, .xml, .csv, .set, altro), cosa legge (solo operazioni chiuse? curva equity?). Leggi anche i tooltip e la Help della scheda.
+2. Il Portfolio accetta direttamente il REPORT HTML di un backtest del Strategy Tester di MT5 (file .htm UTF-16 con la lista delle operazioni)? Rispondi SI / NO / NON CHIARO con la citazione della schermata o della Help. Non importare niente in questa fase.
+3. Descrivi cosa mostra l'esempio gia caricato (44 strategie): colonne della tabella, matrice di correlazione (selettore giornaliera/settimanale/mensile, soglia cluster), "il meno correlato dei N", pesi, tetto di DD, "portafoglio piu fluido". Fai uno screenshot di ogni vista e salvalo in Desktop\ABTG_UBS_OPTIMIZER\PORTAFOGLIO_PILOTA\fase_A\ .
+4. Come gestisce strategie con periodi diversi (una dal 2020, una dal 2024)? Se lo dice la Help, citalo; altrimenti scrivi NON TROVATO.
+Chiudi la fase A con una tabella: domanda -> risposta -> dove l'hai letta. NON PASSARE ALLA FASE B senza che Claudio scriva "procedi" in questa chat.
+
+FASE B - solo dopo "procedi" di Claudio
+5. Copie dei report (NON gli originali). In Desktop\ABTG_RISULTATI\ ci sono zip tipo ANNO_ORO_GRADINI_UBSR<nn>_<data>.zip che contengono zip interni ANNO80K_*.zip con cartelle report\*.htm. Cerca e COPIA in PORTAFOGLIO_PILOTA\report_copie\ (estrazione in cartelle nuove, nomi con barre rovesciate dentro gli zip: attenzione) i report di questi job, finestra lunga 2020-2026 dove esiste:
+   - R25 job T12B (GoldenEmily MEDIO con venerdi, 2020-26)
+   - R27 job MEDIOFW2 (YenZoe MEDIO con venerdi, 2020-26)
+   - R29 job MEDIO_F60 su US30F_T (DowCla, finestra 2020-26)
+   - R37 job S3MB (StefyGold MEDIO) e S6MB (ClauOro MEDIO), finestra 2020-26
+   - R33 job MEDIO con venerdi (NasLory, solo 2024-26)
+   - R68 JackTsla MEDIO (Tesla, 2021-26)
+   Se un nome non corrisponde, elenca i nomi trovati e chiedi; non indovinare. Scrivi un elenco file -> job -> periodo -> numero operazioni.
+6. Se la Fase A ha detto SI, importa SOLO queste copie nel Portfolio (crea un portafoglio di prova chiamato "PILOTA_ABTG"; non salvare configurazioni e non esportare niente). Se NO o NON CHIARO: fermati e dimmi quale altro formato serve.
+7. Leggi e trascrivi in CSV (Desktop\ABTG_UBS_OPTIMIZER\PORTAFOGLIO_PILOTA\):
+   a) matrice di correlazione con selettore GIORNALIERA, SETTIMANALE, MENSILE (tre file); annota quante operazioni/giorni/mesi usa per coppia e se la finestra comune e ridotta;
+   b) "meno correlato dei N" per N = 3, 4, 5: quali strategie sceglie;
+   c) pesi/rischio per strategia proposti dal bilanciamento per correlazione (giornaliero) e dal "piu fluido", con il tetto di DD che hai usato (scrivilo);
+   d) per ogni vista: screenshot.
+8. NON premere "Build a portfolio for me" ne "Salva configurazione". Se per leggere i pesi serve premere qualcosa che genera/salva, fermati e chiedi.
+9. Chiudi con: elenco di cosa e stato letto direttamente e cosa dedotto; cosa NON hai potuto leggere; eventuali anomalie (strategie scartate, avvisi dell'app).
+
+OUTPUT: cartella Desktop\ABTG_UBS_OPTIMIZER\PORTAFOGLIO_PILOTA\ + zip Desktop\ABTG_RISULTATI\UBS_PORTAFOGLIO_PILOTA_<data_ora>.zip (CSV, screenshot, elenco, note; niente report originali ne zip grandi). Alla fine stampa in GIALLO (nero su giallo) il percorso completo dello zip e apri Esplora file con il file selezionato.
