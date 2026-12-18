@@ -1,0 +1,17 @@
+# UBS R78 — ScalpTommy MEDIO: break-even (Exit_BE_start) una leva alla volta: criteri e previsioni (scritti PRIMA, 18/12/2026)
+
+Contesto: il 18/12 ScalpTommy MEDIO (US30.cash, 4,88 lotti, magic 994012) ha toccato circa +150 EUR di flottante e poi e tornato allo stop (-180,66, slippage 1,66 punti). Il set ha il trailing (`Exit_TrailSL_Start=10000`, parte a circa 4,4x lo stop) ma il break-even e SPENTO (`Exit_BE_start=0`, `Exit_BE_extra_pips=0`, `Exit_HL_UseBE=false`). Domanda: un break-even piu vicino migliora il profilo? Una sola leva (Exit_BE_start), `Exit_BE_extra_pips=0` invariato, tutto il resto = `ScalpTommy_MEDIO_F` di R63 (set v2 BCM, venerdi 20:30, hard SL 3395, StartLots 7,8).
+
+Passate: controllo C0 (set invariato) + 4 valori di Exit_BE_start = 500 / 1000 / 1500 / 2000 (unita del set: Exit_stop = 2263, quindi 0,22 / 0,44 / 0,66 / 0,88 volte lo stop) x 3 finestre = 15, deposito 80.000, lotto reale dal set (Risk=0). Finestre come R63: W1 `US30F_T` 1 minuto 2020-01..2023-12, W2 `US30F_T` 1 minuto 2024-01..2026-11-20, T tick reali `U30USD_T` 2025-01..2026-11-13. Riferimenti R63 MEDIO_F: W1 632 op PF 1,34 netto 26.628 DD 5,87%; W2 440 op PF 1,46 netto 24.135 DD 4,95%; T 273 op PF 1,48 netto 16.491 DD 4,74%.
+
+## Cancelli (scritti prima, soglie non modificabili dopo)
+1. **Controllo C0 riprodotto:** operazioni +-2% e PF +-0,03 contro R63 nelle 3 finestre. Se cade, R78 non e giudicabile.
+2. **Leva attiva:** un valore e "inerte" se in tutte e 3 le finestre operazioni, PF e netto sono identici a C0. Se un valore e inerte lo dichiaro e non conta.
+3. **Valore migliorativo** se in TUTTE e tre le finestre: PF >= PF(C0) in W1 e T e >= PF(C0) - 0,05 in W2; PF in T e in W1 >= PF(C0) + 0,10; netto >= 90% di C0 in W1 e T; DD equity <= 1,1x quello di C0; peggior giorno chiuso non peggiore di C0.
+4. **Break-even adottabile come ipotesi per il set vivo** solo se >= 3 dei 4 valori sono migliorativi (altopiano) e si usa il valore MEDIANO fra quelli che passano, non quello con PF massimo. Anche allora: nessun cambio al set sul conto della challenge a posizioni aperte; si cambia solo a conto piatto, senza toccare magic ne commento (994012, `ScalpTommy MEDIO`), con conferma di Claudio.
+5. Riportati ma non cancelli: quota di operazioni chiuse a break-even (uscite con profitto vicino a zero), variazione del tasso di vincita, durata mediana.
+
+## Previsioni (probabilita scritte prima)
+P1 il controllo C0 riproduce R63 in tutte e 3 le finestre: 90%. P2 almeno un valore inerte (identico a C0): 10%. P3 PF in T di BE=500 sotto C0 (break-even troppo stretto taglia i vincenti): 65%. P4 PF in T di BE=2000 sotto C0: 45%. P5 almeno un valore migliorativo secondo il cancello 3: 15%. P6 >= 3 valori su 4 migliorativi (adozione): 4%. P7 il DD equity in W1 cala rispetto a C0 per >= 3 valori su 4: 55%. P8 il netto in T e inferiore a C0 per >= 3 valori su 4: 70%. P9 la quota di uscite a break-even sale all'aumentare del valore piu stretto (500 > 1000 > 1500 > 2000): 85%.
+
+Limiti dichiarati: un solo parametro, unita del set non dimostrata contro punti-prezzo (il lotto e gli stop scalano col prezzo); set di terzi (V5 di R61); 1 minuto per W1/W2 (puo gonfiare); il tester non misura slippage ne richieste/giorno (ogni spostamento SL conta come richiesta per FTMO); 4 valori su una leva: rumore atteso 1 valore migliorativo su ~5 per caso; contatore prove ScalpTommy +15. Nessun consiglio su taglie.
