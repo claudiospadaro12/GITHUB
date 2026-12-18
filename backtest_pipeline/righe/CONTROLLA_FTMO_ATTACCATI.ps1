@@ -25,7 +25,7 @@ if(Test-Path -LiteralPath $idx){ $eta=[int]((Get-Date)-(Get-Item -LiteralPath $i
       $e=ParseEA (Leggi $tp); if($e.Ea -ne ''){ $ch += [pscustomobject]@{Sim=$f[2];Tf=($f[3] -replace '^PERIOD_','');Ea=$e.Ea;Inp=$e.Inp} } } } }
 # fonte 2: profili salvati (.chr): possono essere indietro finche non chiudi il terminale
 if($fonte -eq ''){ $fonte='profili salvati (.chr): un grafico appena cambiato puo non comparire o comparire vecchio finche MT5 non salva il profilo. Per una fotografia esatta lancia prima ABTG_DumpCharts (riga INSTALLA_DUMPCHARTS) e rilancia questa riga entro 20 minuti'
-  foreach($f in @(Get-ChildItem -LiteralPath (Join-Path $DATI 'Profiles\Charts') -Recurse -Filter '*.chr' -ErrorAction SilentlyContinue)){ $tx=Leggi $f.FullName
+  foreach($f in @(Get-ChildItem -LiteralPath @((Join-Path $DATI 'MQL5\Profiles\Charts'),(Join-Path $DATI 'Profiles\Charts')) -Recurse -Filter '*.chr' -ErrorAction SilentlyContinue)){ $tx=Leggi $f.FullName
     $sym=''; $pt=-1; $ps=0
     foreach($l in ($tx -split "`r?`n")){ $l=$l.Trim(); if($l.StartsWith('symbol=') -and $sym -eq ''){ $sym=$l.Substring(7) }; if($l.StartsWith('period_type=') -and $pt -lt 0){ $pt=[int]$l.Substring(12) }; if($l.StartsWith('period_size=') -and $ps -eq 0){ $ps=[int]$l.Substring(12) } }
     $tfl=''; if($pt -ge 0){ $tfl=@('M','H','D','W','MN')[[Math]::Min($pt,4)] + $ps }

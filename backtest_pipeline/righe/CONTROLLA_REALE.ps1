@@ -1,4 +1,4 @@
-# MARCATORE_CONTROLLA_REALE_v1
+# MARCATORE_CONTROLLA_REALE_v2
 # SOLA LETTURA, per il VPS o il PC dove gira il terminale del conto REALE BCM 10105439. Non tocca ordini, EA, grafici, password. Controlla: terminale giusto, EA attaccati (magic, simbolo, periodo), Input contro i 17 set _REALE (lotto, Risk, Adjust, venerdi), doppioni, EA non previsti, volumi degli ordini nel giornale Esperti, rifiuti.
 $ErrorActionPreference='Continue'
 $CONTO='10105439'
@@ -36,7 +36,10 @@ if(Test-Path -LiteralPath $idx){ $eta=[int]((Get-Date)-(Get-Item -LiteralPath $i
       $tp=$null; foreach($d in $dirT){ $cc=Join-Path $d $f[4]; if(Test-Path -LiteralPath $cc){ $tp=$cc; break } }; if(-not $tp){ continue }
       $e=ParseEA (Leggi $tp); if($e.Ea -ne ''){ $ch += [pscustomobject]@{Sim=$f[2];Tf=($f[3] -replace '^PERIOD_','');Ea=$e.Ea;Inp=$e.Inp} } } } }
 if($fonte -eq ''){ $fonte='profili salvati (.chr): un grafico appena cambiato puo comparire vecchio finche MT5 non salva il profilo (chiudere il terminale lo salva)'
-  foreach($fl in @(Get-ChildItem -LiteralPath (Join-Path $DATI 'Profiles\Charts') -Recurse -Filter '*.chr' -ErrorAction SilentlyContinue)){ $tx=Leggi $fl.FullName
+  $pfl=''; foreach($pci in (Join-Path $DATI 'config\common.ini'),(Join-Path $DATI 'Config\common.ini')){ if(Test-Path -LiteralPath $pci){ $pm=[regex]::Match((Leggi $pci),'(?im)^\s*ProfileLast\s*=\s*(.+?)\s*$'); if($pm.Success){ $pfl=$pm.Groups[1].Value } } }
+  $dirsC=@((Join-Path $DATI 'MQL5\Profiles\Charts'),(Join-Path $DATI 'Profiles\Charts')) | Where-Object { Test-Path -LiteralPath $_ }
+  if($pfl -ne ''){ $dirsC=@($dirsC | ForEach-Object { Join-Path $_ $pfl } | Where-Object { Test-Path -LiteralPath $_ }); $fonte=$fonte + ' - profilo corrente: ' + $pfl } else { $fonte=$fonte + ' - profilo corrente NON noto: leggo tutti i profili (possibili doppioni)' }
+  foreach($fl in @(Get-ChildItem -LiteralPath $dirsC -Recurse -Filter '*.chr' -ErrorAction SilentlyContinue)){ $tx=Leggi $fl.FullName
     $sym=''; $pt=-1; $ps=0
     foreach($l in ($tx -split "`r?`n")){ $l=$l.Trim(); if($l.StartsWith('symbol=') -and $sym -eq ''){ $sym=$l.Substring(7) }; if($l.StartsWith('period_type=') -and $pt -lt 0){ $pt=[int]$l.Substring(12) }; if($l.StartsWith('period_size=') -and $ps -eq 0){ $ps=[int]$l.Substring(12) } }
     $tfl=''; if($pt -ge 0){ $tfl=@('M','H','D','W','MN')[[Math]::Min($pt,4)] + $ps }
