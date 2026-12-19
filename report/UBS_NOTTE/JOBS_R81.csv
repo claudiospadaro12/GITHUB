@@ -1,0 +1,11 @@
+job;zip;file;simbolo;tf;anno;fine;gruppo;imp;mod;exec
+E0;UBS_R81_SET.zip;GoldenEmily_MEDIO_F.set;XAUUSD;H1;2025;2026.11.13;R81_GoldenEmily;;4;0
+E50;UBS_R81_SET.zip;GoldenEmily_MEDIO_F.set;XAUUSD;H1;2025;2026.11.13;R81_GoldenEmily;;4;50
+E250;UBS_R81_SET.zip;GoldenEmily_MEDIO_F.set;XAUUSD;H1;2025;2026.11.13;R81_GoldenEmily;;4;250
+E1000;UBS_R81_SET.zip;GoldenEmily_MEDIO_F.set;XAUUSD;H1;2025;2026.11.13;R81_GoldenEmily;;4;1000
+ER;UBS_R81_SET.zip;GoldenEmily_MEDIO_F.set;XAUUSD;H1;2025;2026.11.13;R81_GoldenEmily;;4;-1
+S0;UBS_R81_SET.zip;StefyGold_MEDIO.set;XAUUSD;H1;2025;2026.11.13;R81_StefyGold;;4;0
+S50;UBS_R81_SET.zip;StefyGold_MEDIO.set;XAUUSD;H1;2025;2026.11.13;R81_StefyGold;;4;50
+S250;UBS_R81_SET.zip;StefyGold_MEDIO.set;XAUUSD;H1;2025;2026.11.13;R81_StefyGold;;4;250
+S1000;UBS_R81_SET.zip;StefyGold_MEDIO.set;XAUUSD;H1;2025;2026.11.13;R81_StefyGold;;4;1000
+SR;UBS_R81_SET.zip;StefyGold_MEDIO.set;XAUUSD;H1;2025;2026.11.13;R81_StefyGold;;4;-1
