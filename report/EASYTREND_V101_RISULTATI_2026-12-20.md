@@ -24,7 +24,7 @@ IS+OOS (18 anni): 239 op, PF 1,06, win 52,7%, 9/18 anni positivi. Tutti i period
 - Il +198% in 2,5 anni del corso: NON riprodotto (HO +11% in 3,9 anni).
 
 ## Letture a corredo
-- **Pochi segnali**: 155 segnali validati in IS (14 su 429 rotture del plot passano tutti i filtri a parte l'orario; 250 su 429 invalidate per orario 8-18 = 58%), 110 in OOS, 46 in HO. Circa 14 operazioni all'anno, contro le ~56 all'anno del corso (140 in 2,5 anni).
+- **Pochi segnali**: 155 segnali validati in IS su 429 rotture del plot (250 invalidate per orario 8-18 = 58%, 18 per colore, 6 per le tre candele), 110 in OOS, 46 in HO. Circa 14 operazioni all'anno, contro le ~56 all'anno del corso (140 in 2,5 anni).
 - **Stop larghi, tenuta lunga**: tenuta media 31 ore, massima 408; mediana 21 ore; 50 operazioni su 239 (IS+OOS) restano aperte >= 3 giorni. Primo trade: stop a 153 pip.
 - **Weekend**: il 22% (IS) / 35% (OOS) / 30% (HO) delle operazioni attraversa un weekend: l'EA NON e Friday-safe senza `InpFridayClose`.
 - **Long contro short**: IS short meglio (1,14 contro 1,02), OOS long meglio (1,07 contro 0,95), HO long meglio: nessuna asimmetria stabile.
