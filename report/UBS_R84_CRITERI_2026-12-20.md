@@ -5,7 +5,7 @@
 ## Cosa e gia noto (non si rifa)
 - Luna 4DD: barre 12 anni DD 22,7%, 10/12 anni +, 2013-14 in perdita, costi in zona grigia; **tick 2025 a 4.000 EUR: 434 op, +197 EUR, PF 1,39, DD 3,4% (a barre 790 op, +1.130, PF 2,96): SENSIBILE** (`RISULTATI_FOREX_TICK_2026-11-08.md`).
 - Stability Pro low: barre 12/12 anni +, DD 18,6%; **tick 2025 a 4.000 EUR: 425 op, +482 EUR, PF 1,72, DD 17,4%: ROBUSTO**; medium-low DD ~36% nel 2025 (zona grigia); high scartato.
-- Stability = **griglia** (AUDCAD, AUDNZD, NZDCAD) dello stesso sviluppatore di Apex: i prop con divieto esplicito di griglia (Upcomers, clausola 5.2.7) la escludono; FTMO/Concept/iFunds non la nominano ne la permettono: da chiedere, NON e un cancello di questo test. Luna: scalper notturno a limit, nessuna griglia dichiarata.
+- Stability = **griglia** (AUDCAD, AUDNZD, NZDCAD) dello stesso sviluppatore di Apex: i prop con divieto esplicito di griglia (Upcomers: grid e martingala vietati) la escludono; FTMO/Concept/iFunds non la nominano ne la permettono: da chiedere, NON e un cancello di questo test. Luna: scalper notturno a limit, nessuna griglia dichiarata.
 
 ## Cosa manca (e cosa misura R84)
 Finestra a tick reali **2025-01-01 -> 2026-11-13** (23 mesi; i tick BCM partono dal 10/07/2024; 2026 mai visto a tick), deposito **80.000** (DD in % comparabile con gli altri EA; a 4.000 pesa il lotto minimo), venerdi/weekend, DD e peggior giorno secondo i criteri della flotta, piu una passata al deposito del **conto reale (1.409 EUR)**. EURUSD M5 con OneChartSetup, set invariati del venditore (`Luna_4%DD.set`; `stability pro low risk set.set` e `stability pro medium-low risk set.set`), solo tester sul terminale principale BCM (chiuso), 11 passate (stima 3-5 ore, non misurata):
