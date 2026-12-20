@@ -1,0 +1,60 @@
+=== PER MERCATO E PERIODO (report del tester) ===
+EURCAD  IS  q= n/a barre= 47688 n=  79 PFrep= 0.88 net=  -4121.66 dd=8 475.63 (10.16%)  | R-PF=0.88 primo=2007-06-13 ultimo=2014-11-03
+EURCAD  OOS q= n/a barre= 49718 n=  97 PFrep= 0.86 net=  -5591.14 dd=10 893.01 (12.83%)  | R-PF=0.87 primo=2015-03-05 ultimo=2022-12-30
+EURCAD  HO  q= n/a barre= 24015 n=  38 PFrep= 0.59 net=  -7472.10 dd=8 602.99 (10.67%)  | R-PF=0.60 primo=2023-05-10 ultimo=2026-10-20
+EURGBP  IS  q= n/a barre= 61667 n=  78 PFrep= 0.83 net=  -5709.95 dd=7 252.41 (8.89%)  | R-PF=0.83 primo=2005-02-21 ultimo=2014-12-23
+EURGBP  OOS q= n/a barre= 49718 n=  81 PFrep= 1.14 net=   4409.30 dd=6 098.23 (7.19%)  | R-PF=1.16 primo=2015-02-05 ultimo=2022-11-22
+EURGBP  HO  q= n/a barre= 24022 n=  50 PFrep= 1.19 net=   3573.23 dd=6 000.41 (7.17%)  | R-PF=1.20 primo=2023-02-20 ultimo=2026-10-30
+GBPUSD  IS  q=100% barre= 61792 n= 134 PFrep= 1.01 net=    493.98 dd=10 664.55 (13.23%)  | R-PF=1.02 primo=2005-01-03 ultimo=2014-10-20
+GBPUSD  OOS q=100% barre= 49720 n=  97 PFrep= 1.62 net=  20404.85 dd=4 417.30 (5.34%)  | R-PF=1.64 primo=2015-02-10 ultimo=2022-12-20
+GBPUSD  HO  q= 99% barre= 24015 n=  44 PFrep= 0.85 net=  -2820.78 dd=7 673.87 (9.25%)  | R-PF=0.86 primo=2023-01-16 ultimo=2026-08-19
+USDJPY  IS  q=100% barre= 61796 n= 137 PFrep= 0.95 net=  -2814.93 dd=10 995.01 (12.83%)  | R-PF=0.96 primo=2005-01-20 ultimo=2014-12-15
+USDJPY  OOS q=100% barre= 49719 n= 127 PFrep= 0.82 net=  -9388.62 dd=11 425.56 (13.99%)  | R-PF=0.83 primo=2015-02-13 ultimo=2022-12-30
+USDJPY  HO  q= 99% barre= 24015 n=  51 PFrep= 0.82 net=  -4010.15 dd=6 900.50 (8.53%)  | R-PF=0.83 primo=2023-02-20 ultimo=2026-11-02
+
+=== DEFAULT PER MERCATO (IS+OOS 18 anni; tutti i periodi) ===
+GBPUSD  n_IS+OOS= 231 PF IS 1.02 / OOS 1.64 / HO 0.86 | win 56.3% Wilson[50-63] anni+ 9/18 | PF IS+OOS 1.24 | x2 costi PF 1.12 | G1 no G2 no G3 PASS G6 falsificato qual=100%
+USDJPY  n_IS+OOS= 264 PF IS 0.96 / OOS 0.83 / HO 0.83 | win 48.9% Wilson[43-55] anni+ 7/18 | PF IS+OOS 0.89 | x2 costi PF 0.83 | G1 no G2 no G3 no G6 falsificato qual=100%
+EURGBP  n_IS+OOS= 159 PF IS 0.83 / OOS 1.16 / HO 1.20 | win 51.6% Wilson[44-59] anni+ 8/18 | PF IS+OOS 0.98 | x2 costi PF 0.94 | G1 no G2 no G3 no G6 falsificato qual=n/a
+EURCAD  n_IS+OOS= 176 PF IS 0.88 / OOS 0.87 / HO 0.60 | win 48.3% Wilson[41-56] anni+ 5/16 | PF IS+OOS 0.87 | x2 costi PF 0.77 | G1 no G2 no G3 no G6 falsificato qual=n/a
+AGGREGATO default: n_IS+OOS=830 PF IS+OOS 0.99 (IS 0.94, OOS 1.05, HO 0.87) win 51.3% ; tutti i periodi n=1013 PF 0.97
+
+=== IPOTESI L: niente ingressi alle ore server 9 e 10 ===
+GBPUSD  tutti i periodi: PF tutte 1.17 (n=275) senza 9-10 1.19 (n=211) solo 9-10 1.10 (n=64) -> C1 no
+GBPUSD  IS+OOS         : PF tutte 1.24 (n=231) senza 9-10 1.20 (n=178) solo 9-10 1.37 (n=53) -> C1 no
+          IS : tutte 1.02 senza 1.09 solo 9-10 0.79 (n 29)
+          OOS: tutte 1.64 senza 1.38 solo 9-10 2.91 (n 24)
+          HO : tutte 0.86 senza 1.12 solo 9-10 0.36 (n 11)
+USDJPY  tutti i periodi: PF tutte 0.88 (n=315) senza 9-10 0.88 (n=249) solo 9-10 0.91 (n=66) -> C1 no
+USDJPY  IS+OOS         : PF tutte 0.89 (n=264) senza 9-10 0.91 (n=212) solo 9-10 0.83 (n=52) -> C1 no
+          IS : tutte 0.96 senza 0.96 solo 9-10 0.94 (n 28)
+          OOS: tutte 0.83 senza 0.86 solo 9-10 0.70 (n 24)
+          HO : tutte 0.83 senza 0.70 solo 9-10 1.27 (n 14)
+EURGBP  tutti i periodi: PF tutte 1.03 (n=209) senza 9-10 0.86 (n=148) solo 9-10 1.62 (n=61) -> C1 no
+EURGBP  IS+OOS         : PF tutte 0.98 (n=159) senza 9-10 0.85 (n=111) solo 9-10 1.40 (n=48) -> C1 no
+          IS : tutte 0.83 senza 0.75 solo 9-10 1.16 (n 18)
+          OOS: tutte 1.16 senza 0.97 solo 9-10 1.58 (n 30)
+          HO : tutte 1.20 senza 0.92 solo 9-10 2.91 (n 13)
+EURCAD  tutti i periodi: PF tutte 0.82 (n=214) senza 9-10 0.75 (n=153) solo 9-10 1.02 (n=61) -> C1 no
+EURCAD  IS+OOS         : PF tutte 0.87 (n=176) senza 9-10 0.84 (n=127) solo 9-10 0.96 (n=49) -> C1 no
+          IS : tutte 0.88 senza 0.88 solo 9-10 0.88 (n 21)
+          OOS: tutte 0.87 senza 0.81 solo 9-10 1.03 (n 28)
+          HO : tutte 0.60 senza 0.41 solo 9-10 1.28 (n 12)
+C1 per mercato (tutti i periodi): {'GBPUSD': np.False_, 'USDJPY': np.False_, 'EURGBP': np.False_, 'EURCAD': np.False_} => mercati con C1: 0 su 4
+AGGREGATO tutti i periodi: PF tutte 0.968 (n=1013) senza 9-10 0.922 (n=761) solo 9-10 1.124 (n=252); miglioramento -0.046
+AGGREGATO IS+OOS: PF tutte 0.992 (n=830) senza 9-10 0.957 (n=628) solo 9-10 1.110 (n=202); miglioramento -0.035
+RANGO tutti i periodi: ore con >=8 op [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] (55 coppie); miglioramento reale -0.046; mediana casuale -0.003, p90 +0.032; rango 2.1% (coppie casuali uguali o migliori 97.9%)
+RANGO IS+OOS: ore con >=8 op [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] (55 coppie); miglioramento reale -0.035; mediana casuale -0.004, p90 +0.043; rango 18.7% (coppie casuali uguali o migliori 81.3%)
+
+Ore di ingresso, aggregato (n, PF):
+  ora  9: n= 129 PF 1.07 R medio +0.033
+  ora 10: n= 123 PF 1.19 R medio +0.083
+  ora 11: n=  76 PF 1.17 R medio +0.078
+  ora 12: n=  97 PF 0.72 R medio -0.161
+  ora 13: n=  65 PF 0.99 R medio -0.007
+  ora 14: n=  88 PF 0.99 R medio -0.007
+  ora 15: n= 106 PF 1.01 R medio +0.006
+  ora 16: n= 109 PF 1.17 R medio +0.076
+  ora 17: n=  69 PF 0.64 R medio -0.222
+  ora 18: n=  88 PF 0.68 R medio -0.192
+  ora 19: n=  63 PF 1.11 R medio +0.051
