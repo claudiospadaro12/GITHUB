@@ -51,7 +51,7 @@ for tag in ('B175','B20','B225','B25','B30','B40'):
         else: b_ok = x['pf']>=c['pf']+0.10 and x['net']>=0.90*c['net']
         b_ok = b_ok and x['dd']<=1.1*c['dd'] and x['wd']>=c['wd']-1e-9
         A&=a_ok; Bs&=b_ok
-        line.append('%s PF %.2f op %d net%% %.0f DD %.0f n/DD %.2f(c0 %.2f) wd %.2f %s%s'%(w,x['pf'],x['op'],100*x['net']/c['net'],x['dd'],nd,nd0,'A' if a_ok else '-','B' if b_ok else '-'))
+        line.append('%s PF %.2f op %d net%% %.0f DD %.0f n/DD %.2f(c0 %.2f) wd %.2f %s%s'%(w,x['pf'],x['op'],100*x['net']/c['net'],x['dd'],nd,nd0,x['wd'],'A' if a_ok else '-','B' if b_ok else '-'))
     print(' | '.join(line)); (passa_A if A else []).append(tag) if A else None; (passa_B if Bs else []).append(tag) if Bs else None
     # per anno
     y=anni(res[tag+'W1']['outs']+res[tag+'W2']['outs']); mig=0; det=[]
