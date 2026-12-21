@@ -83,9 +83,9 @@ def run(X):
         st=np.where(fail,2,np.where(win,1,st)); day=np.where(win|fail,d+1,day)
     return st,day,gu,worst
 res=[]
-for sk in (0,0.25,0.5,0.75,1,2):
+for sk in [float(v) for v in os.environ.get('XLIST','0,0.25,0.5,0.75,1,2').split(',')]:
     W=weekly(sk)
-    for K in (1.0,1.5):
+    for K in [float(v) for v in os.environ.get('KLIST','1.0,1.5').split(',')]:
         X=paths(W,K); st,day,gu,worst=run(X)
         # profitto 12 mesi (senza regole)
         y=X[:,:365].sum(1)

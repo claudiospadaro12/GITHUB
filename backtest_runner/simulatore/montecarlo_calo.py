@@ -89,11 +89,12 @@ def run(X):
         fail=act&((p<=-DAYL)|(bal<=B0-GT)); w=act&~fail&(bal>=B0+TGT)
         st=np.where(fail,2,np.where(w,1,st)); day=np.where(w|fail,d+1,day)
     return st,day,gu
+XL=[float(v) for v in os.environ.get('XLIST','0,0.55,1.0,2.0').split(',')]
 res=[]
 for mode in (WIN,):
     legs=build(mode)
     print('==',mode,[(l[0],len(l[1])) for l in legs],flush=True)
-    for x in (0,0.55,1.0,2.0):
+    for x in XL:
         W,per=weekly(legs,x); X=paths(W); st,day,gu=run(X); ok=st==1
         r=dict(modo=mode,x=x,passate=100*ok.mean(),fallite=100*(st==2).mean(),non_finite=100*(st==0).mean(),
                med_gg=float(np.median(day[ok])) if ok.any() else np.nan,guardian=100*gu.mean(),netto_tot=W.sum())
