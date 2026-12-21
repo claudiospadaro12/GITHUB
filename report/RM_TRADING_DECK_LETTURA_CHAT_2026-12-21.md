@@ -1,0 +1,16 @@
+# RM Trading Deck: lettura della chat del gruppo Pro (21/12/2026)
+
+Fonte: export WhatsApp `RM_Control_Deck___Pro_1.zip` (chat.txt, 25/11-21/12/2026; NON nel repo: contiene numeri di telefono di terzi). Dei video, delle presentazioni e dei PDF restano solo le righe «documento/video omesso»: **le funzioni vere del Trading Deck non sono descritte nel testo**, solo il contesto.
+
+## Cosa e
+- **RM Trading Deck** = un **Expert** (EA, file `RM_TradingDeck_BETA.ex5`) per **inserimento e gestione degli ordini**, il «position manager» votato dal gruppo (30/11). Si usa da solo o agganciato al Control Deck (indicatore a pulsanti): sullo slot **ORD** della barra si accende un pallino verde quando si aggancia. Va attivato Algo Trading sia in MT5 sia nell'EA (16/12).
+- **Due versioni:** una **Free** semplificata (**un solo ordine alla volta**, in beta, poi sul Market) e una **Pro** a pagamento, «super completa»: promessa, non ancora mostrata (19/12: «sono gia a buon punto della pro, domani o lunedi la nuova versione»). Il position manager del Pro e dichiarato componente a pagamento a parte, non incluso nel Control Deck (29/11). Prezzi: non indicati.
+- **Licenza per conto:** funziona solo su conti autorizzati; l'autore chiede **numero conto, broker, demo o reale** in privato e prepara un file protetto con i conti di tutti (12/12: «conto non valido» se non comunicato). Dal 07/12 funziona anche con BCM e «qualsiasi broker».
+- **Stato:** beta instabile all'inizio (blocchi della piattaforma su BCM il 07-09/12, con spazio che nasconde il pannello), versioni piu leggere il 08, 09, 10, 17/12 (bug grafico); l'autore parla di 26 versioni di sviluppo. Il Control Deck Pro e a 2.71 (17/12): gestione simboli per broker (US500 = SP500 ecc.), modello grafico pulito, scorciatoie a 1-2 tasti, box orario in pips/punti/dollari.
+- Dalle righe della chat non risulta: gestione della **size** (lotto da rischio), stop/TP/parziali/break-even/trailing, magic number, o limiti del Free oltre al singolo ordine. Questo e quello che hai detto tu («dashboard per inserire ordini e controllare le size»): e plausibile ma **non verificato** nel testo; va visto nella presentazione video (`swisstransfer`, link nella chat, scadenza non nota; non scaricati da me) o con il file beta.
+
+## Per noi (nessun consiglio di acquisto, decidi tu)
+- Per i conti **a mano** (Upcomers: solo manuale; FTMO a mano) e uno strumento da click: ma e un **Expert che apre e gestisce ordini**: per Upcomers vale la risposta scritta del supporto sul gestore TP/SL (generalmente ammesso, **non e una pre-approvazione**; ogni modifica conta nei 2.000 messaggi al giorno) e la T&C 5.2.5; l'EA che apre trade e **non coperto**. Chiedere per iscritto prima, come per il gestore.
+- Sui conti della flotta un Expert di terzi in piu e un altro programma sul VPS (RAM gia al limite, 5 terminali). Possibile interferenza con i magic degli EA (da leggere nella documentazione: ordini a magic 0 o proprio?).
+- Alternativa gia in casa: `ABTG_PosManager` (nostro, v1.00 non compilato da me) e il pannello `ABTG_LottoRischio` (calcola il lotto da rischio e SL punti/ATR, non apre ordini).
+- Da fare se vuoi provarlo: scrivere a Roberto i numeri dei conti (demo BCM 50503635, eventualmente reale, **non** i conti prop senza aver letto le regole), vedere la registrazione, controllare size/magic/messaggi per ordine.
