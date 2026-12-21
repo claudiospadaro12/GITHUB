@@ -415,28 +415,19 @@ S += [p('11. I regimi di mercato: perché ogni EA deve reggere rialzo, ribasso e
           '<b>GoldenArtu, ClauBigben e YenZoe operano su entrambi i lati</b>: nei test long e short sono positivi tutti e due (per GoldenArtu in ogni periodo).',
           'I set sul motore commerciale (Dow, Nasdaq, oro) piazzano ordini su entrambi i lati; la quota long/short varia da set a set.',
           '<b>Conseguenza di portafoglio:</b> con l\'oro in calo la protezione viene dalle gambe su altri mercati e dagli EA che lavorano anche short, non da più gambe long sull\'oro.']),
-      p('PF per regime: quello che abbiamo misurato (e quello che manca)', H2),
-      tab([
-          ['EA / set', 'Rialzo', 'Ribasso / calo', 'Laterale', 'Nota'],
-          ['GoldenEmily MEDIO (oro H1)', '2,01 (2020-26)', '1,44 (2013-15)', 'n/d', 'Con venerdì; a 1 minuto'],
-          ['EmilyXau (oro H1)', '2,67 (2020-26)', '1,66 (2013-15)', 'n/d', 'Con venerdì; a 1 minuto'],
-          ['LoryXau (oro H1)', '1,95 (2020-26)', '1,13 (2013-15)', 'n/d', 'Sotto il cancello 1,15: in osservazione'],
-          ['Sei set oro nostri (famiglia 2020-25)', '7/7 anni positivi', 'positivi anche 2013 e 2015', 'positivi nel 2018 e 2022', 'Test su 7 anni; PF per anno nei report'],
-          ['GoldichiClau (oro H1, long)', '1,24-1,33 (2019-24)', '1,00 (2012-14) e 0,93 (2015-18)', 'incluso nei blocchi', 'Debole quando l\'oro non sale'],
-          ['NasLory (Nasdaq)', '1,77 (2020-21); 1,56 (2024-26)', '1,64 (2022); 0,78 (2013-15)', '1,27 (2018)', 'Set in punti non scalato al prezzo nel 2013-15'],
-          ['YenZoe (USDJPY D1, famiglia)', '2,13 (2020-26)', '1,37 (2005-12)', '1,73 (2013-19)', 'Blocchi di anni, non regimi per anno'],
-          ['GoldenZoe (oro H4)', '2,02 (HO 2023-26)', 'n/d per anno', 'n/d per anno', '3 anni negativi su 12 nel simulatore'],
-          ['GoldenArtu (oro)', '2,39 (HO 2023-26)', 'n/d per anno', 'n/d per anno', '20 anni su 23 positivi'],
-          ['ClauBigben (GBPUSD H4)', '1,40 (HO)', 'n/d', 'n/d', 'Valori per anno da estrarre'],
-          ['DowCla / ScalpTommy (Dow)', '2,76 (2020-26); 1,46 (2024-26)', 'n/d (Dow BCM solo dal 2024; importato dal 2020)', 'n/d', 'Il 2021 è un anno negativo'],
-          ['Tesla (JackTsla, KiraTsla, ArtùTsla)', '1,33-1,46 (2024-26)', '2022 positivo in quasi tutti i set', '1,25-1,76 (2021-23)', 'Con spread reale; 1 minuto'],
-      ], [43, 31, 38, 28, 40]), Spacer(1, 2 * mm),
-      p('«n/d» = non misurato con questa suddivisione: non lo stimo e non lo riempio. Le colonne non sono uniformi perché i test sono stati fatti in momenti diversi e su finestre diverse.', ParagraphStyle('s2', parent=B, fontSize=8, textColor=GREY)),
-      box('Cosa devo fare: allineare i test.',
-          'Oggi i PF della classifica vengono da finestre diverse (2013-15, 2020-26, 2024-26, tick 2025-26), quindi non sono pienamente confrontabili. '
-          'Il piano è una <b>batteria standard uguale per tutti gli EA</b>: per ogni EA e per ogni anno di regime del suo mercato lo stesso feed, lo stesso modello (1 minuto per la storia lunga, tick per il 2025-26) '
-          'e gli stessi costi; gli anni di rialzo, ribasso e laterale vengono fissati <b>prima</b> per ciascun mercato (con un criterio scritto: per esempio rendimento dell\'anno oltre o sotto una soglia), '
-          'poi si compila una tabella unica con PF e drawdown per regime. Sarà la tabella con cui si confrontano davvero gli EA.'),
+      p('Tabella unica: PF per regime (stessa regola di classificazione per tutti)', H2),
+      p('Per ogni EA il PF è calcolato negli anni classificati con la stessa regola (rendimento annuo del <b>suo</b> mercato: rialzo ≥ +10%, ribasso ≤ −10%, laterale in mezzo); tra parentesi le operazioni. '
+        'Gli EA «nostro» sono repliche sull\'oro 2004-26 con swap e costi riallineati; gli altri sono set su motore commerciale provati nello stesso simulatore a 1 minuto, finestre 2013-15 e 2020-26 per l\'oro (altre finestre per gli altri mercati). '
+        'Ultima colonna: ribasso e laterale entrambi ≥ 1,10 con almeno 30 operazioni; «n/g» = regime non coperto dai dati.'),
+      tab([['EA', 'Mercato', 'Rialzo PF (n)', 'Ribasso PF (n)', 'Laterale PF (n)', 'Anni ostili ≥ 1,10'], ['ArtuGolden', 'Oro', '2,29 (160)', '2,30 (91)', '1,33 (141)', 'sì'], ['ClauOro', 'Oro', '1,29 (291)', '2,01 (151)', '1,21 (239)', 'sì'], ['EmilyXau', 'Oro', '1,93 (509)', '1,66 (317)', '2,37 (475)', 'sì'], ['GinoLeoPro', 'Oro', '2,23 (195)', '1,78 (109)', '1,57 (177)', 'sì'], ['GinoLeoRush', 'Oro', '1,71 (250)', '1,68 (128)', '1,81 (231)', 'sì'], ['GoldHarbor', 'Oro', '1,97 (194)', '1,75 (112)', '1,64 (178)', 'sì'], ['GoldenArtu (nostro)', 'Oro', '1,96 (175)', '2,18 (31)', '1,83 (123)', 'sì'], ['GoldenCla', 'Oro', '2,81 (355)', '2,07 (188)', '1,73 (293)', 'sì'], ['GoldenEmily', 'Oro', '1,91 (396)', '1,45 (213)', '1,69 (342)', 'sì'], ['GoldenLory', 'Oro', '1,76 (358)', '1,46 (193)', '1,64 (293)', 'sì'], ['GoldenMax', 'Oro', '2,30 (475)', '2,24 (235)', '4,99 (398)', 'sì'], ['GoldenNiky', 'Oro', '2,16 (354)', '1,53 (178)', '1,34 (279)', 'sì'], ['GoldenTommy', 'Oro', '1,92 (221)', '2,12 (118)', '1,76 (186)', 'sì'], ['LoryXau', 'Oro', '2,03 (488)', '1,23 (237)', '1,38 (390)', 'sì'], ['MaxGold', 'Oro', '1,55 (548)', '1,22 (260)', '1,53 (426)', 'sì'], ['StefyGold', 'Oro', '1,34 (506)', '1,39 (276)', '1,60 (405)', 'sì'], ['ZoeGoldie', 'Oro', '2,73 (178)', '1,78 (106)', '1,21 (163)', 'sì'], ['GoldReap05', 'Oro', '1,80 (526)', '1,03 (263)', '1,70 (420)', 'NO'], ['GoldenZoe V2 (nostro)', 'Oro', '1,70 (325)', '1,35 (26)', '0,84 (144)', 'NO'], ['GoldichiClau v3.10 (nostro)', 'Oro', '1,35 (1155)', '1,00 (155)', '1,11 (614)', 'NO'], ['KiraTsla', 'Tesla', '1,40 (227)', '0,82 (39)', 'n/d', 'NO'], ['NasLory', 'Nasdaq', '1,24 (497)', '1,64 (91)', '1,00 (194)', 'NO'], ['ArtuTsla', 'Tesla', '1,49 (316)', '1,23 (67)', 'n/d', 'n/g'], ['DowCla', 'Dow', '3,48 (173)', 'n/d', '1,82 (72)', 'n/g'], ['JackTsla', 'Tesla', '1,73 (158)', '1,49 (48)', 'n/d', 'n/g'], ['ScalpTommy', 'Dow', '1,20 (639)', 'n/d', '1,68 (303)', 'n/g'], ['YenZoe', 'USDJPY', '2,29 (96)', 'n/d', '1,73 (147)', 'n/g'], ['ZoeNikkey', 'Nikkei', '0,83 (91)', 'n/d', 'n/d', 'n/g']], [38, 18, 30, 30, 30, 24]), Spacer(1, 2 * mm),
+      p('Letture: (1) <b>GoldenArtu è l\'unico EA nostro da zero che regge tutti i regimi</b>; GoldenZoe vive del rialzo (laterale 0,84) e GoldichiClau è al limite (ostili 1,09). '
+        '(2) Quasi tutti i set sull\'oro reggono i regimi ostili, ma sono tutti sullo stesso mercato: la diversificazione viene dagli altri mercati. '
+        '(3) Dove un regime non esiste nei dati del mercato (ribasso del Dow, del Nikkei, dello USDJPY dal 2013) la cella è n/g: non è stimata. '
+        '(4) KiraTsla cade nel ribasso 2022 (0,82), NasLory è piatto nel laterale (1,00). I PF non sono drawdown: il drawdown per regime resta da compilare.', ParagraphStyle('s2', parent=B, fontSize=8, textColor=GREY)),
+      box('Limiti della tabella.',
+          'Finestre non identiche tra mercati; spread dei test a tick e a 1 minuto diversi; slippage reale non incluso (sull\'oro intraday lo slippage misurato in ingresso è dello stesso ordine del guadagno medio di alcuni set); '
+          'molti set sono stati scelti o costruiti su periodi in parte coincidenti con le finestre di prova; una sola finestra per regime nella maggior parte dei casi. '
+          'Il confronto è onesto fra righe dello stesso mercato, meno fra mercati diversi.'),
       PageBreak()]
 
 # ---------------------------------------------------------------- 9
