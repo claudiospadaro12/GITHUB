@@ -35,6 +35,7 @@ Unisce: set oro nostri (round R25/R37/R58/R38/R20, finestre 2013-15 e 2020-26, 1
 | DowCla | US30F_T | 3.48 (173) | n/d | 1.82 (72) | n/g |
 | JackTsla | TSLAD_T | 1.73 (158) | 1.49 (48) | 0.81 (46) | NO (sotto 1,10) |
 | ScalpTommy | US30F_T | 1.20 (639) | n/d | 1.68 (303) | n/g |
+| ClauBigben | GBPUSD | 1.31 (39) | 1.46 (66) | 1.32 (244) | si |
 | ZoeNikkey | 225JPY | 0.83 (91) | 2.46 (88) | 2.62 (64) | n/g |
 
 ## Letture e limiti
