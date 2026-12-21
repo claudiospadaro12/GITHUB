@@ -1,0 +1,33 @@
+barre M1 3289550 2017-07-03 01:05:00 2026-11-18 23:49:00
+M3 1099596 barre, pronti 11 s
+# MIDA V5 collega M3 - oro FTMO M1 2017.07-2026.11, orologio UTC, costo 0,35 $/oncia a giro
+
+## sign3: segnali 2133 scartati stop 835
+  IS 2017.07-22: NETTO {'n': 651, 'pf': np.float64(0.773), 'sumR': np.float64(-83.3), 'win': np.float64(49.8), 'yp': '1/6'} | LORDO PF 1.039 | x2 PF 0.57 | costo0,20 PF 0.878
+  OOS 2023-24: NETTO {'n': 283, 'pf': np.float64(0.538), 'sumR': np.float64(-81.4), 'win': np.float64(44.5), 'yp': '0/2'} | LORDO PF 0.737 | x2 PF 0.388 | costo0,20 PF 0.617
+  HO 2025-26: NETTO {'n': 72, 'pf': np.float64(1.076), 'sumR': np.float64(2.6), 'win': np.float64(58.3), 'yp': '2/2'} | LORDO PF 1.396 | x2 PF 0.825 | costo0,20 PF 1.203
+  REPLICA finestra collega 2026-02-11..2026-12-17: NETTO {'n': 13, 'pf': np.float64(1.181), 'sumR': np.float64(0.9), 'win': np.float64(69.2), 'yp': '1/1'} | LORDO {'n': 13, 'pf': np.float64(1.657), 'sumR': np.float64(2.6), 'win': np.float64(69.2), 'yp': '1/1'}
+  tutto: {'n': 1006, 'pf': np.float64(0.72), 'sumR': np.float64(-162.2), 'win': np.float64(48.9), 'yp': '3/10'}  costo/R mediano 0.129
+  per anno PF: 2017:1.05(65) 2018:0.76(148) 2019:0.737(150) 2020:0.84(70) 2021:0.548(86) 2022:0.826(132) 2023:0.526(144) 2024:0.55(139) 2025:1.046(58) 2026:1.257(14)
+
+## m1m5m15: segnali 1681 scartati stop 735
+  IS 2017.07-22: NETTO {'n': 463, 'pf': np.float64(0.698), 'sumR': np.float64(-83.3), 'win': np.float64(47.7), 'yp': '1/6'} | LORDO PF 0.937 | x2 PF 0.515 | costo0,20 PF 0.792
+  OOS 2023-24: NETTO {'n': 192, 'pf': np.float64(0.756), 'sumR': np.float64(-26.9), 'win': np.float64(48.4), 'yp': '1/2'} | LORDO PF 1.02 | x2 PF 0.556 | costo0,20 PF 0.86
+  HO 2025-26: NETTO {'n': 54, 'pf': np.float64(0.948), 'sumR': np.float64(-1.4), 'win': np.float64(51.9), 'yp': '1/2'} | LORDO PF 1.231 | x2 PF 0.731 | costo0,20 PF 1.06
+  REPLICA finestra collega 2026-02-11..2026-12-17: NETTO {'n': 5, 'pf': np.float64(53.516), 'sumR': np.float64(4.8), 'win': np.float64(80.0), 'yp': '1/1'} | LORDO {'n': 5, 'pf': 9.99, 'sumR': np.float64(5.3), 'win': np.float64(100.0), 'yp': '1/1'}
+  tutto: {'n': 709, 'pf': np.float64(0.73), 'sumR': np.float64(-111.7), 'win': np.float64(48.2), 'yp': '3/10'}  costo/R mediano 0.126
+  per anno PF: 2017:0.541(36) 2018:0.74(114) 2019:0.503(107) 2020:0.661(51) 2021:0.677(66) 2022:1.054(89) 2023:1.155(100) 2024:0.481(92) 2025:0.774(49) 2026:53.516(5)
+
+## none: segnali 6632 scartati stop 2587
+  IS 2017.07-22: NETTO {'n': 1783, 'pf': np.float64(0.731), 'sumR': np.float64(-277.2), 'win': np.float64(48.5), 'yp': '0/6'} | LORDO PF 1.016 | x2 PF 0.523 | costo0,20 PF 0.842
+  OOS 2023-24: NETTO {'n': 754, 'pf': np.float64(0.696), 'sumR': np.float64(-135.6), 'win': np.float64(46.4), 'yp': '0/2'} | LORDO PF 0.957 | x2 PF 0.504 | costo0,20 PF 0.798
+  HO 2025-26: NETTO {'n': 242, 'pf': np.float64(0.804), 'sumR': np.float64(-25.3), 'win': np.float64(49.2), 'yp': '0/2'} | LORDO PF 1.081 | x2 PF 0.595 | costo0,20 PF 0.913
+  REPLICA finestra collega 2026-02-11..2026-12-17: NETTO {'n': 52, 'pf': np.float64(0.851), 'sumR': np.float64(-3.6), 'win': np.float64(48.1), 'yp': '0/1'} | LORDO {'n': 52, 'pf': np.float64(1.147), 'sumR': np.float64(3.1), 'win': np.float64(59.6), 'yp': '1/1'}
+  tutto: {'n': 2779, 'pf': np.float64(0.727), 'sumR': np.float64(-438.1), 'win': np.float64(48.0), 'yp': '0/10'}  costo/R mediano 0.136
+  per anno PF: 2017:0.693(182) 2018:0.715(393) 2019:0.679(384) 2020:0.715(216) 2021:0.734(266) 2022:0.839(342) 2023:0.741(407) 2024:0.648(347) 2025:0.776(183) 2026:0.911(59)
+
+## Controllo ingressi casuali (pool 29632 barre con stesso stato, senza flip)
+  IS 2017.07-22: PF reale 0.773 casuale mediana 0.637 p95 0.641 rango 100 (2 estrazioni)
+  OOS 2023-24: PF reale 0.538 casuale mediana 0.701 p95 0.760 rango 3 (31 estrazioni)
+
+tempo 14 s
