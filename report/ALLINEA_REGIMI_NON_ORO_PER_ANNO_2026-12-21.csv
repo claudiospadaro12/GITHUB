@@ -1,0 +1,62 @@
+ea;mercato;regime;anno;rend_mercato;n;pf
+ArtuTsla;TSLAD_T;rialzo;2021;49.17;64;1.44
+ArtuTsla;TSLAD_T;rialzo;2023;109.84;75;1.70
+ArtuTsla;TSLAD_T;rialzo;2024;66.78;103;1.71
+ArtuTsla;TSLAD_T;rialzo;2025;16.43;74;1.21
+ArtuTsla;TSLAD_T;ribasso;2022;-67.81;67;1.23
+DowCla;US30F_T;laterale;2020;7.08;23;1.92
+DowCla;US30F_T;laterale;2022;-9.02;49;1.69
+DowCla;US30F_T;rialzo;2021;18.87;28;0.87
+DowCla;US30F_T;rialzo;2023;13.09;48;4.39
+DowCla;US30F_T;rialzo;2024;12.74;44;5.62
+DowCla;US30F_T;rialzo;2025;12.74;53;10.13
+JackTsla;TSLAD_T;rialzo;2021;49.17;35;2.78
+JackTsla;TSLAD_T;rialzo;2023;109.84;39;1.97
+JackTsla;TSLAD_T;rialzo;2024;66.78;39;1.29
+JackTsla;TSLAD_T;rialzo;2025;16.43;45;1.50
+JackTsla;TSLAD_T;ribasso;2022;-67.81;48;1.49
+KiraTsla;TSLAD_T;rialzo;2021;49.17;51;1.55
+KiraTsla;TSLAD_T;rialzo;2023;109.84;43;1.46
+KiraTsla;TSLAD_T;rialzo;2024;66.78;74;1.26
+KiraTsla;TSLAD_T;rialzo;2025;16.43;59;1.43
+KiraTsla;TSLAD_T;ribasso;2022;-67.81;39;0.82
+MaxBotOro v2;XAUUSD;laterale;2018;-2.26;299;1.15
+MaxBotOro v2;XAUUSD;rialzo;2020;24.56;243;2.14
+MaxBotOro v2;XAUUSD;rialzo;2025;64.47;232;2.05
+MaxBotOro v2;XAUUSD;ribasso;2013;-27.88;287;2.59
+NasLory;NASUSD_F_T;laterale;2015;8.29;104;0.83
+NasLory;NASUSD_F_T;laterale;2018;-0.67;90;1.27
+NasLory;NASUSD_F_T;rialzo;2013;34.81;112;0.65
+NasLory;NASUSD_F_T;rialzo;2014;17.84;107;0.92
+NasLory;NASUSD_F_T;rialzo;2020;47.24;91;2.38
+NasLory;NASUSD_F_T;rialzo;2021;26.71;98;1.31
+NasLory;NASUSD_F_T;rialzo;2025;19.83;89;1.77
+NasLory;NASUSD_F_T;ribasso;2022;-33.03;91;1.64
+Phantom v2;XAUUSD;laterale;2018;-2.26;881;1.32
+Phantom v2;XAUUSD;rialzo;2020;24.56;764;1.76
+Phantom v2;XAUUSD;rialzo;2025;64.47;690;3.04
+Phantom v2;XAUUSD;ribasso;2013;-27.88;818;1.53
+Reaper v1 (Wim);XAUUSD;laterale;2018;-2.26;542;1.39
+Reaper v1 (Wim);XAUUSD;rialzo;2020;24.56;458;1.65
+Reaper v1 (Wim);XAUUSD;rialzo;2025;64.47;491;2.83
+Reaper v1 (Wim);XAUUSD;ribasso;2013;-27.88;491;1.59
+ScalpTommy;US30F_T;laterale;2020;7.08;138;2.15
+ScalpTommy;US30F_T;laterale;2022;-9.02;165;1.35
+ScalpTommy;US30F_T;rialzo;2021;18.87;160;1.17
+ScalpTommy;US30F_T;rialzo;2023;13.09;169;0.91
+ScalpTommy;US30F_T;rialzo;2024;12.74;160;1.16
+ScalpTommy;US30F_T;rialzo;2025;12.74;150;1.62
+YenZoe;USDJPY;laterale;2015;-0.16;16;1.13
+YenZoe;USDJPY;laterale;2016;-2.81;21;1.98
+YenZoe;USDJPY;laterale;2017;-3.5;18;0.68
+YenZoe;USDJPY;laterale;2018;-2.58;21;1.55
+YenZoe;USDJPY;laterale;2019;-0.7;17;1.00
+YenZoe;USDJPY;laterale;2020;-5.02;14;2.89
+YenZoe;USDJPY;laterale;2023;7.69;18;4.21
+YenZoe;USDJPY;laterale;2025;-0.34;22;1.94
+YenZoe;USDJPY;rialzo;2013;21.46;16;9.24
+YenZoe;USDJPY;rialzo;2014;13.87;15;4.05
+YenZoe;USDJPY;rialzo;2021;11.6;25;2.10
+YenZoe;USDJPY;rialzo;2022;13.95;19;2.01
+YenZoe;USDJPY;rialzo;2024;11.62;21;0.71
+ZoeNikkey;225JPY;rialzo;2025;27.89;91;0.83

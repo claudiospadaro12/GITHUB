@@ -1,0 +1,26 @@
+ea;mercato;regime;anni;n;pf;coperta
+ArtuTsla;TSLAD_T;rialzo;2021,2023,2024,2025;316;1.49;si
+ArtuTsla;TSLAD_T;ribasso;2022;67;1.23;si
+DowCla;US30F_T;laterale;2020,2022;72;1.82;si
+DowCla;US30F_T;rialzo;2021,2023,2024,2025;173;3.48;si
+JackTsla;TSLAD_T;rialzo;2021,2023,2024,2025;158;1.73;si
+JackTsla;TSLAD_T;ribasso;2022;48;1.49;si
+KiraTsla;TSLAD_T;rialzo;2021,2023,2024,2025;227;1.40;si
+KiraTsla;TSLAD_T;ribasso;2022;39;0.82;si
+MaxBotOro v2;XAUUSD;laterale;2018;299;1.15;si
+MaxBotOro v2;XAUUSD;rialzo;2020,2025;475;2.10;si
+MaxBotOro v2;XAUUSD;ribasso;2013;287;2.59;si
+NasLory;NASUSD_F_T;laterale;2015,2018;194;1.00;si
+NasLory;NASUSD_F_T;rialzo;2013,2014,2020,2021,2025;497;1.24;si
+NasLory;NASUSD_F_T;ribasso;2022;91;1.64;si
+Phantom v2;XAUUSD;laterale;2018;881;1.32;si
+Phantom v2;XAUUSD;rialzo;2020,2025;1454;2.25;si
+Phantom v2;XAUUSD;ribasso;2013;818;1.53;si
+Reaper v1 (Wim);XAUUSD;laterale;2018;542;1.39;si
+Reaper v1 (Wim);XAUUSD;rialzo;2020,2025;949;2.14;si
+Reaper v1 (Wim);XAUUSD;ribasso;2013;491;1.59;si
+ScalpTommy;US30F_T;laterale;2020,2022;303;1.68;si
+ScalpTommy;US30F_T;rialzo;2021,2023,2024,2025;639;1.20;si
+YenZoe;USDJPY;laterale;2015,2016,2017,2018,2019,2020,2023,2025;147;1.73;si
+YenZoe;USDJPY;rialzo;2013,2014,2021,2022,2024;96;2.29;si
+ZoeNikkey;225JPY;rialzo;2025;91;0.83;si
