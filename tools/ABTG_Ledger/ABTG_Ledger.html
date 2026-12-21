@@ -69,7 +69,8 @@ function build(){
  for(const k in by){const a=by[k];a.sort((x,y)=>x.t-y.t);const out=a.filter(d=>d.entry===1||d.entry===2||d.entry===3);if(!out.length)continue;
   const inn=a.find(d=>d.entry===0)||a[0];const net=a.reduce((s,d)=>s+d.pr+d.com+d.swap,0);
   const cost=a.reduce((s,d)=>s+d.com+d.swap,0);const tc=out[out.length-1].t;
-  S.trades.push({pos:k,sym:inn.sym||out[0].sym,magic:inn.magic,t:tc,topen:inn.t,net,cost,vol:inn.vol,cm:inn.cm});}
+  const mx=(inn.magic!==0&&out.some(d=>d.magic===0))?1:0;
+  S.trades.push({pos:k,sym:inn.sym||out[0].sym,magic:inn.magic,t:tc,topen:inn.t,net,cost,vol:inn.vol,cm:inn.cm,mx});}
  S.trades.sort((a,b)=>a.t-b.t);
  S.dep=dep;
  const b=$('base');if(!b.value)b.value=Math.round(dep>0?dep:S.acc.bal);
@@ -85,11 +86,11 @@ function range(){const now=S.acc.t,t0=todayStart(),d=new Date(S.acc.t*1000);cons
   case 'custom':{const a=$('d1').value?Date.parse($('d1').value+'T00:00:00Z')/1000:0,b=$('d2').value?Date.parse($('d2').value+'T23:59:59Z')/1000:now+1;return[a,b];}
   default:return[0,now+1];}}
 function stats(arr){
- const n=arr.length;if(!n)return{n:0,net:0,pf:NaN,win:NaN,exp:NaN,dd:0,ddp:0,rec:NaN,worst:0,cost:0,days:{}};
- let gp=0,gl=0,w=0,cum=0,pk=0,dd=0,cost=0;const days={};
- arr.slice().sort((a,b)=>a.t-b.t).forEach(t=>{if(t.net>0){gp+=t.net;w++}else gl+=-t.net;cum+=t.net;cost+=t.cost;if(cum>pk)pk=cum;if(pk-cum>dd)dd=pk-cum;const dk=Math.floor(t.t/86400);days[dk]=(days[dk]||0)+t.net;});
+ const n=arr.length;if(!n)return{n:0,net:0,pf:NaN,win:NaN,exp:NaN,dd:0,ddp:0,rec:NaN,worst:0,cost:0,days:{},mx:0};
+ let gp=0,gl=0,w=0,cum=0,pk=0,dd=0,cost=0,mxn=0;const days={};
+ arr.slice().sort((a,b)=>a.t-b.t).forEach(t=>{if(t.net>0){gp+=t.net;w++}else gl+=-t.net;cum+=t.net;cost+=t.cost;mxn+=t.mx||0;if(cum>pk)pk=cum;if(pk-cum>dd)dd=pk-cum;const dk=Math.floor(t.t/86400);days[dk]=(days[dk]||0)+t.net;});
  const base=+$('base').value||1;let worst=0;for(const k in days)if(days[k]<worst)worst=days[k];
- return{n,net:cum,pf:gl>0?gp/gl:(gp>0?Infinity:NaN),win:w/n*100,exp:cum/n,dd,ddp:dd/(base+pk)*100,rec:dd>0?cum/dd:NaN,worst,cost,days};}
+ return{n,net:cum,pf:gl>0?gp/gl:(gp>0?Infinity:NaN),win:w/n*100,exp:cum/n,dd,ddp:dd/(base+pk)*100,rec:dd>0?cum/dd:NaN,worst,cost,days,mx:mxn};}
 function tagOf(s){if(s.n<30)return s.net<0&&s.n>=5?['in perdita','b']:['pochi dati','w'];if(s.net<0)return['in perdita','b'];if(s.pf>=1.2)return['ok','g'];return['debole','w'];}
 function groups(tr){const m={};for(const t of tr){const nm=nameOf(t.magic);const k=S.grp==='ea'?nm.ea:S.grp==='mg'?nm.mg:(t.sym||'?');(m[k]=m[k]||[]).push(t);}return m;}
 function openBy(k){let s=0,c=0;for(const p of S.open){const nm=nameOf(p.magic);const kk=S.grp==='ea'?nm.ea:S.grp==='mg'?nm.mg:p.sym;if(kk===k){s+=p.pr+p.swap;c++;}}return{s,c};}
@@ -114,15 +115,15 @@ function render(){
   ['Equity vs base',fmt(S.acc.eq),(eqp>=0?'+':'')+fmt(eqp)+'% - distanza dal -'+fmt(+$('tot').value||10,1)+'%: '+fmt(S.acc.eq-base*(1-(+$('tot').value||10)/100)),eqp<0?'neg':'pos'],
   ['Costi (commissioni + swap)',fmt(tot.cost),'gia dentro il netto di ogni operazione','neg']];
  $('cards').innerHTML=cards.map(c=>'<div class="card"><div class="t">'+c[0]+'</div><div class="v '+c[3]+'">'+c[1]+'</div><div class="s">'+c[2]+'</div></div>').join('');
- const g=groups(tr);ROWS=Object.keys(g).map(k=>{const s=stats(g[k]);const o=openBy(k);return{k,s,o,share:tot.net?s.net/tot.net*100:NaN,tag:tagOf(s)};});
+ const g=groups(tr);ROWS=Object.keys(g).map(k=>{const s=stats(g[k]);const o=openBy(k);return{k,s,o,share:tot.net?s.net/Math.abs(tot.net)*100:NaN,tag:tagOf(s)};});
  // anche i gruppi con sole posizioni aperte
- const heads=[['k','EA / strategia'],['tag',''],['n','Chiuse'],['win','Win %'],['real','Realizzato'],['open','Aperto'],['pf','PF'],['exp','Atteso'],['dd','Max DD'],['rec','Recov.'],['worst','Peggior giorno'],['share','% del netto']];
- const key=r=>({k:r.k,n:r.s.n,win:r.s.win,real:r.s.net,open:r.o.s,pf:r.s.pf,exp:r.s.exp,dd:r.s.dd,rec:r.s.rec,worst:r.s.worst,share:r.share,tag:r.tag[0]})[S.sort];
+ const heads=[['k','EA / strategia'],['tag',''],['n','Chiuse'],['win','Win %'],['real','Realizzato'],['open','Aperto'],['pf','PF'],['exp','Atteso'],['dd','Max DD'],['rec','Recov.'],['worst','Peggior giorno'],['mx','Usc. a mano'],['share','% del |netto|']];
+ const key=r=>({k:r.k,n:r.s.n,win:r.s.win,real:r.s.net,open:r.o.s,pf:r.s.pf,exp:r.s.exp,dd:r.s.dd,rec:r.s.rec,worst:r.s.worst,mx:r.s.mx,share:r.share,tag:r.tag[0]})[S.sort];
  ROWS.sort((x,y)=>{const a=key(x),b=key(y);if(typeof a==='string')return S.dir*(a<b?-1:a>b?1:0);return S.dir*((isFinite(a)?a:-1e18)-(isFinite(b)?b:-1e18));});
  $('tbl').tHead.innerHTML='<tr><th></th>'+heads.map(h=>'<th data-s="'+h[0]+'" class="'+(S.sort===h[0]?'s':'')+'">'+h[1]+'</th>').join('')+'</tr>';
- const rowH=r=>'<tr><td><input type="checkbox" data-k="'+r.k.replace(/"/g,'')+'" '+(S.sel.has(r.k)?'checked':'')+'></td><td>'+r.k+'</td><td><span class="tag '+r.tag[1]+'">'+r.tag[0]+'</span></td><td>'+r.s.n+'</td><td>'+fmt(r.s.win,0)+'</td><td class="'+cls(r.s.net)+'">'+fmt(r.s.net)+'</td><td class="'+cls(r.o.s)+'">'+(r.o.c?fmt(r.o.s):'-')+'</td><td>'+(isFinite(r.s.pf)?fmt(r.s.pf):'-')+'</td><td class="'+cls(r.s.exp)+'">'+fmt(r.s.exp)+'</td><td class="neg">'+fmt(r.s.dd)+'</td><td>'+(isFinite(r.s.rec)?fmt(r.s.rec):'-')+'</td><td class="'+cls(r.s.worst)+'">'+fmt(r.s.worst)+'</td><td>'+(isFinite(r.share)?fmt(r.share,0)+'%':'-')+'</td></tr>';
- $('tbl').tBodies[0].innerHTML='<tr class="tot"><td></td><td>TOTALE</td><td></td><td>'+tot.n+'</td><td>'+fmt(tot.win,0)+'</td><td class="'+cls(tot.net)+'">'+fmt(tot.net)+'</td><td class="'+cls(op)+'">'+fmt(op)+'</td><td>'+(isFinite(tot.pf)?fmt(tot.pf):'-')+'</td><td>'+fmt(tot.exp)+'</td><td class="neg">'+fmt(tot.dd)+'</td><td>'+(isFinite(tot.rec)?fmt(tot.rec):'-')+'</td><td class="'+cls(tot.worst)+'">'+fmt(tot.worst)+'</td><td>100%</td></tr>'+ROWS.map(rowH).join('');
- $('note').innerHTML='Etichette: <b>pochi dati</b> = meno di 30 chiuse (il PF non e affidabile); <b>in perdita</b> = netto negativo; <b>debole</b> = PF sotto 1,2; <b>ok</b> = almeno 30 chiuse e PF >= 1,2 (NON e una promozione: i cancelli veri sono quelli dei test). Il netto di ogni operazione = profitto + commissione + swap; il drawdown e sulle sole operazioni chiuse nel periodo (non sul flottante). "Oggi" usa il giorno del server al momento della lettura.';
+ const rowH=r=>'<tr><td><input type="checkbox" data-k="'+r.k.replace(/"/g,'')+'" '+(S.sel.has(r.k)?'checked':'')+'></td><td>'+r.k+'</td><td><span class="tag '+r.tag[1]+'">'+r.tag[0]+'</span></td><td>'+r.s.n+'</td><td>'+fmt(r.s.win,0)+'</td><td class="'+cls(r.s.net)+'">'+fmt(r.s.net)+'</td><td class="'+cls(r.o.s)+'">'+(r.o.c?fmt(r.o.s):'-')+'</td><td>'+(isFinite(r.s.pf)?fmt(r.s.pf):'-')+'</td><td class="'+cls(r.s.exp)+'">'+fmt(r.s.exp)+'</td><td class="neg">'+fmt(r.s.dd)+'</td><td>'+(isFinite(r.s.rec)?fmt(r.s.rec):'-')+'</td><td class="'+cls(r.s.worst)+'">'+fmt(r.s.worst)+'</td><td>'+(r.s.mx||'-')+'</td><td>'+(isFinite(r.share)?fmt(r.share,0)+'%':'-')+'</td></tr>';
+ $('tbl').tBodies[0].innerHTML='<tr class="tot"><td></td><td>TOTALE</td><td></td><td>'+tot.n+'</td><td>'+fmt(tot.win,0)+'</td><td class="'+cls(tot.net)+'">'+fmt(tot.net)+'</td><td class="'+cls(op)+'">'+fmt(op)+'</td><td>'+(isFinite(tot.pf)?fmt(tot.pf):'-')+'</td><td>'+fmt(tot.exp)+'</td><td class="neg">'+fmt(tot.dd)+'</td><td>'+(isFinite(tot.rec)?fmt(tot.rec):'-')+'</td><td class="'+cls(tot.worst)+'">'+fmt(tot.worst)+'</td><td>'+(tot.mx||'-')+'</td><td>'+(tot.net<0?'-100%':'100%')+'</td></tr>'+ROWS.map(rowH).join('');
+ $('note').innerHTML='Etichette: <b>pochi dati</b> = meno di 30 chiuse (il PF non e affidabile); <b>in perdita</b> = netto negativo; <b>debole</b> = PF sotto 1,2; <b>ok</b> = almeno 30 chiuse e PF >= 1,2 (NON e una promozione: i cancelli veri sono quelli dei test). Il netto di ogni operazione = profitto + commissione + swap; il drawdown e sulle sole operazioni chiuse nel periodo (non sul flottante). "Usc. a mano" = operazioni aperte da un EA ma chiuse con magic 0 (a mano). La quota e rispetto al valore assoluto del netto totale. "Oggi" usa il giorno del server al momento della lettura.';
  chart(tr);if(!$('corrbox').classList.contains('hide'))corr(tr);
 }
 function chart(tr){
