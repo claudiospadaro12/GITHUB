@@ -1,0 +1,29 @@
+   validita: ingresso dentro la barra M1 (+-tolleranza): 434/613 = 70.8%
+   validita: ingresso dentro la barra M1 (+-tolleranza): 117/117 = 100.0%
+   validita: ingresso dentro la barra M1 (+-tolleranza): 272/272 = 100.0%
+   validita: ingresso dentro la barra M1 (+-tolleranza): 245/245 = 100.0%
+   validita: ingresso dentro la barra M1 (+-tolleranza): 451/451 = 100.0%
+Emily    netto 48664  cs 89.4086  fadv min -1983
+YenZoe   netto 18786  cs 634.1808  fadv min -1533
+DowCla   netto 22771  cs 0.9121  fadv min -2170
+Jack     netto 24525  cs 0.9035  fadv min -1158
+Artu     netto 22585  cs 0.9130  fadv min -745
+Emily                            peggior giorno FLOTTANTE -2.11% (2026-03-20) | a prezzi di chiusura -2.10% | chiuso -1.24% | giorni < -2%: 2, < -3%: 0 | DD dal picco -3.75%
+YenZoe                           peggior giorno FLOTTANTE -1.92% (2024-07-31) | a prezzi di chiusura -1.08% | chiuso -1.08% | giorni < -2%: 0, < -3%: 0 | DD dal picco -5.17%
+DowCla                           peggior giorno FLOTTANTE -2.83% (2022-06-28) | a prezzi di chiusura -2.83% | chiuso -2.83% | giorni < -2%: 8, < -3%: 0 | DD dal picco -5.60%
+Jack                             peggior giorno FLOTTANTE -1.64% (2024-09-18) | a prezzi di chiusura -1.63% | chiuso -1.59% | giorni < -2%: 0, < -3%: 0 | DD dal picco -3.94%
+Artu                             peggior giorno FLOTTANTE -1.44% (2026-05-29) | a prezzi di chiusura -1.43% | chiuso -1.30% | giorni < -2%: 0, < -3%: 0 | DD dal picco -5.99%
+UBS 3 (Emily+Yen+Dow)            peggior giorno FLOTTANTE -2.97% (2022-09-21) | a prezzi di chiusura -2.94% | chiuso -2.94% | giorni < -2%: 12, < -3%: 0 | DD dal picco -6.69%
+UBS 3 + Jack                     peggior giorno FLOTTANTE -3.54% (2021-12-02) | a prezzi di chiusura -3.54% | chiuso -3.54% | giorni < -2%: 15, < -3%: 1 | DD dal picco -7.76%
+UBS 3 + Artu                     peggior giorno FLOTTANTE -2.98% (2022-09-21) | a prezzi di chiusura -2.94% | chiuso -2.94% | giorni < -2%: 14, < -3%: 0 | DD dal picco -7.37%
+UBS 3 + Jack + Artu              peggior giorno FLOTTANTE -3.54% (2021-12-02) | a prezzi di chiusura -3.54% | chiuso -3.54% | giorni < -2%: 16, < -3%: 2 | DD dal picco -7.97%
+5 gambe (dettaglio)              peggior giorno FLOTTANTE -3.54% (2021-12-02) | a prezzi di chiusura -3.54% | chiuso -3.54% | giorni < -2%: 16, < -3%: 2 | DD dal picco -7.97%
+--- 8 giorni peggiori delle 5 gambe (flottante)
+2021-12-02 -3.54% {'Emily': np.float64(-0.48), 'YenZoe': np.float64(0.0), 'DowCla': np.float64(-2.64), 'Jack': np.float64(-1.09), 'Artu': np.float64(0.0)}
+2026-07-15 -3.42% {'Emily': np.float64(0.0), 'YenZoe': np.float64(0.0), 'DowCla': np.float64(-1.93), 'Jack': np.float64(-1.31), 'Artu': np.float64(-0.35)}
+2022-09-21 -2.98% {'Emily': np.float64(-0.53), 'YenZoe': np.float64(0.0), 'DowCla': np.float64(-2.55), 'Jack': np.float64(0.0), 'Artu': np.float64(-0.21)}
+2022-06-28 -2.83% {'Emily': np.float64(0.0), 'YenZoe': np.float64(0.0), 'DowCla': np.float64(-2.71), 'Jack': np.float64(0.0), 'Artu': np.float64(0.0)}
+2023-08-25 -2.82% {'Emily': np.float64(0.0), 'YenZoe': np.float64(-0.77), 'DowCla': np.float64(-2.54), 'Jack': np.float64(0.0), 'Artu': np.float64(0.0)}
+2023-06-14 -2.71% {'Emily': np.float64(-0.43), 'YenZoe': np.float64(0.0), 'DowCla': np.float64(-1.98), 'Jack': np.float64(0.0), 'Artu': np.float64(0.0)}
+2026-05-14 -2.36% {'Emily': np.float64(0.0), 'YenZoe': np.float64(0.0), 'DowCla': np.float64(-2.36), 'Jack': np.float64(0.0), 'Artu': np.float64(0.0)}
+2026-07-16 -2.32% {'Emily': np.float64(-0.19), 'YenZoe': np.float64(0.0), 'DowCla': np.float64(-1.97), 'Jack': np.float64(-0.49), 'Artu': np.float64(0.0)}
