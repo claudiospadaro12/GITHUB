@@ -24,6 +24,7 @@ Unisce: set oro nostri (round R25/R37/R58/R38/R20, finestre 2013-15 e 2020-26, 1
 | Phantom v2 | XAUUSD | 2.25 (1454) | 1.53 (818) | 1.32 (881) | regge |
 | Reaper v1 (Wim) | XAUUSD | 2.14 (949) | 1.59 (491) | 1.39 (542) | regge |
 | StefyGold | XAUUSD H1/D1 | 1.34 (506) | 1.39 (276) | 1.60 (405) | regge |
+| YenZoe | USDJPY | 2.29 (96) | 1.16 (49) | 1.73 (147) | regge |
 | ZoeGoldie | XAUUSD H1/D1 | 2.73 (178) | 1.78 (106) | 1.21 (163) | regge |
 | GoldReap05 | XAUUSD H1/D1 | 1.80 (526) | 1.03 (263) | 1.70 (420) | NO |
 | GoldenZoe V2 (venerdi) | XAUUSD | 1.70 (325) | 1.35 (26) | 0.84 (144) | NO |
@@ -34,12 +35,11 @@ Unisce: set oro nostri (round R25/R37/R58/R38/R20, finestre 2013-15 e 2020-26, 1
 | DowCla | US30F_T | 3.48 (173) | n/d | 1.82 (72) | n/g |
 | JackTsla | TSLAD_T | 1.73 (158) | 1.49 (48) | n/d | n/g |
 | ScalpTommy | US30F_T | 1.20 (639) | n/d | 1.68 (303) | n/g |
-| YenZoe | USDJPY | 2.29 (96) | n/d | 1.73 (147) | n/g |
-| ZoeNikkey | 225JPY | 0.83 (91) | n/d | n/d | n/g |
+| ZoeNikkey | 225JPY | 0.83 (91) | 2.46 (88) | 2.62 (64) | n/g |
 
 ## Letture e limiti
 - 21 su 32 righe reggono i regimi ostili; **tutte oro**: sono lo stesso mercato (correlazioni 0,4-0,6), quindi il numero non misura diversificazione.
 - Cadono: GoldReap05 (ribasso 1,03), GoldenZoe V2 (laterale 0,84), GoldichiClau (ribasso 1,00, ostili 1,09), KiraTsla (ribasso 2022 0,82), NasLory (laterale 1,00).
-- n/g: DowCla, ScalpTommy, YenZoe, ZoeNikkey (ribasso non presente nei dati del loro mercato), ArtuTsla e JackTsla (laterale non coperto: R86 lo misura per il 2018).
+- n/g: DowCla e ScalpTommy (ribasso non presente nei dati), ZoeNikkey (R86: ribasso 2022 e laterale 2021 solo relativi, storico 0-3% e spread 0), ArtuTsla, JackTsla e KiraTsla laterale (R86 2018: non giudicabile). YenZoe ora copre il ribasso (2008+2010, 1,16 su 49 op) e regge.
 - Finestre non identiche fra righe (oro 2013-15/2020-26, repliche 2004-26, Tesla 2021-26, Nasdaq importato), 1 minuto, slippage reale non incluso (oro intraday ~2,5 USD/oz in ingresso, dello stesso ordine del guadagno medio di Emily/Stefy), set in parte scelti su periodi coincidenti con le finestre. Il drawdown per regime NON e in tabella.
 - Non e una promozione: nessun cancello modificato.

@@ -20,10 +20,14 @@ for l in txt:
     if m: blk=m.group(1)
     m=re.match(r'\s*(rialzo|ribasso|laterale)\s+n=\s*(\d+).*PF\s+([\d.]+)',l)
     if m and blk in names: put(names[blk],'XAUUSD','EA nostro da zero (replica Python)','2004-26 ripesata swap 5,5%',m.group(1),m.group(3),m.group(2))
+put('YenZoe','USDJPY','set UBS (nostro profilo)','vedi note (1 min)','ribasso',1.16,49)
+put('ZoeNikkey','225JPY','set UBS (nostro profilo)','vedi note (1 min)','ribasso',2.46,88)
+put('ZoeNikkey','225JPY','set UBS (nostro profilo)','vedi note (1 min)','laterale',2.62,64)
 def f(v): return 'n/d' if v is None else f'{v[0]:.2f} ({v[1]})'
 def esito(d):
     c=[d.get(k) for k in('ribasso','laterale')]
     if any(x is not None and x[0]<1.10 and x[1]>=30 for x in c): return 'NO (sotto 1,10)'
+    if d['ea']=='ZoeNikkey': return 'n/g (storico 0-3%, spread 0: solo relativo)'
     if any(x is None or x[1]<30 for x in c): return 'n/g (regime non coperto o < 30 op)'
     return 'regge (entrambi >= 1,10)'
 out=list(rows.values())
