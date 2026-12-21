@@ -29,7 +29,7 @@ for f in sorted(glob.glob(B+'/**/*.htm',recursive=True)):
         cum=0.0; pk=0.0; dd=0.0
         for x in v: cum+=x; pk=max(pk,cum); dd=max(dd,pk-cum)
         no=sum(1 for x in L if x[0]=='out'); best=max(v)
-        rows.append(dict(file=rel,symbol=sym,tf=tf,periodo=per,comment=com.group(1).strip() if com else '',magic=mag.group(1) if mag else '',deposito=dep,qualita=q,anno=y,n=no,netto=round(net,2),pf=round(g/p,3) if p>0 else None,dd_chiuso=round(dd,2),miglior=round(best,2),peso_miglior=round(best/net,3) if net>0 else None))
+        rows.append(dict(file=rel,symbol=sym,tf=tf,periodo=per,comment=com.group(1).strip() if com else '',magic=mag.group(1) if mag else '',deposito=dep,qualita=q,anno=y,n=no,netto=round(net,2),lordo=round(g,2),perdita=round(p,2),pf=round(g/p,3) if p>0 else None,dd_chiuso=round(dd,2),miglior=round(best,2),peso_miglior=round(best/net,3) if net>0 else None))
 with open(OUT,'w',newline='') as fo:
     w=csv.DictWriter(fo,fieldnames=list(rows[0].keys()),delimiter=';'); w.writeheader(); w.writerows(rows)
 print(len(rows),'righe anno/report da',len(set(r['file'] for r in rows)),'report')
