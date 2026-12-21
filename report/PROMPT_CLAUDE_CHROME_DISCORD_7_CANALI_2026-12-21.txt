@@ -1,0 +1,20 @@
+COMPITO (SOLA LETTURA): completare il salvataggio in file di testo di 7 canali del server Discord ForexEASolutions rimasti incompleti nel primo giro. Non scrivere nulla su Discord, non fare login, non inserire password o codici, non cliccare link esterni, non aprire allegati.
+
+CANALI E PERIODO MANCANTE (periodo richiesto: dal 13/12/2026 ore 00:00 a oggi, adesso):
+1. ultimate-breakout-system: mancano 14/12 - oggi (il primo giro arriva solo al 13/12 20:50). PRIORITA ALTA.
+2. range-reaper: mancano 13/12 - 19/12 (il primo giro copre solo 20-21/12).
+3. automated-support: mancano 16/12 - oggi (il primo giro arriva al 16/12 19:16).
+4. all-gold-eas: mancano 13/12 - 16/12 e 18/12 16:01 - oggi.
+5. share-your-performance: mancano 13/12 - 17/12 e 18/12 23:02 - oggi.
+6. general-trade-talk: mancano 13/12 - 18/12 12:21 e 19/12 14:54 - oggi.
+7. bitcoin-eas: mancano 13/12 - 14/12 e 16/12 - oggi.
+
+COME FARE, un canale alla volta:
+1. Apri il canale. Se esiste la ricerca, usala per avvicinarti alle date mancanti (per esempio "after:2026-12-13"); altrimenti scorri verso l'alto e poi in basso fino a coprire TUTTO il periodo richiesto, fino all'ultimo messaggio presente adesso. Per i canali con molti messaggi scorri a blocchi e continua finche non arrivi a oggi.
+2. Salva il testo con la funzione di download del browser (file di testo), NON incollando in chat (il testo lungo non passa nella conversazione). Nome ESATTO: discord_<canale>_2026-12-13_<AAAA-MM-GG di oggi>_V2.txt (suffisso _V2 per non sovrascrivere il primo giro).
+3. Prima riga del file, sempre: COPERTURA: dal <data e ora del primo messaggio salvato> al <data e ora dell'ultimo>, <N> messaggi, canale <nome>, COMPLETA oppure PARZIALE (motivo). COMPLETA SOLO se il primo messaggio salvato e del 13/12 oppure e il primo messaggio del canale nel periodo, E l'ultimo e l'ultimo messaggio visibile adesso nel canale. Verifica l'ULTIMO messaggio andando in fondo al canale.
+4. Poi un messaggio per riga: [data ora] autore: testo (allegati: nome e dimensione, senza aprirli; link: solo l'indirizzo). Copia il testo cosi com'e: niente riassunti, niente interpretazioni. Parti illeggibili: [illeggibile].
+5. Se il browser non permette di scaricare, non ricopiare a mano pezzi parziali: scrivilo nella risposta con canale e motivo.
+6. Se in un canale la cronologia non si carica oltre una certa data, scrivilo nella prima riga come PARZIALE e indica fino a quando ha caricato.
+
+RISPOSTA FINALE IN CHAT (breve): tabella canale / nome file salvato / copertura (da-a) / numero di messaggi / COMPLETA o PARZIALE / note. Poi, solo per i messaggi NUOVI trovati, le cose piu importanti per chi gestisce EA su prop firm (nuove versioni, regole delle prop, ban, bug, set nuovi, messaggi di Wim o del supporto), ciascuna con canale e data. Non inventare: dove un dato manca scrivi NON TROVATO.
