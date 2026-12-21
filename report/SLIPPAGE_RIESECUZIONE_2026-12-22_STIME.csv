@@ -1,0 +1,6 @@
+classe;simbolo;ingr_n;ingr_media;ingr_mediana;ingr_p90;sl_n;sl_media;sl_mediana;sl_p90;punti_ingr_B;punti_sl_B;punti_ingr_C;punti_sl_C;fonte
+oro;XAUUSD;8;1.95;0.895;4.286;10;0.32;0.15;0.745;195;32;429;74;misurato
+US30;US30.cash;3;-0.24;0.04;1.184;6;1.198;1.42;1.7;0;120;118;170;misurato
+US100;US100.cash;4;1.275;0.755;2.605;3;0.797;-0.3;2.492;128;80;261;249;misurato
+TSLA;TSLA;1;0.03;0.03;0.03;2;0.045;0.045;0.073;3;1;6;2;ASSUNTO
+JPY;USDJPY;1;0.029;0.029;0.029;1;0.002;0.002;0.002;3;0;6;0;ASSUNTO
