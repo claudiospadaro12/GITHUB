@@ -1,0 +1,5 @@
+job;zip;file;simbolo;tf;anno;fine;gruppo;imp;mod
+S1;UBS_R91S_SET.zip;S1_P02_com_e.set;USOIL;H1;2025;2025.04.01;R91S_S1;;1
+S2;UBS_R91S_SET.zip;S2_P02_senza_calendario.set;USOIL;H1;2025;2025.04.01;R91S_S2;;1
+S3;UBS_R91S_SET.zip;S3_P02_senza_fasce.set;USOIL;H1;2025;2025.04.01;R91S_S3;;1
+S4;UBS_R91S_SET.zip;S4_P02_senza_entrambi.set;USOIL;H1;2025;2025.04.01;R91S_S4;;1
