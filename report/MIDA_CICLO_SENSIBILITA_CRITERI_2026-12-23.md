@@ -1,0 +1,5 @@
+# Midas V6: quanto conta la definizione del ciclo? - criteri e previsioni scritti PRIMA (23/12/2026)
+Domanda di Claudio: "se lei avesse un indicatore di ciclo diverso?". Il suo ciclo vero e Ciclo_HTF_V08_8 (a noi risulta PL_CICLO_HTF_V08_8: stesso nome nella parte finale, versione e formula esatta NON verificate).
+Prova: stesso V6a (regole della collega, oro FTMO M1 2017.07-2026.11, costo 0,35) cambiando SOLO il filtro cicli: ref (la mia ricostruzione), nessun ciclo, solo stocastico veloce (5,3), solo lento (75,20), pendenza invece del segno, filtro CASUALE (stessa quota di segnali di 'ref', 30 estrazioni). 
+Lettura: se nessuna definizione porta IS PF >= 1,25 e OOS >= 1,15 (cancello G2, n >= 200 IS+OOS), il risultato non dipende dalla mia approssimazione del ciclo; se una lo fa, il cancello e superato SOLO dopo scelta fra 5 definizioni (post hoc: servirebbe conferma su dati nuovi). Contatore prove Midas 103 + 5.
+Previsioni: P1 nessuna delle 5 definizioni passa G2: 90%. P2 'nessun ciclo' ha PF IS e OOS entro +-0,10 da 'ref': 55%. P3 il filtro casuale ha mediana IS entro +-0,10 da 'ref': 60%. P4 il massimo IS fra le definizioni < 1,0: 75%.

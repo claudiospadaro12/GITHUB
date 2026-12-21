@@ -1,0 +1,12 @@
+barre M1 3289550 2017-07-03 01:05:00 2026-11-18 23:49:00
+M3 1099596 barre, pronti 10 s
+# MIDA V6 - sensibilita alla definizione del ciclo (oro FTMO M1 2017.07-2026.11, costo 0,35)
+  ref (mia ricostruzione)      n 395/179/48  PF netto IS 0.807 OOS 0.546 HO 0.855  G2 no
+  nessun ciclo                 n 1388/602/179  PF netto IS 0.714 OOS 0.666 HO 0.893  G2 no
+  solo stocastico veloce 5,3   n 271/136/36  PF netto IS 0.778 OOS 0.739 HO 0.69  G2 no
+  solo stocastico lento 75,20  n 39/11/3  PF netto IS 0.752 OOS 1.011 HO 0.544  G2 no
+  pendenza invece del segno    n 17/4/3  PF netto IS 0.714 OOS 0.069 HO 33.588  G2 no
+  quota segnali ref/nessun ciclo = 0.258 (1054/4086)
+  filtro CASUALE (30 estrazioni): PF IS mediana 0.733 max 0.930 | OOS mediana 0.645 max 0.983
+  passano G2: []
+tempo 16 s
