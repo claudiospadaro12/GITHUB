@@ -1,0 +1,12 @@
+COMPITO (SOLA LETTURA): salvare in file di testo i messaggi dell'ultima settimana dei canali del server Discord ForexEASolutions, UN FILE PER CANALE, nella cartella Download del browser. Non scrivere nulla su Discord, non fare login, non inserire password o codici, non cliccare link esterni, non aprire allegati eseguibili.
+
+PER OGNI CANALE (uno alla volta, in questo ordine; se un canale non e visibile salta e annotalo):
+ultimate-breakout-system, ea-update-notifications, propfirm-discussion, all-gold-eas, broker-discussion, vps_discussion, indicement, bitcoin-eas, plug-and-play-eas, product-manuals, backtesting, share-your-performance, range-reaper, e ogni altro canale con messaggi nuovi.
+
+1. Apri il canale e scorri verso l'alto fino a coprire gli ultimi 8 giorni (dalla data di oggi meno 8). Se la cronologia non si carica fino a li, fermati dove si carica e annota la data piu vecchia raggiunta.
+2. Salva il testo in un file nella cartella Download con nome ESATTO: discord_<canale>_<AAAA-MM-GG da>_<AAAA-MM-GG a>.txt (esempio: discord_ultimate-breakout-system_2026-12-14_2026-12-21.txt). Usa la funzione di download del browser (blob/file di testo), NON incollare il testo in chat: il testo lungo non passa nella conversazione.
+3. Prima riga del file, sempre: COPERTURA: dal <data e ora del primo messaggio salvato> al <data e ora dell'ultimo>, <N> messaggi, canale <nome>, COMPLETA oppure PARZIALE (motivo). Poi un messaggio per riga: [data ora] autore: testo (allegati: nome e dimensione, senza aprirli; link: solo l'indirizzo).
+4. Non riassumere e non interpretare nel file: copia il testo cosi come appare. Le parti illeggibili o tagliate: scrivi [illeggibile] o [tagliato].
+5. Se il browser non permette di scaricare il file, non ricopiare a mano pezzi parziali: scrivilo nella risposta, con il canale e il motivo.
+
+RISPOSTA FINALE IN CHAT (breve): una tabella canale / file salvato (nome esatto) / copertura (da-a) / numero di messaggi / COMPLETA o PARZIALE / note. Poi le 5 cose piu importanti per un operatore di EA su prop firm (nuove versioni UBS, regole prop, bug, set nuovi, messaggi di Wim), con canale e data di ciascuna. Non inventare: se un dato non c'e, scrivi NON TROVATO.
