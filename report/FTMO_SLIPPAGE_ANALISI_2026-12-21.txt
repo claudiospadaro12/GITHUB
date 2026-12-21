@@ -1,0 +1,50 @@
+ORDINI/DEAL letti 92
+
+INGRESSI SU ORDINE STOP (adv = peggio del prezzo richiesto, in unita di prezzo):
+  USDJPY    2026.12.09 21:00:02 mag 983012  vol 3.68   ord 161.44     fill 161.47     adv   0.03 
+  XAUUSD    2026.12.09 22:44:31 mag 982062  vol 0.33   ord 3821.37    fill 3829.31    adv   7.94 | gap al trigger 3.70 + dopo 4.24 | spread al trigger 0.74 | ritardo 341 ms
+  US30.cash 2026.12.15 16:40:01 mag 994012  vol 4.75   ord 48469.72   fill 48471.95   adv  -2.23 
+  US100.cash 2026.12.16 02:07:45 mag 985012  vol 5.58   ord 25620.90   fill 25617.53   adv   3.37 
+  XAUUSD    2026.12.16 11:21:48 mag 992031  vol 0.26   ord 3654.45    fill 3651.73    adv   2.72 | gap al trigger 1.11 + dopo 1.61 | spread al trigger 0.39 | ritardo 1548 ms
+  XAUUSD    2026.12.16 11:21:48 mag 982062  vol 0.39   ord 3654.05    fill 3651.72    adv   2.33 | gap al trigger 0.71 + dopo 1.62 | spread al trigger 0.39 | ritardo 1549 ms
+  XAUUSD    2026.12.16 15:10:11 mag 992031  vol 0.26   ord 3643.22    fill 3642.10    adv   1.12 | gap al trigger 0.74 + dopo 0.38 | spread al trigger 1.11 | ritardo 1108 ms
+  XAUUSD    2026.12.16 15:10:11 mag 982062  vol 0.40   ord 3642.76    fill 3642.09    adv   0.67 | gap al trigger 0.28 + dopo 0.39 | spread al trigger 1.11 | ritardo 1160 ms
+  XAUUSD    2026.12.16 15:30:30 mag 982062  vol 0.40   ord 3631.81    fill 3631.74    adv   0.07 | gap al trigger 0.11 + dopo -0.04 | spread al trigger 1.04 | ritardo 186 ms
+  US100.cash 2026.12.17 11:30:31 mag 985012  vol 5.49   ord 26714.46   fill 26715.28   adv   0.82 
+  TSLA      2026.12.17 16:54:01 mag 995032  vol 154.00 ord 378.77     fill 378.80     adv   0.03 
+  US100.cash 2026.12.17 16:55:57 mag 985012  vol 5.58   ord 27031.39   fill 27032.08   adv   0.69 
+  US30.cash 2026.12.18 16:22:36 mag 994012  vol 4.88   ord 49058.77   fill 49060.24   adv   1.47 
+  US100.cash 2026.12.18 18:48:52 mag 985012  vol 5.58   ord 27766.11   fill 27766.33   adv   0.22 
+  US30.cash 2026.12.21 15:04:18 mag 994012  vol 4.77   ord 49871.70   fill 49871.74   adv   0.04 
+  XAUUSD    2026.12.21 16:31:28 mag 992031  vol 0.26   ord 3615.18    fill 3614.59    adv   0.59 | gap al trigger 0.52 + dopo 0.07 | spread al trigger 0.89 | ritardo 1743 ms
+  XAUUSD    2026.12.21 16:31:28 mag 982062  vol 0.39   ord 3614.74    fill 3614.58    adv   0.16 | gap al trigger 0.08 + dopo 0.08 | spread al trigger 0.89 | ritardo 1778 ms
+  >> US100.cash ingressi stop n=4 media 1.275 mediana 0.755 max 3.370
+  >> US30.cash ingressi stop n=3 media -0.240 mediana 0.040 max 1.470
+  >> XAUUSD ingressi stop n=8 media 1.950 mediana 0.895 max 7.940
+
+ORO ingressi stop: n=8 media 1.950 IC90 (0.74, 3.51) mediana 0.895 IC90 (0.37, 2.53)
+  con tick n=8: gap medio al trigger 0.91, mossa dopo il trigger media 1.04; spread al trigger medio 0.82 (min 0.39 max 1.11); ritardo trigger->fill ms: [186, 341, 1108, 1160, 1548, 1549, 1743, 1778]
+  mediana ritardo 1354 ms; ritardo > 1000 ms in 6 su 8
+
+USCITE SU STOP LOSS (reason 4): per simbolo
+  AUDJPY    n= 1 media 0.000 mediana 0.000 min 0.000 max 0.000
+  CADJPY    n= 1 media 0.008 mediana 0.008 min 0.008 max 0.008
+  TSLA      n= 2 media 0.045 mediana 0.045 min 0.010 max 0.080
+  US100.cash n= 3 media 0.797 mediana -0.300 min -0.500 max 3.190 IC90 (-0.433, 2.027)
+  US30.cash n= 6 media 1.198 mediana 1.420 min 0.270 max 1.720 IC90 (0.805, 1.537)
+  USDJPY    n= 1 media 0.002 mediana 0.002 min 0.002 max 0.002
+  XAUUSD    n=10 media 0.320 mediana 0.150 min -0.320 max 1.330 IC90 (0.099, 0.561)
+
+USCITE SU TAKE PROFIT (reason 5): per simbolo
+  XAUUSD    n= 3 media -0.237
+
+COMMISSIONI (per deal, valuta conto):
+  XAUUSD    n=32 commissione per lotto mediana 2.385 (min 2.333 max 2.500)
+  USDJPY    n=2 commissione per lotto mediana 2.304 (min 2.302 max 2.307)
+  US30.cash n=12 commissione per lotto mediana 0.000 (min 0.000 max 0.000)
+  US100.cash n=8 commissione per lotto mediana 0.000 (min 0.000 max 0.000)
+  TSLA      n=4 commissione per lotto mediana 0.007 (min 0.007 max 0.007)
+  TSLA ingresso vol 154.00 prezzo 378.80 commissione -1.0900 = 0.00175% del nozionale USD
+  TSLA ingresso vol 107.00 prezzo 399.74 commissione -0.8000 = 0.00175% del nozionale USD
+
+VOLUMI TSLA ingressi: [('995032', '154.00'), ('995022', '107.00')]
