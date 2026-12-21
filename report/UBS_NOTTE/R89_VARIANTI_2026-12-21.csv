@@ -1,0 +1,8 @@
+variante;parametri
+V0;minSize=10|AtrPeriod=5|DevFactor=2.6|Exit_stop=85|Exit_limit=140|Exit_TrailSL_size=20|Exit_TrailSL_Start=125|Exit_TrailTP_size=185|Exit_TrailTP_Start=155|Exit_BE_start=70
+V1;minSize=10:i|AtrPeriod=5:i|DevFactor=2.5:d|Exit_stop=70:i|Exit_limit=165:i|Exit_TrailSL_size=17:i|Exit_TrailSL_Start=103:i|Exit_TrailTP_size=162:i|Exit_TrailTP_Start=164:i|Exit_BE_start=70:i
+V2;minSize=11:i|AtrPeriod=5:i|DevFactor=2.2:d|Exit_stop=85:i|Exit_limit=113:i|Exit_TrailSL_size=21:i|Exit_TrailSL_Start=120:i|Exit_TrailTP_size=168:i|Exit_TrailTP_Start=165:i|Exit_BE_start=58:i
+V3;minSize=10:i|AtrPeriod=5:i|DevFactor=2.5:d|Exit_stop=86:i|Exit_limit=120:i|Exit_TrailSL_size=22:i|Exit_TrailSL_Start=129:i|Exit_TrailTP_size=200:i|Exit_TrailTP_Start=124:i|Exit_BE_start=84:i
+V4;minSize=10:i|AtrPeriod=5:i|DevFactor=2.2:d|Exit_stop=76:i|Exit_limit=157:i|Exit_TrailSL_size=22:i|Exit_TrailSL_Start=132:i|Exit_TrailTP_size=192:i|Exit_TrailTP_Start=174:i|Exit_BE_start=64:i
+V5;minSize=10:i|AtrPeriod=6:i|DevFactor=2.6:d|Exit_stop=83:i|Exit_limit=154:i|Exit_TrailSL_size=22:i|Exit_TrailSL_Start=114:i|Exit_TrailTP_size=195:i|Exit_TrailTP_Start=141:i|Exit_BE_start=76:i
+V6;minSize=10:i|AtrPeriod=5:i|DevFactor=2.8:d|Exit_stop=98:i|Exit_limit=142:i|Exit_TrailSL_size=20:i|Exit_TrailSL_Start=141:i|Exit_TrailTP_size=198:i|Exit_TrailTP_Start=135:i|Exit_BE_start=67:i
