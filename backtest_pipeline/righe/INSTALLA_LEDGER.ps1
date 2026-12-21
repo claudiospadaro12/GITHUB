@@ -4,7 +4,7 @@ $ErrorActionPreference='Continue'
 $DATI=$env:LEDGER_DATI; if(-not $DATI){ $DATI=$env:FTMO_DATI }; if(-not $DATI){ $DATI=Join-Path $env:APPDATA 'MetaQuotes\Terminal\59EF0F89033F6F9CFF5584BD0E143756' }
 if(-not (Test-Path -LiteralPath (Join-Path $DATI 'MQL5'))){ Write-Host ('MI FERMO: non trovo ' + $DATI + ' (imposta $env:LEDGER_DATI con la cartella dati del terminale che vuoi leggere)') -ForegroundColor Red; return }
 [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
-$PIN='451971d803cb2e9f31b9418dc7105a73a2cb5c43'; $SHAM='C1C8DEDE17AD2C1E988E3DC70D99A7A897247093183A42AEACE9943DE98E60AE'; $SHAH='C540C5FD0814337612D0724473B304C393F1AFA8B0BB73B16BD950A8C8EF7119'
+$PIN='65fd71d2718d06537be4adb9b810406c657f619b'; $SHAM='C1C8DEDE17AD2C1E988E3DC70D99A7A897247093183A42AEACE9943DE98E60AE'; $SHAH='97798BF548F9ED2FBE27A0A00D8153DC15AAF10930EF2E92D689E3819107290D'
 function Leggi($p){ $fs=[IO.File]::Open($p,[IO.FileMode]::Open,[IO.FileAccess]::Read,[IO.FileShare]::ReadWrite); try{ $ms=New-Object IO.MemoryStream; $fs.CopyTo($ms); $b=$ms.ToArray() } finally { $fs.Dispose() }; if($b.Length -ge 2 -and $b[0] -eq 255 -and $b[1] -eq 254){ $t=[Text.Encoding]::Unicode.GetString($b) } else { $t=[Text.Encoding]::UTF8.GetString($b) }; return $t.Replace([string][char]0,'').Replace([string][char]0xFEFF,'') }
 $desk=[Environment]::GetFolderPath('Desktop'); $cart=Join-Path $desk 'ABTG_LEDGER'; New-Item -ItemType Directory -Force -Path $cart | Out-Null
 $html=Join-Path $cart 'ABTG_Ledger.html'
