@@ -29,17 +29,17 @@ Unisce: set oro nostri (round R25/R37/R58/R38/R20, finestre 2013-15 e 2020-26, 1
 | GoldReap05 | XAUUSD H1/D1 | 1.80 (526) | 1.03 (263) | 1.70 (420) | NO |
 | GoldenZoe V2 (venerdi) | XAUUSD | 1.70 (325) | 1.35 (26) | 0.84 (144) | NO |
 | GoldichiClau v3.10 | XAUUSD | 1.35 (1155) | 1.00 (155) | 1.11 (614) | NO |
-| KiraTsla | TSLAD_T | 1.40 (227) | 0.82 (39) | n/d | NO |
+| KiraTsla | TSLAD_T | 1.40 (227) | 0.82 (39) | 1.70 (48) | NO |
 | NasLory | NASUSD_F_T | 1.24 (497) | 1.64 (91) | 1.00 (194) | NO |
-| ArtuTsla | TSLAD_T | 1.49 (316) | 1.23 (67) | n/d | n/g |
+| ArtuTsla | TSLAD_T | 1.49 (316) | 1.23 (67) | 1.72 (58) | regge (entrambi >= 1,10) |
 | DowCla | US30F_T | 3.48 (173) | n/d | 1.82 (72) | n/g |
-| JackTsla | TSLAD_T | 1.73 (158) | 1.49 (48) | n/d | n/g |
+| JackTsla | TSLAD_T | 1.73 (158) | 1.49 (48) | 0.81 (46) | NO (sotto 1,10) |
 | ScalpTommy | US30F_T | 1.20 (639) | n/d | 1.68 (303) | n/g |
 | ZoeNikkey | 225JPY | 0.83 (91) | 2.46 (88) | 2.62 (64) | n/g |
 
 ## Letture e limiti
 - 21 su 32 righe reggono i regimi ostili; **tutte oro**: sono lo stesso mercato (correlazioni 0,4-0,6), quindi il numero non misura diversificazione.
-- Cadono: GoldReap05 (ribasso 1,03), GoldenZoe V2 (laterale 0,84), GoldichiClau (ribasso 1,00, ostili 1,09), KiraTsla (ribasso 2022 0,82), NasLory (laterale 1,00).
-- n/g: DowCla e ScalpTommy (ribasso non presente nei dati), ZoeNikkey (R86: ribasso 2022 e laterale 2021 solo relativi, storico 0-3% e spread 0), ArtuTsla, JackTsla e KiraTsla laterale (R86 2018: non giudicabile). YenZoe ora copre il ribasso (2008+2010, 1,16 su 49 op) e regge.
+- Cadono: GoldReap05 (ribasso 1,03), GoldenZoe V2 (laterale 0,84), GoldichiClau (ribasso 1,00, ostili 1,09), KiraTsla (ribasso 2022 0,82), JackTsla (laterale 2018 0,81, 46 operazioni), NasLory (laterale 1,00).
+- n/g: DowCla e ScalpTommy (ribasso non presente nei dati), ZoeNikkey (R86: ribasso 2022 e laterale 2021 solo relativi, storico 0-3% e spread 0), i Tesla nel laterale ora sono coperti da R87 (2018, stops level azzerato): Kira 1,70 (48), Artu 1,72 (58), Jack 0,81 (46). YenZoe ora copre il ribasso (2008+2010, 1,16 su 49 op) e regge.
 - Finestre non identiche fra righe (oro 2013-15/2020-26, repliche 2004-26, Tesla 2021-26, Nasdaq importato), 1 minuto, slippage reale non incluso (oro intraday ~2,5 USD/oz in ingresso, dello stesso ordine del guadagno medio di Emily/Stefy), set in parte scelti su periodi coincidenti con le finestre. Il drawdown per regime NON e in tabella.
 - Non e una promozione: nessun cancello modificato.

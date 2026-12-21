@@ -23,6 +23,9 @@ for l in txt:
 put('YenZoe','USDJPY','set UBS (nostro profilo)','vedi note (1 min)','ribasso',1.16,49)
 put('ZoeNikkey','225JPY','set UBS (nostro profilo)','vedi note (1 min)','ribasso',2.46,88)
 put('ZoeNikkey','225JPY','set UBS (nostro profilo)','vedi note (1 min)','laterale',2.62,64)
+put('KiraTsla','TSLAD_T','set UBS (nostro profilo)','vedi note (1 min)','laterale',1.70,48)
+put('ArtuTsla','TSLAD_T','set UBS (nostro profilo)','vedi note (1 min)','laterale',1.72,58)
+put('JackTsla','TSLAD_T','set UBS (nostro profilo)','vedi note (1 min)','laterale',0.81,46)
 def f(v): return 'n/d' if v is None else f'{v[0]:.2f} ({v[1]})'
 def esito(d):
     c=[d.get(k) for k in('ribasso','laterale')]
