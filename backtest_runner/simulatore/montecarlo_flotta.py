@@ -42,11 +42,24 @@ EXC=[x for x in os.environ.get('EXCL','').split(',') if x]
 legs=[l for l in legs if l[0] not in EXC]
 D0,D1=dt.datetime(2021,1,4),dt.datetime(2026,8,1)
 W0=D0.date(); NW=int(np.ceil((D1.date()-W0).days/7))
+
+import csv as _csv
+def _volfac():
+    f={}
+    rows=list(_csv.DictReader(open('/home/user/GITHUB/report/SLIPPAGE_ORO_PREZZI_BASSI_PROXY_2026-12-21.csv')))
+    ref=[float(r['rng_p90']) for r in rows if r['yr']=='2027'][0]
+    for r in rows:
+        if r['yr']!='2027': f[int(r['yr'])]=float(r['rng_p90'])/ref
+    return f
+VF=_volfac()
 def weekly(k):
     A=np.zeros((NW,7))
     for nm,df,(se,sx,mul),ext in legs:
         x=df[(df.close>=D0)&(df.close<D1)]
-        cost=k*((se*x.lot*mul)+np.where(x.sl,sx*x.lot*mul,0.0)+ext*x.lot)
+        pf=np.ones(len(x))
+        if os.environ.get('VOL')=='1' and mul==GOLD[2]:
+            pf=np.array([VF[c.year] for c in x.close])
+        cost=k*(((se*x.lot*mul)+np.where(x.sl,sx*x.lot*mul,0.0))*pf+ext*x.lot)
         p=(x.net-cost).values
         for c,v in zip(x.close,p):
             d=(c.date()-W0).days; A[d//7,d%7]+=v

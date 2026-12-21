@@ -60,6 +60,16 @@ def build(mode):
         L.append((nm,win(tsl(nm,pre)),TSL,0.17*0.93,1.0,False))
     return L
 W0=D0.date(); NW=int(np.ceil((D1.date()-W0).days/7))
+
+import csv as _csv
+def _volfac():
+    f={}
+    rows=list(_csv.DictReader(open('/home/user/GITHUB/report/SLIPPAGE_ORO_PREZZI_BASSI_PROXY_2026-12-21.csv')))
+    ref=[float(r['rng_p90']) for r in rows if r['yr']=='2027'][0]
+    for r in rows:
+        if r['yr']!='2027': f[int(r['yr'])]=float(r['rng_p90'])/ref
+    return f
+VF=_volfac()
 def weekly(legs,x):
     A=np.zeros((NW,7)); per={}
     for nm,df,(se,sx,mul),ext,f,istick in legs:
@@ -67,7 +77,11 @@ def weekly(legs,x):
         if istick:
             v=df.tslip.dropna(); ts=float(v.mean()) if len(v) else 0.0   # slippage d'ingresso gia' nel tester (prezzo)
         eff_se=max(x*se-ts,0.0) if x>0 else 0.0
-        cost=eff_se*df.lot*mul+np.where(df.sl,x*sx*df.lot*mul,0.0)+x*ext*df.lot
+        pf=np.ones(len(df))
+        if os.environ.get('VOL')=='1' and mul==GOLD[2]:
+            pf=np.array([VF[c.year] for c in df.close])
+        eff_v=np.maximum(x*se*pf-ts,0.0) if x>0 else np.zeros(len(df))
+        cost=eff_v*df.lot*mul+np.where(df.sl,x*sx*pf*df.lot*mul,0.0)+x*ext*df.lot
         p=((df.net*f)-cost*f).values; per[nm]=(round(p.sum()),len(df),round(ts,3))
         for c,vv in zip(df.close,p):
             d=(c.date()-W0).days; A[d//7,d%7]+=vv

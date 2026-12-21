@@ -40,6 +40,16 @@ def tsl(nm,pre):
             x=d[v]; parts.append(x[[(v=='S')==us_dst(e) for e in x.open]])
     return pd.concat(parts).sort_values('close').reset_index(drop=True)
 import os
+
+import csv as _csv
+def _volfac():
+    f={}
+    rows=list(_csv.DictReader(open('/home/user/GITHUB/report/SLIPPAGE_ORO_PREZZI_BASSI_PROXY_2026-12-21.csv')))
+    ref=[float(r['rng_p90']) for r in rows if r['yr']=='2027'][0]
+    for r in rows:
+        if r['yr']!='2027': f[int(r['yr'])]=float(r['rng_p90'])/ref
+    return f
+VF=_volfac()
 GP={2013:1410,2014:1266,2015:1160,2021:1800,2022:1800}
 R68=glob.glob(SP+'/r68z')
 fS=0.23/0.45
@@ -69,6 +79,8 @@ def weekly(legs,x):
         pf=np.ones(len(df))
         if os.environ.get('PROP')=='1' and mul==GOLD[2]:
             pf=np.array([GP[c.year]/3750.0 for c in df.close])   # slippage proporzionale al prezzo dell'oro (ASSUNZIONE)
+        if os.environ.get('VOL')=='1' and mul==GOLD[2]:
+            pf=np.array([VF[c.year] for c in df.close])   # slippage scalato sul range M1 p90 dell'anno (PROXY di volatilita)
         cost=(eff_se*df.lot*mul+np.where(df.sl,x*sx*df.lot*mul,0.0))*pf+x*ext*df.lot
         p=((df.net*f)-cost*f).values; per[nm]=(round(p.sum()),len(df),round(ts,3))
         for c,vv in zip(df.close,p):
