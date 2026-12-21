@@ -1,0 +1,16 @@
+===== MEDIO operazioni Jack 250 Artu 456
+peggior giorno chiuso Jack 2024-09-18 -1.59 % | Artu 2024-12-18 -1.3 % | INSIEME 2026-07-15 -1.84 % (Jack -1.34 Artu -0.5 )
+somma dei due peggiori singoli -2.89 % (coincidenza forzata)
+giorni con perdita chiusa > 1%: Jack 10 Artu 2 insieme 13
+giorni con chiusure di entrambi 92 di cui entrambi in perdita 22 | giorni con chiusure 568
+giorni con almeno una posizione aperta 575 entrambe aperte 92 16.0 %
+coppie di operazioni sovrapposte 78 perdita combinata peggiore -1.14 % ; entrambe in perdita 13
+perdita singola massima: Jack -1.43 % Artu -0.65 % -> somma (limite superiore con gap non incluso) -2.08 %
+===== ALTO operazioni Jack 250 Artu 456
+peggior giorno chiuso Jack 2024-09-18 -2.65 % | Artu 2024-12-18 -2.18 % | INSIEME 2026-07-15 -3.07 % (Jack -2.23 Artu -0.83 )
+somma dei due peggiori singoli -4.82 % (coincidenza forzata)
+giorni con perdita chiusa > 1%: Jack 32 Artu 5 insieme 37
+giorni con chiusure di entrambi 92 di cui entrambi in perdita 22 | giorni con chiusure 568
+giorni con almeno una posizione aperta 575 entrambe aperte 92 16.0 %
+coppie di operazioni sovrapposte 78 perdita combinata peggiore -1.9 % ; entrambe in perdita 13
+perdita singola massima: Jack -2.39 % Artu -1.09 % -> somma (limite superiore con gap non incluso) -3.48 %
