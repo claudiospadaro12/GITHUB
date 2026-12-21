@@ -1,0 +1,36 @@
+barre M1 3289550 2017-07-03 01:05:00 2026-11-18 23:49:00
+M3 1099596 barre, pronti 10 s
+# MIDA V6 collega fedele - oro FTMO M1 2017.07-2026.11, orologio UTC, costo 0,35 $/oncia a giro, ciclo RICOSTRUITO
+
+## V6a: segnali 1054 scartati stop 403
+  IS 2017.07-22: NETTO {'n': 395, 'pf': 0.807, 'sumR': -42.9, 'win': 49.9, 'yp': '1/6'} | LORDO PF 1.081 | x2 PF 0.597 | costo0,20 PF 0.915 | USD fissi PF 0.577
+  OOS 2023-24: NETTO {'n': 179, 'pf': 0.546, 'sumR': -50.1, 'win': 44.7, 'yp': '0/2'} | LORDO PF 0.754 | x2 PF 0.39 | costo0,20 PF 0.628 | USD fissi PF 0.525
+  HO 2025-26: NETTO {'n': 48, 'pf': 0.855, 'sumR': -3.3, 'win': 58.3, 'yp': '0/2'} | LORDO PF 1.143 | x2 PF 0.635 | costo0,20 PF 0.97 | USD fissi PF 0.585
+  REPLICA finestra collega 2026-02-11..2026-12-17 (3 luglio escluso): NETTO {'n': 8, 'pf': 0.7, 'sumR': -1.1, 'win': 62.5, 'yp': '0/1'} | LORDO {'n': 8, 'pf': 1.046, 'sumR': 0.1, 'win': 62.5, 'yp': '1/1'}
+  tutto: {'n': 622, 'pf': 0.729, 'sumR': -96.4, 'win': 49.0, 'yp': '1/10'}  costo/R mediano 0.129
+  per anno PF: 2017:1.145(35) 2018:0.707(85) 2019:0.982(98) 2020:0.754(44) 2021:0.689(46) 2022:0.695(87) 2023:0.409(93) 2024:0.727(86) 2025:0.866(39) 2026:0.795(9)
+  long/short n: 328/294
+
+## V6b: segnali 1320 scartati stop 507
+  IS 2017.07-22: NETTO {'n': 502, 'pf': 0.862, 'sumR': -37.8, 'win': 51.2, 'yp': '1/6'} | LORDO PF 1.149 | x2 PF 0.642 | costo0,20 PF 0.976 | USD fissi PF 0.592
+  OOS 2023-24: NETTO {'n': 217, 'pf': 0.499, 'sumR': -69.5, 'win': 42.9, 'yp': '0/2'} | LORDO PF 0.686 | x2 PF 0.358 | costo0,20 PF 0.573 | USD fissi PF 0.501
+  HO 2025-26: NETTO {'n': 55, 'pf': 0.94, 'sumR': -1.6, 'win': 58.2, 'yp': '1/2'} | LORDO PF 1.235 | x2 PF 0.71 | costo0,20 PF 1.057 | USD fissi PF 0.617
+  REPLICA finestra collega 2026-02-11..2026-12-17 (3 luglio escluso): NETTO {'n': 11, 'pf': 0.968, 'sumR': -0.2, 'win': 63.6, 'yp': '0/1'} | LORDO {'n': 11, 'pf': 1.342, 'sumR': 1.4, 'win': 63.6, 'yp': '1/1'}
+  tutto: {'n': 774, 'pf': 0.752, 'sumR': -108.9, 'win': 49.4, 'yp': '2/10'}  costo/R mediano 0.128
+  per anno PF: 2017:0.927(48) 2018:0.837(113) 2019:1.014(112) 2020:0.81(56) 2021:0.763(63) 2022:0.789(110) 2023:0.406(111) 2024:0.606(106) 2025:0.917(43) 2026:1.041(12)
+  long/short n: 411/363
+
+## V6c: segnali 1095 scartati stop 421
+  IS 2017.07-22: NETTO {'n': 406, 'pf': 0.799, 'sumR': -46.0, 'win': 49.8, 'yp': '1/6'} | LORDO PF 1.071 | x2 PF 0.591 | costo0,20 PF 0.907 | USD fissi PF 0.583
+  OOS 2023-24: NETTO {'n': 187, 'pf': 0.55, 'sumR': -51.7, 'win': 44.9, 'yp': '0/2'} | LORDO PF 0.758 | x2 PF 0.394 | costo0,20 PF 0.632 | USD fissi PF 0.526
+  HO 2025-26: NETTO {'n': 50, 'pf': 0.779, 'sumR': -5.5, 'win': 56.0, 'yp': '0/2'} | LORDO PF 1.039 | x2 PF 0.58 | costo0,20 PF 0.882 | USD fissi PF 0.542
+  REPLICA finestra collega 2026-02-11..2026-12-17 (3 luglio escluso): NETTO {'n': 8, 'pf': 0.7, 'sumR': -1.1, 'win': 62.5, 'yp': '0/1'} | LORDO {'n': 8, 'pf': 1.046, 'sumR': 0.1, 'win': 62.5, 'yp': '1/1'}
+  tutto: {'n': 643, 'pf': 0.72, 'sumR': -103.2, 'win': 48.8, 'yp': '1/10'}  costo/R mediano 0.128
+  per anno PF: 2017:1.202(36) 2018:0.702(87) 2019:0.947(102) 2020:0.774(45) 2021:0.678(48) 2022:0.681(88) 2023:0.443(96) 2024:0.68(91) 2025:0.776(41) 2026:0.795(9)
+  long/short n: 340/303
+
+## Controllo ingressi casuali V6a (pool 5694 barre con stesso stato, senza flip)
+  IS 2017.07-22: PF reale 0.807 casuale mediana 0.674 p95 0.759 rango 100 (200 estrazioni valide)
+  OOS 2023-24: PF reale 0.546 casuale mediana 0.704 p95 0.812 rango 0 (200 estrazioni valide)
+
+tempo 19 s
