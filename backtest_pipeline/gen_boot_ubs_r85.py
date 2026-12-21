@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Riga CORTA di UBS R85 (Luna + Stability). Modello: report/RIGA_UBS_R85.txt. Uso: python3 gen_boot_ubs_r84.py <PIN40 della riga lunga> <SHA256 della riga lunga>"""
+"""Riga CORTA di UBS R85 (Luna + Stability). Modello: report/RIGA_UBS_R84.txt. Uso: python3 gen_boot_ubs_r85.py <PIN40 della riga lunga> <SHA256 della riga lunga>"""
 import sys, os, re
 PIN, SHA = sys.argv[1], sys.argv[2].upper()
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
-t = open('../report/RIGA_UBS_R85.txt', encoding='ascii').read()
+t = open('../report/RIGA_UBS_R84.txt', encoding='ascii').read()
 def sost(a, b, n=1):
     global t
     assert t.count(a) == n, (t.count(a), a[:80])
