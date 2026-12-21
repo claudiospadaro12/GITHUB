@@ -32,3 +32,8 @@ Bootstrap a blocchi di 4 settimane, 5.000 percorsi, orizzonti 365 e 700 giorni.
 
 ## Limiti dichiarati prima
 Flotta nostra e non UBS 43; 2 finestre, ~5 blocchi indipendenti ciascuna; oro 4 gambe su 7 (stesso mercato); costi challenge e split ipotizzati; lotto minimo non modellato in A; flottante non simulato; nessun consiglio su taglie.
+
+## AGGIUNTA (22/12, richiesta di Claudio: "aggiungi il caso del ban") - scritta PRIMA di calcolare
+Modello del ban: rischio h al MESE (1%, 2%, 5% = probabilita di ban in 23 mesi circa 21%, 37%, 69%), indipendente dall'andamento, applicato a ogni conto attivo (challenge o finanziato). Al ban: conto chiuso subito, nessun pagamento futuro, nessuna nuova challenge (la prop non vende piu), quote gia pagate perse, pagamenti gia incassati tenuti. Stessi percorsi, K in {1; 1,5}, F=600, split 80%, q=0. Confronto con A: guadagno (saldo - 1.000) del conto piccolo con k10=1 e k10=4, stessa finestra e slippage. Metriche: netto B medio, mediano, % percorsi in positivo, ban cumulato; h di pareggio (netto medio B = guadagno medio A).
+Previsioni: P1 (T x0,78, K=1, h=2%) netto mediano B ancora positivo: 75%. P2 (T x0,78) h di pareggio B contro A con k10=4 maggiore del 5% al mese: 55%. P3 (F1 x0,78) il ban non cambia il segno (gia negativo): 90%. P4 (T x0,78, K=1, h=5%) netto medio B sotto il 50% del valore a h=0: 75%. P5 (T x0,36) B con h=5% batte ancora A con k10=1: 80%.
+Limite: h e un'IPOTESI (nessun dato sul tasso reale di ban); il ban non e correlato alla performance (nella realta potrebbe esserlo con trade anomali o profitti alti).
