@@ -1,4 +1,4 @@
-# Parser R94: python3 -I backtest_pipeline/ubs_r62_parse.py <cartella_estratta/> (slash finale), da /home/user/GITHUB
+# Parser R94: python3 -I backtest_pipeline/ubs_r94_parse.py <cartella_estratta/> (slash finale), da /home/user/GITHUB
 import glob,re,sys,collections,statistics,datetime as D
 import pandas as pd
 B=sys.argv[1]; J=pd.read_csv('report/UBS_NOTTE/JOBS_R94.csv',sep=';',keep_default_na=False)
