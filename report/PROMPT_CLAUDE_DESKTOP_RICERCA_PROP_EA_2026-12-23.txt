@@ -1,0 +1,37 @@
+COMPITO (Claude Desktop o Claude in Chrome, SOLA LETTURA): trovare sul web le prop firm (societa di "funded trading") che dichiarano di ammettere gli Expert Advisor (EA / trading automatico) su MetaTrader 5, e riassumere per ciascuna le regole utili a una flotta di EA.
+
+CONTESTO (non da citare nei risultati)
+Dobbiamo capire quali prop firm, OLTRE a quelle gia lette, ammettono EA anche acquistati/di terzi. Gia lette, da NON rianalizzare ma da usare come confronto: FTMO, The Concept Trading, iFunds, Upcomers, The5ers, FundedNext. Cerchiamo SOLO prop diverse da queste.
+
+REGOLE
+- Sola lettura. Niente login, registrazione, acquisti, pagamenti, KYC, CAPTCHA da risolvere, nessun dato personale, nessuna password o email in alcun campo.
+- Non scrivere a nessuno. Non cliccare "Buy", "Start challenge", "Apply".
+- Ogni informazione con URL esatto e citazione breve (max 20 parole). Se non la trovi scrivi NON TROVATO. Mai dedurre o completare dalla memoria.
+- Distingui sempre: (a) regolamento ufficiale / T&C, (b) FAQ o Help Center, (c) pagina commerciale, (d) recensioni o forum (esperienza di terzi, non verificata). Se (c) e (a) si contraddicono, riportale entrambe.
+- Riporta la data di aggiornamento della pagina se mostrata.
+- Se un sito blocca la lettura automatica (Cloudflare), non aggirarlo: scrivi "BLOCCATO" e passa oltre.
+
+PASSI
+1. Cerca (ricerche diverse, in inglese, e confronta almeno 3 fonti): "prop firm allows expert advisors MT5", "prop firm EA allowed rules", "prop firm trading bots allowed list", "prop firms that allow EAs and VPS", "funded account EA copy trading rules", e un confronto aggiornato nelle ultime settimane. Non fidarti di un solo elenco: gli elenchi dei siti di affiliazione sono pubblicita.
+2. Costruisci un elenco di 10-15 candidate che dichiarano di ammettere EA, escluse le 6 gia lette. Per ciascuna: nome, sito ufficiale, e perche e candidata.
+3. Per le 8 piu promettenti (quelle con regolamento ufficiale leggibile) leggi regolamento e FAQ e compila la scheda qui sotto.
+4. Per ogni scheda cerca anche 3-5 recensioni recenti (Trustpilot o simili) su payout e chiusure di conti, e riportale come esperienze di terzi, con data. Segnala se ci sono molte lamentele su payout negati o conti chiusi "a discrezione".
+
+SCHEDA PER OGNI PROP
+1. Nome, sito, societa e paese (se indicati), data delle pagine lette.
+2. EA: ammessi / vietati / condizionati? Frase esatta. Sono ammessi EA ACQUISTATI da terzi? E' richiesto il sorgente? Serve approvazione preventiva? Add-on a pagamento?
+3. Regole sullo stesso EA o stessa strategia su piu conti o fra trader diversi (copy trading, "identical trades"). Tetto di capitale per strategia o per trader.
+4. Pratiche vietate collegate agli EA: martingala, grid, hedging, tick scalping (durata minima operazioni), HFT, limiti di richieste o ordini al giorno (numeri).
+5. Limiti di perdita: giornaliero e totale, in % e su quale base (saldo, equity, flottante), statico o trailing, ora di reset del giorno.
+6. Weekend e overnight: posizioni ammesse? Ordini pendenti nel weekend? News trading: finestre vietate (minuti).
+7. Piattaforma e broker: MT5 si/no, nome del server, simboli (oro XAUUSD, indici, forex, petrolio, Bitcoin), leva, spread e commissioni se indicati, VPS ammesso.
+8. Fasi, target, giorni minimi, tempo massimo, prezzi delle taglie 50k/80k/100k, reset, rimborso.
+9. Payout: percentuale, frequenza, minimo, condizioni (consistency, giorni minimi), natura giuridica del conto (reale o simulato, "contractor", premio discrezionale), clausole di chiusura "a discrezione".
+10. Contatti ufficiali per domande scritte (email o ticket dichiarati nei T&C).
+11. Recensioni e segnalazioni (punto 4 dei passi), con data e fonte.
+12. Rischi per EA di terzi in una frase, solo se ricavabili dal testo letto.
+
+OUTPUT
+- Cartella Desktop\ABTG_PROP_RICERCA\ con un file .md per prop e un file TABELLA_CONFRONTO.csv (una riga per prop, colonne = i 12 punti in breve) piu NON_TROVATO per i buchi.
+- Zip Desktop\ABTG_RISULTATI\PROP_RICERCA_<data_ora>.zip.
+- In chat: tabella di confronto (prop, EA ammessi si/no/condizionati, EA di terzi, giornaliero, totale, weekend, MT5, punto critico) e l'elenco delle 5 piu compatibili con una flotta di EA gia pronti, con motivazione basata solo su frasi lette. Nessun consiglio di acquisto: decide Claudio.
