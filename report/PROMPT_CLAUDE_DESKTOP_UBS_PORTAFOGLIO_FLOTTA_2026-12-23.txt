@@ -1,0 +1,23 @@
+COMPITO (Claude Desktop, UBS Optimizer, SOLA LETTURA + IMPORT DI REPORT): portafoglio dei nostri EA.
+
+Prima: Claudio ha lanciato la riga che crea le cartelle
+  Desktop\ABTG_UBS_OPTIMIZER\IMPORT_PORTAFOGLIO\A_FLOTTA_2020_26   (14 report .htm, finestra 2020-26, 1 minuto)
+  Desktop\ABTG_UBS_OPTIMIZER\IMPORT_PORTAFOGLIO\B_FLOTTA_2025_26   (6 report .htm, finestra 2025-26, tick)
+I report sono GIA tradotti in inglese: non traduci, non modifichi nulla.
+
+PASSI
+1. Nell'app, sezione Portfolio: crea un portfolio "FLOTTA_A_2020_26" e importa TUTTI i .htm della cartella A con "Importa i report dei backtest di MT5...". Poi "FLOTTA_B_2025_26" con la cartella B.
+2. Per ciascun portfolio: periodo "Periodo comune" (default). Scrivi quante strategie sono state importate (attese 14 e 6) e se qualche report e stato rifiutato (con il messaggio).
+3. Leggi le matrici di correlazione giornaliera, settimanale e mensile (valori, non solo colori) e la correlazione media; "meno correlato dei N" se la funzione e disponibile.
+4. Leggi curva, utile, PF, drawdown massimo del portfolio (l'app ricalcola con il suo rischio per strategia: riporta la scala usata) e il giorno peggiore se mostrato.
+5. Esporta in CSV/PNG solo cio che l'app offre per la matrice e la curva; screenshot di ogni vista letta.
+6. Crea una cartella Desktop\ABTG_UBS_OPTIMIZER\PORTAFOGLIO_FLOTTA\ con i file e lo zip Desktop\ABTG_RISULTATI\UBS_PORTAFOGLIO_FLOTTA_<data_ora>.zip.
+
+DIVIETI
+- Non premere Start / Run / Salva configurazione / Esporta set / Live / Optimize / "Crea un portfolio per me" / "Imposta MT5 in inglese".
+- Non avviare backtest ne ottimizzazioni; non toccare terminali MT5 (il principale BCM puo avere un test in corso).
+- MCP dell'app spento; nessuna password, licenza o password investitore in chat o nei file.
+- Agenti: nessuna modifica (se chiede di usare MQL5 Cloud Network a pagamento: no).
+- Se un passo richiede un'azione non prevista qui, fermati e chiedi.
+
+RISPOSTA: tabella con nome strategia -> report importato, matrici lette, valori del portfolio, anomalie; poi indica il percorso dello zip.
