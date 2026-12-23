@@ -1,0 +1,26 @@
+chiave;file_zip;simbolo;tf;nota;Exit_stop;Exit_limit;Run_Strategy;ST1_Timeframe;magic;tz;file_origine
+NVA;NVA.set;NASUSD_T;M15;NAS_VOL_M15_A (volatility);31000;99000;2;0;76001;false;28_wim_schrynemakers__UPDATED_SETS_UBS_V5.0.zip__NAS_VOL_M15_A.set.set
+NVB;NVB.set;NASUSD_T;M15;NAS_VOL_M15_B (volatility);17000;85000;2;0;76002;false;28_wim_schrynemakers__UPDATED_SETS_UBS_V5.0.zip__NAS_VOL_M15_B.set.set
+NVC;NVC.set;NASUSD_T;M15;NAS_VOL_M15_C (volatility);17000;99000;2;0;76003;false;28_wim_schrynemakers__UPDATED_SETS_UBS_V5.0.zip__NAS_VOL_M15_C.set.set
+N1A;N1A.set;NASUSD_T;H1;nas100_H1_A;43000;42000;1;16385;99001;false;0428_wim_schrynemakers__UPDATED_SETS_UBS_V5.0.zip__nas100_H1_A.set.set
+N1C;N1C.set;NASUSD_T;H1;nas100_H1_C;24000;47000;1;16385;99002;false;0428_wim_schrynemakers__UPDATED_SETS_UBS_V5.0.zip__nas100_H1_C.set.set
+N1E;N1E.set;NASUSD_T;H1;nas100_H1_E;46000;44000;1;16385;99003;false;0428_wim_schrynemakers__UPDATED_SETS_UBS_V5.0.zip__nas100_H1_E.set.set
+U13;U13.set;NASUSD_T;H1;US100_3 (Indicement H1);15000;20000;1;16385;7023;false;20260428_wim_schrynemakers__UPDATED_SETS_UBS_V5.0.zip__US100_3.set.set
+B27;B27.set;NASUSD_T;H1;ustec h1 basa-2-7702;29000;19500;1;0;7702;false;20260823_Ba_Sa__x__ustec_h1-basa-2-7702-minlot.set.set
+B10;B10.set;NASUSD_T;H1;ustec h1 basa-10-7703;6000;15000;1;0;7703;false;20260823_Ba_Sa__x__ustec_h1-basa-10-7703-minlot.set.set
+NQ;NQ.set;NASUSD_T;H1;NAS100_H1_q_ok (formato 139 parametri, maggio 2025);6000;13500;;0;1000;false;20250517_wim_schrynemakers__x__NAS100_H1_q_ok.set.set
+U5a;U5a.set;SPXUSD_T;H1;US500a (H1);9200;20000;1;16385;7001;false;20260428_wim_schrynemakers__UPDATED_SETS_UBS_V5.0.zip__US500a.set.set
+U5e;U5e.set;SPXUSD_T;D1;US500e (D1);34000;30000;1;16408;7005;false;20260428_wim_schrynemakers__UPDATED_SETS_UBS_V5.0.zip__US500e.set.set
+U5f;U5f.set;SPXUSD_T;D1;US500f (D1);5000;19000;1;16408;7006;false;20260428_wim_schrynemakers__UPDATED_SETS_UBS_V5.0.zip__US500f.set.set
+U5bA;U5bA.set;SPXUSD_T;M15;US500b (M15, orari in ora broker);6000;22000;1;15;7002;true;20260428_wim_schrynemakers__UPDATED_SETS_UBS_V5.0.zip__US500b.set.set
+U5bB;U5bB.set;SPXUSD_T;M15;US500b (M15, orari in ora broker);6000;22000;1;15;7002;true;20260428_wim_schrynemakers__UPDATED_SETS_UBS_V5.0.zip__US500b.set.set
+U5cA;U5cA.set;SPXUSD_T;M15;US500c (M15, orari in ora broker);6000;24000;1;15;7003;true;20260428_wim_schrynemakers__UPDATED_SETS_UBS_V5.0.zip__US500c.set.set
+U5cB;U5cB.set;SPXUSD_T;M15;US500c (M15, orari in ora broker);6000;24000;1;15;7003;true;20260428_wim_schrynemakers__UPDATED_SETS_UBS_V5.0.zip__US500c.set.set
+S5d;S5d.set;SPXUSD_T;M15;lettera d US500 (11000/9000, volatility, TF ipotizzato M15);11000;9000;2;0;76003;false;20260727_wim_schrynemakers__x__d__13_.set.set
+S5e;S5e.set;SPXUSD_T;M15;lettera e US500 (101000/79000, volatility, TF ipotizzato M15);101000;79000;2;0;76003;false;20260727_wim_schrynemakers__x__e__11_.set.set
+S5f;S5f.set;SPXUSD_T;M15;lettera f US500 (101000/81000, volatility, TF ipotizzato M15);101000;81000;2;0;76003;false;20260727_wim_schrynemakers__x__f__11_.set.set
+U3V;U3V.set;U30USD_T;M15;UBS-US30-M15-U3V12 (volatility);138975;13455;2;15;76442;false;20261105_Mistermember__x__UBS-US30-M15-U3V12.set.set
+I3;I3.set;U30USD_T;D1;IND_US30_3 (D1);10000;18000;1;16408;74803;false;20260516_Till__portfolio_test.zip__IND_US30_3.set.set
+V3d;V3d.set;U30USD_T;M15;US30_VOL_M15_d;37000;5000;2;0;72004;false;20260723_wim_schrynemakers__x__d__12_.set.set
+V3f;V3f.set;U30USD_T;M15;US30_VOL_M15_f;91000;13000;2;0;72006;false;20260723_wim_schrynemakers__x__f__10_.set.set
+V3h;V3h.set;U30USD_T;M15;US30_VOL_M15_h (volatility, non ORB);61000;39000;2;0;72008;false;20260723_wim_schrynemakers__x__h__6_.set.set
