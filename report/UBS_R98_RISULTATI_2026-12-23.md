@@ -18,7 +18,7 @@ Emily, ingressi reali 09-18/12: 4 (09/12 22:44, 16/12 11:21, 15:10, 15:30 FTMO):
 | Emily 16/12 sell 15:10 e 15:30 | +34 e +34 | -11,5 e +31,7 | fill 0,6 e 0,3 USD diversi |
 | Stefy 16/12 sell 11:21 | fill 3653,74, +62 | fill 3651,73, **-8** | fill reale 2,0 USD **peggiore**; il movimento sfavorevole di 0,3 USD che nel tester non c'e' |
 Solo tester (il reale non c'era: Emily/Stefy caricate il 09/12): 03/12 12:00 buy (+609 Emily, +353 Stefy), 04/12 21:09 buy (+150, +323), Stefy 09/12 02:07 sell (+13).
-Netto 03-19/12 sulla finestra comparabile (da 09/12): tester Emily +99, reale -343 (esclusa la perdita del 21/12 di -468, fuori finestra); Stefy tester +190, reale -41.
+Netto 03-19/12 sulla finestra comparabile (da 09/12): tester Emily +99, reale -343 (esclusa la perdita del 21/12 di -468, fuori finestra); Stefy tester +190 (0,45 lotti), reale circa +25 (0,26 lotti, due operazioni: -8 e +33; la perdita -304 del 21/12 e fuori finestra).
 
 ## Previsioni (9/9 giuste)
 P1 pool positivo (60%) si; P2 anomalo (25%) no; P3 meta' 16-30/11 positiva con > meta' dei set (70%) si; P4 dicembre PF < 1 (40%) no; P5 >= 4 set PF < 1 (40%) no; P6 serie >= 6 perdite (35%) no; P7 Emily >= 70% ingressi ritrovati (60%) si, 75%; P8 Emily tester meno negativo del reale (80%) si; P9 qualita >= 90% (85%) si.
