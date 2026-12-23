@@ -2,7 +2,7 @@ from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib import colors
 from reportlab.lib.units import mm
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, KeepTogether, PageBreak
+from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, KeepTogether, PageBreak, Image
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 
@@ -468,7 +468,17 @@ S += [p('12. Il portafoglio: correlazioni e miscele', H1),
       bl(['In ogni miscela <b>almeno un EA scritto da noi</b>, che porti una parte rilevante del rischio (non simbolica).',
           'Miscele <b>diverse</b> per ogni conto e per ogni persona che le usa: stesso insieme di EA su più conti = stesso schema di trade.',
           'Mai più EA sullo stesso mercato oltre quanto il giorno peggiore insieme permette (si misura con l\'equity al minuto).',
-          'Tutti gli EA chiudono il venerdì; i set senza chiusura provata restano fuori.']), PageBreak()]
+          'Tutti gli EA chiudono il venerdì; i set senza chiusura provata restano fuori.']),
+      PageBreak(),
+      p('Le curve del portafoglio: due letture (A e B)', H2),
+      p('Le due curve sommano i profitti chiusi dei report del tester. Non sono equity continua né un portafoglio dimensionato per un conto: servono a vedere forma, regolarità e peso dei singoli EA.'),
+      Image('/home/user/GITHUB/report/CURVA_A_PIANO_2026-12-23.png', width=180 * mm, height=72 * mm),
+      p('<b>Curva A, 14 EA con profilo MEDIO, test a 1 minuto, 2020-26.</b> Ciascun EA è calcolato su un proprio conto da 80.000, quindi la somma (circa +545.000) <b>non è un portafoglio dimensionato</b> ma la somma di 14 rischi pensati per 14 conti. 12 delle 14 gambe sono sull\'oro: nove coppie superano 0,5 di correlazione mensile, tutte sull\'oro; le due gambe non oro (USDJPY e Dow) non correlano con nessuna. Mesi negativi 13 su 82; correlazione media 0,15 (giornaliera) e 0,21 (mensile).', ParagraphStyle('c', parent=B, fontSize=8.4, leading=11.6, textColor=GREY)),
+      Spacer(1, 3 * mm),
+      Image('/home/user/GITHUB/report/CURVA_B_PIANO_2026-12-23.png', width=180 * mm, height=72 * mm),
+      p('<b>Curva B, 6 EA con profilo MEDIO, test a tick reali, 2025-26</b> (USDJPY, Dow, Nasdaq, un secondo set sul Dow e due sull\'oro): somma +73.574, drawdown sui profitti chiusi 3.862, 3 mesi negativi su 23, giorno peggiore -2.084; correlazione media quasi nulla (0,02 giornaliera, -0,05 mensile) e nessuna coppia oltre 0,5. '
+        '<b>Con lo slippage misurato dal vivo</b> (ingressi dell\'oro 1,95 USD/oncia contro circa 0,5 del tester) il netto scende a circa 48.600; togliendo le due gambe sull\'oro il portafoglio a 4 EA fa circa 31.700 ma dipende molto meno dall\'esecuzione (con slippage doppio resta in guadagno, circa 26.500, mentre quello a 6 EA va in perdita). Per questo il vantaggio atteso va letto con prudenza. Finestra di 23 mesi con oro e indici in rialzo.', ParagraphStyle('c2', parent=B, fontSize=8.4, leading=11.6, textColor=GREY)),
+      PageBreak()]
 
 # ---------------------------------------------------------------- 10
 S += [p('13. Le strategie del corso e le famiglie chiuse', H1),
