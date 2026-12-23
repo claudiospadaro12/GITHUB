@@ -38,3 +38,18 @@ Netto a x1 per gamba: ScalpTommy 15.301, DowCla 5.928, NasLory 5.274, YenZoe 4.2
 (stessi valori a x1: netto 30.769 / 26.943 / 23.118 / 20.517; a x2: passate 96,3 / 94,6 / 91,3 / 87,3).
 Il DD chiuso non migliora riducendo ScalpTommy (4,4k -> 4,0-4,3k): il drawdown del B4 non viene da lui. Si riducono netto (-12/-25/-33%), passate e tempi peggiorano di 20-70 giorni.
 B6 con Emily e Stefy: ridurre ScalpTommy a x0,5 abbassa il DD (5.886 -> 5.018 a x1) ma a x2 il portafoglio peggiora (-9.033, 70% fallite): senza ScalpTommy a pieno l'oro pesa di piu.
+
+## Aggiunta: DowCla ridotto (esplorativo, `portafoglio_b_dowcla.py`, dati `PORTAFOGLIO_B_DOWCLA_RIDOTTO_DATI_2026-12-23.csv`)
+B4 senza oro, slippage x0,78 (misurato), lotti di DowCla (e di ScalpTommy) scalati; il profitto scala in proporzione.
+
+| ScalpTommy | DowCla | netto | DD chiuso | peggior giorno | mesi neg. | passate / fallite | giorni mediani |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | 31.707 | -4.437 | -2.089 (24/03/2026, DowCla) | 7 | 98,9 / 0,4 | 156 |
+| 1 | 0,75 | 30.192 | -3.939 | -1.756 (17/10/2025) | 7 | 98,7 / 0,3 | 164 |
+| 1 | 0,5 | 28.677 | -3.996 | -1.768 | 6 | 98,4 / 0,3 | 175 |
+| 1 | 0,33 | 27.647 | -4.222 | -1.776 | 6 | 97,9 / 0,3 | 178 |
+| 0,5 | 1 | 23.925 | -4.189 | -2.089 | 4 | 96,7 / 0,4 | 203 |
+| 0,5 | 0,75 | 22.410 | -4.122 | -1.678 | 6 | 95,6 / 0,4 | 216 |
+| 0,5 | 0,5 | 20.895 | -4.054 | -1.690 | 6 | 94,2 / 0,3 | 230 |
+A x2: passate 96,3 (1/1), 95,8 (1/0,75), 95,1 (1/0,5), 94,3 (1/0,33), 91,3 (0,5/1), 89,4, 86,7.
+Lettura: DowCla x0,75 costa -5% di netto e +8 giorni, abbassa DD chiuso (-11%) e giorno peggiore (-16%); sotto 0,75 il giorno peggiore non scende piu' (il 17/10/2025 e' di NasLory, -1.625, piu' ScalpTommy -152) e il netto cala soltanto. Ridurre anche ScalpTommy aggiunge tempo (+50 giorni) senza abbassare il DD.
