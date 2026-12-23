@@ -11,7 +11,7 @@ Zip `ANNO_ORO_GRADINI_UBSR99_20261223_1945`: 4 passate valide (qualita tick 100%
 | Emily 16/12 15:30 sell | +39 | +32,7 | fill 0,3 USD diversi |
 | **Emily 21/12 16:31 sell** | 3614,83 -> 3627,66 [tp], **-467,2** | 3614,58 -> 3627,31, **-466,8** | **riprodotta quasi al centesimo: la perdita del 21/12 e' il comportamento previsto, non un'anomalia** |
 | Stefy 16/12 11:21 sell | fill 3653,74, uscita 3652,27 (BE), **+35,7** | fill 3651,73, uscita 3652,04, **-7,6** | **fill reale 2,0 USD piu basso: il BE di +1 USD sul tester diventa -0,3 sul reale; una slippage di ingresso ribalta il segno** |
-| Stefy 16/12 15:10 sell | +68,2 (a 0,26 lotti: 39?) uscita 3640,51 | +33,8 uscita 3640,70 | stesse operazioni, importi un po' diversi (vedi report) |
+| Stefy 16/12 15:10 sell | fill 3643,32, uscita 3640,51, +68,2 | fill 3642,10, uscita 3640,70, +33,8 | fill reale 1,2 USD piu basso (slippage in ingresso), uscita 0,2 piu alta: meta del guadagno |
 | Stefy 21/12 16:31 sell | -295,2 | -303,9 | riprodotta |
 
 Ingressi reali ritrovati dal 09/12: **Emily 4/5 (80%), Stefy 3/3 (100%)**; con partenza 14/12 stessi ingressi dal 16/12 (le partenze 09/12 e 14/12 danno le stesse operazioni in comune: lo stato iniziale non spiega l'assenza del -380). Dal 09/12 il tester ha in piu solo l'ingresso di Stefy del 09/12 02:07 (+7,4: il reale non era ancora attaccato).
