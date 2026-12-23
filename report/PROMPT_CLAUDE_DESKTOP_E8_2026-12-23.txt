@@ -1,0 +1,35 @@
+COMPITO (Claude Desktop o Claude in Chrome, SOLA LETTURA): completare la lettura del regolamento di E8 MARKETS (help center ufficiale help.e8markets.com, sito e8markets.com, Terms and Conditions) e compilare una scheda completa. Gia letto (da NON rifare, solo usare come base): articoli 5515409 (EA e indicatori, 05/10/2026), 9453469 (copy trading, 14/05/2026), 6929927 (trading policies), 11769446 (daily drawdown, 20/11/2026), 5514966 (weekend, 17/11/2026), 9185497 (news), indice di Products & Rules e solo i TITOLI di Trading Platforms.
+
+Punti gia noti dalla prima lettura: EA ammessi "as long as we don't see multiple users executing the same trades/strategy"; "We limit one strategy per user"; limiti: 50 lotti per ticket (20 sull'oro), 100 ordini aperti, 2.000 richieste server al giorno, 2.000 posizioni al giorno; daily drawdown E8 One 4% (saldo iniziale), reset 00:00 Server Time; weekend/overnight ammessi; news 5 minuti con profitti riconosciuti al 40% su alcuni piani; MT5 disponibile.
+
+REGOLE
+- Sola lettura. Niente login, registrazione, acquisti, pagamenti, KYC, CAPTCHA da risolvere, nessun dato personale, nessuna email o password in alcun campo. Non cliccare "Buy", "Start challenge", "Apply". Non scrivere a nessuno, non aprire chat di supporto.
+- Ogni dato con URL esatto e citazione breve (max 20 parole). Se non lo trovi: NON TROVATO. Mai dedurre o completare dalla memoria.
+- Distingui: (a) T&C / regolamento, (b) help center / FAQ, (c) pagina commerciale, (d) recensioni e forum. Se (a) e (c) si contraddicono, riporta entrambe.
+- Data di aggiornamento di ogni pagina; se c'e solo "updated N weeks ago" scrivilo cosi.
+- Se un sito blocca la lettura automatica, non aggirarlo: scrivi BLOCCATO.
+- Leggi per sezioni i testi lunghi e annota quali NON hai letto.
+
+ARTICOLI DA LEGGERE (per ciascuno: titolo, URL, data, frasi chiave)
+Products & Rules: 13106558 (E8 One), 11775980 (E8 Zero), 15274219 (E8 Pro), 18310577 (E8 Signature legacy), 11755943 (E8 Classic); 9453418 (consistency); 9453409 (stop loss); 9453425 (inactivity); 9453396 (limite lotti completo); 9796251 ("Which trading strategies can I use? Martingale, RRR, position sizing"); 13653031, 11782996, 11864596 (drawdown statico / dinamico / EOD); 15319043 (daily profit cap); 11969807 (pausa giornaliera); 11865587 (Best Day Rule 35%); 11940573 (payout caps e buffer); e ogni altro articolo di Products & Rules su: massimo drawdown totale, fasi e target, giorni minimi, tempo massimo, reset, rimborso, payout, profit split, scaling, KYC, paese.
+Trading Platforms: 5514977 (strumenti ammessi e spread), 5514982 (leva), 9799834 (piattaforme disponibili), 12414114 (login MT5), e ogni articolo su VPS, server MT5, commissioni, swap, orari di mercato.
+Sito: pagine dei programmi con PREZZI per le taglie 25k, 50k, 100k, 200k (e 80k se esiste), pagina payout/profit split, pagina Contact, Terms and Conditions (leggi per intero le sezioni su EA, software di trading, copy trading, "same strategy", chiusura account, payout, penali, legge applicabile).
+
+SCHEDA (stessa numerazione)
+ 1. Societa, paese, sito, data delle pagine; relazione con eventuali broker.
+ 2. EA: tutte le frasi ufficiali. Approvazione preventiva si/no, sorgente richiesto si/no, EA di terzi acquistati ammessi si/no con la frase, cosa significa "one strategy per user" e come viene rilevata, "multiple users executing the same trades": soglia, tempi, conseguenze (avviso? chiusura?). Cosa conta come "stessi parametri".
+ 3. Copy trading e stessa strategia su piu conti propri; massimo numero di conti e di capitale; regole per team, familiari, stessa rete/IP.
+ 4. Pratiche vietate con numeri: durata minima delle operazioni, tick scalping, HFT, martingala, grid, hedging (anche fra conti), arbitraggio, risk per trade, size anomale, consistency; limiti di ordini/richieste al giorno.
+ 5. Programmi e fasi: nome, target, giorni minimi, tempo massimo, taglie e PREZZI, reset, rimborso, scaling.
+ 6. Perdite: giornaliero e totale per ciascun programma (%), base di calcolo (saldo, equity, flottante), statico/trailing/EOD, ora di reset e fuso, cosa succede al superamento.
+ 7. Weekend, overnight, ordini pendenti nel weekend, notizie (finestre e regole per programma), chiusure obbligatorie.
+ 8. Piattaforma: MT5 si/no, nome del server, broker, simboli (XAUUSD, indici USA, forex, petrolio, Bitcoin) con spread e commissioni, leva per classe, swap, VPS ammesso e restrizioni di paese, orari di mercato.
+ 9. Payout: percentuale, frequenza, minimo, condizioni (consistency, giorni minimi), tipo di conto (reale o simulato), clausole di chiusura "a discrezione", penali, importi massimi, tempi.
+10. Contatti ufficiali per domande scritte (email o ticket indicati nei T&C).
+11. Recensioni (Trustpilot e simili): 8-10 recenti, almeno 4 negative, con data e fonte; quante riguardano payout negati, conti chiusi o EA; casi di EA approvato e poi contestato.
+12. Domande scritte da fare all'assistenza (6-10, neutre, in inglese): NON inviare.
+
+OUTPUT
+- Cartella Desktop\ABTG_PROP_RICERCA_E8\ con E8_Markets_COMPLETA.md, TABELLA_CONFRONTO.csv, NON_TROVATO.md, DOMANDE_ASSISTENZA_E8.md.
+- Zip Desktop\ABTG_RISULTATI\PROP_RICERCA_E8_<data_ora>.zip.
+- In chat: riepilogo (EA e "one strategy per user", perdite giornaliera e totale per programma, weekend/news, MT5 e simboli con oro, prezzi, payout, recensioni, contatti) e cosa resta NON TROVATO. Nessun consiglio di acquisto: decide Claudio.
