@@ -1,0 +1,37 @@
+COMPITO (Claude Desktop o Claude in Chrome, SOLA LETTURA): leggere a fondo il regolamento di 5 prop firm e compilare una scheda per ciascuna, UNA ALLA VOLTA, completando una scheda prima di passare alla successiva.
+
+LE 5 PROP (nell'ordine): 1) E8 Markets, 2) Alpha Capital Group, 3) Funding Traders, 4) Blueberry Funded, 5) FundedSeat.
+(Gia lette e da NON rianalizzare: FTMO, The Concept Trading, iFunds, Upcomers, The5ers, FundedNext, Tycoon Funded, Xpert Funding, MyFundedFX, PIP Traders Funding.)
+
+Perche: la prima ricerca si e fermata a una sola pagina di FAQ per prop e ha lasciato quasi tutto NON TROVATO. Questa volta serve il regolamento completo.
+
+REGOLE
+- Sola lettura. Niente login, registrazione, acquisti, pagamenti, KYC, CAPTCHA da risolvere, nessun dato personale, nessuna email o password in alcun campo. Non cliccare "Buy", "Start challenge", "Apply". Non scrivere a nessuno.
+- Ogni dato con URL esatto e citazione breve (max 20 parole). Se non lo trovi scrivi NON TROVATO: mai dedurre o completare dalla memoria.
+- Distingui sempre: (a) regolamento / Terms and Conditions / Trading Rules, (b) FAQ o Help Center, (c) pagina commerciale, (d) recensioni e forum (esperienza di terzi, non verificata). Se (a) e (c) si contraddicono, riporta entrambe.
+- Riporta la data di aggiornamento della pagina se mostrata; se c'e solo "updated N months ago" scrivilo cosi.
+- Se un sito blocca la lettura automatica (Cloudflare, popup), non aggirarlo: scrivi BLOCCATO, annota quali pagine, e passa oltre.
+- Se il sito ha una sezione "Rules", "Trading Rules", "Terms", "Legal", "Help Center", "Prohibited Practices": leggile TUTTE (non solo la prima). Per un regolamento lungo leggi per sezioni e annota quali non hai letto.
+- Non usare siti di affiliazione o classifiche come prova.
+
+PER OGNI PROP, PASSI
+A. Pagine ufficiali: Trading Rules / Prohibited Practices, T&C, FAQ, pagina dei programmi e dei prezzi.
+B. Scheda (stessa numerazione per tutte):
+ 1. Nome, sito, societa e paese (se indicati), data delle pagine.
+ 2. EA: ammessi / vietati / condizionati? Frase esatta. Sono ammessi EA ACQUISTATI da terzi (compilati, senza sorgente)? Serve il sorgente? Approvazione preventiva? Add-on a pagamento? Limiti per taglia di conto?
+ 3. Stesso EA o stessi parametri di altri trader / copy trading fra conti / trade copier. Tetto di capitale per strategia o per trader. Numero massimo di conti.
+ 4. Pratiche vietate: martingala, grid, hedging (anche fra conti), tick scalping e durata minima delle operazioni, HFT, arbitraggio, limiti di ordini o richieste al giorno (numeri), iperattivita.
+ 5. Limiti di perdita: giornaliero e totale in %, base di calcolo (saldo, equity, flottante), statico o trailing, ora di reset, cosa succede al superamento.
+ 6. Weekend e overnight: posizioni e ordini pendenti ammessi? News trading: finestre vietate in minuti, cosa conta come "trade" nella finestra. Chiusura obbligatoria prima di eventi.
+ 7. Piattaforma e broker: MT5 si/no, nome del server, simboli disponibili (oro XAUUSD, indici USA, forex, petrolio, Bitcoin), leva per classe, spread e commissioni se indicati, VPS ammesso e restrizioni di paese per il VPS.
+ 8. Programmi, fasi, target, giorni minimi, tempo massimo, prezzi delle taglie 50k / 80k / 100k, reset, rimborso.
+ 9. Payout: percentuale, frequenza, minimo, condizioni (consistency, giorni minimi), tipo di conto (reale o simulato), clausole di chiusura "a discrezione", penali (importo se indicato).
+ 10. Contatti ufficiali per domande scritte (email o ticket indicati nei T&C).
+ 11. Recensioni: 5-8 recensioni recenti (Trustpilot o simili), almeno 3 negative, con data e fonte; segnala quante riguardano payout negati o conti chiusi.
+ 12. Cosa non e stato possibile leggere e perche.
+
+OUTPUT
+- Cartella Desktop\ABTG_PROP_RICERCA_5\ con un file .md per prop e TABELLA_CONFRONTO.csv (una riga per prop; colonne = i 12 punti in breve, NON TROVATO per i buchi).
+- Zip Desktop\ABTG_RISULTATI\PROP_RICERCA_5_<data_ora>.zip.
+- Se non riesci a finire tutte e 5, consegna comunque quelle complete e scrivi chiaramente quali mancano, senza riempirle a mezzo.
+- In chat: tabella di confronto (prop, EA ammessi si/no/condizionati, EA di terzi, stessi parametri vietati, giornaliero, totale, weekend, MT5, oro, punto critico) e le 2 piu compatibili con una flotta di EA gia pronti, con motivazione basata solo su frasi lette. Nessun consiglio di acquisto: decide Claudio.
