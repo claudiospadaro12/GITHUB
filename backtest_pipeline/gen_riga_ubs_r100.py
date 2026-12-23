@@ -24,8 +24,8 @@ assert s.count("q(['1'] * N)") == 1
 s = s.replace("q(['1'] * N)", "q(MODS)")
 assert s.count("q(['XAUUSD'] * N)") == 1
 s = s.replace("q(['XAUUSD'] * N)", "q(SYMS)")
-assert s.count("assert N == 50") == 1
-s = s.replace("assert N == 50", "assert N == 50")
+assert s.count("assert N == 18") == 1
+s = s.replace("assert N == 18", "assert N == 50")
 s = s.replace("RIGA_LANCIA_UBS_U2.txt", "RIGA_LANCIA_UBS_R100.txt").replace("ANNO_ORO_GRADINI_UBSU2_", "ANNO_ORO_GRADINI_UBSR100_")
 i = s.index("testa = ("); j = s.index('t = t[:i] + "Write-Host')
 testa = ('testa = ("UBS R100: 25 versioni di set di INDICI USA mai misurati (Nasdaq: NAS_VOL_M15_A/B/C, nas100_H1_A/C/E, US100_3, ustec basa-2-7702 e basa-10-7703, NAS100_H1_q_ok; S&P 500: US500a/e/f, US500b e c in due versioni di orario A/B, lettere d/e/f; Dow: UBS-US30-M15-U3V12, IND_US30_3, US30_VOL_M15_d/f/h) cosi come consegnati, 0,1 lotti, deposito 100000. Nasdaq su NASUSD_T, S&P su SPXUSD_T, Dow su U30USD_T (cloni con tick reali, storico dal 26/09/2024): 1 minuto 2024-26 e tick reali 2025-26. 50 passate, stima 10-16 ore, lascia il PC acceso e disattiva l aggiornamento automatico di MT5. Serve UBS_R100_SET.zip sul Desktop e i simboli NASUSD_T, SPXUSD_T e U30USD_T esistenti nel terminale PRINCIPALE BCM CHIUSO; un tester alla volta. Criteri e previsioni: report/UBS_R100_CRITERI_2026-12-23.md. Mi mandi lo zip ANNO_ORO_GRADINI_UBSR100_<data> (se e troppo grande lo dividi a pezzi come per gli altri round). NON collaudata da agenti.")\n')
@@ -83,7 +83,7 @@ print('deposito 80000')
 # --- GUARDIA SELETTIVA (22/11): la riga convive con un'ottimizzazione nel portatile C:\MT5_BCM_Opt; conta solo i processi del terminale PRINCIPALE
 import re as _re2
 _t7 = open('righe/RIGA_LANCIA_UBS_R100.txt', encoding='ascii').read()
-_pat = _re2.compile(r"@\(Get-Process -Name (terminal64,metaeditor100,metatester100|terminal64,metaeditor100) -ErrorAction SilentlyContinue\)")
+_pat = _re2.compile(r"@\(Get-Process -Name (terminal64,metaeditor64,metatester64|terminal64,metaeditor64) -ErrorAction SilentlyContinue\)")
 _n = len(_pat.findall(_t7)); assert _n >= 4, _n
 _t7 = _pat.sub(lambda m: "@(Get-Process -Name %s -ErrorAction SilentlyContinue | Where-Object { Mio $_ })" % m.group(1), _t7)
 assert _t7.count("Get-Process -Name terminal64") == _t7.count("Where-Object { Mio $_ }")
