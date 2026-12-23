@@ -1,0 +1,35 @@
+COMPITO (Claude Desktop o Claude in Chrome, SOLA LETTURA): leggere a fondo TUTTO il regolamento ufficiale di BLUEBERRY FUNDED e compilare una scheda completa. In piu, una lettura breve dei Products & Rules dell'help center di E8 Markets.
+
+Gia letto (da NON rifare, solo da usare come base): help.blueberryfunded.com articolo 9550892 "Can you use a trading robot" e intercom.help/blueberry-funded articolo 9714626 "Prohibited strategies" (entrambe 08/10/2026): EA ammessi solo se propri, costruiti da te, con tua strategia e CONSENSO PREVENTIVO via Live Chat o email; acquistati/gratuiti/noleggiati/condivisi esclusi; devi dimostrare il sorgente.
+
+REGOLE
+- Sola lettura. Niente login, registrazione, acquisti, pagamenti, KYC, CAPTCHA da risolvere, nessun dato personale, nessuna email o password in alcun campo. Non cliccare "Buy", "Start challenge", "Apply". Non scrivere a nessuno, non aprire la Live Chat.
+- Ogni dato con URL esatto e citazione breve (max 20 parole). Se non lo trovi: NON TROVATO. Mai dedurre o completare dalla memoria.
+- Distingui: (a) regolamento / Terms and Conditions / Trading Rules, (b) FAQ / Help Center, (c) pagina commerciale, (d) recensioni e forum. Se (a) e (c) si contraddicono, riporta entrambe.
+- Data di aggiornamento di ogni pagina; se c'e solo "updated N weeks ago" scrivilo cosi.
+- Se un sito blocca la lettura automatica (Cloudflare, popup), non aggirarlo: scrivi BLOCCATO e quali pagine.
+- Leggi per sezioni i testi lunghi e annota quali sezioni NON hai letto.
+
+PARTE 1 - BLUEBERRY FUNDED (priorita)
+Percorso: sito ufficiale blueberryfunded.com, help center (help.blueberryfunded.com e intercom.help/blueberry-funded), pagine dei programmi, Terms and Conditions, Trading Rules / Rules, FAQ, pagina payout, pagina "Contact".
+Scheda (stessa numerazione):
+ 1. Societa, paese, sito, data delle pagine; relazione con il broker Blueberry Markets se dichiarata.
+ 2. EA: tutte le frasi ufficiali. In particolare: come si ottiene il consenso (canali, tempi di risposta, cosa va inviato: sorgente? ex5? set file? descrizione strategia?); come si "dimostra la proprieta del codice"; l'EA scritto con l'aiuto di un assistente AI o di strumenti di generazione del codice conta come "built it yourself"? (se non detto: NON TROVATO); un EA sviluppato da piu persone o da uno studio; EA modificati da un codice di terzi; EA che usano indicatori di terzi compilati; possibilita di usare gli stessi EA su piu conti propri; limiti per taglia di conto; differenza fra piani sintetici e CFD.
+ 3. Copy trading / stesse strategie su piu conti propri; tetto di capitale per strategia o per trader; massimo numero di conti; regole sul "same EA as other traders".
+ 4. Pratiche vietate con numeri: durata minima delle operazioni, limite di ordini o richieste al giorno, martingala, grid, hedging, arbitraggio, news, iperattivita, size anomale, consistency.
+ 5. Programmi: nomi, fasi, target, giorni minimi, tempo massimo, taglie e PREZZI (in particolare 50k, 80k, 100k, 200k), reset, rimborso, regole di scaling.
+ 6. Limiti di perdita: giornaliero e totale in %, base di calcolo (saldo, equity, flottante), statico o trailing, ora di reset giornaliero e fuso, cosa succede al superamento (conto chiuso, pausa).
+ 7. Weekend, overnight, ordini pendenti nel weekend; chiusure obbligatorie prima delle notizie o del venerdi; news trading (finestre in minuti, cosa conta come trade nella finestra, quali conti).
+ 8. Piattaforma: MT5 si/no, nome del server, broker, simboli disponibili (oro XAUUSD, indici USA, forex, petrolio, Bitcoin), leva per classe, spread, commissioni, swap, VPS ammesso e restrizioni di paese per il VPS, "synthetic" cosa significa.
+ 9. Payout: percentuale, frequenza, minimo, condizioni (giorni minimi, consistency, chiusura delle posizioni), tipo di conto (reale o simulato), clausole di chiusura "a discrezione", penali, importi massimi.
+10. Contatti ufficiali per domande scritte (email o ticket indicati nei T&C) e orari.
+11. Recensioni (Trustpilot e simili): 8-10 recensioni recenti, almeno 4 negative, con data e fonte; quante riguardano payout negati, conti chiusi o EA. Se compare qualche caso di EA approvato e poi contestato, riportalo.
+12. Domande scritte da fare all'assistenza (elenco, 6-10 punti) per chiarire quanto resta NON TROVATO o ambiguo, formulate in modo neutro in inglese. Non inviarle.
+
+PARTE 2 - E8 MARKETS (solo lettura breve)
+Apri la sezione Products & Rules (24 articoli) e Trading Platforms (13 articoli) dell'help center ufficiale di E8 Markets. Per ciascun articolo con titolo che riguarda EA, copy trading, news, hedging, weekend, perdita giornaliera/totale, piattaforme, riporta titolo, URL, data e le frasi chiave. Compila una scheda con gli stessi 12 punti dove possibile; il resto NON TROVATO. Nessuna recensione richiesta.
+
+OUTPUT
+- Cartella Desktop\ABTG_PROP_RICERCA_BLUEBERRY\ con Blueberry_Funded_COMPLETA.md, E8_Markets.md, TABELLA_CONFRONTO.csv, NON_TROVATO.md, DOMANDE_ASSISTENZA_BLUEBERRY.md.
+- Zip Desktop\ABTG_RISULTATI\PROP_RICERCA_BLUEBERRY_<data_ora>.zip.
+- In chat: riepilogo di Blueberry (EA e consenso, limiti di perdita, weekend/news, MT5 e simboli con oro, prezzi 80k e 100k, payout, recensioni, contatti) e di E8 Markets, e cosa resta NON TROVATO. Nessun consiglio di acquisto: decide Claudio.
