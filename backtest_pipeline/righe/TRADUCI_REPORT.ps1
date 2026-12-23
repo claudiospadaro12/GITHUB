@@ -1,4 +1,4 @@
-# MARCATORE_TRADUCI_REPORT_v1
+# MARCATORE_TRADUCI_REPORT_v2
 # SOLA LETTURA degli zip dei round: estrae i report .htm dei set MEDIO nostri e ne scrive una COPIA con le etichette in inglese
 # (per importarli nel Portfolio dell'UBS Optimizer). Non tocca MT5, non lancia tester, non modifica gli zip originali.
 $ErrorActionPreference = 'Stop'
@@ -33,8 +33,8 @@ Write-Host ('Zip trovati: ' + $zips.Count) -ForegroundColor Cyan
 $elenco = New-Object System.Collections.Generic.List[string]; $elenco.Add('file;origine_zip;round;job;anno_o_nota')
 $fatti = @{}
 $rxJob = '^UBSR(\d+)_([A-Za-z0-9]+)_M\d_\d+_(\d{4})$'
-function Estrai-Htm($zipObj, $round, $job, $anno, $zname) {
-  foreach($e in $zipObj.Entries){ $n = $e.FullName -replace '\\','/'; if($n.ToLower().EndsWith('.htm') -and $n.ToLower().Contains('/report/')){
+function Estrai-Htm($zipObj, $round, $job, $anno, $zname, $cartella) {
+  foreach($e in $zipObj.Entries){ $n = $e.FullName -replace '\\','/'; if($cartella -and (('/' + $n + '/').IndexOf('/' + $cartella + '/') -lt 0)){ continue }; if($n.ToLower().EndsWith('.htm') -and $n.ToLower().Contains('/report/')){
       $nm = 'R' + $round + '_' + $job + '_' + $anno + '.htm'; $tmp = Join-Path $work ('x_' + $nm)
       [IO.Compression.ZipFileExtensions]::ExtractToFile($e, $tmp, $true)
       & $py -I $trp $tmp (Join-Path $out $nm)
@@ -52,8 +52,8 @@ foreach($z in $zips){
         $n = ($e.FullName -replace '\\','/').ToLower()
         if($n.EndsWith('.zip') -and ($n.Split('/').Count -le 3)){
           $tz = Join-Path $work ('in_' + $round + '_' + $jid + '.zip'); [IO.Compression.ZipFileExtensions]::ExtractToFile($e, $tz, $true)
-          $zi = [IO.Compression.ZipFile]::OpenRead($tz); try { Estrai-Htm $zi $round $jid $anno $nomeZ } finally { $zi.Dispose() }; Remove-Item -LiteralPath $tz -Force -ErrorAction SilentlyContinue
-        } elseif($n.EndsWith('.htm') -and $n.Contains('/report/')){ Estrai-Htm $za $round $jid $anno $nomeZ }
+          $zi = [IO.Compression.ZipFile]::OpenRead($tz); try { Estrai-Htm $zi $round $jid $anno $nomeZ $null } finally { $zi.Dispose() }; Remove-Item -LiteralPath $tz -Force -ErrorAction SilentlyContinue
+        } elseif($n.EndsWith('.htm') -and $n.Contains('/report/')){ Estrai-Htm $za $round $jid $anno $nomeZ $job }
       }
     } else {
       foreach($e in $za.Entries){ $n = ($e.FullName -replace '\\','/'); if($n.ToLower().EndsWith('.htm')){
