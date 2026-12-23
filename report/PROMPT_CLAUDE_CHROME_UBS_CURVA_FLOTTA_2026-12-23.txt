@@ -1,0 +1,29 @@
+COMPITO (Claude in Chrome / Claude Desktop con estensione Chrome): usare la pagina UBS GIA APERTA in una scheda di Google Chrome per costruire il portafoglio dei nostri EA e leggere curva e correlazioni. Non aprire altre app, non toccare MetaTrader.
+
+PRIMA DI TUTTO (solo osservazione, poi riferisci in 3 righe)
+1. Elenca le schede aperte di Chrome e individua quella di UBS. Dimmi: titolo, indirizzo (se e' 127.0.0.1 / localhost e' l'app UBS Optimizer locale; se e' un sito, quale), versione e sezione mostrata.
+2. Controlla che nella sezione Portfolio si veda il pulsante "Importa i report dei backtest di MT5..." (o equivalente). Se la pagina non e' l'app Portfolio, fermati e dimmelo.
+
+I FILE (sul PC di Claudio, gia pronti; NON modificarli, non traduci nulla, sono gia in inglese)
+  Desktop\ABTG_UBS_OPTIMIZER\IMPORT_PORTAFOGLIO\A_FLOTTA_2020_26   -> 14 file .htm (finestra 2020-26, 1 minuto)
+  Desktop\ABTG_UBS_OPTIMIZER\IMPORT_PORTAFOGLIO\B_FLOTTA_2025_26   -> 6 file .htm (finestra 2025-26, tick)
+Se le cartelle non esistono, fermati e dimmelo: servono prima le righe di preparazione di Claudio.
+
+PASSI (solo se i controlli sopra sono ok)
+3. Nel Portfolio crea un portfolio "FLOTTA_A_2020_26" e importa TUTTI i .htm della cartella A. Poi un portfolio "FLOTTA_B_2025_26" con la cartella B.
+   ATTENZIONE: il pulsante di import apre la finestra di selezione file di Windows, che puo non essere raggiungibile da Chrome. Se non riesci a selezionare i file (la finestra non risponde o non e' controllabile), NON insistere e NON usare altri strumenti: scrivimi esattamente "Selezione file non possibile da Chrome" e indica i clic che deve fare Claudio a mano (Importa -> selezionare tutti i file della cartella -> Apri), poi aspetta che lui li faccia e riprendi dal passo 4.
+4. Per ogni portfolio scrivi: quante strategie importate (attese 14 e 6), se qualche report e stato rifiutato (con il messaggio), il periodo scelto ("Periodo comune").
+5. Leggi le matrici di correlazione giornaliera, settimanale e mensile (VALORI numerici, non solo colori); correlazione media; "meno correlato dei N" se presente.
+6. Leggi la CURVA del portfolio (equity/saldo nel tempo), utile, PF, drawdown massimo, giorno peggiore se mostrato, e la scala usata dall'app (rischio per strategia, deposito di riferimento).
+7. Screenshot di: matrice giornaliera, settimanale, mensile, curva, tabella delle strategie, per ciascun portfolio.
+8. Se l'app offre un'esportazione CSV/PNG della curva o della matrice, usala (solo quella); non salvare configurazioni.
+9. Metti tutto in Desktop\ABTG_UBS_OPTIMIZER\PORTAFOGLIO_FLOTTA\ e fai lo zip Desktop\ABTG_RISULTATI\UBS_PORTAFOGLIO_FLOTTA_<data_ora>.zip.
+
+DIVIETI (assoluti)
+- Non premere Start, Run, Optimize, Salva configurazione, Esporta set, Live, "Crea un portfolio per me", "Imposta MT5 in inglese", ne alcun pulsante che avvia ottimizzazioni o backtest.
+- Non cambiare le impostazioni degli agenti (niente MQL5 Cloud Network a pagamento), non attivare MCP, non toccare licenza, password, password investitore.
+- Non scrivere in alcun campo credenziali o dati personali; non aprire altri siti; non cliccare su acquisti o aggiornamenti dell'app.
+- Se un passo richiede un'azione non prevista qui, fermati e chiedi.
+
+RISPOSTA FINALE
+Tabella: strategia -> report importato (OK/rifiutato); poi per ciascun portfolio matrici (valori), correlazione media, curva e drawdown con la scala dell'app, anomalie (strategie con correlazione > 0,5, report rifiutati), e il percorso dello zip.
