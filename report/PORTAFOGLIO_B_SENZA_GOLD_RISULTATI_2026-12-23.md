@@ -24,3 +24,17 @@ Netto a x1 per gamba: ScalpTommy 15.301, DowCla 5.928, NasLory 5.274, YenZoe 4.2
 - Giorno peggiore uguale (-2.084, 24/03/2026): e' di ScalpTommy/DowCla, non dell'oro.
 - Il B4 e' dominato da ScalpTommy (50% del netto): concentrazione.
 - Limiti: 23 mesi con oro e indici in rialzo; solo profitti chiusi; slippage di USDJPY assunto; ScalpTommy 273 operazioni, YenZoe 35; blocchi di 4 settimane = ~5 indipendenti; set di terzi non fuori campione; B4 non include Zoe, Artu, ClauBigben, GoldichiClau.
+
+## Correzione e aggiunta: ScalpTommy ridotto (esplorativo, stessi dati, script `portafoglio_b_tommy.py`, dati `PORTAFOGLIO_B_TOMMY_RIDOTTO_DATI_2026-12-23.csv`)
+- **Correzione:** il giorno peggiore (24/03/2026, -2.084) e' interamente di DowCla (ScalpTommy 0 quel giorno), non di ScalpTommy; infatti non cambia riducendo ScalpTommy.
+- Riduzione = lotti di ScalpTommy x0,75 / x0,5 / x0,33 (profitti e costi in proporzione, PF invariato).
+
+| B4 (senza oro) | Tommy | netto x0,78 | DD chiuso x0,78 | mesi neg. | passate / fallite | giorni mediani |
+|---|---|---|---|---|---|---|
+| 1 | 31.707 | -4.437 | 7/23 | 98,9 / 0,4 | 156 |
+| 0,75 | 27.816 | -4.036 | 6/23 | 98,4 / 0,4 | 178 |
+| 0,5 | 23.925 | -4.189 | 4/23 | 96,7 / 0,4 | 203 |
+| 0,33 | 21.279 | -4.294 | 6/23 | 94,2 / 0,6 | 224 |
+(stessi valori a x1: netto 30.769 / 26.943 / 23.118 / 20.517; a x2: passate 96,3 / 94,6 / 91,3 / 87,3).
+Il DD chiuso non migliora riducendo ScalpTommy (4,4k -> 4,0-4,3k): il drawdown del B4 non viene da lui. Si riducono netto (-12/-25/-33%), passate e tempi peggiorano di 20-70 giorni.
+B6 con Emily e Stefy: ridurre ScalpTommy a x0,5 abbassa il DD (5.886 -> 5.018 a x1) ma a x2 il portafoglio peggiora (-9.033, 70% fallite): senza ScalpTommy a pieno l'oro pesa di piu.
