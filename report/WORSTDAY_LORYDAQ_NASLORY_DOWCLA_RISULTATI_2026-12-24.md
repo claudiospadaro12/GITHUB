@@ -16,7 +16,7 @@ Giorni con due o piu gambe sotto -1% nello stesso giorno: **0 in PROP e MEDIO, 1
 LoryDaq-NasLory: giornaliera 0,21, settimanale 0,26, **mensile 0,57** (22 mesi, IC largo; sopra 0,5). LoryDaq-DowCla -0,02 / -0,09 / 0,21; NasLory-DowCla 0,12 / 0,13 / 0,34.
 
 ## Lettura
-- I peggiori giorni singoli NON cadono lo stesso giorno (LoryDaq 21/05/2025, NasLory 17/10/2025, DowCla 15/05/2026): nei dati il giorno peggiore dei tre insieme (-2,11% in MEDIO) e solo di poco sopra il peggiore singolo (-2,01%). Sotto 4,0% e sotto il Guardian 4,7% in PROP e MEDIO; ALTO -3,57% passa il Guardian ma non il margine di 4,0% solo se si somma una coincidenza (vedi sotto).
+- I peggiori giorni singoli NON cadono lo stesso giorno (LoryDaq 21/05/2025, NasLory 17/10/2025, DowCla 15/05/2026): nei dati il giorno peggiore dei tre insieme (-2,11% in MEDIO) e solo di poco sopra il peggiore singolo (-2,01%). Sotto 4,0% in tutti e tre i profili (anche ALTO, -3,57%), quindi sotto il Guardian 4,7%; il rischio compare solo se si somma una coincidenza (vedi sotto).
 - **Coincidenza forzata (stress):** se i tre peggiori giorni cadessero insieme, MEDIO -4,81% (sopra il Guardian 4,7%, sotto il 5%), ALTO -7,75% (oltre il limite FTMO). E un limite teorico: nei 22 mesi mai accaduto, ma la correlazione mensile 0,57 fra i due set Nasdaq dice che i mesi buoni e cattivi sono gli stessi.
 - LoryDaq e NasLory sono due set dello stesso motore sullo stesso mercato: la sovrapposizione degli ingressi non e misurata (sarebbe da fare con le liste operazioni).
 
