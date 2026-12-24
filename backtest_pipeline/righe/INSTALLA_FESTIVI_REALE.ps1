@@ -1,10 +1,10 @@
-# MARCATORE_INSTALLA_FESTIVI_REALE_v1
+# MARCATORE_INSTALLA_FESTIVI_REALE_v2
 # PER IL VPS (o il PC) dove gira il terminale del conto REALE BCM 10105439. Installa (SHA256 verificati) ABTG_FestiviGuard, il suo calendario in ORA BCM (file DIVERSO da quello FTMO, per non toccarlo) e il preset con i magic del reale, poi COMPILA l'EA. NON attacca nessun EA, NON chiude il terminale, NON tocca ordini, posizioni, grafici, password.
 $ErrorActionPreference='Continue'
 $CONTO='10105439'
 $RIGHE=New-Object System.Collections.Generic.List[string]
 function Dire($t,$c){ $script:RIGHE.Add($t); Write-Host $t -ForegroundColor $c }
-function Leggi($p){ try { $fs=[IO.File]::Open($p,[IO.FileMode]::Open,[IO.FileAccess]::Read,[IO.FileShare]::ReadWrite); try{ $ms=New-Object IO.MemoryStream; $fs.CopyTo($ms); $b=$ms.ToArray() } finally { $fs.Dispose() } } catch { return '' }; if($b.Length -ge 2 -and $b[0] -eq 255 -and $b[1] -eq 254){ $t=[Text.Encoding]::Unicode.GetString($b) } else { $t=[Text.Encoding]::UTF8.GetString($b) }; return $t.Replace([string][char]0,'') }
+function Leggi($p){ try { $fs=[IO.File]::Open($p,[IO.FileMode]::Open,[IO.FileAccess]::Read,[IO.FileShare]::ReadWrite); try{ $ms=New-Object IO.MemoryStream; $fs.CopyTo($ms); $b=$ms.ToArray() } finally { $fs.Dispose() } } catch { return '' }; if($b.Length -ge 2 -and $b[0] -eq 255 -and $b[1] -eq 254){ $t=[Text.Encoding]::Unicode.GetString($b) } else { $t=[Text.Encoding]::UTF8.GetString($b) }; return $t.Replace([string][char]0,'').TrimStart([char]0xFEFF) }
 $DATI=$env:BCM_DATI; $INST=''
 if(-not $DATI){
   $cand=New-Object System.Collections.Generic.List[object]
@@ -20,6 +20,7 @@ if(-not $DATI){
     $sc=Read-Host 'Numero del terminale del REALE'; if($sc -notmatch '^\d+$' -or [int]$sc -ge $ok.Count){ Write-Host 'MI FERMO: scelta non valida.' -ForegroundColor Red; return }; $TERM=$ok[[int]$sc] } else { $TERM=$ok[0] }
   $DATI=$TERM.Dati; $INST=$TERM.Inst }
 else { $DATI=$DATI.TrimEnd('\'); $of=Join-Path $DATI 'origin.txt'; if(Test-Path -LiteralPath $of){ $INST=((Leggi $of) -replace "[\r\n]",'').Trim().TrimEnd('\') } else { $INST=$DATI } }
+$INST=([string]$INST).Trim([char]0xFEFF,' ').TrimEnd('\'); $DATI=([string]$DATI).Trim([char]0xFEFF,' ')
 if(-not (Test-Path -LiteralPath (Join-Path $DATI 'MQL5'))){ Write-Host ('MI FERMO: non trovo ' + $DATI + '\MQL5') -ForegroundColor Red; return }
 $MEE=Join-Path $INST 'metaeditor64.exe'
 if(-not (Test-Path -LiteralPath $MEE)){ Write-Host ('MI FERMO: non trovo ' + $MEE + ' (installazione del reale: ' + $INST + ')') -ForegroundColor Red; return }
@@ -43,7 +44,7 @@ $od=Join-Path ([Environment]::GetFolderPath('Desktop')) 'ABTG_RISULTATI'; New-It
 $stamp=(Get-Date).ToString('yyyyMMdd_HHmm'); $logTot=Join-Path $od ('REALE_FESTIVI_' + $stamp + '.txt')
 $src=Join-Path $DATI 'MQL5\Experts\ABTG\ABTG_FestiviGuard.mq5'; $ex5=[IO.Path]::ChangeExtension($src,'.ex5'); Remove-Item -LiteralPath $ex5 -Force -ErrorAction SilentlyContinue; $lg=Join-Path $W 'compila.log'
 [void](Start-Process -FilePath $MEE -ArgumentList ('/compile:"' + $src + '" /include:"' + (Join-Path $DATI 'MQL5') + '" /log:"' + $lg + '"') -PassThru -Wait)
-$tx=''; $esito='NESSUN LOG'; if(Test-Path -LiteralPath $lg){ $tx=Leggi $lg; $m=[regex]::Match($tx,'Result:\s*(\d+) error\w*,\s*(\d+) warning\w*'); if($m.Success){ $esito=('errori ' + $m.Groups[1].Value + ', avvisi ' + $m.Groups[2].Value) } }
+$tx=''; $esito='NESSUN LOG (metaeditor: ' + $MEE + ')'; if(Test-Path -LiteralPath $lg){ $tx=Leggi $lg; $m=[regex]::Match($tx,'Result:\s*(\d+) error\w*,\s*(\d+) warning\w*'); if($m.Success){ $esito=('errori ' + $m.Groups[1].Value + ', avvisi ' + $m.Groups[2].Value) } }
 $compila=((Test-Path -LiteralPath $ex5) -and $esito -match 'errori 0')
 Dire ('Compilazione ABTG_FestiviGuard: ' + $esito + $(if($compila){'  OK'}else{'  NON COMPILATO'})) $(if($compila){'Green'}else{'Red'})
 foreach($l in ($tx -split "`r?`n" | Where-Object { $_ -match 'error|warning|Result' })){ $RIGHE.Add('   ' + $l.Trim()) }
