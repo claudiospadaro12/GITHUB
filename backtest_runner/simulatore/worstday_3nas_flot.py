@@ -13,7 +13,7 @@ Mn=rd(DN,'ABTG_M1_NASUSD_T_*.csv'); Md=rd(DD,'ABTG_M1_US30F_T_202[456].csv')
 W_START=pd.Timestamp('2024-09-26')
 def leg(M,pat,prof):
     g=glob.glob(B+pat%prof,recursive=True); assert len(g)==1,(pat,g)
-    t=V.trades(g[0]).reset_index(drop=True); idx=M.index; L=M['low'].values; H=M['high'].values; SP=M['spread'].values/100.0
+    t=V.trades(g[0]).reset_index(drop=True); idx=M.index; L=M['low'].values; H=M['high'].values; C=M['close'].values; SP=M['spread'].values/100.0
     sgn=np.where(t.lato=='long',1,-1); fx=(t.px_out-t.px_in)*sgn*t.vol; rr=(t.lordo/fx).replace([np.inf,-np.inf],np.nan); mk=rr.median()
     KF={i:(float(r) if (r==r and abs(f)>200) else float(mk)) for i,r,f in zip(t.index,rr,fx)}
     fl=np.zeros(len(idx)); real=np.zeros(len(idx)); ok=0; n=0
@@ -24,7 +24,10 @@ def leg(M,pat,prof):
         if e>=len(idx): continue
         j=min(j,len(idx)-1); k=KF[x.Index]; n+=1
         if idx[e]==pd.Timestamp(x.apre).floor('min') and L[e]-0.2<=x.px_in<=H[e]+SP[e]+0.2: ok+=1
-        if j>e: fl[e:j]+=k*((L[e:j] if sg>0 else H[e:j]+SP[e:j])-x.px_in)*sg*x.vol
+        if j>e:
+            # barra d'ingresso: solo la chiusura (l'estremo della barra puo precedere l'ingresso); barre successive: estremo avverso
+            fl[e]+=k*((C[e] if sg>0 else C[e]+SP[e])-x.px_in)*sg*x.vol
+            if j>e+1: fl[e+1:j]+=k*((L[e+1:j] if sg>0 else H[e+1:j]+SP[e+1:j])-x.px_in)*sg*x.vol
         real[j]+=float(x.netto)
     E=pd.Series(np.cumsum(real)+fl,index=idx)
     return E,ok,n
