@@ -1,5 +1,5 @@
 # MARCATORE_CONTROLLA_FESTIVIGUARD_v2
-# SOLA LETTURA, PER IL VPS (terminale FTMO della challenge). Controlla se ABTG_FestiviGuard e' OK: compilato v1.07, calendario in Common\Files, attaccato a un grafico, Input (magic coperti, InpSoloLog), avvio e calendario nel giornale. NON tocca ordini, EA, grafici o file del terminale.
+# SOLA LETTURA, PER IL VPS (terminale FTMO della challenge). Controlla se ABTG_FestiviGuard e' OK: compilato v1.08, calendario in Common\Files, attaccato a un grafico, Input (magic coperti, InpSoloLog), avvio e calendario nel giornale. NON tocca ordini, EA, grafici o file del terminale.
 $ErrorActionPreference='Continue'
 $DATI=$env:FTMO_DATI; if(-not $DATI){ $DATI=Join-Path $env:APPDATA 'MetaQuotes\Terminal\59EF0F89033F6F9CFF5584BD0E143756' }
 if(-not (Test-Path -LiteralPath (Join-Path $DATI 'MQL5'))){ Write-Host ('MI FERMO: non trovo ' + $DATI + ' (imposta $env:FTMO_DATI con la cartella dati del terminale FTMO)') -ForegroundColor Red; return }
@@ -18,7 +18,7 @@ Dire ('CONTROLLO FESTIVIGUARD  ' + (Get-Date).ToString('yyyy-MM-dd HH:mm') + '  
 Dire '' White; Dire '1) EA COMPILATO' Cyan
 $ex5=Join-Path $DATI 'MQL5\Experts\FTMO_COMBO\ABTG_FestiviGuard.ex5'; $mq5=Join-Path $DATI 'MQL5\Experts\FTMO_COMBO\ABTG_FestiviGuard.mq5'
 if(Test-Path -LiteralPath $ex5){ $e=Get-Item -LiteralPath $ex5; Dire ('  [OK] .ex5 presente, ' + $e.Length + ' byte, compilato il ' + $e.LastWriteTime.ToString('yyyy-MM-dd HH:mm')) Green } else { Dire '  [KO] .ex5 NON trovato in Experts\FTMO_COMBO: rilancia la riga INSTALLA_FESTIVI_GUARD' Red; $ko++ }
-if(Test-Path -LiteralPath $mq5){ $tm=Leggi $mq5; if($tm -match '#property version\s+"([^"]+)"'){ $v=$Matches[1]; if($v -eq '1.07'){ Dire ('  [OK] sorgente v' + $v + ' (con i magic Tesla 995xxx e DowMax 996xxx)') Green } else { Dire ('  [KO] sorgente v' + $v + ' invece di 1.07: rilancia INSTALLA_FESTIVI_GUARD') Red; $ko++ } } } else { Dire '  [KO] sorgente .mq5 non trovato' Red; $ko++ }
+if(Test-Path -LiteralPath $mq5){ $tm=Leggi $mq5; if($tm -match '#property version\s+"([^"]+)"'){ $v=$Matches[1]; if($v -eq '1.08'){ Dire ('  [OK] sorgente v' + $v + ' (con i magic Tesla 995xxx e DowMax 996xxx e LoryDaq 997xxx)') Green } else { Dire ('  [KO] sorgente v' + $v + ' invece di 1.08: rilancia INSTALLA_FESTIVI_GUARD') Red; $ko++ } } } else { Dire '  [KO] sorgente .mq5 non trovato' Red; $ko++ }
 # 2) calendario
 Dire '' White; Dire '2) CALENDARIO IN COMMON\FILES' Cyan
 $cal=Join-Path $env:APPDATA 'MetaQuotes\Terminal\Common\Files\abtg_festivi_calendario.csv'; $prossimo=''
@@ -45,10 +45,10 @@ if($fg){ Dire ('  Fonte: ' + $fonte) Gray; Dire ('  [OK] trovato su un grafico: 
   $lo=[string]$fg.Inp['InpMagicOro']; $lt=[string]$fg.Inp['InpMagicTutti']; $sl=[string]$fg.Inp['InpSoloLog']; $tm2=[string]$fg.Inp['InpTocca_Manuali']
   if($sl -eq 'true'){ Dire '  [!!] InpSoloLog = true: NON chiude niente (solo giornale). Metti false prima del 24/12/2026 alle 19:00 server.' Yellow; $att++ } else { Dire ('  [OK] InpSoloLog = ' + $sl + ' (chiude davvero)') Green }
   Dire ('  InpTocca_Manuali = ' + $tm2 + '   (true = chiude anche i trade manuali)') Gray
-  $oro=@(972321,974311,979101,982062,984012,985012,992031,993012,993022,994012,995012,995022,995032,996012); $tut=@(976302,983012)
+  $oro=@(972321,974311,979101,982062,984012,985012,992031,993012,993022,994012,995012,995022,995032,996012,997012); $tut=@(976302,983012)
   $man=@(); foreach($m in $oro){ if(-not (InLista $lo $m)){ $man += $m } }; foreach($m in $tut){ if(-not (InLista $lt $m)){ $man += $m } }
   if($man.Count -eq 0){ Dire '  [OK] InpMagicOro e InpMagicTutti coprono tutti i magic della flotta (Zoe, Artu, Goldichi, Emily, YenZoe, DowCla, Stefy, NasLory, Lory/EmilyXau, ScalpTommy, Tesla, DowMax)' Green }
-  else { Dire ('  [KO] NON coperti: ' + ($man -join ', ') + '  -> aggiungi a InpMagicOro (F7 sul grafico): ,993011-993013,993021-993023,994011-994013,995011-995013,995021-995023,995031-995033,996011-996013') Red; $ko++ }
+  else { Dire ('  [KO] NON coperti: ' + ($man -join ', ') + '  -> aggiungi a InpMagicOro (F7 sul grafico): ,993011-993013,993021-993023,994011-994013,995011-995013,995021-995023,995031-995033,996011-996013,997011-997013') Red; $ko++ }
   if(-not (InLista $lo 995012)){ Dire '  [KO] i magic Tesla 995xxx NON sono negli Input: il grafico ha ancora i vecchi Input (v1.05 o prima): aggiornali a mano o riattacca l EA' Red }
 } else { Dire '  [?] FestiviGuard NON letto da fotografia ne da profili .chr: non significa che non sia attaccato. Guarda il giornale qui sotto; per la certezza lancia ABTG_DumpCharts e rilancia questa riga entro 20 minuti.' Yellow; $att++ }
 # 4) giornale
