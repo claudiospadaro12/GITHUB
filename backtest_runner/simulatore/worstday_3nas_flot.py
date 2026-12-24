@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""FASE 2: giorno peggiore insieme LoryDaq (R103 FW) + NasLory (R33 FW) + DowCla (R29 F60) con FLOTTANTE, equity al minuto, 80.000.
+Prezzi: NASUSD_T e US30F_T esportati dal tester BCM (ora server BCM = ora dei report). Perdita del giorno = E(t) - E(ultimo minuto del giorno prima),
+E = profitti chiusi cumulati + flottante (peggiore estremo del minuto: long sul low, short sull'high; K = EUR per punto-prezzo dal report).
+Uso: worstday_3nas_flot.py <cartella con r29/ r33/ r103/> <M1 NASUSD_T dir> <M1 US30F_T dir> <out.csv>"""
+import sys,glob,numpy as np,pandas as pd
+sys.path.insert(0,'/home/user/GITHUB/ea_factory'); import validator as V
+B,DN,DD,OUT=sys.argv[1].rstrip('/')+'/',sys.argv[2],sys.argv[3],sys.argv[4]; CAP=80000.0
+def rd(d,pat):
+    M=pd.concat([pd.read_csv(f,sep=';') for f in sorted(glob.glob(d+'/'+pat))]); M['t']=pd.to_datetime(M.time,format='%Y.%m.%d %H:%M')
+    M=M.drop_duplicates('t').set_index('t').sort_index(); return M
+Mn=rd(DN,'ABTG_M1_NASUSD_T_*.csv'); Md=rd(DD,'ABTG_M1_US30F_T_202[456].csv')
+W_START=pd.Timestamp('2024-09-26')
+def leg(M,pat,prof):
+    g=glob.glob(B+pat%prof,recursive=True); assert len(g)==1,(pat,g)
+    t=V.trades(g[0]).reset_index(drop=True); idx=M.index; L=M['low'].values; H=M['high'].values; SP=M['spread'].values/100.0
+    sgn=np.where(t.lato=='long',1,-1); fx=(t.px_out-t.px_in)*sgn*t.vol; rr=(t.lordo/fx).replace([np.inf,-np.inf],np.nan); mk=rr.median()
+    KF={i:(float(r) if (r==r and abs(f)>200) else float(mk)) for i,r,f in zip(t.index,rr,fx)}
+    fl=np.zeros(len(idx)); real=np.zeros(len(idx)); ok=0; n=0
+    for x in t.itertuples():
+        sg=1 if x.lato=='long' else -1
+        if pd.Timestamp(x.apre)<idx[0] or pd.Timestamp(x.apre)<W_START: continue
+        e=idx.searchsorted(pd.Timestamp(x.apre).floor('min')); j=idx.searchsorted(pd.Timestamp(x.chiude).floor('min'))
+        if e>=len(idx): continue
+        j=min(j,len(idx)-1); k=KF[x.Index]; n+=1
+        if idx[e]==pd.Timestamp(x.apre).floor('min') and L[e]-0.2<=x.px_in<=H[e]+SP[e]+0.2: ok+=1
+        if j>e: fl[e:j]+=k*((L[e:j] if sg>0 else H[e:j]+SP[e:j])-x.px_in)*sg*x.vol
+        real[j]+=float(x.netto)
+    E=pd.Series(np.cumsum(real)+fl,index=idx)
+    return E,ok,n
+def dayloss(E,w0,w1):
+    d=E.index.normalize(); base=E.groupby(d).last().shift(1).fillna(0.0)   # chiusura del giorno prima (equity)
+    pl=E-base.reindex(d).values; m=pl.groupby(d).min().clip(upper=0)
+    return m[w0:w1]
+def run(w0,w1,tag):
+    out=[]; dd={}
+    for p in ('PROP','MEDIO','ALTO'):
+        LE,okl,nl=leg(Mn,'r103/UBSR103_%sFW_M1_80000_2024/**/report/*.htm',p); NE,okn,nn=leg(Mn,'r33/UBSR33_%sFW_M1_80000_2024/**/report/*.htm',p); DE,okd,nd=leg(Md,'r29/UBSR29_%sF60_M1_80000_2020/**/report/*.htm',p)
+        if p=='MEDIO': print(tag,'G0 ingressi dentro la barra: Lory %d/%d Nas %d/%d Dow %d/%d'%(okl,nl,okn,nn,okd,nd))
+        u=LE.index.union(NE.index).union(DE.index); g=u.normalize()
+        # equity congiunta: ffill di ciascuna sul proprio ultimo valore (posizioni ferme fuori sessione)
+        J=sum(S.reindex(u).ffill().fillna(0) for S in (LE,NE,DE))
+        dj=dayloss(J,w0,w1); dl=dayloss(LE.reindex(u).ffill().fillna(0),w0,w1); dn=dayloss(NE.reindex(u).ffill().fillna(0),w0,w1); dw=dayloss(DE.reindex(u).ffill().fillna(0),w0,w1)
+        wd=dj.idxmin(); pc=lambda v:round(100*v/CAP,2)
+        both=int(((pd.concat([dl,dn,dw],axis=1).fillna(0)<-0.01*CAP).sum(axis=1)>=2).sum())
+        out.append(dict(finestra=tag,profilo=p,peggior_giorno=str(wd.date()),insieme_pct=pc(dj.min()),lory_quel_giorno=pc(dl.get(wd,0)),nas_quel_giorno=pc(dn.get(wd,0)),dow_quel_giorno=pc(dw.get(wd,0)),
+            lory_min=pc(dl.min()),nas_min=pc(dn.min()),dow_min=pc(dw.min()),somma_minimi_singoli=pc(dl.min()+dn.min()+dw.min()),giorni_2gambe_sotto_1pct=both,giorni=len(dj)))
+    return out
+R=run(pd.Timestamp('2024-09-26'),pd.Timestamp('2026-07-31 23:59'),'comune 2024-09-26..2026-07-31')+run(pd.Timestamp('2024-09-26'),pd.Timestamp('2026-11-13 23:59'),'estesa ..2026-11-13')
+R=pd.DataFrame(R); R.to_csv(OUT,index=False); pd.set_option('display.width',260); print(R.to_string(index=False))
