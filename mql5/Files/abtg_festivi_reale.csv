@@ -1,0 +1,16 @@
+# ABTG_FestiviGuard, CONTO REALE BCM 10105439: ORA DEL SERVER BCM (GMT+1 fisso)
+# Derivato dal calendario FTMO (orario FTMO = New York + 7 h) convertito in ora BCM (UTC+1): 1 h in meno con ora solare USA, 2 h in meno con ora legale USA.
+# ATTENZIONE: gli orari di chiusura anticipata sono MISURATI sul feed FTMO, NON su BCM; qui si assume che BCM chiuda alla stessa ora o dopo (azione in anticipo). Da verificare con le Specifiche/sessioni di BCM.
+# 2026.12.24 non incluso (gia passato al momento della preparazione). data;ora_server_BCM;ambito;nota
+2026.12.31;20:30;TUTTI;Capodanno (1 gennaio chiuso)
+2027.01.18;18:00;ORO;MLK
+2027.02.15;18:00;ORO;Presidents Day
+2027.03.25;19:30;TUTTI;Giovedi prima del Venerdi Santo
+2027.05.31;17:00;ORO;Memorial Day
+2027.06.18;17:00;ORO;Juneteenth
+2027.07.05;17:00;ORO;Independence Day
+2027.09.06;17:00;ORO;Labor Day
+2027.11.25;18:00;ORO;Thanksgiving
+2027.11.26;18:00;ORO;Venerdi dopo Thanksgiving
+2027.12.24;18:00;TUTTI;Vigilia di Natale
+2027.12.31;20:30;TUTTI;Capodanno (1 gennaio chiuso)
