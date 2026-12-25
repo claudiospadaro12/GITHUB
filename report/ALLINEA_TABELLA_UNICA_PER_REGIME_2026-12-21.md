@@ -31,6 +31,7 @@ Unisce: set oro nostri (round R25/R37/R58/R38/R20, finestre 2013-15 e 2020-26, 1
 | GoldichiClau v3.10 | XAUUSD | 1.35 (1155) | 1.00 (155) | 1.11 (614) | NO |
 | KiraTsla | TSLAD_T | 1.40 (227) | 0.82 (39) | 1.70 (48) | NO |
 | NasLory | NASUSD_F_T | 1.24 (497) | 1.64 (91) | 1.00 (194) | NO |
+| LoryDaq (R106) | NASUSD_F_T | 1.28 (243); 2013-15 0.72 (507) | 1.40 (132) | 0.76 (284) | NO (ostili 0,94) |
 | ArtuTsla | TSLAD_T | 1.49 (316) | 1.23 (67) | 1.72 (58) | regge (entrambi >= 1,10) |
 | DowCla | US30F_T | 3.48 (173) | n/d | 1.82 (72) | n/g |
 | JackTsla | TSLAD_T | 1.73 (158) | 1.49 (48) | 0.81 (46) | NO (sotto 1,10) |
