@@ -19,10 +19,13 @@
 //|  ABTG_IMPORT_PROGRESSO.txt e ABTG_IMPORT_FINE.txt (Common).      |
 //+------------------------------------------------------------------+
 #property script_show_inputs
-#property version "1.01"
+#property version "1.02"
 
 // elenco lavori: prefisso file | simbolo template | simbolo da creare ; ...   (max 255 caratteri)
 // v1.01: quarto campo facoltativo per QUEL lavoro (prefisso|template|dst|spread): numero = spread fisso in punti (vince su InpSpreadFill); "p0.0825" = spread proporzionale = 0,0825% della chiusura di ogni barra
+// v1.02: campi facoltativi dal quarto in poi, in qualsiasi ordine: numero = spread fisso (punti); pX = spread proporzionale (% della chiusura);
+//        xK = moltiplicatore dei PREZZI (open/high/low/close x K; serve a una prova di scala: stesse barre ma prezzo "di oggi"; il volume tick resta
+//        calcolato sull escursione NON scalata; lo spread in punti NON viene scalato); yA-B (o yA) = anni DI QUEL lavoro (al posto di InpYears)
 input string InpJobs     = "NASUSD_M1_|NASUSD_T|NASUSD_F_T;SPXUSD_M1_|SPXUSD_T|SPXUSD_F_T";
 input string InpYears    = "2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026";
 input int    InpSpreadFill = 0;           // punti; 0 = automatico (mediana dello spread del template)
@@ -92,7 +95,8 @@ int SpreadAuto(const string tpl)
    return v[n/2];
   }
 
-double g_spPct=0.0;   // v1.01: se > 0 lo spread di ogni barra = chiusura * g_spPct / 100 / punto (spread proporzionale al prezzo)
+double g_spPct=0.0;
+double g_mult=1.0;   // v1.02: moltiplicatore dei prezzi   // v1.01: se > 0 lo spread di ogni barra = chiusura * g_spPct / 100 / punto (spread proporzionale al prezzo)
 bool LeggiAnno(const string file,const string dst,const int spread,const double punto,const int digits,long &barre,datetime &prima,datetime &ultima,long &saltate)
   {
    barre=0; prima=0; ultima=0; saltate=0;
@@ -114,14 +118,15 @@ bool LeggiAnno(const string file,const string dst,const int spread,const double 
       t+=Shift(t);
       if(t<=ult) { saltate++; continue; }
       ult=t;
-      double o=NormalizeDouble(StringToDouble(f[1]),digits);
-      double hi=NormalizeDouble(StringToDouble(f[2]),digits);
-      double lo=NormalizeDouble(StringToDouble(f[3]),digits);
-      double cl=NormalizeDouble(StringToDouble(f[4]),digits);
+      double o0=StringToDouble(f[1]), hi0=StringToDouble(f[2]), lo0=StringToDouble(f[3]);
+      double o=NormalizeDouble(o0*g_mult,digits);
+      double hi=NormalizeDouble(hi0*g_mult,digits);
+      double lo=NormalizeDouble(lo0*g_mult,digits);
+      double cl=NormalizeDouble(StringToDouble(f[4])*g_mult,digits);
       if(o<=0 || hi<lo) { saltate++; continue; }
       r[n].time=t;
       r[n].open=o; r[n].high=hi; r[n].low=lo; r[n].close=cl;
-      long tv=(long)MathRound((hi-lo)/punto);
+      long tv=(long)MathRound((hi0-lo0)/punto);   // escursione NON scalata
       if(tv<1) tv=1;
       r[n].tick_volume=tv;
       r[n].spread=(g_spPct>0.0 ? (int)MathMax(1.0,MathRound(cl*g_spPct/100.0/punto)) : spread);
@@ -185,7 +190,7 @@ void ControlloOrologio(const string dst,const int anno,const int mese,const int 
 void OnStart()
   {
    ArrayResize(g_righe,0);
-   Riga("IMPORT M1 INDICI USA (ora New York -> BCM) - "+TimeToString(TimeLocal(),TIME_DATE|TIME_SECONDS)+" ora locale");
+   Riga("IMPORT M1 INDICI USA v1.02 (ora New York -> BCM) - "+TimeToString(TimeLocal(),TIME_DATE|TIME_SECONDS)+" ora locale");
    int problemi=0, ok=0;
    string jobs[];
    int nj=StringSplit(InpJobs,';',jobs);
@@ -196,8 +201,26 @@ void OnStart()
       string p[];
       if(StringSplit(jobs[j],'|',p)<3) { Riga("PROBLEMI;lavoro non valido: "+jobs[j]); problemi++; continue; }
       string prefisso=p[0], tpl=p[1], dst=p[2];
-      int spJob=0; g_spPct=0.0;
-      if(ArraySize(p)>=4) { if(StringSubstr(p[3],0,1)=="p") g_spPct=StringToDouble(StringSubstr(p[3],1)); else spJob=(int)StringToInteger(p[3]); }
+      int spJob=0; g_spPct=0.0; g_mult=1.0;
+      string anniJob[]; int naJob=0;
+      for(int q=3;q<ArraySize(p);q++)
+        {
+         string c0=StringSubstr(p[q],0,1);
+         if(c0=="p") g_spPct=StringToDouble(StringSubstr(p[q],1));
+         else if(c0=="x") g_mult=StringToDouble(StringSubstr(p[q],1));
+         else if(c0=="y")
+           {
+            string yr=StringSubstr(p[q],1); string ab[];
+            int nab=StringSplit(yr,'-',ab);
+            int y0=(int)StringToInteger(ab[0]); int y1=(nab>=2 ? (int)StringToInteger(ab[1]) : y0);
+            ArrayResize(anniJob,0);
+            for(int y=y0;y<=y1;y++) { ArrayResize(anniJob,ArraySize(anniJob)+1); anniJob[ArraySize(anniJob)-1]=IntegerToString(y); }
+            naJob=ArraySize(anniJob);
+           }
+         else spJob=(int)StringToInteger(p[q]);
+        }
+      if(g_mult<=0.0) g_mult=1.0;
+      if(g_mult!=1.0) Riga("PROVA DI SCALA: i prezzi dei CSV sono moltiplicati per "+DoubleToString(g_mult,2)+" (barre sintetiche, NON prezzi reali); spread in punti NON scalato");
       Riga("=== "+dst+" (template "+tpl+", file "+prefisso+"<anno>.csv)");
       bool custom=false;
       if(!SymbolExist(tpl,custom)) { Riga("PROBLEMI;template "+tpl+" NON ESISTE"); problemi++; continue; }
@@ -230,9 +253,10 @@ void OnStart()
       else if(g_spPct<=0.0) Riga("spread: valore fisso da input = "+IntegerToString(sp)+" punti");
       CustomRatesDelete(dst,D'2000.01.01',D'2035.01.01');
       int okj=0;
-      for(int i=0;i<na;i++)
+      int nAnniUsati=(naJob>0 ? naJob : na);
+      for(int i=0;i<nAnniUsati;i++)
         {
-         string file=prefisso+anni[i]+".csv";
+         string file=prefisso+(naJob>0 ? anniJob[i] : anni[i])+".csv";
          long b,sa; datetime pr,u;
          Riga("--- "+file);
          bool e=LeggiAnno(file,dst,sp,pt,dg,b,pr,u,sa);
@@ -242,12 +266,21 @@ void OnStart()
       ok+=okj;
       if(okj>0)
         {
-         ControlloOrologio(dst,2016,1,15,30);
-         ControlloOrologio(dst,2016,7,14,30);
-         ControlloOrologio(dst,2019,1,15,30);
-         ControlloOrologio(dst,2019,7,14,30);
-         ControlloOrologio(dst,2025,1,15,30);
-         ControlloOrologio(dst,2025,7,14,30);
+         if(naJob>0)
+           {
+            int ya=(int)StringToInteger(anniJob[naJob-1]);
+            ControlloOrologio(dst,ya,1,15,30);
+            ControlloOrologio(dst,ya,7,14,30);
+           }
+         else
+           {
+            ControlloOrologio(dst,2016,1,15,30);
+            ControlloOrologio(dst,2016,7,14,30);
+            ControlloOrologio(dst,2019,1,15,30);
+            ControlloOrologio(dst,2019,7,14,30);
+            ControlloOrologio(dst,2025,1,15,30);
+            ControlloOrologio(dst,2025,7,14,30);
+           }
         }
      }
    Riga("RIEPILOGO: anni_ok="+IntegerToString(ok)+" problemi="+IntegerToString(problemi));
