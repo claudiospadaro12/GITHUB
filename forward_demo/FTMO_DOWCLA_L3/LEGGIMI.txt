@@ -1,0 +1,5 @@
+DowCla MEDIO con StartLots 3 (provato in R101, 25/12/2026)
+File: 8_DowCla_MEDIO_FTMO_L3.set = identico a 8_DowCla_MEDIO_FTMO.set (riga 4) tranne UNA riga: StartLots 4 -> 3.
+Magic 984012, commento DowCla MEDIO, US30.cash, hard SL 60000, venerdi 21:30: invariati (non si cambiano a set attivo).
+Test R101 (BCM, StartLots 3 contro 4): stesse operazioni, PF +0,01, netto 0,75x, DD 0,73-0,74x, lotto mediano 0,72-0,75x.
+Cambio sul grafico vivo: SOLO a conto piatto (nessuna posizione DowCla aperta e nessun pendente 984012). Decide Claudio.
