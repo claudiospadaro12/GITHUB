@@ -1,0 +1,22 @@
+baseline PF tutte 1.73 (n 406) IS 1.76 (n 243) OOS 1.71 (n 163)
+2018: n 33 PF 0.73 netto -0.7 R
+D1 bootstrap: P(PF<=0.73) = 10.8%  | PF mediano 1.66, 5-95% 0.54-4.04
+PF per anno: {2017: np.float64(1.6), 2018: np.float64(0.73), 2019: np.float64(1.51), 2020: np.float64(1.07), 2021: np.float64(2.16), 2022: np.float64(2.83), 2023: np.float64(1.7), 2024: np.float64(1.55), 2025: np.float64(1.22), 2026: np.float64(2.16)}
+
+D3 2018 per lato:
+        n    PF  netto   win
+side                        
+long   18  1.38   0.48  0.44
+short  15  0.11  -1.16  0.13
+2018 per ora d'ingresso (server): {14: (17, np.float64(-0.4)), 15: (8, np.float64(-0.7)), 16: (4, np.float64(0.0)), 17: (3, np.float64(0.5)), 19: (1, np.float64(-0.1))}
+2018 per terzile ER20: {'basso': (19, np.float64(0.3), np.float64(-1.2)), 'medio': (8, np.float64(2.01), np.float64(0.5)), 'alto': (6, np.float64(0.86), np.float64(-0.1))}
+2018 perdenti 23: short 13 long 10
+
+D2 leve (tengo se True)
+ L1 salta ER20<=terzile basso (0.131)             IS PF 1.65 (n 159) | OOS PF 1.88 (n 101) | 2018 n 14 PF 1.53 | tolte 36%
+ L2 salta |close/SMA50-1|<mediana (0.089)         IS PF 1.83 (n 128) | OOS PF 1.62 (n  71) | 2018 n 13 PF 0.79 | tolte 51%
+ L3 salta compressione 20g<mediana (0.184)        IS PF 0.94 (n 120) | OOS PF 0.84 (n  75) | 2018 n 16 PF 0.22 | tolte 52%
+scelta sull'IS: L2 salta |close/SMA50-1|<mediana (0.089)
+  -> OOS PF 1.62 contro baseline 1.71 (delta -0.09), n OOS 71 (>=100: False), PF OOS>=1.05: True, delta>=0.05: False, 2018 n 13 PF 0.79, tolte 51%
+LATERALE RISOLTO (leva scelta): False
+qualsiasi leva "risolto" (informativo, non scelta): []
