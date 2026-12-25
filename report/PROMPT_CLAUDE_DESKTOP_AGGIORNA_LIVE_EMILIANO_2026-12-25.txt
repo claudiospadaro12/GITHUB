@@ -1,0 +1,44 @@
+COMPITO: AGGIORNARE LE LIVE DI EMILIANO (SITO ABTG) NELLA MIA CARTELLA F:\DROPBOX ANTONETA, SCARICANDO SOLO QUELLE MANCANTI
+
+Sei Claude Desktop sul mio PC. Sono un partecipante del corso ABTG: il sito https://coaching.alfiobardolla.com/forex-trading-diary e il mio abbonamento, le registrazioni sono per uso PERSONALE (studio, trascrizione sul mio PC). Non condividerle, non caricarle altrove.
+
+=== REGOLE FISSE (valgono sempre) ===
+1. Password, token, codici di accesso, cookie: MAI in chat, MAI in file, MAI nei log. Sono gia collegato al sito nel mio Chrome: se il sito chiede un nuovo login, un codice o una conferma, FERMATI e dimmelo.
+2. Browser: usa l'estensione Claude in Chrome per navigare e leggere la pagina. Per scaricare usa SOLO l'estensione VideoPlus gia installata in Chrome, cosi come funziona (nessun altro strumento di scarico, niente yt-dlp, niente estrazione manuale di link/token/manifest, niente aggirare protezioni o DRM, niente VPN o cambio di account). Se VideoPlus non c'e o non funziona su un video, NON improvvisare altri metodi: segna quel video come "NON SCARICABILE" con il motivo e vai avanti.
+3. L'estensione VideoPlus ha un popup: se con Claude in Chrome non riesci a premere i suoi pulsanti, usa il controllo del computer (computer use) solo se e gia attivo e solo sulla finestra di Chrome; se non e disponibile, FERMATI e dammi l'elenco dei video mancanti con i passi esatti da fare a mano (quale pagina, quale pulsante di VideoPlus).
+4. SOLA LETTURA su tutto cio che e gia nella mia cartella: NON modificare, NON cancellare, NON spostare, NON rinominare nulla di esistente, NON toccare l'originale F:\DROPBOX ANTONETA\LiveEmiliano.zip (lo leggi solo per l'elenco dei file, senza estrarlo).
+5. Solo le live di EMILIANO. Non scaricare Paolo, Macro Economia o altri coach, anche se sono nella stessa pagina.
+6. Una cosa alla volta: un video per volta, mai download in parallelo. Massimo 5 video per esecuzione; poi riassumi e chiedi se continuare.
+7. Nessun invio di dati fuori dal PC. Non incollare nel log il contenuto dei video.
+
+=== PASSO 0 - PREPARAZIONE ===
+- Controlla che esistano F:\DROPBOX ANTONETA e LiveEmiliano.zip; calcola lo spazio libero su F: (se meno di 60 GB liberi, FERMATI e avvisami).
+- Crea (se non esistono) la cartella F:\DROPBOX ANTONETA\LiveEmiliano_NUOVE\ e dentro un file AGGIORNA_LOG.csv con colonne: data_ora; titolo_sito; data_live_sito; durata_sito; stato (PRESENTE_NELLO_ZIP / MANCANTE / SCARICATO / NON_SCARICABILE / DUBBIO); nome_file_salvato; dimensione_MB; durata_file; note.
+- Leggi l'ELENCO dei file dentro LiveEmiliano.zip senza estrarre (es. Python zipfile.namelist(), oppure `7z l`, oppure tar tf): salva elenco, dimensioni e date in F:\DROPBOX ANTONETA\LiveEmiliano_NUOVE\ELENCO_ZIP_ATTUALE.csv. Se il file e troppo grande o l'elenco non si legge, dimmelo e fermati.
+
+=== PASSO 1 - INVENTARIO DEL SITO (solo lettura) ===
+- Apri https://coaching.alfiobardolla.com/forex-trading-diary con Claude in Chrome (sono gia collegato). Individua la sezione delle registrazioni/live e come sono organizzate (per data, per coach, per pagina).
+- Elenca TUTTE le live di Emiliano, dalla piu recente alla piu vecchia, scorrendo tutte le pagine/sezioni (usa "carica altro", paginazione, filtri per coach se esistono). Per ognuna: titolo, data (se presente), durata, link alla pagina.
+- Scrivi l'elenco in F:\DROPBOX ANTONETA\LiveEmiliano_NUOVE\ELENCO_SITO_EMILIANO.csv. Dichiara la COPERTURA: "completa" solo se hai raggiunto la voce piu vecchia e la fine della lista; altrimenti "parziale" con il motivo.
+
+=== PASSO 2 - CONFRONTO ===
+- Confronta elenco sito e elenco dello zip per DATA + titolo (i nomi file nello zip possono avere formati diversi, es. "LIVE EMILIANO 2026-12-14 09-39-47..." oppure titoli del sito: ragiona su data e orario/durata, non solo sul nome). Per ogni live del sito: PRESENTE_NELLO_ZIP, MANCANTE, oppure DUBBIO (stessa data ma nome/durata diversi: non scaricare, elencala a parte con i due nomi affiancati).
+- FERMATI e mostrami in chat la tabella (quante presenti, quante mancanti, quante dubbie, elenco delle mancanti con data e titolo) PRIMA di scaricare qualsiasi cosa. Aspetta il mio "procedi".
+
+=== PASSO 3 - SCARICO DELLE MANCANTI (solo dopo il mio "procedi") ===
+Per ogni live MANCANTE, dalla piu recente:
+1. Apri la pagina del video, avvia la riproduzione solo il tempo necessario perche VideoPlus lo rilevi, usa VideoPlus per scaricare la versione a qualita massima disponibile (formato video con audio; se propone piu file separati audio/video, NON unirli tu: segnala).
+2. Il file arriva nella cartella Download di Chrome: sposta (non copiare) il file in F:\DROPBOX ANTONETA\LiveEmiliano_NUOVE\ con nome: "LIVE EMILIANO AAAA-MM-GG <titolo sintetico>.mp4" (data della live; estensione reale del file). Se esiste gia un file con quel nome non sovrascrivere: aggiungi _2.
+3. Verifica: dimensione > 50 MB, e (se ffprobe/ffmpeg e disponibile) durata uguale a quella del sito entro il 3%. Se non torna: stato NON_SCARICABILE/DUBBIO nel log, lascia il file sul posto e dimmelo.
+4. Scrivi la riga nel log. Poi passa al successivo (max 5 per esecuzione).
+Se Chrome chiede conferme di download multipli o permessi: dimmelo, non accettare nulla di diverso dal download del video.
+
+=== PASSO 4 - AGGIORNAMENTO DELLO ZIP (solo dopo un secondo "procedi") ===
+Non toccare l'originale. Dopo che ti confermo i file nuovi:
+- Calcola lo spazio necessario (dimensione di LiveEmiliano.zip + file nuovi) e verifica che F: lo permetta.
+- Crea una COPIA aggiornata: F:\DROPBOX ANTONETA\LiveEmiliano_AGGIORNATO_<AAAAMMGG>.zip = contenuto dell'originale + i file nuovi (usa 7-Zip o Python zipfile in append su una copia; NON usare Compress-Archive: ha limiti di 2 GB). Verifica che il numero di file = originali + nuovi e che i nuovi si leggano (test dell'archivio).
+- NON sostituire e NON cancellare l'originale: decido io dopo.
+
+=== CONSEGNA FINALE ===
+Scrivi in chat, in italiano, breve: quante live ha il sito, quante erano nello zip, quante mancanti, quante scaricate, quante NON scaricabili/dubbie, spazio occupato, copertura dell'elenco (completa/parziale). Poi stampa in GIALLO il percorso completo di AGGIORNA_LOG.csv e apri Esplora file con quel file selezionato (explorer.exe /select,"<percorso>"). Elenca TUTTI i file che hai creato.
+Se qualcosa va storto o una regola qui sopra ti sembra in conflitto con cio che trovi: FERMATI e chiedimi, non decidere tu.
