@@ -1,0 +1,8 @@
+variante;parametri
+V0;ST1_HL_strength_L=18|ST1_HL_strength_R=23|ST1_countback=24|ST1_MinDist_to_HL=68|ST1_UpDiff=-6.5|ST1_DownDiff=-8.5|Exit_stop=100|Exit_limit=30|Exit_TrailSL_size=45|Exit_TrailSL_Start=10
+V1;ST1_HL_strength_L=21:i|ST1_HL_strength_R=24:i|ST1_countback=27:i|ST1_MinDist_to_HL=76:i|ST1_UpDiff=-6.32:d|ST1_DownDiff=-9.52:d|Exit_stop=119:d|Exit_limit=29:d|Exit_TrailSL_size=40:d|Exit_TrailSL_Start=10:i
+V2;ST1_HL_strength_L=21:i|ST1_HL_strength_R=24:i|ST1_countback=28:i|ST1_MinDist_to_HL=81:i|ST1_UpDiff=-6.76:d|ST1_DownDiff=-9.6:d|Exit_stop=116:d|Exit_limit=32:d|Exit_TrailSL_size=36:d|Exit_TrailSL_Start=10:i
+V3;ST1_HL_strength_L=19:i|ST1_HL_strength_R=19:i|ST1_countback=29:i|ST1_MinDist_to_HL=70:i|ST1_UpDiff=-5.43:d|ST1_DownDiff=-9.69:d|Exit_stop=102:d|Exit_limit=30:d|Exit_TrailSL_size=46:d|Exit_TrailSL_Start=12:i
+V4;ST1_HL_strength_L=21:i|ST1_HL_strength_R=26:i|ST1_countback=25:i|ST1_MinDist_to_HL=60:i|ST1_UpDiff=-5.39:d|ST1_DownDiff=-9.11:d|Exit_stop=89:d|Exit_limit=24:d|Exit_TrailSL_size=36:d|Exit_TrailSL_Start=10:i
+V5;ST1_HL_strength_L=20:i|ST1_HL_strength_R=27:i|ST1_countback=21:i|ST1_MinDist_to_HL=61:i|ST1_UpDiff=-6.93:d|ST1_DownDiff=-9.5:d|Exit_stop=107:d|Exit_limit=32:d|Exit_TrailSL_size=49:d|Exit_TrailSL_Start=11:i
+V6;ST1_HL_strength_L=21:i|ST1_HL_strength_R=23:i|ST1_countback=24:i|ST1_MinDist_to_HL=58:i|ST1_UpDiff=-7.39:d|ST1_DownDiff=-8.44:d|Exit_stop=115:d|Exit_limit=31:d|Exit_TrailSL_size=41:d|Exit_TrailSL_Start=9:i
