@@ -2,7 +2,7 @@ from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib import colors
 from reportlab.lib.units import mm
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, KeepTogether, PageBreak, Image
+from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle, KeepTogether, PageBreak, Image, CondPageBreak
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 
@@ -56,9 +56,32 @@ def footer(c, d):
     c.saveState()
     c.setFont('DV', 7.5)
     c.setFillColor(GREY)
-    c.drawString(15 * mm, 9 * mm, 'Piano di trading e procedimento - 21/12/2026')
+    c.drawString(15 * mm, 9 * mm, 'Piano di trading e procedimento - 26/12/2026')
     c.drawRightString(195 * mm, 9 * mm, 'pag. %d' % d.page)
     c.restoreState()
+
+
+
+def regime_table():
+    import csv
+    rows = list(csv.DictReader(open('/home/user/GITHUB/report/ALLINEA_TABELLA_UNICA_PER_REGIME_2026-12-21.csv', encoding='utf-8'), delimiter=';'))
+    excl = {'Reaper v1 (Wim)', 'MaxBotOro v2', 'Phantom v2', 'DayGoldie (fuori flotta)'}
+    mk = {'XAUUSD H1/D1': 'Oro', 'XAUUSD': 'Oro', 'TSLAD_T': 'Tesla', 'NASUSD_F_T': 'Nasdaq', 'US30F_T': 'Dow', 'USDJPY': 'USDJPY', 'GBPUSD': 'GBPUSD', '225JPY': 'Nikkei'}
+    nostro = {'GoldenArtu P3': 'GoldenArtu (nostro)', 'GoldenZoe V2 (venerdi)': 'GoldenZoe V2 (nostro)', 'GoldichiClau v3.10': 'GoldichiClau v3.10 (nostro)', 'ClauBigben': 'ClauBigben (nostro)'}
+    out = [['EA', 'Mercato', 'Rialzo PF (n)', 'Ribasso PF (n)', 'Laterale PF (n)', 'Anni ostili ≥ 1,10']]
+    def key(r):
+        e = r['esito_ostili']
+        return 0 if e.startswith('regge') or e.startswith('si') else (1 if e.startswith('NO') else 2)
+    rows = [r for r in rows if r['ea'] not in excl]
+    for r in sorted(rows, key=key):
+        e = r['esito_ostili']
+        v = 'sì' if key(r) == 0 else ('NO' if key(r) == 1 else 'n/g')
+        nm = nostro.get(r['ea'], r['ea'])
+        rib, lat = r['ribasso_PF_n'], r['laterale_PF_n']
+        if r['ea'] == 'ZoeNikkey':
+            rib, lat = rib + '*', lat + '*'
+        out.append([nm, mk.get(r['mercato'], r['mercato']), r['rialzo_PF_n'].replace('.', ','), rib.replace('.', ','), lat.replace('.', ','), v])
+    return tab(out, [38, 18, 30, 30, 30, 24])
 
 
 S = []
@@ -67,9 +90,9 @@ S += [Spacer(1, 38 * mm), p('Piano di trading e procedimento', TT),
       p('Come costruiamo i nostri EA (Expert Advisor) unici: dal'
         ' primo dato al portafoglio. Metodo, risultati misurati, limiti e domande per Emiliano', ST),
       Spacer(1, 6 * mm),
-      p('Per: Emiliano &nbsp;&nbsp;|&nbsp;&nbsp; Da: Claudio &nbsp;&nbsp;|&nbsp;&nbsp; Data: 21/12/2026', B),
+      p('Per: Emiliano &nbsp;&nbsp;|&nbsp;&nbsp; Da: Claudio &nbsp;&nbsp;|&nbsp;&nbsp; Data: 26/12/2026 (aggiornamento del piano del 21/12)', B),
       p('Documento di sintesi preparato con l\'aiuto di un assistente di analisi. Ogni numero viene da report del nostro archivio'
-        ' di lavoro (circa 2.500 modifiche registrate e oltre 800 report). Dove una misura non esiste è scritto NON MISURATO.', B),
+        ' di lavoro (circa 2.800 modifiche registrate e oltre 990 report). Dove una misura non esiste è scritto NON MISURATO.', B),
       Spacer(1, 8 * mm),
       box('Come leggere questo piano.',
           'Le cifre di profit factor (PF = guadagni lordi / perdite lorde) vengono da backtest, non da guadagni reali: dicono quanto'
@@ -77,9 +100,10 @@ S += [Spacer(1, 38 * mm), p('Piano di trading e procedimento', TT),
           ' Il piano è in modalità «misure e domande»: dice cosa abbiamo fatto, cosa è risultato e cosa chiediamo a te.'),
       Spacer(1, 6 * mm),
       box('Dove siamo.',
-          'Sto completando la flotta di EA scorrelati. Per ora due gambe sono sull\'oro (le più numerose ma correlate tra loro) e le gambe '
-          'non oro (Dow, USDJPY, Nasdaq, Nikkei, Tesla) sono poche e misurate su finestre corte. Aspetto di avere almeno tre EA davvero '
-          'scorrelati prima di usarli su conti di società di trading: nessuna fretta, nessun limite di giorni.'),
+          'Ho allineato i test per regime di mercato (rialzo, ribasso, laterale) su oro e sulle principali gambe non oro, e ho ricalcolato il PF '
+          'con lo slippage misurato su esecuzioni vere. Le gambe sull\'oro sono molte ma correlate fra loro e quelle intraday perdono molto con lo slippage; '
+          'le gambe su altri mercati (Dow, Nasdaq, USDJPY, GBPUSD, Tesla, Nikkei) sono più solide ma provate su finestre corte e con indici in rialzo. '
+          'Due candidati nuovi (Apple, petrolio) sono ancora deboli. Nessuna fretta, nessun limite di giorni.'),
       PageBreak()]
 
 # ---------------------------------------------------------------- 1
@@ -97,14 +121,21 @@ S += bl([
 ])
 S += [Spacer(1, 3 * mm), tab([
     ['Misura', 'Valore', 'Fonte'],
-    ['Periodo di lavoro', 'dal 26/07/2026 al 21/12/2026 (circa 21 settimane)', 'registro delle modifiche'],
-    ['Report di analisi scritti', 'oltre 830', 'conteggio file'],
-    ['Passate di backtest preparate', 'circa 2.550 in 89 file (alcune preparate e non lanciate)', 'file delle passate'],
+    ['Periodo di lavoro', 'dal 26/07/2026 al 26/12/2026 (circa 22 settimane)', 'registro delle modifiche'],
+    ['Report di analisi scritti', 'oltre 990 (circa 1.900 file di lavoro)', 'conteggio file'],
+    ['Passate di backtest preparate', 'circa 3.300 righe di lavoro in 123 file di passate (alcune preparate e non lanciate)', 'file delle passate'],
     ['Set e strategie raccolte da gruppi e pacchetti', '1.466 file, 741 distinti, 443 gruppi di strategie', 'inventario'],
-    ['Idee di famiglie provate e chiuse senza candidati', 'oltre 40 (vedi capitolo 13)', 'report'],
+    ['Idee di famiglie provate e chiuse senza candidati', 'oltre 55 (vedi capitolo 13)', 'report'],
     ['EA scritti da zero ora in uso o in osservazione', '4 (+ 1 famiglia di EA generati dalla Factory)', 'cap. 4-5'],
-    ['Set nostri su un motore commerciale di terzi', 'oltre 30 set, con 3 profili ciascuno', 'cap. 8'],
-], [62, 83, 35]), PageBreak()]
+    ['Set nostri su un motore commerciale di terzi', 'oltre 35 set, con 3 profili ciascuno', 'cap. 8'],
+], [62, 83, 35]), Spacer(1, 3 * mm),
+    box('Novità dal 21/12.',
+        '(1) <b>Regimi:</b> aggiunti LoryDaq (cade negli anni ostili: 0,94), ClauBigben (regge i tre regimi), YenZoe (ora copre il ribasso 2008-10) e i Tesla nel laterale 2018. '
+        '(2) <b>Slippage reale misurato</b> (oro: 1,95 USD/oncia in ingresso su 8 esecuzioni) e PF ricalcolato set per set: 6 set robusti (indici e Tesla), 8 sensibili, 10 che degradano (oro intraday). '
+        '(3) <b>Monte Carlo</b> con lo slippage misurato in quattro finestre, e <b>giorno peggiore insieme</b> con equity al minuto fino a 10 gambe. '
+        '(4) <b>Nuovi candidati o chiusure:</b> DowMax (Dow D1 solo short) e LoryDaq (Nasdaq) in flotta; petrolio e Apple candidati deboli; chiusi i motori ORB del fornitore, Mida/Midas 5, Easy Trend, Luna e Stability, i pacchetti di indici USA. '
+        '(5) <b>Oro nel laterale:</b> nessun filtro e nessuna copertura (hedge) migliora. (6) <b>Ritardo di esecuzione</b> provato su 14 set: effetto trascurabile, con un solo trade che sposta un test.'),
+    PageBreak()]
 
 # ---------------------------------------------------------------- 2
 S += [p('2. Il processo, passo per passo', H1),
@@ -168,6 +199,8 @@ S += [p('3. Come si ottiene un EA «unico»: tre strade', H1),
            'mediana 78% e 90% / 78%', '0 su 21 varianti sono «uniche» (≤30% in comune) e con PF ≥ 1,20'],
           ['Modalità d\'ingresso «rottura e ritorno» (limit dopo la rottura)', '3 prove su Nasdaq', '65-82% (entro 5 min); 95-99% (entro 1 ora)',
            'Nessuna variante unica'],
+          ['Varianti ±20% su petrolio, Dow D1 e Nasdaq H1 (nuove)', '3 famiglie, 18 varianti', 'mediana 73% (petrolio), 92-96% (Dow D1), 62-89% (Nasdaq)',
+           'Nessuna variante unica'],
       ], [60, 38, 42, 40]), Spacer(1, 3 * mm),
       box('Conclusione.',
           'Un set di terzi con parametri cambiati o con una struttura diversa continua a prendere gli stessi livelli di mercato. '
@@ -203,13 +236,14 @@ S += [p('4. Strada A: gli EA scritti da zero', H1),
           ['<b>GoldichiClau</b><br/>oro H1, solo long',
            'Incrocio Tenkan/Kijun (Ichimoku) con stop ATR; uscita sull\'incrocio opposto.',
            'EA del nostro archivio, rimisurato e portato alla v3.10 (chiusura del venerdì e stop ingressi). 8 leve di miglioramento provate: '
-           'nessuna adottata con le regole scritte.',
+           'nessuna adottata con le regole scritte. Break-even e trailing: 6 varianti e una griglia di 32 celle (attivazione da +0,75R a +3R), tutte scartate.',
            'Tick 2024-26: PF 1,53 (1,41 con chiusura del venerdì); 2004-14 con swap ripesato 1,42; 17 anni su 23 positivi. Debole quando l\'oro non sale; '
            'drawdown alto per cui il profilo è basso; correlazione 0,44-0,49 con GoldenZoe.'],
       ], [27, 49, 50, 54]), Spacer(1, 3 * mm),
       p('Che cosa NON ha funzionato nelle strade da zero sull\'oro', H2),
       p('Short di GoldenZoe (12 + 72 celle, 0 passano), gap dell\'oro (72 celle, 0), compressione H1/H4 (32 celle, 0), pullback nel trend (64 celle, 0): '
-        '<b>252 prove, 0 candidati</b>. Dall\'oro vengono quindi solo le gambe già descritte, tutte correlate fra loro.'), PageBreak()]
+        '<b>252 prove, 0 candidati</b>. Nel laterale abbiamo provato anche 11 filtri (regime, ora, serie di perdite) e 30 varianti di copertura (hedge): '
+        'nessun miglioramento in entrambi i periodi. Dall\'oro vengono quindi solo le gambe già descritte, tutte correlate fra loro.'), PageBreak()]
 
 # ---------------------------------------------------------------- 5
 S += [p('5. Strada B: la Factory (generatore di EA)', H1),
@@ -263,6 +297,9 @@ S += [p('6. Il triage: «si può migliorare?»', H1),
           ['Factory lotto 1 (canale H4 forex)', 'Solo togliendo il 35% dei trade o scegliendo una coppia; la coppia promossa poi cade nell\'hold-out (0,79-0,94).', 'Nessun candidato'],
           ['GoldichiClau (8 leve), LoryXau (20 leve), US100_4 (22 leve), Oil14 (20 leve), BK_TSLA (20 leve), ScalpTommy (break-even)',
            'Qualche leva migliora il PF nel periodo di scelta ma non in quello nuovo; un caso su 20 «migliora» comunque per caso.', 'Nessuna leva adottata'],
+          ['Tesla «volatilità su ATR giornaliero» (set di terzi)', 'Il laterale 2018 (PF 0,73 su 33 operazioni) è compatibile col caso (probabilità 11%); tre leve di regime causali non lo risolvono; il 2024-25 vive di 13 operazioni notturne.', 'Non candidato'],
+          ['Petrolio, set P19 (WTI, H1)', 'Leve: solo short, togliere le ore deboli; nessuna con almeno 100 operazioni fuori campione (tutte nel 2026).', 'Candidato debole, nessuna leva'],
+          ['GoldichiClau, break-even e trailing', 'Griglia di 32 celle: più presto lo stop va in pari, più costa (netto 16-83% della base); da +2,5R non costa ma protegge poco.', 'Nessuna adozione'],
           ['Easy Trend (EA del corso, forex)', 'La leva «niente ingressi alle ore 9-10» sembrava dare PF 1,34 su un mercato; su 4 mercati nuovi peggiora (0,97 → 0,92).', 'Chiuso'],
           ['Breakout giornaliero oro (nostro, famiglia 1)', 'Vantaggio piccolo e regolare ma sotto soglia; aggiunto un filtro di compressione scelto sul periodo di costruzione.', 'Diventa GoldenArtu (famiglia 2) e passa'],
       ], [52, 88, 40]), Spacer(1, 3 * mm),
@@ -292,7 +329,8 @@ S += [p('7. La ricerca: web, forum, corso e revisioni esterne', H1),
           '<b>Lo stesso set rende molto diversamente da un broker all\'altro</b>: un set oro con PF 3,39 su un broker e 0,95 su un altro; un confronto di 131 coppie di operazioni dà +15,5% contro -10,6%.',
           '<b>Il tester a 1 minuto gonfia i set veloci</b>: lo ha confermato anche un utente a tick reali (USDJPY +288 contro +1.084 a 1 minuto).',
           '<b>Gli effetti di mercato noti decadono</b>: il momentum dei primi e ultimi 30 minuti esisteva nel 2011-14 (PF lordo 1,16-1,23) e dal 2015 non c\'è più.',
-          '<b>Popolarità non è prova</b>: i set più usati nei gruppi sono anche quelli che rischiano di produrre le stesse operazioni su molti conti.']),
+          '<b>Popolarità non è prova</b>: i set più usati nei gruppi sono anche quelli che rischiano di produrre le stesse operazioni su molti conti.',
+          '<b>Un altro fornitore di dati cambia il risultato:</b> sul petrolio, con 15 anni di storico di un secondo fornitore, 4 set su 6 riproducono il feed del broker, ma orologio e sessioni diverse spostano gli ingressi di 1-1,5 ore.']),
       PageBreak()]
 
 # ---------------------------------------------------------------- 8 set
@@ -319,11 +357,13 @@ S += [p('8. Strada C: dai set pubblicati ai set nostri', H1),
           ['Mercato', 'Set nostri (nome, profili PROP / MEDIO / ALTO)', 'Lettura'],
           ['Oro', 'GoldenCla, GoldenMax, GoldenTommy, GoldenLory, GoldenNiky, GoldenEmily; ArtuGolden, ZoeGoldie, StefyGold, GoldHarbor, MaxGold, ClauOro; LoryXau, EmilyXau; GinoLeoPro e GinoLeoRush',
            'Quasi tutti passano i cancelli nei blocchi storici; correlazione fra loro 0,4-0,6 (una sola famiglia di fatto). Su alcuni il PF scende molto con slippage reale (vedi cap. 9).'],
-          ['Dow', 'DowCla, ScalpTommy', 'Scorrelati dall\'oro (correlazione ≤ 0,23 sui profitti realizzati); PF 1,3-2,8; un\'unica operazione ha spostato un test (stop stretto con ritardo).'],
+          ['Dow', 'DowCla, ScalpTommy, DowMax (D1, solo short)', 'Scorrelati dall\'oro (correlazione ≤ 0,23 sui profitti realizzati); PF 1,3-2,8; DowMax chiude in giornata, PF 1,7-2,3 ma quasi tutto 2026; un\'unica operazione ha spostato un test (stop stretto con ritardo).'],
           ['USDJPY D1', 'YenZoe', 'PF 2,10 su 2020-26 ma in calo dal 2024; scorrelato dall\'oro.'],
-          ['Nasdaq', 'NasLory', 'PF 1,56 su 2024-26, 0,78 su 2013-15 (storico importato): regge nel rialzo recente, non oltre.'],
+          ['Nasdaq', 'NasLory, LoryDaq', 'NasLory: PF 1,56 su 2024-26, 0,78 su 2013-15 (storico importato). LoryDaq: tick 1,58, ma negli anni ostili 0,94 (con barre riscalate al livello recente 1,18); stesso mercato di NasLory (0,57 mensile).'],
           ['Nikkei', 'ZoeNikkey', 'PF 1,25 (tick 1,38); set in gran parte in campione.'],
-          ['Tesla', 'KiraTsla, ArtùTsla, JackTsla', 'Con lo spread misurato in sessione ne regge uno; chiusura giornaliera obbligatoria.'],
+          ['Tesla', 'KiraTsla, ArtùTsla, JackTsla', 'Con lo spread misurato in sessione (0,08%) passa JackTsla; ArtùTsla manca di 0,002 ma regge i tre regimi; chiusura giornaliera obbligatoria.'],
+          ['Apple (in osservazione)', 'AAPP07 (set di terzi)', 'Orologio corretto: PF 1,37 su 2018-26 (1,07 con spread doppio); cade nel laterale 2020-22 (1,17); long 1,71 contro short 0,99; scorrelato ma quasi inattivo. Tenuto in osservazione per mia decisione, non perché passi i cancelli.'],
+          ['Petrolio (candidati deboli)', 'P19, P24, P35 (WTI)', 'PF 1,2-1,6 su 2012-26; l\'edge è di 8-26 centesimi a barile e svanisce con uno spread in più; tre candidati che passano controllo con ingressi casuali e venerdì, ma solo 14 mesi di storico sul broker.'],
           ['Altri EA commerciali con i nostri profili', 'ReapKiraGold, MaxBotOro, TommyPhantom', 'Lotto dinamico: profili ricalibrati dopo la misura; ALTO escluso su uno.'],
       ], [31, 77, 72]), Spacer(1, 3 * mm),
       box('Cosa sono davvero questi set.',
@@ -351,9 +391,28 @@ S += [p('9. Le protezioni e i dati', H1),
       bl(['<b>Oro:</b> storico a 1 minuto 2004-2026; la riga aggregata alle 00:00 con volumi enormi va scartata (crea spike falsi di decine di dollari).',
           '<b>Indici USA:</b> orari diversi da feed a feed (apertura 14:30 d\'estate e 13:30 nelle settimane di scarto; a New York sempre 09:30): si diagnostica ogni volta.',
           '<b>Swap:</b> lo swap di oggi su un oro a 400 dollari falsa gli anni vecchi: si ripesa con uno swap percentuale. Cripto con swap di circa 30% annuo sul valore: escluse per posizioni di giorni.',
-          '<b>Slippage:</b> misurato su esecuzioni vere: sull\'oro con ordini stop circa 2,5 dollari per oncia in ingresso; il tester non lo simula nemmeno con ritardo di esecuzione. '
+          '<b>Slippage:</b> misurato su esecuzioni vere: sull\'oro con ordini stop circa 2 dollari per oncia in ingresso (media 1,95 su 8 esecuzioni); il tester non lo simula nemmeno con ritardo di esecuzione. '
           'Set con guadagno medio piccolo per operazione (due set oro) passano da PF 2,0 a circa 1,3 a tick e non reggono a 1 minuto.',
           '<b>Contratto e lotto:</b> lo stesso simbolo ha contratti diversi tra broker (es. un indice con contratto 1 invece di 10): il lotto si verifica sul primo ordine.']),
+      p('Slippage misurato e PF ricalcolato', H2),
+      p('Su 92 esecuzioni vere in tre settimane: ingressi sull\'oro con ordini stop in media <b>1,95 USD/oncia</b> (mediana 0,90; di cui 0,91 di gap al primo tick e 1,04 di mossa fino all\'esecuzione; '
+        'ritardo mediano 1,35 s), indici USA 1,3 punti, uscite con stop sull\'oro 0,32. Il tester a tick ne include circa 0,5 e <b>non cambia con il ritardo di esecuzione</b> '
+        '(prove da 50 a 1000 ms su 14 set: PF entro -5%, con un\'eccezione dovuta a un solo trade). Abbiamo ricalcolato operazione per operazione il PF dei set MEDIO in tre scenari: '
+        'A = tester, B = slippage medio misurato, C = 90° percentile.'),
+      tab([
+          ['Classe', 'Set (PF scenario A → B → C)', 'Lettura'],
+          ['Robusti (6)', 'DowCla 2,38 → 2,30 → 2,19; ScalpTommy 1,48 → 1,40 → 1,35; NasLory 1,42 → 1,34 → 1,23; JackTsla 1,82 → 1,76 → 1,72; ArtùTsla 1,42 → 1,33 → 1,30; KiraTsla 1,30 → 1,25 → 1,22',
+           'Indici e Tesla: guadagno per operazione ampio rispetto allo slippage'],
+          ['Sensibili (8)', 'GoldenArtu 2,24 → 1,94 → 1,63; GoldenZoe 1,65 → 1,40 → 1,16; YenZoe 2,16 → 1,69 → 1,31 (slippage assunto); ArtuGolden 1,99 → 1,23 → 0,79; '
+           'StefyGold 2,36 → 1,32 → 0,58; GinoLeoPro 2,08 → 1,19 → 0,69; GinoLeoRush 1,97 → 1,27 → 0,80; YenStefy 1,52 → 1,38 → 1,25',
+           'Reggono a slippage medio, non al 90° percentile'],
+          ['Degradano (10)', 'GoldenCla 2,21 → 0,25; GoldenMax 2,99 → 0,46; GoldenLory 1,60 → 0,42; GoldenNiky 1,62 → 0,44; GoldenEmily 2,04 → 0,67; GoldenTommy 2,03 → 1,03; '
+           'ClauOro 1,59 → 0,61; EmilyXau 2,71 → 0,58; LoryXau 1,89 → 0,70; MaxGold 1,82 → 0,79',
+           'Guadagno medio per operazione dello stesso ordine dello slippage (circa 2 USD/oncia)'],
+      ], [24, 112, 44]),
+      p('Limiti: slippage dell\'oro da 8-10 esecuzioni; USDJPY e Tesla assunti; finestre dei report non identiche; con uno scenario meno severo (slippage scalato sulla volatilità dell\'anno) '
+        'l\'oro intraday resta fra 0,9 e 1,8. Lettura: finché lo slippage non è misurato su più esecuzioni, i set oro intraday con guadagno medio piccolo non vanno trattati come gambe principali.',
+        ParagraphStyle('s3', parent=B, fontSize=8, textColor=GREY)),
       PageBreak()]
 
 # ---------------------------------------------------------------- 10 classifica
@@ -362,29 +421,33 @@ S += [p('10. Classifica dei nostri EA per PF, mercati e anni testati', H1),
         'la colonna «con costi reali» sottrae quello misurato dove la stima esiste. Il PF di un backtest non è una previsione di guadagno.'),
       tab([
           ['#', 'EA / set', 'Mercato e TF', 'Anni testati', 'PF (1 minuto)', 'PF tick 2025-26', 'Con costi reali / note', 'Gruppo'],
-          ['1', 'DowCla MEDIO', 'Dow, M15', '2020-26 (1 min), tick 2025-26', '2,76 (295 op)', '2,00 (103 op)', 'ritardo di esecuzione: un\'operazione cambia il test', 'Indici USA'],
-          ['2', 'GoldenArtu', 'Oro, intraday', '2004-26 (simulatore); tick 2024-26', '2,04 / 1,70 / 2,39 (IS/OOS/HO)', '2,38 (30 op)', 'senza i 3 migliori 1,25', 'Oro'],
-          ['3', 'YenZoe MEDIO', 'USDJPY, D1', '2013-26', '2,10 (131 op)', '2,14 (35 op)', 'PF in calo dal 2024 (famiglia 1,1-1,3 recente)', 'Forex'],
-          ['4', 'GoldenZoe', 'Oro, H4 (long)', '2004-26', '1,26 / 1,23 / 2,02 (IS/OOS/HO, con venerdì)', 'n/d', 'costi doppi 1,09-1,16', 'Oro'],
-          ['5', 'GoldenEmily MEDIO', 'Oro, H1', '2013-15, 2020-26; tick 2025-26', '2,01 (704 op); 1,44 nel 2013-15', '2,65', '1,27 a tick; 0,51 a 1 minuto', 'Oro'],
-          ['6', 'StefyGold', 'Oro, H1', '2013-26; tick 2025-26', '1,70 (849 op)', '2,53', '1,25 a tick', 'Oro'],
-          ['7', 'NasLory MEDIO', 'Nasdaq, H1', '2013-15, 2018, 2020-22, 2024-26', '1,56 (2024-26); 1,77 (2020-21); 0,78 (2013-15)', '1,25 (158 op)', '1,47 / 1,18 con slippage', 'Indici USA'],
-          ['8', 'JackTsla MEDIO', 'Tesla, H4', '2021-26', '1,55 (2024-26)', 'n/d', '1,33 con spread reale', 'Azioni'],
-          ['9', 'ScalpTommy v2', 'Dow, H1', '2020-26', '1,34 (2020-23); 1,46 (2024-26)', '1,47 (273 op)', '1,19-1,37 con slippage', 'Indici USA'],
-          ['10', 'GoldichiClau v3.10', 'Oro, H1 (long)', '2004-26', '1,42 (196 op, 2024-26); 1,42 (2004-14 ripesato)', '1,41', 'n/d', 'Oro'],
-          ['11', 'ClauBigben', 'GBPUSD, H4', '2005-26', '1,26 / 1,46 / 1,40 (IS/OOS/HO)', '1,19 (38 op)', 'candidato in osservazione', 'Forex'],
-          ['12', 'ZoeNikkey', 'Nikkei, H1', '2024-26', '1,25', '1,38', 'set in gran parte in campione', 'Indici asiatici'],
+          ['1', 'DowCla MEDIO', 'Dow, M15', '2020-26 (1 min), tick 2025-26', '2,76 (295 op)', '2,00 (103 op)', 'slippage medio 2,30; un trade con ritardo sposta il test', 'Indici USA'],
+          ['2', 'GoldenArtu', 'Oro, intraday', '2004-26 (simulatore); tick 2024-26', '2,04 / 1,70 / 2,39 (IS/OOS/HO)', '2,38 (30 op)', 'slippage medio 1,94; senza i 3 migliori 1,25', 'Oro'],
+          ['3', 'DowMax v2', 'Dow, D1 (solo short)', '2020-26 (1 min), tick 2025-26', '1,67 (2020-23); 1,74 (2024-26)', '2,27 (29 op)', 'poche operazioni a tick; 2024 negativo; chiude in giornata', 'Indici USA'],
+          ['4', 'YenZoe MEDIO', 'USDJPY, D1', '2013-26 (+ ribasso 2008-10)', '2,10 (131 op)', '2,14 (35 op)', 'PF in calo dal 2024; slippage assunto: 1,69', 'Forex'],
+          ['5', 'GoldenZoe', 'Oro, H4 (long)', '2004-26', '1,26 / 1,23 / 2,02 (IS/OOS/HO, con venerdì)', 'n/d', 'costi doppi 1,09-1,16; slippage medio 1,40', 'Oro'],
+          ['6', 'GoldenEmily MEDIO', 'Oro, H1', '2013-15, 2020-26; tick 2025-26', '2,01 (704 op); 1,44 nel 2013-15', '2,65', 'slippage medio 0,67; ricalcolo a tick 1,27', 'Oro'],
+          ['7', 'StefyGold', 'Oro, H1', '2013-26; tick 2025-26', '1,70 (849 op)', '2,53', 'slippage medio 1,32 (0,58 al 90° percentile)', 'Oro'],
+          ['8', 'LoryDaq MEDIO', 'Nasdaq, H1', '2024-26; 2013-22 (importato)', '1,88 (261 op, senza venerdì)', '1,58 (231 op)', 'anni ostili 0,94; in flotta per mia decisione', 'Indici USA'],
+          ['9', 'NasLory MEDIO', 'Nasdaq, H1', '2013-15, 2018, 2020-22, 2024-26', '1,56 (2024-26); 1,77 (2020-21); 0,78 (2013-15)', '1,25 (158 op)', 'slippage medio 1,34', 'Indici USA'],
+          ['10', 'JackTsla MEDIO', 'Tesla, H4', '2021-26', '1,55 (2024-26)', 'n/d', '1,33 con spread reale', 'Azioni'],
+          ['11', 'ScalpTommy v2', 'Dow, H1', '2020-26', '1,34 (2020-23); 1,46 (2024-26)', '1,47 (273 op)', 'slippage medio 1,40', 'Indici USA'],
+          ['12', 'GoldichiClau v3.10', 'Oro, H1 (long)', '2004-26', '1,42 (196 op, 2024-26); 1,42 (2004-14 ripesato)', '1,41', 'ostili 1,09; n/d slippage', 'Oro'],
+          ['13', 'ClauBigben', 'GBPUSD, H4', '2005-26', '1,26 / 1,46 / 1,40 (IS/OOS/HO)', '1,19 (38 op)', 'regge i tre regimi; in osservazione', 'Forex'],
+          ['14', 'AAPP07 (Apple)', 'Apple, H1 (long)', '2018-26, dati di un secondo fornitore', '1,37 (199 op, spread 0,05%)', 'n/d (nessun tick)', '1,07 con spread 0,10%; 2026 PF 0,43; in osservazione', 'Azioni'],
+          ['15', 'ZoeNikkey', 'Nikkei, H1', '2024-26', '1,25', '1,38', 'set in gran parte in campione', 'Indici asiatici'],
+          ['16', 'Petrolio P19 / P24 / P35', 'WTI, H1 / D1', '2012-26 (altro feed), tick 2025-26', '1,23-1,38 (2012-24)', 'P19 1,57; P35 1,40', 'edge 8-26 centesimi/barile; con uno spread in più P19 0,96', 'Materie prime'],
       ], [8, 24, 22, 27, 30, 18, 34, 17]), Spacer(1, 2 * mm),
       p('Altri set nostri su oro (blocchi storici fuori campione, PF 1 minuto): GinoLeoPro 2,0-2,4; EmilyXau 2,67 (tick 4,29); LoryXau 1,13 (2013-15) / 1,95 (2020-26). '
         'Lettura: sopra 2 ci sono spesso pochi trade o finestre favorevoli; sotto 1,5 ogni costo reale pesa. Il confronto con le prime 24 operazioni reali di EA '
         '(PF molto più basso del test) è un campione troppo piccolo per concludere: circa il 38% della perdita è slippage, il resto è la variabilità di un mese di inversione dell\'oro.', B),
-      p('Quanti mercati diversi', H2),
+      CondPageBreak(60 * mm), p('Quanti mercati diversi', H2),
       tab([
           ['Gruppo', 'EA', 'Mercati', 'Correlazione interna'],
           ['Oro', 'GoldenZoe, GoldenArtu, GoldichiClau, GoldenEmily, StefyGold (e altri set)', 'XAUUSD', '0,4-0,6 (una famiglia sola)'],
-          ['Indici USA', 'DowCla, ScalpTommy, NasLory', 'Dow, Nasdaq', 'Dow-Nasdaq fino a 0,33 mensile (0,64 in un\'altra finestra); Dow-Dow 0,04-0,23'],
+          ['Indici USA', 'DowCla, ScalpTommy, DowMax, NasLory, LoryDaq', 'Dow, Nasdaq', 'NasLory-LoryDaq 0,57 mensile (stesso mercato); Dow-Nasdaq fino a 0,33 (0,64 in un\'altra finestra); Dow-Dow 0,04-0,23'],
           ['Forex', 'YenZoe, ClauBigben', 'USDJPY, GBPUSD', 'tra -0,07 e +0,09 con l\'oro'],
-          ['Altri', 'JackTsla (azione), ZoeNikkey (Nikkei)', 'Tesla, Nikkei', 'sotto 0,3 con l\'oro; Nikkei con il Nasdaq negativa'],
+          ['Altri', 'JackTsla, AAPP07 (azioni), ZoeNikkey (Nikkei), petrolio', 'Tesla, Apple, Nikkei, WTI', 'sotto 0,3 con l\'oro; Nikkei con il Nasdaq negativa; Apple 0,21 al massimo'],
       ], [26, 70, 30, 54]), PageBreak()]
 
 # ---------------------------------------------------------------- 11 regimi
@@ -415,15 +478,21 @@ S += [p('11. I regimi di mercato: perché ogni EA deve reggere rialzo, ribasso e
           '<b>GoldenArtu, ClauBigben e YenZoe operano su entrambi i lati</b>: nei test long e short sono positivi tutti e due (per GoldenArtu in ogni periodo).',
           'I set sul motore commerciale (Dow, Nasdaq, oro) piazzano ordini su entrambi i lati; la quota long/short varia da set a set.',
           '<b>Conseguenza di portafoglio:</b> con l\'oro in calo la protezione viene dalle gambe su altri mercati e dagli EA che lavorano anche short, non da più gambe long sull\'oro.']),
+      p('Il laterale sull\'oro: stress dedicato (23/12)', H2),
+      bl(['Regime misurato con l\'efficienza del movimento a 20 giorni (terzili). Sulle 12 gambe oro dei set e su GoldenZoe, GoldichiClau e GoldenArtu, 2020-26 nel tester: '
+          '<b>le gambe non soffrono il laterale</b> (12 su 12 con PF ≥ 1,10; laterale 2,18 contro direzionale 2,12 in aggregato).',
+          '<b>Nessun filtro adottato:</b> togliere i giorni a bassa efficienza toglie il 28-60% delle operazioni e tutto il guadagno; fermarsi dopo k perdite non batte il caso; togliere certe ore passa alla lettera ma è fragile (una scelta fra 24).',
+          '<b>Copertura (hedge) inutile:</b> 30 varianti (1:1, 1,5×, 2×, trigger a livello o ATR): nessuna migliora PF, drawdown o giorno peggiore in entrambi i periodi; 1,5× e 2× raddoppiano o triplicano il drawdown.',
+          'Limite: una finestra 2020-26 e slippage non incluso (vedi cap. 9): il laterale da solo non spiega le perdite delle ultime settimane (non è una prova a favore né contro).']),
       p('Tabella unica: PF per regime (stessa regola di classificazione per tutti)', H2),
       p('Per ogni EA il PF è calcolato negli anni classificati con la stessa regola (rendimento annuo del <b>suo</b> mercato: rialzo ≥ +10%, ribasso ≤ −10%, laterale in mezzo); tra parentesi le operazioni. '
         'Gli EA «nostro» sono repliche sull\'oro 2004-26 con swap e costi riallineati; gli altri sono set su motore commerciale provati nello stesso simulatore a 1 minuto, finestre 2013-15 e 2020-26 per l\'oro (altre finestre per gli altri mercati). '
         'Ultima colonna: ribasso e laterale entrambi ≥ 1,10 con almeno 30 operazioni; «n/g» = regime non coperto dai dati.'),
-      tab([['EA', 'Mercato', 'Rialzo PF (n)', 'Ribasso PF (n)', 'Laterale PF (n)', 'Anni ostili ≥ 1,10'], ['ArtuGolden', 'Oro', '2,29 (160)', '2,30 (91)', '1,33 (141)', 'sì'], ['ClauOro', 'Oro', '1,29 (291)', '2,01 (151)', '1,21 (239)', 'sì'], ['EmilyXau', 'Oro', '1,93 (509)', '1,66 (317)', '2,37 (475)', 'sì'], ['GinoLeoPro', 'Oro', '2,23 (195)', '1,78 (109)', '1,57 (177)', 'sì'], ['GinoLeoRush', 'Oro', '1,71 (250)', '1,68 (128)', '1,81 (231)', 'sì'], ['GoldHarbor', 'Oro', '1,97 (194)', '1,75 (112)', '1,64 (178)', 'sì'], ['GoldenArtu (nostro)', 'Oro', '1,96 (175)', '2,18 (31)', '1,83 (123)', 'sì'], ['GoldenCla', 'Oro', '2,81 (355)', '2,07 (188)', '1,73 (293)', 'sì'], ['GoldenEmily', 'Oro', '1,91 (396)', '1,45 (213)', '1,69 (342)', 'sì'], ['GoldenLory', 'Oro', '1,76 (358)', '1,46 (193)', '1,64 (293)', 'sì'], ['GoldenMax', 'Oro', '2,30 (475)', '2,24 (235)', '4,99 (398)', 'sì'], ['GoldenNiky', 'Oro', '2,16 (354)', '1,53 (178)', '1,34 (279)', 'sì'], ['GoldenTommy', 'Oro', '1,92 (221)', '2,12 (118)', '1,76 (186)', 'sì'], ['LoryXau', 'Oro', '2,03 (488)', '1,23 (237)', '1,38 (390)', 'sì'], ['MaxGold', 'Oro', '1,55 (548)', '1,22 (260)', '1,53 (426)', 'sì'], ['StefyGold', 'Oro', '1,34 (506)', '1,39 (276)', '1,60 (405)', 'sì'], ['ZoeGoldie', 'Oro', '2,73 (178)', '1,78 (106)', '1,21 (163)', 'sì'], ['ArtuTsla', 'Tesla', '1,49 (316)', '1,23 (67)', '1,72 (58)', 'sì'], ['GoldReap05', 'Oro', '1,80 (526)', '1,03 (263)', '1,70 (420)', 'NO'], ['GoldenZoe V2 (nostro)', 'Oro', '1,70 (325)', '1,35 (26)', '0,84 (144)', 'NO'], ['GoldichiClau v3.10 (nostro)', 'Oro', '1,35 (1155)', '1,00 (155)', '1,11 (614)', 'NO'], ['KiraTsla', 'Tesla', '1,40 (227)', '0,82 (39)', '1,70 (48)', 'NO'], ['NasLory', 'Nasdaq', '1,24 (497)', '1,64 (91)', '1,00 (194)', 'NO'], ['JackTsla', 'Tesla', '1,73 (158)', '1,49 (48)', '0,81 (46)', 'NO'], ['DowCla', 'Dow', '3,48 (173)', 'n/d', '1,82 (72)', 'n/g'], ['ScalpTommy', 'Dow', '1,20 (639)', 'n/d', '1,68 (303)', 'n/g'], ['YenZoe', 'USDJPY', '2,29 (96)', '1,16 (49)', '1,73 (147)', 'sì'], ['ClauBigben (nostro)', 'GBPUSD', '1,31 (39)', '1,46 (66)', '1,32 (244)', 'sì'], ['ZoeNikkey', 'Nikkei', '0,83 (91)', '2,46 (88)*', '2,62 (64)*', 'n/g']], [38, 18, 30, 30, 30, 24]), Spacer(1, 2 * mm),
-      p('Letture: (1) <b>GoldenArtu è l\'unico EA nostro da zero che regge tutti i regimi</b>; GoldenZoe vive del rialzo (laterale 0,84) e GoldichiClau è al limite (ostili 1,09). '
+      regime_table(), Spacer(1, 2 * mm),
+      p('Letture: (1) <b>GoldenArtu e ClauBigben (nostri da zero) reggono tutti i regimi</b> (ClauBigben con un ribasso di soli 4 anni, 2 al limite); GoldenZoe vive del rialzo (laterale 0,84) e GoldichiClau è al limite (ostili 1,09). '
         '(2) Quasi tutti i set sull\'oro reggono i regimi ostili, ma sono tutti sullo stesso mercato: la diversificazione viene dagli altri mercati. '
         '(3) Dove un regime non esiste nei dati del mercato (ribasso del Dow, del Nikkei, dello USDJPY dal 2013) la cella è n/g: non è stimata. '
-        '(4) KiraTsla cade nel ribasso 2022 (0,82), JackTsla nel laterale 2018 (0,81, 46 operazioni), NasLory è piatto nel laterale (1,00). Tesla laterale = solo 2018, un anno, prezzo ~20 USD, spread proporzionale. (*) ZoeNikkey: storico importato con qualità 0-3% e spread 0, valore solo relativo. I PF non sono drawdown: il drawdown per regime resta da compilare.', ParagraphStyle('s2', parent=B, fontSize=8, textColor=GREY)),
+        '(4) LoryDaq cade negli anni ostili (0,94; con le barre riscalate al livello recente 1,18 ma il laterale resta sotto 1,10), KiraTsla cade nel ribasso 2022 (0,82), JackTsla nel laterale 2018 (0,81, 46 operazioni), NasLory è piatto nel laterale (1,00). Tesla laterale = solo 2018, un anno, prezzo ~20 USD, spread proporzionale. (*) ZoeNikkey: storico importato con qualità 0-3% e spread 0, valore solo relativo. I PF non sono drawdown: il drawdown per regime resta da compilare.', ParagraphStyle('s2', parent=B, fontSize=8, textColor=GREY)),
       box('Limiti della tabella.',
           'Finestre non identiche tra mercati; spread dei test a tick e a 1 minuto diversi; slippage reale non incluso (sull\'oro intraday lo slippage misurato in ingresso è dello stesso ordine del guadagno medio di alcuni set); '
           'molti set sono stati scelti o costruiti su periodi in parte coincidenti con le finestre di prova; una sola finestra per regime nella maggior parte dei casi. '
@@ -449,12 +518,39 @@ S += [p('12. Il portafoglio: correlazioni e miscele', H1),
           ['ZoeNikkey – YenZoe, DowCla, NasLory', '0,30 / -0,02 / -0,35', 'n/d / -0,19 / -0,48', '23-26 mesi', 'Scorrelato (intervalli larghi)'],
           ['Tesla (3 set) – DowCla, ScalpTommy, NasLory', '|ρ| ≤ 0,16', '|ρ| ≤ 0,14', '2021-26', 'Scorrelati'],
           ['Tesla (3 set) – gambe oro e EA nostri', 'da -0,13 a +0,29 (estremi -0,51 / +0,41 su 25-27 mesi)', 'paniere oro 0,01-0,02', '2021-26', 'Nessuna coppia oltre 0,5'],
+          ['JackTsla – ArtùTsla (stessa azione)', '0,17 (0,24 nel 2018)', 'n/d', '2021-26', 'Poco correlati, ma rischio comune sul titolo'],
+          ['LoryDaq – NasLory (Nasdaq, Nasdaq)', '0,57', '0,26', '22 mesi (2024-26)', 'Stesso mercato: sovrapposti'],
+          ['LoryDaq – resto della flotta', '≤ 0,40', '≤ 0,18', '2024-26', 'Scorrelato'],
+          ['DowMax – DowCla, NasLory, ScalpTommy', 'da -0,26 a +0,09', 'da 0,03 a 0,08', '2020-26 e tick 2025-26', 'Scorrelato'],
+          ['AAPP07 (Apple) – 21 gambe', 'da -0,19 a +0,21', 'da -0,10 a +0,15', '2018-26 (185 operazioni)', 'Scorrelato ma quasi inattivo (107 giorni con operazioni)'],
+          ['Petrolio (6 set) – 21 gambe', '≤ 0,32 (2021-26); 0,58 su 26 mesi con un set oro', '≤ 0,18', '2021-26', 'Nessuna coppia oltre 0,5 nella finestra lunga'],
       ], [58, 25, 22, 32, 43]), Spacer(1, 2 * mm),
       p('Valori misurati dai profitti chiusi nei report dei test, non dall\'equity continua; le finestre con meno di 30 mesi hanno intervalli di confidenza larghi (circa ±0,3-0,4). '
         'Dove manca il valore («n/d») non l\'abbiamo misurato.', ParagraphStyle('s', parent=B, fontSize=8, textColor=GREY)),
       box('In sintesi.', 'Le gambe <b>sullo stesso mercato</b> (oro con oro) si sovrappongono a 0,4-0,6; le gambe <b>su mercati diversi</b> (oro con Dow, USDJPY, Nasdaq, '
           'GBPUSD, Tesla, Nikkei) stanno quasi tutte fra -0,3 e +0,3, e nessuna coppia supera la soglia di lavoro di 0,5. '
           'Il vantaggio non è «più EA», ma EA su mercati diversi e, sullo stesso mercato, con logiche diverse (GoldenZoe e GoldenArtu: 0,09).'),
+      p('Il giorno peggiore insieme (equity al minuto, conto da 80.000)', H2),
+      tab([
+          ['Combinazione', 'Peggior giorno PROP / MEDIO / ALTO', 'Note'],
+          ['LoryDaq + NasLory + DowCla', '-1,39% / -2,65% / -4,50% (21/05/2025)', 'Coincidenza forzata dei tre minimi singoli: -6,08% (MEDIO), -9,35% (ALTO)'],
+          ['+ DowMax + ScalpTommy (5 gambe)', '-1,48% / -2,86% / -4,68% (17/10/2025)', 'ALTO a 0,02 dal limite interno del 4,7%; forzata -8,75% / -13,83%'],
+          ['10 gambe (+ GoldenEmily, YenZoe, StefyGold, JackTsla, ArtùTsla)', '-1,68% / -3,39% / -5,72% (17/10/2025)', 'Giorni con ≥ 2 gambe sotto -1%: 0 / 4 / 27; la flotta «come caricata» -3,70%'],
+      ], [58, 62, 60]),
+      p('Con e senza LoryDaq (10 gambe, 26/09/2024 - 31/07/2026): netto +116.825 con drawdown 6,86% contro +102.461 con 7,40% senza; stesso giorno peggiore (-3,70%). Limiti: 1 minuto, '
+        'nessuno slippage né gap, indici in rialzo, 22 mesi.', ParagraphStyle('s4', parent=B, fontSize=8, textColor=GREY)),
+      p('Monte Carlo con lo slippage misurato (6-7 gambe)', H2),
+      p('Percentuale di partenze che completano la prima fase senza violare i limiti (5.000 percorsi a blocchi di 4 settimane). I due valori di ogni cella sono lo slippage dell\'oro alla mediana misurata (0,90 USD/oncia) e alla media (1,95); '
+        'le tre colonne sono tre modi di scalare lo slippage al livello di prezzo/volatilità dell\'epoca.'),
+      tab([
+          ['Finestra', 'Costante in dollari', 'Proporzionale al prezzo', 'Scalato sulla volatilità'],
+          ['2025-26 a tick (oro in rialzo)', '99,9% / 98,8%', 'n/d', '99,9% / 98,9%'],
+          ['2021-26 (6 gambe)', '98,6% / 67,4%', 'n/d', '99,7% / 98,1%'],
+          ['2021-22 (oro non in rialzo)', '95,6% / 35,6%', '99,4% / 88,8%', '99,7% / 96,4%'],
+          ['2013-15 (3 gambe, oro in calo)', '1,9% / 0%', '56,6% / 7,4%', '75,6% / 35,0%'],
+      ], [56, 40, 42, 42]),
+      p('Il verdetto dipende dal regime e dallo slippage a prezzi bassi, mai misurato: il vero valore sta fra «costante» (pessimistico) e «scalato» (ottimistico). Le gambe dell\'oro con stop in ingresso sono quelle che pesano.',
+        ParagraphStyle('s5', parent=B, fontSize=8, textColor=GREY)),
       p('Che cosa dicono le simulazioni con limiti di perdita', H2),
       p('Su un conto simulato da 80.000 con perdita giornaliera massima 5% e totale 10% (statica), protezione interna a 4,7% e 92-118 partenze scaglionate:'),
       bl(['Miscele a lotti moderati con più gambe poco correlate (oro, Dow, USDJPY, Nasdaq) hanno <b>0 fallite</b> nella finestra 2020-25: stime ottimistiche, '
@@ -498,6 +594,13 @@ S += [p('13. Le strategie del corso e le famiglie chiuse', H1),
           ['Momentum, gap, IBS, RSI(2), Donchian, Supertrend', 'Indici USA e 33 mercati D1', 'Effetti decaduti o dipendenti dal periodo'],
           ['Bitcoin e argento', 'Intraday e D1; 8 set argento', 'Swap cripto ~30% annuo; argento con poche operazioni: nessun candidato'],
           ['Live di Emiliano e Paolo', 'Circa 220 ore trascritte e fotogrammi mirati', 'Nessuna regola completa estratta oltre a quelle già testate; il resto è metodo e discrezionalità'],
+          ['Motori ORB del fornitore (DAX e indici USA, 14 set)', 'Orologio corretto (le finestre sono in ora del broker del fornitore); 1 minuto e tick 2024-26', '0 candidati; il DAX replica il 2025 e poi decade (PF 0,71 da ottobre)'],
+          ['Pacchetti di indici USA (Nasdaq, S&amp;P, Dow: oltre 60 versioni)', 'Tick 2025-26, varianti ±20%, storico importato 2013-23', 'Passano pochi set (Dow D1 short, Nasdaq H1); gli altri cadono sul tick'],
+          ['Petrolio (WTI e Brent)', '35 set a 1 minuto; 6 con storico 2012-26 di un altro fornitore; ingressi casuali; venerdì', '3 candidati deboli; il Brent non si trasferisce'],
+          ['Apple (set di terzi)', 'Dati 2017-26, orologio corretto, due spread', 'PF 1,37; cade nel laterale e con spread doppio'],
+          ['Luna e Stability (forex a tick, 23 mesi)', 'Tick 2025-26, sfasamento orario, chiusura del venerdì emulata', 'Luna dipende dall\'orario (offset 0 e 2: PF 0,93); Stability è una griglia con drawdown 19,6%: nessuna promossa'],
+          ['Forex D1 di terzi (storyG) e Dow di un utente', 'Tick e blocchi storici', 'Due set passano in due giri ma con 12-44 operazioni; il resto cade'],
+          ['Mida della collega, Midas 5, Easy Trend', 'Finestra oraria del suo sorgente, ciclo vero e ricostruito, 4 mercati', '0 candidati; il PF 1,72 della collega è su 18 operazioni'],
       ], [48, 72, 60]), Spacer(1, 3 * mm),
       box('Nota.',
           'Questo elenco non dice che le strategie del corso «non funzionano»: dice che le regole che siamo riusciti a scrivere in modo meccanico, con i costi del broker '
@@ -506,11 +609,11 @@ S += [p('13. Le strategie del corso e le famiglie chiuse', H1),
 
 # ---------------------------------------------------------------- 11
 S += [p('14. Cosa aspetto e cosa farò', H1),
-      p('La flotta non è ancora completa: manca una terza gamba davvero scorrelata dall\'oro e sufficientemente provata. Il piano:'),
+      p('La flotta ha ora circa dieci gambe non oro misurate, ma tutte su finestre corte con indici in rialzo, e le gambe oro intraday soffrono lo slippage reale. Il piano:'),
       tab([
           ['Fase', 'Cosa', 'Criterio per passare'],
-          ['0. Allineare i test', 'Batteria standard uguale per tutti gli EA: stessi anni di regime per mercato, stesso feed, stesso modello, stessi costi; una tabella unica di PF e drawdown per regime.', 'Ogni EA ha PF e drawdown in rialzo, ribasso e laterale con le stesse regole'],
-          ['1. Completare le gambe scorrelate', 'Rimisurare e, se serve, scrivere da zero EA su Dow, indici USA, USDJPY, Tesla; nuove famiglie dalla Factory solo con criteri nuovi.',
+          ['0. Allineare i test', 'Batteria standard uguale per tutti gli EA. <b>Fatto</b> per l\'oro e per le gambe non oro principali (tabella al cap. 11). Restano: ribasso del Dow (nessuno storico), Tesla laterale in più anni, drawdown per regime.', 'Ogni EA ha PF e drawdown in rialzo, ribasso e laterale con le stesse regole'],
+          ['1. Completare le gambe scorrelate', 'Rimisurare e, se serve, scrivere da zero EA su Dow, indici USA, USDJPY, Tesla; nuove famiglie dalla Factory solo con criteri nuovi. In corso lo scarico di storici lunghi di DAX, Dow, Nasdaq e S&amp;P (2011-13 in poi) per provare 2014-2019 e controllare Nasdaq su un secondo feed.',
            'Almeno 3 EA con |ρ| ≤ 0,5 fra loro e con le gambe oro'],
           ['2. Prova a rischio minimo', 'Ogni gamba nuova gira prima a rischio minimo per 3-6 mesi; si confronta il comportamento con il tester (volumi, slippage, spread).',
            'Parità fra reale e tester entro i limiti scritti'],
@@ -537,6 +640,7 @@ S += [p('15. Limiti da ricordare sempre', H1),
           'I set di terzi sono spesso stati costruiti su periodi che comprendono i nostri test: il fuori campione vero è solo parziale.',
           'Le simulazioni con limiti usano il minimo flottante a 1 minuto, quindi sottostimano il drawdown reale; non ci sono gap del lunedì né chiusure per liquidità.',
           'Le correlazioni su finestre di 22-30 mesi hanno intervalli larghi.',
+          'Lo slippage dell\'oro è misurato su 8-10 esecuzioni in tre settimane: è un ordine di grandezza, non un parametro; USDJPY e Tesla sono assunti.',
           'Il codice dei nostri EA è stato scritto con un assistente: nell\'archivio ogni EA ha data, magic, report e criteri scritti prima. Non va presentato come scritto a mano.',
           'Nessuna pagina contiene consigli su lotti, taglie o acquisti.',
           'Le regole delle società di trading vanno sempre rilette sui testi ufficiali e confermate per iscritto: le testimonianze di utenti non sono regole.']),
@@ -545,7 +649,7 @@ S += [p('15. Limiti da ricordare sempre', H1),
           'Stiamo costruendo la flotta in modo che ogni EA sia misurato con regole scritte prima, protetto da controlli nostri e usato in miscele diverse; '
           'quando avrò le gambe scorrelate che mancano, passerò alle prove su conti reali e di società di trading.')]
 
-doc = SimpleDocTemplate('/home/user/GITHUB/report/PIANO_TRADING_PER_EMILIANO_2026-12-21.pdf', pagesize=A4,
+doc = SimpleDocTemplate('/home/user/GITHUB/report/PIANO_TRADING_PER_EMILIANO_2026-12-26.pdf', pagesize=A4,
                         leftMargin=15 * mm, rightMargin=15 * mm, topMargin=14 * mm, bottomMargin=16 * mm,
                         title='Piano di trading e procedimento - EA propri', author='Claudio')
 def flat(x):
