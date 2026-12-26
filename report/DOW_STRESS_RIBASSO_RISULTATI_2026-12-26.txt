@@ -1,0 +1,23 @@
+== DowCla MEDIO F60 2020-26 operazioni 295 periodo 2020-01-08 2026-10-29
+  2020 Covid     n   5  PF  1.96  netto     2003  giorno peggiore -0.34%  long 3 short 2
+  2022           n  30  PF  0.82  netto     -485  giorno peggiore -2.83%  long 11 short 19
+  2024-12/2025   n  28  PF 16.90  netto     5526  giorno peggiore -0.07%  long 9 short 19
+  2026-02/03     n  10  PF  4.53  netto      921  giorno peggiore -0.23%  long 5 short 5
+  2026-08/12     n  13  PF 17.89  netto     1804  giorno peggiore -0.03%  long 4 short 9
+  TUTTI EPISODI  n  86  PF  2.77  netto     9769  giorno peggiore -2.83%
+  FUORI          n 209  PF  2.75  netto    16742
+== ScalpTommy MEDIO W1+W2 operazioni 1072 periodo 2020-01-09 2026-11-19
+  2020 Covid     n  18  PF  2.65  netto     3165  giorno peggiore -0.41%  long 3 short 15
+  2022           n 122  PF  1.39  netto     6146  giorno peggiore -0.44%  long 51 short 71
+  2024-12/2025   n  59  PF  1.31  netto     2471  giorno peggiore -0.63%  long 23 short 36
+  2026-02/03     n  19  PF  1.78  netto     1643  giorno peggiore -0.37%  long 7 short 12
+  2026-08/12     n  43  PF  1.38  netto     1798  giorno peggiore -0.39%  long 13 short 30
+  TUTTI EPISODI  n 261  PF  1.47  netto    15224  giorno peggiore -0.63%
+  FUORI          n 811  PF  1.36  netto    35540
+== DowMax MEDIO W1+W2 operazioni 133 periodo 2020-05-13 2026-11-17
+  2022           n  17  PF  0.65  netto    -1259  giorno peggiore -2.48%  long 0 short 17
+  2024-12/2025   n   8  PF   inf  netto     1008  giorno peggiore  0.08%  long 0 short 8
+  2026-02/03     n   2  PF   inf  netto      794  giorno peggiore  0.03%  long 0 short 2
+  2026-08/12     n   8  PF   inf  netto     2844  giorno peggiore  0.13%  long 0 short 8
+  TUTTI EPISODI  n  35  PF  1.95  netto     3388  giorno peggiore -2.48%
+  FUORI          n  98  PF  1.63  netto     7558
