@@ -75,7 +75,7 @@ def regime_table():
     rows = [r for r in rows if r['ea'] not in excl]
     for r in sorted(rows, key=key):
         e = r['esito_ostili']
-        v = 'sì' if key(r) == 0 else ('NO' if key(r) == 1 else 'n/g')
+        v = ('sì*' if 'riserva' in e else 'sì') if key(r) == 0 else ('NO' if key(r) == 1 else 'n/g')
         nm = nostro.get(r['ea'], r['ea'])
         rib, lat = r['ribasso_PF_n'], r['laterale_PF_n']
         if r['ea'] == 'ZoeNikkey':
@@ -491,7 +491,7 @@ S += [p('11. I regimi di mercato: perché ogni EA deve reggere rialzo, ribasso e
       regime_table(), Spacer(1, 2 * mm),
       p('Letture: (1) <b>GoldenArtu e ClauBigben (nostri da zero) reggono tutti i regimi</b> (ClauBigben con un ribasso di soli 4 anni, 2 al limite); GoldenZoe vive del rialzo (laterale 0,84) e GoldichiClau è al limite (ostili 1,09). '
         '(2) Quasi tutti i set sull\'oro reggono i regimi ostili, ma sono tutti sullo stesso mercato: la diversificazione viene dagli altri mercati. '
-        '(3) Dove un regime non esiste nei dati del mercato (ribasso del Dow, del Nikkei, dello USDJPY dal 2013) la cella è n/g: non è stimata. '
+        '(3) Il Dow non ha anni solari a -10%: il suo ribasso è misurato per episodio (cali ≥ 10% sulle chiusure: Covid 2020, 2022, 2024-25, 2026 e il quarto trimestre 2018). ScalpTommy regge in ogni episodio; DowCla e DowMax passano sul totale (2,75 e 1,41) ma nel ribasso lungo del 2022 perdono (0,82 e 0,65): per questo «sì*» = regge con riserva. Dove un regime non esiste nei dati (ribasso del Nikkei, dello USDJPY dal 2013) la cella è n/g: non è stimata. '
         '(4) LoryDaq cade negli anni ostili (0,94; con le barre riscalate al livello recente 1,18 ma il laterale resta sotto 1,10), KiraTsla cade nel ribasso 2022 (0,82), JackTsla nel laterale 2018 (0,81, 46 operazioni), NasLory è piatto nel laterale (1,00). Tesla laterale = solo 2018, un anno, prezzo ~20 USD, spread proporzionale. (*) ZoeNikkey: storico importato con qualità 0-3% e spread 0, valore solo relativo. I PF non sono drawdown: il drawdown per regime resta da compilare.', ParagraphStyle('s2', parent=B, fontSize=8, textColor=GREY)),
       box('Limiti della tabella.',
           'Finestre non identiche tra mercati; spread dei test a tick e a 1 minuto diversi; slippage reale non incluso (sull\'oro intraday lo slippage misurato in ingresso è dello stesso ordine del guadagno medio di alcuni set); '

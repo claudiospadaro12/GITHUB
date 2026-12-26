@@ -33,15 +33,17 @@ Unisce: set oro nostri (round R25/R37/R58/R38/R20, finestre 2013-15 e 2020-26, 1
 | NasLory | NASUSD_F_T | 1.24 (497) | 1.64 (91) | 1.00 (194) | NO |
 | LoryDaq (R106) | NASUSD_F_T | 1.28 (243); 2013-15 0.72 (507) | 1.40 (132) | 0.76 (284) | NO (ostili 0,94) |
 | ArtuTsla | TSLAD_T | 1.49 (316) | 1.23 (67) | 1.72 (58) | regge (entrambi >= 1,10) |
-| DowCla | US30F_T | 3.48 (173) | n/d | 1.82 (72) | n/g |
+| DowCla | US30F_T | 3.48 (173) | 2.75 (97) [2022: 0.82 (30)] | 1.82 (72) | regge con riserva |
 | JackTsla | TSLAD_T | 1.73 (158) | 1.49 (48) | 0.81 (46) | NO (sotto 1,10) |
-| ScalpTommy | US30F_T | 1.20 (639) | n/d | 1.68 (303) | n/g |
+| ScalpTommy | US30F_T | 1.20 (639) | 1.46 (299) [2022: 1.39 (122)] | 1.68 (303) | regge |
+| DowMax | US30F_T | 1.36 (86) | 1.41 (41) [2022: 0.65 (17)] | 1.97 (33) | regge con riserva |
 | ClauBigben | GBPUSD | 1.31 (39) | 1.46 (66) | 1.32 (244) | si |
 | ZoeNikkey | 225JPY | 0.83 (91) | 2.46 (88) | 2.62 (64) | n/g |
 
 ## Letture e limiti
 - 21 su 32 righe reggono i regimi ostili; **tutte oro**: sono lo stesso mercato (correlazioni 0,4-0,6), quindi il numero non misura diversificazione.
 - Cadono: GoldReap05 (ribasso 1,03), GoldenZoe V2 (laterale 0,84), GoldichiClau (ribasso 1,00, ostili 1,09), KiraTsla (ribasso 2022 0,82), JackTsla (laterale 2018 0,81, 46 operazioni), NasLory (laterale 1,00).
-- n/g: DowCla e ScalpTommy (ribasso non presente nei dati), ZoeNikkey (R86: ribasso 2022 e laterale 2021 solo relativi, storico 0-3% e spread 0), i Tesla nel laterale ora sono coperti da R87 (2018, stops level azzerato): Kira 1,70 (48), Artu 1,72 (58), Jack 0,81 (46). YenZoe ora copre il ribasso (2008+2010, 1,16 su 49 op) e regge.
+- **Ribasso del Dow (aggiornamento 26/12):** il Dow non ha anni solari <= -10% nel periodo testato, quindi il ribasso e definito per EPISODIO (caduta >= 10% su chiusure Dukascopy): 2020 Covid, 2022, 12/2024-04/2025, 02-03/2026, 08-12/2026 (operazioni dei report R29/R63/R95) piu il Q4 2018 (R114, feed Dukascopy, G0 dell'orologio fallito: informativo). Celle: DowCla 2,75 su 97 operazioni, ScalpTommy 1,46 su 299, DowMax 1,41 su 41. **Riserva: nel ribasso lungo del 2022 DowCla fa 0,82 (30 operazioni) e DowMax 0,65 (17; Q4 2018 0,52 su 6): i totali sono portati dai cali brevi dal 2024.** ScalpTommy regge in ogni episodio (1,31-2,65). Dettagli `DOW_STRESS_RIBASSO_RISULTATI_2026-12-26.md`, `UBS_R114_RISULTATI_2026-12-26.md`.
+- n/g: ZoeNikkey (R86: ribasso 2022 e laterale 2021 solo relativi, storico 0-3% e spread 0), i Tesla nel laterale ora sono coperti da R87 (2018, stops level azzerato): Kira 1,70 (48), Artu 1,72 (58), Jack 0,81 (46). YenZoe ora copre il ribasso (2008+2010, 1,16 su 49 op) e regge.
 - Finestre non identiche fra righe (oro 2013-15/2020-26, repliche 2004-26, Tesla 2021-26, Nasdaq importato), 1 minuto, slippage reale non incluso (oro intraday ~2,5 USD/oz in ingresso, dello stesso ordine del guadagno medio di Emily/Stefy), set in parte scelti su periodi coincidenti con le finestre. Il drawdown per regime NON e in tabella.
 - Non e una promozione: nessun cancello modificato.
