@@ -1,4 +1,4 @@
-# MARCATORE_CONTROLLA_VENERDI_XAU_v2
+# MARCATORE_CONTROLLA_VENERDI_XAU_v3
 # SOLA LETTURA (salvo copiare e compilare lo script ABTG_SpecSimbolo in MQL5\Scripts\ABTG). Legge dal terminale BCM del PC dei backtest le SESSIONI di XAUUSD (o del simbolo scelto) e dice se il venerdi e tornato normale: serve a sapere quando rilanciare R115, R43 e ogni tester su simboli nativi BCM. Non tocca ordini, posizioni, EA e non chiude il terminale.
 $ErrorActionPreference='Continue'
 $DATI=$env:BCM_DATI; if(-not $DATI){ $DATI=Join-Path $env:APPDATA 'MetaQuotes\Terminal\215D85D767A1C39E22D242C8114BF9F5' }
@@ -42,7 +42,7 @@ if($T -match 'SIMBOLO NON TROVATO'){ Dire 'Simbolo non trovato: rilancia con $en
 else {
   Dire '' White; Dire '=== VERDETTO SUL VENERDI ===' Cyan
   $gg=@('dom','lun','mar','mer','gio','ven','sab'); $fine=@{}
-  foreach($g in $gg){ $m=[regex]::Match($T,'(?m)^\s*' + $g + ':([^\r\n]*)$'); if($m.Success){ $v=$m.Groups[1].Value.Trim(); $mx=-1; foreach($x in [regex]::Matches($v,'-\s*(\d{1,2}):(\d\d)')){ $o=[int]$x.Groups[1].Value; if($o -gt $mx){ $mx=$o } }; if($v -match '^chiuso' -or $mx -lt 0){ $fine[$g]=-1 } else { $fine[$g]=$mx } } else { $fine[$g]=-2 } }
+  foreach($g in $gg){ $m=[regex]::Match($T,'(?m)^\s*' + $g + ':([^\r\n]*)\r?$'); if($m.Success){ $v=$m.Groups[1].Value.Trim(); $mx=-1; foreach($x in [regex]::Matches($v,'-\s*(\d{1,2}):(\d\d)')){ $o=[int]$x.Groups[1].Value; if($o -gt $mx){ $mx=$o } }; if($v -match '^chiuso' -or $mx -lt 0){ $fine[$g]=-1 } else { $fine[$g]=$mx } } else { $fine[$g]=-2 } }
   Dire ('  ora di fine sessione (ora server): lun ' + $fine['lun'] + ' mar ' + $fine['mar'] + ' mer ' + $fine['mer'] + ' gio ' + $fine['gio'] + ' ven ' + $fine['ven'] + '   (-1 = chiuso, -2 = riga non trovata)') White
   $okMar=($fine['mar'] -ge 21); $okGio=($fine['gio'] -ge 21); $okVen=($fine['ven'] -ge 20)
   if($okMar -and $okGio -and $okVen){ Dire '  VENERDI NORMALE: venerdi aperto fino a ora tarda, come gli altri giorni. R115, R43 e i tester su simboli nativi BCM si possono rilanciare (cancella prima le cartelle dei risultati rifatti).' Green }
