@@ -1,0 +1,15 @@
+﻿CONTROLLO STOP SUL SERVER  2026-12-26 14:36
+
+=== TERMINALE 59EF0F89033F6F9CFF5584BD0E143756 ===
+  Report: ABTG_StopCheck v1.00 conto 510359516 server FTMO-Server ora_server 2026.12.26 15:36:09
+  Fonte Input: nessuna fotografia ABTG_DumpCharts recente: Input non letti
+  Nessuna posizione ne ordine pendente adesso: non si puo dire nulla. Rilancia lo script quando ci sono pendenti o posizioni dei set UBS.
+
+=== TERMINALE E23E1504A8D02A22179395F0652B86B6 ===
+  ORA FAI QUESTO su questo terminale (lo script legge soltanto):
+   1) MT5: Navigatore -> Script -> tasto destro Aggiorna -> trascina ABTG\ABTG_StopCheck su un grafico qualsiasi. Compare un avviso "fatto".
+   2) Meglio se in quel momento ci sono ordini pendenti o posizioni aperte dei set UBS (i pendenti si piazzano all orario del set). Per conoscere anche gli Input (useVirtualStops, hard SL) lancia prima ABTG_DumpCharts e poi questo script entro 20 minuti.
+   3) Rilancia QUESTA STESSA riga.
+
+Per 1 terminale/i manca ancora il referto: segui i passi sopra e rilancia.
+Il giudizio lo faccio io da questo file: allegalo.
