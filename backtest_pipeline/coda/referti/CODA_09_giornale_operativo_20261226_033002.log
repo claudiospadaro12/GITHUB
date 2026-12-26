@@ -1,0 +1,325 @@
+=== IL GIORNALE OPERATIVO DI OGNI CONTO -- ultimi due giorni ===
+data lettura: 2026-12-26 03:32:20  (ora locale)
+NB: alle 03:30 il giorno COMPLETO e' quello PRECEDENTE. La data di ogni
+    blocco e' stampata: si legge quella, non si dice 'oggi'.
+cartelle dati: 12
+
+=====================================================================
+=== C:\MT5_Backtest
+=== conto: 50504400
+=====================================================================
+
+--- GIORNO 20260920   (59.7 KB, ultima scrittura 2026-09-20 14:38) ---
+    righe totali: 228
+    RIGHE DI ORDINE / DEAL: 0
+      nessuna riga di ordine in un log NON vuoto: questo giorno il conto NON ha operato.
+    GUARDIAN: nessuna riga in questo giorno.
+
+--- GIORNO 20260921   (37.2 KB, ultima scrittura 2026-09-21 14:51) ---
+    righe totali: 142
+    RIGHE DI ORDINE / DEAL: 0
+      nessuna riga di ordine in un log NON vuoto: questo giorno il conto NON ha operato.
+    GUARDIAN: nessuna riga in questo giorno.
+
+=====================================================================
+=== C:\MT5_Wim
+=== conto: 50504894
+=====================================================================
+
+--- GIORNO 20261122   (3.8 KB, ultima scrittura 2026-11-22 23:55) ---
+    righe totali: 13
+    RIGHE DI ORDINE / DEAL: 0
+      nessuna riga di ordine in un log NON vuoto: questo giorno il conto NON ha operato.
+    GUARDIAN, ultima riga del giorno:
+      FQ023:55:02.148ABTG_Guardian (GBPJPY,M5)[GUARDIAN] eq=105192.54  dayLoss=0.00%  totDD=-5.19%  rischioAperto=0.00%  stato=OK  pausa=off  cap=off
+
+--- GIORNO 20261123   (56.7 KB, ultima scrittura 2026-11-23 15:22) ---
+    righe totali: 196
+    RIGHE DI ORDINE / DEAL: 10
+      GH000:00:04.529GoldReaper_MT5_WSC_V5.6 (XAUUSD,H1)DAYSWITCH -> Market might be closed... waiting 5 minutes before setting order..
+      PE000:00:04.530Gold Trade Pro_WSC_V7.2 (XAUUSD,D1)DAYSWITCH -> Market might be closed... waiting 5 minutes before setting order..
+      RD000:00:04.531The_Gold_Phantom_V2.5_WSC (XAUUSD,H1)DAYSWITCH -> Market might be closed... waiting 5 minutes before setting order..
+      IK000:00:04.531GoldBot_One_V3.5_WSC (XAUUSD,D1)DAYSWITCH -> Market might be closed... waiting 5 minutes before setting order..
+      LI000:05:01.980The_Gold_Phantom_V2.5_WSC (XAUUSD,H1)Max number of pending buy orders reached... deleting highest buystop order!
+      IK000:05:02.088GoldBot_One_V3.5_WSC (XAUUSD,D1)Max number of pending buy orders reached... deleting highest buystop order!
+      HK000:05:02.157GoldBot_One_V3.5_WSC (XAUUSD,D1)Max number of pending buy orders reached... deleting highest buystop order!
+      QK000:05:02.239GoldBot_One_V3.5_WSC (XAUUSD,D1)Max number of pending buy orders reached... deleting highest buystop order!
+      FK000:05:02.317GoldBot_One_V3.5_WSC (XAUUSD,D1)Max number of pending buy orders reached... deleting highest buystop order!
+      EK000:05:02.411GoldBot_One_V3.5_WSC (XAUUSD,D1)Max number of pending buy orders reached... deleting highest buystop order!
+    GUARDIAN, ultima riga del giorno:
+      GG015:20:10.451ABTG_Guardian (GBPJPY,M5)[GUARDIAN] eq=105192.54  dayLoss=0.00%  totDD=-5.19%  rischioAperto=0.00%  stato=OK  pausa=off  cap=off
+
+=====================================================================
+=== C:\Program Files\BCM Markets MT5 Terminal
+=== conto: 50503392
+=====================================================================
+
+--- GIORNO 20261217   (128.4 KB, ultima scrittura 2026-12-17 23:33) ---
+    righe totali: 436
+    RIGHE DI ORDINE / DEAL: 67
+      OQ007:32:24.896ABTG_PostNews (USDJPY,M5)[PostNews][AUTOTEST] [ok ] T1 ECB EURJPY 07/03/2024 | BUY 160.810/160.560/161.310 (attesi 160.810/160.560/161.310) | SELL 160.587/160.837/160.087 (attesi 160.587/160.837/160.087)
+      KQ007:32:24.896ABTG_PostNews (USDJPY,M5)[PostNews][AUTOTEST] [ok ] T2 FOMC EURUSD 20/03/2024 | BUY 1.08922/1.08672/1.09422 (attesi 1.08922/1.08672/1.09422) | SELL 1.08636/1.08886/1.08136 (attesi 1.08636/1.08886/1.08136)
+      JG007:32:24.896ABTG_PostNews (USDJPY,M5)[PostNews][AUTOTEST] [ok ] T3 slide NFP USDJPY | BUY 150.530/150.280/150.830 (attesi 150.530/150.280/150.830) | SELL 149.980/150.230/149.680 (attesi 149.980/150.230/149.680)
+      FD007:32:25.638ABTG_PostNews (EURJPY,M5)[PostNews][AUTOTEST] [ok ] T1 ECB EURJPY 07/03/2024 | BUY 160.810/160.560/161.310 (attesi 160.810/160.560/161.310) | SELL 160.587/160.837/160.087 (attesi 160.587/160.837/160.087)
+      JL007:32:25.638ABTG_PostNews (EURJPY,M5)[PostNews][AUTOTEST] [ok ] T2 FOMC EURUSD 20/03/2024 | BUY 1.08922/1.08672/1.09422 (attesi 1.08922/1.08672/1.09422) | SELL 1.08636/1.08886/1.08136 (attesi 1.08636/1.08886/1.08136)
+      KR007:32:25.638ABTG_PostNews (EURJPY,M5)[PostNews][AUTOTEST] [ok ] T3 slide NFP USDJPY | BUY 150.530/150.280/150.830 (attesi 150.530/150.280/150.830) | SELL 149.980/150.230/149.680 (attesi 149.980/150.230/149.680)
+      KF007:32:26.684ABTG_PostNews (EURUSD,M5)[PostNews][AUTOTEST] [ok ] T1 ECB EURJPY 07/03/2024 | BUY 160.810/160.560/161.310 (attesi 160.810/160.560/161.310) | SELL 160.587/160.837/160.087 (attesi 160.587/160.837/160.087)
+      ON007:32:26.684ABTG_PostNews (EURUSD,M5)[PostNews][AUTOTEST] [ok ] T2 FOMC EURUSD 20/03/2024 | BUY 1.08922/1.08672/1.09422 (attesi 1.08922/1.08672/1.09422) | SELL 1.08636/1.08886/1.08136 (attesi 1.08636/1.08886/1.08136)
+      RQ007:32:26.684ABTG_PostNews (EURUSD,M5)[PostNews][AUTOTEST] [ok ] T3 slide NFP USDJPY | BUY 150.530/150.280/150.830 (attesi 150.530/150.280/150.830) | SELL 149.980/150.230/149.680 (attesi 149.980/150.230/149.680)
+      IN007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] POSITION_TYPE_BUY -> lato buy                        atteso=1 ottenuto=1  PASS
+      ON007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] POSITION_TYPE_SELL -> lato sell                      atteso=-1 ottenuto=-1  PASS
+      IL007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] ORDER_TYPE_BUY_STOP -> lato buy                      atteso=1 ottenuto=1  PASS
+      DD007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] ORDER_TYPE_BUY_LIMIT -> lato buy                     atteso=1 ottenuto=1  PASS
+      CI007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] ORDER_TYPE_BUY_STOP_LIMIT -> lato buy                atteso=1 ottenuto=1  PASS
+      CJ007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] ORDER_TYPE_SELL_STOP -> lato sell                    atteso=-1 ottenuto=-1  PASS
+      JJ007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] ORDER_TYPE_SELL_LIMIT -> lato sell                   atteso=-1 ottenuto=-1  PASS
+      IF007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] ORDER_TYPE_SELL_STOP_LIMIT -> lato sell              atteso=-1 ottenuto=-1  PASS
+      KS007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] 2 POSIZIONI buy sul DAX -> 2 sul lato buy            atteso=2 ottenuto=2  PASS
+      LM007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] le stesse guardate dal lato SELL -> 0 (i lati sono separati) atteso=0 ottenuto=0  PASS
+      PR007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] 2 PENDENTI buy e NESSUNA posizione -> 2 (buco B6 chiuso) atteso=2 ottenuto=2  PASS
+      LK007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] misto: DAX lato buy -> 3 (1 posizione + 2 pendenti)  atteso=3 ottenuto=3  PASS
+      PG007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] misto: DAX lato sell -> 2 (il buy non si somma al sell) atteso=2 ottenuto=2  PASS
+      HG007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] misto: DOW lato buy -> 1 (l'altro simbolo non conta) atteso=1 ottenuto=1  PASS
+      GD007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] tetto 1 con UNA posizione buy -> FRENA (la seconda non entra) atteso=SI ottenuto=SI  PASS
+      LD007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] tetto 1 con UN SOLO PENDENTE buy -> FRENA lo stesso  atteso=SI ottenuto=SI  PASS
+      FP007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] tetto 3 sul lato SELL con 2 teste sell -> si passa   atteso=NO ottenuto=NO  PASS
+      OR007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] tetto 2 sul lato SELL con 2 teste sell -> FRENA      atteso=SI ottenuto=SI  PASS
+      GJ007:33:24.230ABTG_PunteLarry (EURAUD,H1)[LARRY] SETUP SHORT [SMASH punta] del 2026.12.17: ingresso STOP @ 1.66787 (punta/gap 0.00255 = 0.25 x ATR D1).
+      PI008:00:28.452ABTG_MaxMinNotte (XAUUSD,M15)[MaxMinNotte] BUY STOP @ 3687.25 SL 3649.95 TP 3836.45 lot 0.02
+      DJ008:00:28.615ABTG_MaxMinNotte (XAUUSD,M15)[MaxMinNotte] SELL STOP @ 3649.95 SL 3687.25 TP 3500.75 lot 0.02
+      HK008:59:00.471ABTG_MaxMinNotte_DAX_Short_Ottimizzato (D30EUR,M15)[MaxMinNotte] SELL STOP @ 25004.10 SL 25067.70 TP 24749.70 lot 2.80
+      PM011:59:00.157RangeBreakout EA MT5 (D30EUR,M3)CTrade::OrderSend: buy stop 1.00 D30EUR at 25178.75 sl: 25168.70 tp: 25208.70 [invalid price]
+      OP011:59:00.157RangeBreakout EA MT5 (D30EUR,M3)CTrade::OrderSend: sell stop 1.00 D30EUR at 25017.55 sl: 25027.60 tp: 24987.60 [invalid price]
+      NI011:59:00.582RangeBreakout EA MT5 (D30EUR,M3)CTrade::OrderSend: buy stop 1.00 D30EUR at 25178.75 sl: 25168.70 tp: 25208.70 [invalid price]
+      MD011:59:00.582RangeBreakout EA MT5 (D30EUR,M3)CTrade::OrderSend: sell stop 1.00 D30EUR at 25017.55 sl: 25027.60 tp: 24987.60 [invalid price]
+      KF011:59:01.322RangeBreakout EA MT5 (D30EUR,M3)CTrade::OrderSend: buy stop 1.00 D30EUR at 25178.75 sl: 25168.70 tp: 25208.70 [invalid price]
+      DO011:59:01.322RangeBreakout EA MT5 (D30EUR,M3)CTrade::OrderSend: sell stop 1.00 D30EUR at 25017.55 sl: 25027.60 tp: 24987.60 [invalid price]
+      MO015:30:00.579ABTG_Nasdaq_Apertura_US (NASUSD,M15)[Nasdaq Apertura US] SELL STOP @ 26623.70000  SL 26776.00000  lot 0.40
+      JQ015:45:00.204ABTG_ORB_Ottimizzato (XAGUSD,H4)CTrade::OrderSend: buy stop 0.24 XAGUSD at 53.431 sl: 53.275 tp: 53.899 [invalid stops]
+      IS015:45:00.654ABTG_ORB_Ottimizzato (U30USD,M5)[ORB_OTT] BUY STOP @ 48373.50000 SL 48253.00000 TP 48735.00000 lot 1.60
+      ... altre 27 righe non stampate (tetto).
+    GUARDIAN, ultima riga del giorno:
+      DE007:32:35.626ABTG_BulgeAzzurra (EURGBP,M5)[AUTOTEST] ABTG_PausaGuardian: TUTTI I CASI PASSATI.
+
+--- GIORNO 20261218   (30.6 KB, ultima scrittura 2026-12-18 14:36) ---
+    righe totali: 114
+    RIGHE DI ORDINE / DEAL: 43
+      LR000:05:29.083ABTG_SupertrendReversal_Ottimizzato (XAUUSD,H4)CTrade::OrderSend: sell stop 0.06 XAUUSD at 3694.65 sl: 3719.29 tp: 3633.55 [invalid price]
+      MR008:00:38.863ABTG_MaxMinNotte (XAUUSD,M15)[MaxMinNotte] BUY STOP @ 3714.97 SL 3667.52 TP 3904.77 lot 0.02
+      DM008:00:39.335ABTG_MaxMinNotte (XAUUSD,M15)[MaxMinNotte] SELL STOP @ 3667.52 SL 3714.97 TP 3477.72 lot 0.02
+      IJ009:37:17.651ABTG_DAX_Apertura_EU (D30EUR,M5)[DAX Apertura EU] BUY LIMIT (retest) @ 25233.70000  SL 25149.50000  lot 2.20
+      FJ010:00:00.813ABTG_Bulge (GBPUSD,H4)CTrade::OrderSend: market sell 1.00 D30EUR sl: 25398.38 tp: 25164.41 [invalid stops]
+      OP010:04:40.847ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      GN010:04:41.028ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      QM010:04:41.594ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      EK010:04:41.804ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      FF010:04:42.336ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      LD010:04:42.675ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      DS010:04:43.360ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      FQ010:04:43.861ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      IL010:04:44.432ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      RJ010:04:45.894ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      CI010:04:46.441ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      CG010:04:46.768ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      PR010:04:47.094ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      JP010:04:47.492ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      JO010:04:47.689ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      MM010:04:47.983ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      MH010:04:48.588ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      JF010:04:49.045ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      JE010:04:50.652ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      DS010:04:51.493ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      IN010:04:54.994ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      LL010:04:55.299ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      EK010:04:56.323ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      OI010:04:56.756ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      OD010:04:57.379ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      ER010:04:57.812ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      HQ010:04:57.994ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      JO010:04:59.000ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      LJ010:04:59.314ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      DH010:04:59.699ABTG_DAX_Apertura_EU (D30EUR,M5)CTrade::OrderSend: modify position #5757157 D30EUR (sl: 25250.40, tp: 25486.30) [invalid stops]
+      ER011:59:00.109RangeBreakout EA MT5 (D30EUR,M3)CTrade::OrderSend: buy stop 1.00 D30EUR at 25333.75 sl: 25323.70 tp: 25363.70 [invalid price]
+      GS011:59:00.109RangeBreakout EA MT5 (D30EUR,M3)CTrade::OrderSend: sell stop 1.00 D30EUR at 25105.95 sl: 25116.00 tp: 25076.00 [invalid price]
+      PO011:59:00.397RangeBreakout EA MT5 (D30EUR,M3)CTrade::OrderSend: buy stop 1.00 D30EUR at 25333.75 sl: 25323.70 tp: 25363.70 [invalid price]
+      NF011:59:00.397RangeBreakout EA MT5 (D30EUR,M3)CTrade::OrderSend: sell stop 1.00 D30EUR at 25105.95 sl: 25116.00 tp: 25076.00 [invalid price]
+      FK011:59:01.387RangeBreakout EA MT5 (D30EUR,M3)CTrade::OrderSend: buy stop 1.00 D30EUR at 25333.75 sl: 25323.70 tp: 25363.70 [invalid price]
+      ... altre 3 righe non stampate (tetto).
+    GUARDIAN: nessuna riga in questo giorno.
+
+=====================================================================
+=== C:\FTMO
+=== conto: 1515150476
+=====================================================================
+
+--- GIORNO 20261219   (8.5 KB, ultima scrittura 2026-12-19 12:06) ---
+    righe totali: 32
+    RIGHE DI ORDINE / DEAL: 0
+      nessuna riga di ordine in un log NON vuoto: questo giorno il conto NON ha operato.
+    GUARDIAN, ultima riga del giorno:
+      FK012:06:14.325ABTG_Guardian (EURGBP,H1)[GUARDIAN] eq=0.00  dayLoss=0.00%  totDD=100.00%  rischioAperto=0.00%  stato=OK  pausa=ON  cap=off
+
+=====================================================================
+=== C:\FTMO_P4
+=== conto: 510359516
+=====================================================================
+
+--- GIORNO 20261225   (192.7 KB, ultima scrittura 2026-12-25 23:55) ---
+    righe totali: 619
+    RIGHE DI ORDINE / DEAL: 0
+      nessuna riga di ordine in un log NON vuoto: questo giorno il conto NON ha operato.
+    GUARDIAN, ultima riga del giorno:
+      CO023:55:00.666ABTG_Guardian_v118 (EURUSD,H1)[GUARDIAN] richieste al server oggi: 0 (nuovi ordini 0, SL/TP 0, mod pendenti 0, canc pendenti 0), avviso 1000, allarme 1600
+
+--- GIORNO 20261226   (27.2 KB, ultima scrittura 2026-12-26 03:25) ---
+    righe totali: 87
+    RIGHE DI ORDINE / DEAL: 0
+      nessuna riga di ordine in un log NON vuoto: questo giorno il conto NON ha operato.
+    GUARDIAN, ultima riga del giorno:
+      HE003:30:05.519ABTG_Guardian_v118 (EURUSD,H1)[GUARDIAN] richieste al server oggi: 0 (nuovi ordini 0, SL/TP 0, mod pendenti 0, canc pendenti 0), avviso 1000, allarme 1600
+
+=====================================================================
+=== C:\Program Files\Pepperstone MetaTrader 5
+=== conto: NON TROVATO nei giornali recenti
+=====================================================================
+    nessun log.
+
+=====================================================================
+=== C:\Program Files\Tickmill Europe MT5 Terminal
+=== conto: NON TROVATO nei giornali recenti
+=====================================================================
+
+--- GIORNO 20260719   (2.3 KB, ultima scrittura 2026-07-19 22:41) ---
+    righe totali: 11
+    RIGHE DI ORDINE / DEAL: 0
+      nessuna riga di ordine in un log NON vuoto: questo giorno il conto NON ha operato.
+    GUARDIAN: nessuna riga in questo giorno.
+
+--- GIORNO 20260720   (0.2 KB, ultima scrittura 2026-07-20 22:19) ---
+    file quasi vuoto: questo giorno e' APPENA COMINCIATO, non e' un giorno senza operazioni.
+    righe totali: 1
+    RIGHE DI ORDINE / DEAL: 0
+    GUARDIAN: nessuna riga in questo giorno.
+
+=====================================================================
+=== C:\MT5_Upcomers_100K
+=== conto: 12369748
+=====================================================================
+    nessun log.
+
+=====================================================================
+=== C:\Program Files\BCM Markets MT5 Terminal -V3
+=== conto: 50504263
+=====================================================================
+
+--- GIORNO 20261204   (31.7 KB, ultima scrittura 2026-12-04 13:56) ---
+    righe totali: 153
+    RIGHE DI ORDINE / DEAL: 0
+      nessuna riga di ordine in un log NON vuoto: questo giorno il conto NON ha operato.
+    GUARDIAN, ultima riga del giorno:
+      CN013:55:42.700ABTG_Guardian (AUDNZD,H1)[GUARDIAN] eq=124686.27  dayLoss=0.00%  totDD=-24.69%  rischioAperto=0.00%  stato=OK  pausa=off  cap=off
+
+=====================================================================
+=== C:\MT5_MANUALE
+=== conto: NON TROVATO nei giornali recenti
+=====================================================================
+
+--- GIORNO 20261221   (23.1 KB, ultima scrittura 2026-12-21 21:28) ---
+    righe totali: 84
+    RIGHE DI ORDINE / DEAL: 0
+      nessuna riga di ordine in un log NON vuoto: questo giorno il conto NON ha operato.
+    GUARDIAN: nessuna riga in questo giorno.
+
+--- GIORNO 20261223   (4.2 KB, ultima scrittura 2026-12-23 19:52) ---
+    righe totali: 17
+    RIGHE DI ORDINE / DEAL: 2
+      JN017:58:38.980ClauBulgeSemiAuto (USDJPY,H1)[ABTG_Manager] USDJPY #5804178 SELL: SL impostato TP aggiornato SL=162.14900 TP=161.71600
+      RN018:00:00.298ClauBulgeSemiAuto (USDJPY,H1)[ABTG_Manager] USDJPY #5804178 SELL: TP aggiornato SL=162.14900 TP=161.72700
+    GUARDIAN: nessuna riga in questo giorno.
+
+=====================================================================
+=== C:\BCM_Reale
+=== conto: NON TROVATO nei giornali recenti
+=====================================================================
+
+--- GIORNO 20261223   (19.3 KB, ultima scrittura 2026-12-23 22:00) ---
+    righe totali: 65
+    RIGHE DI ORDINE / DEAL: 7
+      MK000:05:01.625GoldBot_One_V3.5_WSC (XAUUSD,H1)Max number of pending buy orders reached... deleting highest buystop order!
+      ID000:05:01.722GoldBot_One_V3.5_WSC (XAUUSD,H1)Max number of pending sell orders reached... deleting lowest sellstop order!
+      EK000:05:01.784GoldBot_One_V3.5_WSC (XAUUSD,H1)Max number of pending buy orders reached... deleting highest buystop order!
+      IK000:05:01.917GoldBot_One_V3.5_WSC (XAUUSD,H1)Max number of pending buy orders reached... deleting highest buystop order!
+      GK000:05:02.086GoldBot_One_V3.5_WSC (XAUUSD,H1)Max number of pending buy orders reached... deleting highest buystop order!
+      PK000:05:02.214GoldBot_One_V3.5_WSC (XAUUSD,H1)Max number of pending buy orders reached... deleting highest buystop order!
+      HE016:30:01.222Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H4)CTrade::OrderSend: modify position #5802211 XAUUSD (sl: 3660.61, tp: 3567.92) [position closed]
+    GUARDIAN: nessuna riga in questo giorno.
+
+--- GIORNO 20261224   (359.2 KB, ultima scrittura 2026-12-24 19:40) ---
+    righe totali: 1208
+    RIGHE DI ORDINE / DEAL: 727
+      PK000:05:01.147GoldBot_One_V3.5_WSC (XAUUSD,H1)Max number of pending buy orders reached... deleting highest buystop order!
+      QK000:05:01.177GoldBot_One_V3.5_WSC (XAUUSD,H1)Max number of pending buy orders reached... deleting highest buystop order!
+      CK000:05:01.197GoldBot_One_V3.5_WSC (XAUUSD,H1)Max number of pending buy orders reached... deleting highest buystop order!
+      IO018:35:00.819GoldBot_One_V3.5_WSC (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3857.10 (3857.10) sl: 3834.08 tp: 3944.19 [auto trading disabled by client]
+      IR018:35:00.819GoldBot_One_V3.5_WSC (XAUUSD,H1)CTrade::OrderSend: sell stop 0.01 XAUUSD at 3426.12 (3426.12) sl: 3449.14 tp: 3339.03 [auto trading disabled by client]
+      HP018:35:00.820GoldBot_One_V3.5_WSC (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3858.06 (3858.06) sl: 3824.60 tp: 3935.28 [auto trading disabled by client]
+      QI018:35:00.820GoldBot_One_V3.5_WSC (XAUUSD,H1)CTrade::OrderSend: sell stop 0.01 XAUUSD at 3425.98 (3425.98) sl: 3459.44 tp: 3348.76 [auto trading disabled by client]
+      KE018:35:00.820GoldReaper_MT5_WSC_V5.6 (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3717.53 (3717.53) sl: 3565.88 tp: 3729.54 [auto trading disabled by client]
+      CO018:35:00.820GoldBot_One_V3.5_WSC (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3855.28 (3855.28) sl: 3830.96 tp: 3894.92 [auto trading disabled by client]
+      ER018:35:00.820GoldBot_One_V3.5_WSC (XAUUSD,H1)CTrade::OrderSend: sell stop 0.01 XAUUSD at 3425.90 (3425.90) sl: 3450.22 tp: 3386.26 [auto trading disabled by client]
+      FR018:35:00.821GoldReaper_MT5_WSC_V5.6 (XAUUSD,H1)CTrade::OrderSend: sell stop 0.01 XAUUSD at 3570.05 (3570.05) sl: 3721.70 tp: 3558.04 [auto trading disabled by client]
+      IM018:35:00.821Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3717.53 (3717.53) sl: 3565.88 tp: 3729.54 [auto trading disabled by client]
+      JG018:35:00.821Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3718.09 (3718.09) sl: 3652.32 tp: 3726.65 [auto trading disabled by client]
+      LR018:35:00.821GoldReaper_MT5_WSC_V5.6 (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3717.53 (3717.53) sl: 3565.88 tp: 3729.54 [auto trading disabled by client]
+      FR018:35:00.821Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: sell stop 0.01 XAUUSD at 3570.20 (3570.20) sl: 3635.97 tp: 3561.64 [auto trading disabled by client]
+      FD018:35:00.821Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3720.31 (3720.31) sl: 3694.33 tp: 3745.87 [auto trading disabled by client]
+      RL018:35:00.821GoldReaper_MT5_WSC_V5.6 (XAUUSD,H1)CTrade::OrderSend: sell stop 0.01 XAUUSD at 3570.05 (3570.05) sl: 3721.70 tp: 3558.04 [auto trading disabled by client]
+      FS018:35:00.822Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: sell stop 0.01 XAUUSD at 3570.05 (3570.05) sl: 3721.70 tp: 3558.04 [auto trading disabled by client]
+      HH018:35:00.822Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: sell stop 0.01 XAUUSD at 3569.55 (3569.55) sl: 3595.53 tp: 3543.99 [auto trading disabled by client]
+      IP018:35:00.822Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3718.09 (3718.09) sl: 3652.32 tp: 3726.65 [auto trading disabled by client]
+      MD018:35:00.822Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: sell stop 0.01 XAUUSD at 3570.20 (3570.20) sl: 3635.97 tp: 3561.64 [auto trading disabled by client]
+      DN018:35:00.823GoldReaper_MT5_WSC_V5.6 (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3717.53 (3717.53) sl: 3565.88 tp: 3729.54 [auto trading disabled by client]
+      MQ018:35:00.824Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3718.09 (3718.09) sl: 3652.32 tp: 3726.65 [auto trading disabled by client]
+      KK018:35:00.824GoldReaper_MT5_WSC_V5.6 (XAUUSD,H1)CTrade::OrderSend: sell stop 0.01 XAUUSD at 3570.05 (3570.05) sl: 3721.70 tp: 3558.04 [auto trading disabled by client]
+      KG018:35:00.824Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3720.31 (3720.31) sl: 3694.33 tp: 3745.87 [auto trading disabled by client]
+      DP018:35:00.824Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3717.53 (3717.53) sl: 3565.88 tp: 3729.54 [auto trading disabled by client]
+      LD018:35:00.824Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: sell stop 0.01 XAUUSD at 3569.55 (3569.55) sl: 3595.53 tp: 3543.99 [auto trading disabled by client]
+      LK018:35:00.824Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: sell stop 0.01 XAUUSD at 3570.05 (3570.05) sl: 3721.70 tp: 3558.04 [auto trading disabled by client]
+      HQ018:35:00.825Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: sell stop 0.01 XAUUSD at 3570.20 (3570.20) sl: 3635.97 tp: 3561.64 [auto trading disabled by client]
+      RE018:35:00.825GoldReaper_MT5_WSC_V5.6 (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3717.53 (3717.53) sl: 3565.88 tp: 3729.54 [auto trading disabled by client]
+      ED018:35:00.826Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3720.31 (3720.31) sl: 3694.33 tp: 3745.87 [auto trading disabled by client]
+      GR018:35:00.826GoldReaper_MT5_WSC_V5.6 (XAUUSD,H1)CTrade::OrderSend: sell stop 0.01 XAUUSD at 3570.05 (3570.05) sl: 3721.70 tp: 3558.04 [auto trading disabled by client]
+      RR018:35:00.826Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: sell stop 0.01 XAUUSD at 3569.55 (3569.55) sl: 3595.53 tp: 3543.99 [auto trading disabled by client]
+      EF018:35:00.827Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3717.53 (3717.53) sl: 3565.88 tp: 3729.54 [auto trading disabled by client]
+      KN018:35:00.827Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: sell stop 0.01 XAUUSD at 3570.05 (3570.05) sl: 3721.70 tp: 3558.04 [auto trading disabled by client]
+      FK018:35:00.827Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3718.09 (3718.09) sl: 3652.32 tp: 3726.65 [auto trading disabled by client]
+      QN018:35:00.828GoldReaper_MT5_WSC_V5.6 (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3717.53 (3717.53) sl: 3565.88 tp: 3729.54 [auto trading disabled by client]
+      ON018:35:00.828Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: sell stop 0.01 XAUUSD at 3570.20 (3570.20) sl: 3635.97 tp: 3561.64 [auto trading disabled by client]
+      PH018:35:00.828Ultimate_Breakout_EA_FES_V9.99 (XAUUSD,H1)CTrade::OrderSend: buy stop 0.01 XAUUSD at 3717.53 (3717.53) sl: 3565.88 tp: 3729.54 [auto trading disabled by client]
+      GP018:35:00.828GoldReaper_MT5_WSC_V5.6 (XAUUSD,H1)CTrade::OrderSend: sell stop 0.01 XAUUSD at 3570.05 (3570.05) sl: 3721.70 tp: 3558.04 [auto trading disabled by client]
+      ... altre 687 righe non stampate (tetto).
+    GUARDIAN: nessuna riga in questo giorno.
+
+=====================================================================
+=== C:\Upcomers_100K
+=== conto: 12369749
+=====================================================================
+
+--- GIORNO 20261212   (101 KB, ultima scrittura 2026-12-13 00:00) ---
+    righe totali: 427
+    RIGHE DI ORDINE / DEAL: 0
+      nessuna riga di ordine in un log NON vuoto: questo giorno il conto NON ha operato.
+    GUARDIAN: nessuna riga in questo giorno.
+
+--- GIORNO 20261213   (172.3 KB, ultima scrittura 2026-12-13 03:58) ---
+    righe totali: 725
+    RIGHE DI ORDINE / DEAL: 0
+      nessuna riga di ordine in un log NON vuoto: questo giorno il conto NON ha operato.
+    GUARDIAN: nessuna riga in questo giorno.
+
+COME SI LEGGE: 'RIGHE DI ORDINE/DEAL = 0' su un log NON vuoto vuol dire
+che quel giorno il conto non ha operato. Su un log quasi vuoto NON vuol
+dire niente: il giorno e' appena cominciato (classe 162).
+Il giornale dice QUANTE operazioni, non il P&L: quello lo da' il
+TradeExporter o l'estratto conto del broker.
+Questa riga LEGGE E STAMPA: non ha scritto, copiato o modificato niente.
