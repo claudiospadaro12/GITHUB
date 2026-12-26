@@ -1,0 +1,13 @@
+finestra,slip,variante,gambe,partenze,complete,fallite,nonfin,fase1_ok,med_gg_F1,med_gg_tot,rend_annuo%
+rally,A,caricata,12,13,13,0,0,13,37.0,73.0,81.5
+rally,A,base,12,13,13,0,0,13,39.0,73.0,78.2
+rally,B,caricata,12,13,13,0,0,13,62.0,108.0,57.9
+rally,B,base,12,13,13,0,0,13,73.0,108.0,57.0
+rally,C,caricata,12,13,12,1,0,13,111.0,158.0,28.8
+rally,C,base,12,13,13,0,0,13,108.0,164.0,31.0
+bear,A,caricata,10,6,2,4,0,5,107.0,160.0,37.6
+bear,A,base,10,6,1,5,0,4,125.0,168.0,35.4
+bear,B,caricata,10,6,0,6,0,0,,,-1.4
+bear,B,base,10,6,0,6,0,0,,,0.8
+bear,C,caricata,10,6,0,6,0,0,,,-48.5
+bear,C,base,10,6,0,6,0,0,,,-41.0

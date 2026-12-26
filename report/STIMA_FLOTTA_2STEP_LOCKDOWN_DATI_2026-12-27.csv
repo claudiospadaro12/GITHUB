@@ -1,0 +1,13 @@
+finestra,slip,variante,partenze,complete,fallite,nonfin,med_gg_F1,med_gg_tot,giorni_lockdown
+rally,A,caricata,13,13,0,0,37.0,73.0,0
+rally,A,base,13,13,0,0,39.0,73.0,0
+rally,B,caricata,13,13,0,0,62.0,108.0,0
+rally,B,base,13,13,0,0,73.0,108.0,0
+rally,C,caricata,13,12,1,0,111.0,158.0,0
+rally,C,base,13,13,0,0,108.0,164.0,0
+bear,A,caricata,6,6,0,0,92.0,139.0,4
+bear,A,base,6,6,0,0,102.0,148.0,5
+bear,B,caricata,6,0,4,2,140.0,,12
+bear,B,base,6,0,6,0,140.0,,18
+bear,C,caricata,6,0,6,0,,,2
+bear,C,base,6,0,6,0,,,5
