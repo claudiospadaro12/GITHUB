@@ -19,7 +19,7 @@
 //|  ABTG_IMPORT_PROGRESSO.txt e ABTG_IMPORT_FINE.txt (Common).      |
 //+------------------------------------------------------------------+
 #property script_show_inputs
-#property version "1.03"
+#property version "1.04"
 
 // elenco lavori: prefisso file | simbolo template | simbolo da creare ; ...   (max 255 caratteri)
 // v1.01: quarto campo facoltativo per QUEL lavoro (prefisso|template|dst|spread): numero = spread fisso in punti (vince su InpSpreadFill); "p0.0825" = spread proporzionale = 0,0825% della chiusura di ogni barra
@@ -29,6 +29,7 @@
 // v1.03: flag facoltativi dal quarto campo: d = il file e nel formato Dukascopy-node (timestamp in ms UTC,open,high,low,close,volume): ora BCM = UTC+1 fisso,
 //        nessuna conversione NY; s = sessioni di quote/trade piene (domenica-venerdi 00:00-24:00, sabato chiuso) cosi il tester non blocca le barre importate;
 //        w = swap DISATTIVATO sul simbolo creato (lo swap di oggi su prezzi vecchi falserebbe i netti); con d il controllo orologio di apertura USA e sostituito dal controllo EIA (mercoledi)
+// v1.04: flag u (con d) = controllo orologio di apertura USA (massima escursione 15:30 BCM in inverno, 14:30 in estate) al posto del controllo EIA: serve per gli indici USA di Dukascopy
 input string InpJobs     = "NASUSD_M1_|NASUSD_T|NASUSD_F_T;SPXUSD_M1_|SPXUSD_T|SPXUSD_F_T";
 input string InpYears    = "2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026";
 input int    InpSpreadFill = 0;           // punti; 0 = automatico (mediana dello spread del template)
@@ -99,7 +100,7 @@ int SpreadAuto(const string tpl)
   }
 
 double g_spPct=0.0;
-bool g_duka=false, g_sess=false, g_noswap=false;
+bool g_duka=false, g_sess=false, g_noswap=false, g_usa=false;
 double g_mult=1.0;   // v1.02: moltiplicatore dei prezzi   // v1.01: se > 0 lo spread di ogni barra = chiusura * g_spPct / 100 / punto (spread proporzionale al prezzo)
 bool LeggiAnno(const string file,const string dst,const int spread,const double punto,const int digits,long &barre,datetime &prima,datetime &ultima,long &saltate)
   {
@@ -243,7 +244,7 @@ void OnStart()
       string p[];
       if(StringSplit(jobs[j],'|',p)<3) { Riga("PROBLEMI;lavoro non valido: "+jobs[j]); problemi++; continue; }
       string prefisso=p[0], tpl=p[1], dst=p[2];
-      int spJob=0; g_spPct=0.0; g_mult=1.0; g_duka=false; g_sess=false; g_noswap=false;
+      int spJob=0; g_spPct=0.0; g_mult=1.0; g_duka=false; g_sess=false; g_noswap=false; g_usa=false;
       string anniJob[]; int naJob=0;
       for(int q=3;q<ArraySize(p);q++)
         {
@@ -253,6 +254,7 @@ void OnStart()
          else if(p[q]=="d") g_duka=true;
          else if(p[q]=="s") g_sess=true;
          else if(p[q]=="w") g_noswap=true;
+         else if(p[q]=="u") g_usa=true;
          else if(c0=="y")
            {
             string yr=StringSubstr(p[q],1); string ab[];
@@ -324,7 +326,15 @@ void OnStart()
          else { problemi++; Riga("  PROBLEMI;"+file); }
         }
       ok+=okj;
-      if(okj>0 && g_duka)
+      if(okj>0 && g_duka && g_usa)
+        {
+         int yu=(naJob>0 ? (int)StringToInteger(anniJob[naJob-1]) : 2025);
+         ControlloOrologio(dst,yu,1,15,30);
+         ControlloOrologio(dst,yu,7,14,30);
+         ControlloOrologio(dst,yu-1,10,14,30);
+         ControlloOrologio(dst,yu-1,12,15,30);
+        }
+      else if(okj>0 && g_duka)
         {
          int ya2=(naJob>0 ? (int)StringToInteger(anniJob[naJob-1]) : 2025);
          ControlloEIA(dst,ya2-1,1);
