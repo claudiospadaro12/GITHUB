@@ -1,0 +1,42 @@
+{
+ "esito": "SCARTA",
+ "motivo": "nessuna leva porta il PF OOS a >= 1.05 con almeno 100 trade OOS",
+ "baseline_pf": 1.567285162434298,
+ "baseline_oos_pf": 2.1490012886597936,
+ "n_leve_testate": 3,
+ "leve": [
+  {
+   "leva": "lato:solo_long",
+   "descrizione": "solo Long [NON scelta su IS: solo informativa]",
+   "n_is": 29,
+   "pf_is": 1.7112140258021837,
+   "n_oos": 20,
+   "pf_oos": 1.9813444837568346,
+   "lordo_medio_R": 0.20389280361913445,
+   "costo_medio_R": 0.010239320853773184,
+   "passa": false
+  },
+  {
+   "leva": "lato:solo_short",
+   "descrizione": "solo Short",
+   "n_is": 34,
+   "pf_is": 0.9504573170731709,
+   "n_oos": 22,
+   "pf_oos": 2.3171990964827356,
+   "lordo_medio_R": 0.15351534501857036,
+   "costo_medio_R": 0.031113572685215342,
+   "passa": false
+  },
+  {
+   "leva": "senza_finestra_oraria",
+   "descrizione": "togliere ore [1, 2, 3, 4] (server, scelta su IS)",
+   "n_is": 55,
+   "pf_is": 1.742052380168012,
+   "n_oos": 39,
+   "pf_oos": 1.9384664948453605,
+   "lordo_medio_R": 0.2177319290345745,
+   "costo_medio_R": 0.01721592271828023,
+   "passa": false
+  }
+ ]
+}
