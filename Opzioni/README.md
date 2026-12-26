@@ -29,6 +29,9 @@ copy "C:\percorso\della\live.mp4" .\video_input\
 # tutti i video NUOVI in video_input\
 powershell -ExecutionPolicy Bypass -File .\scripts\analizza_live.ps1
 
+# oppure tutti i video NUOVI di una cartella a scelta (senza copiarli)
+powershell -ExecutionPolicy Bypass -File .\scripts\analizza_live.ps1 -Cartella "C:\percorso\delle\live"
+
 # oppure UN solo video
 powershell -ExecutionPolicy Bypass -File .\scripts\analizza_live.ps1 -Video "C:\percorso\della\live.mp4"
 ```

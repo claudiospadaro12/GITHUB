@@ -3,9 +3,10 @@
 # Uso:
 #   .\scripts\analizza_live.ps1                              # processa tutti i video NUOVI in video_input\
 #   .\scripts\analizza_live.ps1 -Video "C:\percorso\live.mp4" # processa un solo video
+#   .\scripts\analizza_live.ps1 -Cartella "D:\Live"          # processa i video NUOVI di una cartella a scelta (senza copiarli)
 # Opzioni: -Passo 2 (secondi fra i fotogrammi) -Modello auto|tiny|base|small|medium|large-v3 -Lingua it -NoTesto -NoFoto -Forza
 # Risultato: output_analisi\<nome_video>\{frames, trascrizione, report}\  (il report lo scrive Claude)
-param([string]$Video='',[int]$Passo=2,[string]$Modello='auto',[string]$Lingua='it',[switch]$NoTesto,[switch]$NoFoto,[switch]$Forza)
+param([string]$Video='',[int]$Passo=2,[string]$Modello='auto',[string]$Lingua='it',[switch]$NoTesto,[switch]$NoFoto,[switch]$Forza,[string]$Cartella='')
 $ErrorActionPreference='Continue'
 $Radice=Split-Path -Parent $PSScriptRoot
 $Inp=Join-Path $Radice 'video_input'
@@ -47,7 +48,10 @@ if($Video -ne ''){
   if(-not (Test-Path -LiteralPath $Video)){ Write-Host ('File non trovato: ' + $Video) -ForegroundColor Red; return }
   $lista=@(Get-Item -LiteralPath $Video)
 } else {
-  New-Item -ItemType Directory -Force -Path $Inp | Out-Null
+  if($Cartella -ne ''){
+    if(-not (Test-Path -LiteralPath $Cartella -PathType Container)){ Write-Host ('Cartella non trovata: ' + $Cartella) -ForegroundColor Red; return }
+    $Inp=(Get-Item -LiteralPath $Cartella).FullName }
+  else { New-Item -ItemType Directory -Force -Path $Inp | Out-Null }
   $tutti=@(Get-ChildItem -LiteralPath $Inp -File -ErrorAction SilentlyContinue | Where-Object { $est -contains $_.Extension.ToLowerInvariant() } | Sort-Object Name)
   foreach($f in $tutti){ $m=Join-Path (Join-Path $Out (NomeSicuro $f.BaseName)) '_COMPLETATO.txt'; if(-not (Test-Path -LiteralPath $m) -or $Forza){ $lista+=$f } }
   if($lista.Count -eq 0){ Write-Host ('Nessun video nuovo in ' + $Inp + ' (inserisci i file .mp4/.mkv/.mov e rilancia; -Forza per rifare quelli gia fatti).') -ForegroundColor Yellow; return }
@@ -75,7 +79,7 @@ foreach($v in $lista){
 
   # audio WAV 16 kHz mono + trascrizione
   $wav=Join-Path $dTr 'audio.wav'; $trOk=$false
-  if($NoTesto){ Write-Host 'Trascrizione: saltata (-NoTesto).' -ForegroundColor Yellow }
+  if($NoTesto){ Write-Host 'Trascrizione: saltata (-NoTesto).' -ForegroundColor Yellow; $trOk=Test-Path -LiteralPath (Join-Path $dTr 'trascrizione.txt') }
   elseif((Test-Path -LiteralPath (Join-Path $dTr 'trascrizione.txt')) -and -not $Forza){ Write-Host 'Trascrizione: gia presente, salto (usa -Forza per rifarla).' -ForegroundColor Yellow; $trOk=$true }
   else {
     & $ff -y -loglevel error -nostdin -i $v.FullName -vn -ac 1 -ar 16000 -c:a pcm_s16le $wav
