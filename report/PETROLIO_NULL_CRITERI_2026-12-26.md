@@ -27,3 +27,12 @@ Ingresso: sul modello dei buy a ask (apertura + spread) e dei sell a bid; uscita
 | P5 | la media dei PF casuali N1 e < 1,00 per tutti i giudicabili | 65% |
 | P6 | il rango in N2 e piu basso che in N1 per almeno 4 set su 6 | 65% |
 | P7 | P20 ha il rango piu basso fra i set giudicabili | 40% |
+
+## ADDENDUM del 26/12/2026 (dopo il primo controllo, PRIMA del secondo): ricavare TrailTP e le unita del trailing
+**Motivo:** nel primo giro FD e passato solo per P35 (correlazione 0,12-0,52): il modello tiene le posizioni troppo a lungo (mediana modello P21 1.093 minuti contro 51 reali, P19 232 contro 84; mae reale al 95 percentile 0,94 ATR contro uno stop di 1,9). Nessun manuale UBS e nel repo: il significato esatto di `TrailTP` e delle unita del trailing si ricava dai dati.
+**Protocollo scritto ora, prima di eseguire:**
+1. Griglia di modelli sulle uscite (stessi ingressi reali): unita di `TrailSL_Start/size` U1 = % ATR, U2 = valore x 0,01 USD, U3 = valore x 0,001 USD, U4 = % della distanza dello stop; `TrailTP` T0 = non modellato, T1 = trailing TP "in perdita" (appena l'escursione contraria dal prezzo d'ingresso supera `Start`, si mette un target a `size` dal punto piu sfavorevole e lo si segue; ipotesi dal caso Emily del 16/12 [tp 3662.42]) con le stesse unita del trailing SL, T2 = idem con valore x 0,01 USD. 12 combinazioni.
+2. **Calibrazione solo sui blocchi a, b, c** (2012-2020): criterio = correlazione per operazione media sui 6 set fra profitto del modello e profitto reale; scelta della combinazione con il valore piu alto (a parita, la mediana di durata piu vicina alla reale).
+3. **Validazione sui blocchi d e k** (2021-2026), mai usati nella calibrazione: il cancello FD (PF entro +-0,30 dal tester e correlazione >= 0,50) si giudica SOLO li. I controlli casuali N1 e N2 si rifanno con lo STESSO modello, stesse regole e cancello C3 (rango >= 95 in N1 e N2), pero solo sui blocchi d e k per tutti i set.
+4. Se nessuna combinazione porta almeno 3 set su 6 a FD in validazione, il controllo e dichiarato non eseguibile con i dati attuali (serve il manuale UBS). Soglie invariate.
+**Previsioni nuove:** P8 la combinazione scelta ha T1 o T2 (TrailTP modellato) 60%; P9 con il modello scelto FD passa per almeno 4 set su 6 in validazione 40%; P10 il numero di set oltre il 95 percentile in N1 e N2 (con FD) e >= 1 40%; P11 P35 resta sotto il 95 percentile 55%.
