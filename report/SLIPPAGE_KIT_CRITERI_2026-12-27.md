@@ -42,3 +42,11 @@ Riproduce le cifre del 21/12: 8 ingressi stop su 5 episodi, media 1,95 (IC90 per
 
 ## Routine
 Ogni venerdi sera (o sabato), dopo la chiusura: 1) trascinare `ABTG_SlippageExport` su un grafico FTMO (input di default: 120 giorni, tick XAUUSD), 2) rilanciare `RIGA_CONTROLLA_SLIPPAGE_FTMO.txt`, 3) mandare `Desktop\ABTG_RISULTATI\FTMO_SLIPPAGE_<data_ora>.csv`. Io lo aggiungo al campione (deduplica per deal) e rilancio lo script.
+
+## Primo aggiornamento del campione (export del 26/12 22:14, 104 deal unici, `FTMO_SLIPPAGE_DATI_2026-12-26.csv`)
+- Ingressi stop XAUUSD **11 su 7 episodi** (prima 8 su 5): ancora NON DECIDIBILE (servono 20 e 10). Nuovi: 23/12 17:18 (Emily 0,47 / Stefy 0,88) e 23/12 17:20 (Stefy 0,30); nessun nuovo ingresso dal 21/12 al 23/12 17:18 per Emily e Stefy se non questi.
+- **Media 1,57 USD/oncia (IC90 per episodio 0,54-2,98), mediana 0,67 (IC90 0,30-2,33), peggiore 7,94**; uscite su stop loss invariate (n=10, 0,32). Prezzo oro dei fill 3.569-3.829.
+- PF di EmilyXau MEDIO a tick con la media: **1,36** (prima 1,12); con il limite alto dell'intervallo 0,69, con il limite basso 2,47. Slippage di pareggio a tick: 2,18 (PF 1,00), 1,90 (1,15), 1,39 (1,50). Con la media attuale il verdetto sarebbe "AL LIMITE", ma l'intervallo contiene tutti e tre gli esiti: non e una conclusione.
+- Ritardo fra trigger e fill sui 7 episodi con tick: 158-1.778 ms (mediana 809 ms).
+- Previsioni: P4 (media < 1,95 con piu fill) per ora in direzione giusta (1,57), da confermare a 20 ingressi; P6 (mediana sotto la media) giusta (0,67 contro 1,57).
+- Il campione e dominato da 7 episodi; lo spike del 09/12 (7,94) pesa ancora circa 0,6 USD sulla media.
