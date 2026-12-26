@@ -19,13 +19,16 @@
 //|  ABTG_IMPORT_PROGRESSO.txt e ABTG_IMPORT_FINE.txt (Common).      |
 //+------------------------------------------------------------------+
 #property script_show_inputs
-#property version "1.02"
+#property version "1.03"
 
 // elenco lavori: prefisso file | simbolo template | simbolo da creare ; ...   (max 255 caratteri)
 // v1.01: quarto campo facoltativo per QUEL lavoro (prefisso|template|dst|spread): numero = spread fisso in punti (vince su InpSpreadFill); "p0.0825" = spread proporzionale = 0,0825% della chiusura di ogni barra
 // v1.02: campi facoltativi dal quarto in poi, in qualsiasi ordine: numero = spread fisso (punti); pX = spread proporzionale (% della chiusura);
 //        xK = moltiplicatore dei PREZZI (open/high/low/close x K; serve a una prova di scala: stesse barre ma prezzo "di oggi"; il volume tick resta
 //        calcolato sull escursione NON scalata; lo spread in punti NON viene scalato); yA-B (o yA) = anni DI QUEL lavoro (al posto di InpYears)
+// v1.03: flag facoltativi dal quarto campo: d = il file e nel formato Dukascopy-node (timestamp in ms UTC,open,high,low,close,volume): ora BCM = UTC+1 fisso,
+//        nessuna conversione NY; s = sessioni di quote/trade piene (domenica-venerdi 00:00-24:00, sabato chiuso) cosi il tester non blocca le barre importate;
+//        w = swap DISATTIVATO sul simbolo creato (lo swap di oggi su prezzi vecchi falserebbe i netti); con d il controllo orologio di apertura USA e sostituito dal controllo EIA (mercoledi)
 input string InpJobs     = "NASUSD_M1_|NASUSD_T|NASUSD_F_T;SPXUSD_M1_|SPXUSD_T|SPXUSD_F_T";
 input string InpYears    = "2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025,2026";
 input int    InpSpreadFill = 0;           // punti; 0 = automatico (mediana dello spread del template)
@@ -96,6 +99,7 @@ int SpreadAuto(const string tpl)
   }
 
 double g_spPct=0.0;
+bool g_duka=false, g_sess=false, g_noswap=false;
 double g_mult=1.0;   // v1.02: moltiplicatore dei prezzi   // v1.01: se > 0 lo spread di ogni barra = chiusura * g_spPct / 100 / punto (spread proporzionale al prezzo)
 bool LeggiAnno(const string file,const string dst,const int spread,const double punto,const int digits,long &barre,datetime &prima,datetime &ultima,long &saltate)
   {
@@ -113,9 +117,9 @@ bool LeggiAnno(const string file,const string dst,const int spread,const double 
       if(StringLen(riga)<10) continue;
       string f[];
       if(StringSplit(riga,',',f)<5) { saltate++; continue; }
-      datetime t=StringToTime(f[0]);
-      if(t<=0) { saltate++; continue; }
-      t+=Shift(t);
+      datetime t=0;
+      if(g_duka) { long ms=StringToInteger(f[0]); if(ms<=0) { saltate++; continue; } t=(datetime)(ms/1000)+3600; }
+      else { t=StringToTime(f[0]); if(t<=0) { saltate++; continue; } t+=Shift(t); }
       if(t<=ult) { saltate++; continue; }
       ult=t;
       double o0=StringToDouble(f[1]), hi0=StringToDouble(f[2]), lo0=StringToDouble(f[3]);
@@ -187,10 +191,48 @@ void ControlloOrologio(const string dst,const int anno,const int mese,const int 
    Riga("  controllo orologio "+dst+" "+IntegerToString(anno)+"-"+StringFormat("%02d",mese)+": minuto di massima escursione = "+StringFormat("%02d:%02d",ora,minuto)+" in "+IntegerToString(ok)+" giorni su "+IntegerToString(giorni)+" (atteso: apertura cash USA in ora BCM; qualche giorno di dati macro alle 08:30 NY puo battere l'apertura)");
   }
 
+// v1.03: controllo orologio per il petrolio: nei mercoledi del mese il minuto di massima escursione tra 14:00 e 18:00 BCM = report scorte EIA (10:30 New York) = 16:30 BCM con ora solare USA, 15:30 con ora legale
+void ControlloEIA(const string dst,const int anno,const int mese)
+  {
+   MqlDateTime a; a.year=anno; a.mon=mese; a.day=1; a.hour=0; a.min=0; a.sec=0;
+   datetime t0=StructToTime(a);
+   MqlRates r[];
+   int c=CopyRates(dst,PERIOD_M1,t0,t0+31*86400,r);
+   if(c<=0) { Riga("  controllo EIA "+IntegerToString(anno)+"-"+IntegerToString(mese)+": nessuna barra"); return; }
+   int giorni=0, ok=0, ok1=0, gcur=-1;
+   long maxv=-1; datetime tmax=0;
+   for(int i=0;i<=c;i++)
+     {
+      int g=-1; bool mer=false;
+      if(i<c) { MqlDateTime m; TimeToStruct(r[i].time,m); g=m.day; mer=(m.day_of_week==3); if(m.mon!=mese) g=-2; }
+      if(i==c || g!=gcur)
+        {
+         if(gcur>0 && tmax>0)
+           {
+            MqlDateTime mm; TimeToStruct(tmax,mm);
+            datetime dm=tmax; int sh=Shift(dm-3600);   // New York = BCM - sh (sh = 6 h solare, 5 h legale)
+            int attesaMin=(10*60+30)+sh/60;
+            int mnm=mm.hour*60+mm.min;
+            giorni++;
+            if(mnm==attesaMin) ok++;
+            if(MathAbs(mnm-attesaMin)<=5) ok1++;
+           }
+         maxv=-1; tmax=0; gcur=g;
+        }
+      if(i<c && g>0)
+        {
+         MqlDateTime m2; TimeToStruct(r[i].time,m2);
+         int mn=m2.hour*60+m2.min;
+         if(m2.day_of_week==3 && mn>=14*60 && mn<18*60 && r[i].tick_volume>maxv) { maxv=r[i].tick_volume; tmax=r[i].time; }
+        }
+     }
+   Riga("  controllo EIA "+dst+" "+IntegerToString(anno)+"-"+StringFormat("%02d",mese)+": minuto di massima escursione dei mercoledi 14:00-18:00 BCM = 10:30 NY esatto in "+IntegerToString(ok)+" mercoledi su "+IntegerToString(giorni)+" (entro 5 minuti: "+IntegerToString(ok1)+"); atteso 16:30 BCM con ora solare USA, 15:30 con ora legale");
+  }
+
 void OnStart()
   {
    ArrayResize(g_righe,0);
-   Riga("IMPORT M1 INDICI USA v1.02 (ora New York -> BCM) - "+TimeToString(TimeLocal(),TIME_DATE|TIME_SECONDS)+" ora locale");
+   Riga("IMPORT M1 v1.03 (ora New York -> BCM) - "+TimeToString(TimeLocal(),TIME_DATE|TIME_SECONDS)+" ora locale");
    int problemi=0, ok=0;
    string jobs[];
    int nj=StringSplit(InpJobs,';',jobs);
@@ -201,13 +243,16 @@ void OnStart()
       string p[];
       if(StringSplit(jobs[j],'|',p)<3) { Riga("PROBLEMI;lavoro non valido: "+jobs[j]); problemi++; continue; }
       string prefisso=p[0], tpl=p[1], dst=p[2];
-      int spJob=0; g_spPct=0.0; g_mult=1.0;
+      int spJob=0; g_spPct=0.0; g_mult=1.0; g_duka=false; g_sess=false; g_noswap=false;
       string anniJob[]; int naJob=0;
       for(int q=3;q<ArraySize(p);q++)
         {
          string c0=StringSubstr(p[q],0,1);
          if(c0=="p") g_spPct=StringToDouble(StringSubstr(p[q],1));
          else if(c0=="x") g_mult=StringToDouble(StringSubstr(p[q],1));
+         else if(p[q]=="d") g_duka=true;
+         else if(p[q]=="s") g_sess=true;
+         else if(p[q]=="w") g_noswap=true;
          else if(c0=="y")
            {
             string yr=StringSubstr(p[q],1); string ab[];
@@ -237,6 +282,21 @@ void OnStart()
       SymbolSelect(tpl,true);
       SymbolSelect(dst,true);
       CustomSymbolSetString(dst,SYMBOL_DESCRIPTION,"ABTG "+prefisso+" importato dai CSV M1 (ora NY -> BCM), solo tester");
+      if(g_sess)
+        {
+         for(int dw=0; dw<=5; dw++)
+           {
+            bool a1=CustomSymbolSetSessionQuote(dst,(ENUM_DAY_OF_WEEK)dw,0,0,86400);
+            bool a2=CustomSymbolSetSessionTrade(dst,(ENUM_DAY_OF_WEEK)dw,0,0,86400);
+            if(!a1 || !a2) { Riga("PROBLEMI;sessioni giorno "+IntegerToString(dw)+" err="+IntegerToString(GetLastError())); problemi++; }
+           }
+         Riga("sessioni: quote e trade piene da domenica a venerdi (00:00-24:00)");
+        }
+      if(g_noswap)
+        {
+         if(!CustomSymbolSetInteger(dst,SYMBOL_SWAP_MODE,SYMBOL_SWAP_MODE_DISABLED)) { Riga("PROBLEMI;swap mode err="+IntegerToString(GetLastError())); problemi++; }
+         else Riga("swap DISATTIVATO sul simbolo creato (da stimare a parte dalle durate)");
+        }
       int dg=(int)SymbolInfoInteger(dst,SYMBOL_DIGITS);
       double pt=SymbolInfoDouble(dst,SYMBOL_POINT);
       Riga("proprieta: digits="+IntegerToString(dg)+" point="+DoubleToString(pt,8)+" tick_size="+DoubleToString(SymbolInfoDouble(dst,SYMBOL_TRADE_TICK_SIZE),8)+" tick_value="+DoubleToString(SymbolInfoDouble(dst,SYMBOL_TRADE_TICK_VALUE),8)+" contract="+DoubleToString(SymbolInfoDouble(dst,SYMBOL_TRADE_CONTRACT_SIZE),2)+" stops_level="+IntegerToString((int)SymbolInfoInteger(dst,SYMBOL_TRADE_STOPS_LEVEL)));
@@ -264,7 +324,15 @@ void OnStart()
          else { problemi++; Riga("  PROBLEMI;"+file); }
         }
       ok+=okj;
-      if(okj>0)
+      if(okj>0 && g_duka)
+        {
+         int ya2=(naJob>0 ? (int)StringToInteger(anniJob[naJob-1]) : 2025);
+         ControlloEIA(dst,ya2-1,1);
+         ControlloEIA(dst,ya2-1,7);
+         ControlloEIA(dst,ya2,1);
+         ControlloEIA(dst,ya2,7);
+        }
+      else if(okj>0)
         {
          if(naJob>0)
            {
