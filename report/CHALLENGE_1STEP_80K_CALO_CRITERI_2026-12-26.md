@@ -1,0 +1,26 @@
+# 1 Step 80k con indici in calo (finestra ottobre 2021 - dicembre 2022): criteri e previsioni (26/12/2026, scritti PRIMA di eseguire)
+
+Domanda di Claudio: le combinazioni "piu robuste" (`CHALLENGE_1STEP_80K_ROBUSTA_RISULTATI_2026-12-26.md`) reggono in una finestra con indici in calo? Nel 2022 il Nasdaq ha perso circa il 33%, il Dow il 21,6% nell'episodio 04/01-30/09, Tesla circa il 65%, l'oro e rimasto laterale.
+
+## Dati
+- Gambe dai report del tester a 1 minuto (stesse sorgenti gia usate nelle altre prove): LoryDaq da R106 (`NASUSD_F_T`, storico importato, spread fisso, set MEDIO; PROP = 0,5 x e ALTO = 1,656 x per linearita dichiarata), NasLory da R44, DowCla da R29, ScalpTommy da R63 (W1), DowMax da R95 (W1), YenZoe da R27, Emily da R25, Stefy da R37, JackTsla/ArtùTsla da R68 (finestra A, versione per stagione).
+- Prezzi M1 per il flottante: US30F_T, USDJPY, TSLAD_T gia in mano (2021-2022); oro FTMO compatto; **Nasdaq: serve l'export di `NASUSD_F_T` 2021-2022 dal PC dei backtest (riga `RIGA_EXPORT_M1_NASF.txt`), non ancora arrivato**.
+- Zoe e Artu: simulatori Python su oro FTMO dal 01/10/2021, stessi parametri; slippage come scenari B (media) e C (stress) del 26/12.
+
+## Test
+Partenze settimanali dal 04/10/2021 al 27/06/2022 (39), orizzonte fino al 30/12/2022 (minimo 6 mesi, NON 12: la finestra e piu corta). Stesse regole: +10% = 88.000, giornaliero 3% (giorno server FTMO, flottante incluso), Guardian 2,8%, 10% statico, Guardian totale 9,5%. Combinazioni provate: le 40 piu robuste del 26/12 + le prime 3 della tabella + varianti in cui LoryDaq e sostituito da NasLory o YenZoe (stessi altri EA e profili). Esito per ogni combinazione: passate, fallite, non finite entro l'orizzonte, giorni mediani fra le passate, giorno peggiore e DD chiuso massimo, in B e in C.
+
+## Ordinamento "piu robusta in un calo"
+(1) 0 fallite in B e C; (2) quota di partenze completate entro l'orizzonte (piu alta); (3) giorni mediani. Le non finite si dichiarano e NON sono equiparate alle passate.
+
+## Previsioni
+- P1: la prima delle tre combinazioni "piu robuste" ha 0 fallite in B e C nella finestra in calo: 55%.
+- P2: completa almeno il 90% delle partenze entro l'orizzonte in B: 40%.
+- P3: i giorni mediani sono almeno 1,5 volte quelli della finestra in rialzo (in B): 70%.
+- P4: almeno una delle tre ha qualche fallita in C: 45%.
+- P5: la versione senza ALTO (piu prudente) completa piu partenze di quella con ScalpTommy ALTO: 55%.
+- P6: sostituire LoryDaq con NasLory o YenZoe migliora la quota di completate: 50%.
+- P7: le combinazioni senza gambe su Nasdaq completano di piu di quelle con LoryDaq e NasLory insieme: 60%.
+
+## Limiti dichiarati prima
+Finestra di 15 mesi (non 25), orizzonte minimo 6 mesi, un solo mercato in calo (2022), LoryDaq su storico importato con spread fisso e lotto non scalato (R106), il Dow del 2022 scende meno dell'episodio Nasdaq, nessun ribasso del Dow come il Covid 2020. Nessun consiglio su taglie.
