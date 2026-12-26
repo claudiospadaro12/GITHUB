@@ -69,7 +69,7 @@ foreach($v in $lista){
   else {
     Get-ChildItem -LiteralPath $dFr -Filter 'frame_*.jpg' -ErrorAction SilentlyContinue | Remove-Item -Force -ErrorAction SilentlyContinue
     $fps=(1.0/$Passo).ToString('0.####',$Inv)
-    $a='-y -loglevel error -i "' + $v.FullName + '" -vf "fps=' + $fps + '" -q:v 2 -start_number 0 "' + (Join-Path $dFr 'frame_%04d.jpg') + '"'
+    $a='-y -loglevel error -i "' + $v.FullName + '" -vf "fps=' + $fps + ':round=up" -q:v 2 -start_number 0 "' + (Join-Path $dFr 'frame_%04d.jpg') + '"'
     $pf=Start-Process -FilePath $ff -ArgumentList $a -NoNewWindow -PassThru
     Write-Host ('Fotogrammi: estrazione avviata in background (fps=' + $fps + ') in ' + $dFr) -ForegroundColor Green }
 
