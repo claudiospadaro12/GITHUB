@@ -1,0 +1,18 @@
+piano,taglia,drawdown_scelto,split,prezzo_usd,perdita_massima_usd,note,fonte
+Pro,25000,6%,80%,1600,NON TROVATO,prezzo associato per sequenza di testo: non confermato per DD,https://ifunds.io/instant-funding
+Pro,25000,7%,70%,1600,NON TROVATO,idem,https://ifunds.io/instant-funding
+Pro,25000,8%,60%,1600,NON TROVATO,idem,https://ifunds.io/instant-funding
+Pro,25000,9%,50%,1600,NON TROVATO,slider 9 ma testo 10%,https://ifunds.io/instant-funding
+Pro,25000,10%,50%,1600,NON TROVATO,default; T&C 5.3 dice 10% = 2500 per 25k,https://ifunds.io/instant-funding
+Expert,50000,6%,80%,3000,NON TROVATO,idem,https://ifunds.io/instant-funding
+Expert,50000,7%,70%,3000,NON TROVATO,idem,https://ifunds.io/instant-funding
+Expert,50000,8%,60%,3000,NON TROVATO,idem,https://ifunds.io/instant-funding
+Expert,50000,9%,50%,3000,NON TROVATO,slider 9 ma testo 10%,https://ifunds.io/instant-funding
+Expert,50000,10%,50%,3000,NON TROVATO,default; T&C 5.3 dice 10% = 5000 per 50k,https://ifunds.io/instant-funding
+Master,85000,6%,80%,5000,NON TROVATO,idem,https://ifunds.io/instant-funding
+Master,85000,7%,70%,5000,NON TROVATO,idem,https://ifunds.io/instant-funding
+Master,85000,8%,60%,5000,NON TROVATO,idem,https://ifunds.io/instant-funding
+Master,85000,9%,50%,5000,NON TROVATO,slider 9 ma testo 10%,https://ifunds.io/instant-funding
+Master,85000,10%,50%,5000,NON TROVATO,T&C 5.3 riporta 8.0500 (refuso, presumibilmente 8.500),https://ifunds.io/instant-funding
+Tier Guru (taglie NON ASSOCIATE),NON TROVATO,6-10%,80-50%,"8500 / 15000 / 30000 (non associati)",NON TROVATO,tab Guru: prezzi non associati alle taglie,https://ifunds.io/instant-funding
+Tier Beginner (taglie NON ASSOCIATE),NON TROVATO,6-10%,80-50%,"250 / 400 / 700 (non associati)",NON TROVATO,tab Beginner: prezzi non associati alle taglie,https://ifunds.io/instant-funding
