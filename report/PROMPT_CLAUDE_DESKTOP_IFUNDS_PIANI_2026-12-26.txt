@@ -1,0 +1,32 @@
+COMANDO PER CLAUDE DESKTOP - LETTURA COMPLETA DEL SITO iFUNDS (piani, drawdown, split, FAQ)
+
+OBIETTIVO
+Ho bisogno dei DATI ESATTI per simulare un conto iFunds: per ogni piano/taglia, i livelli di Maximum Drawdown scelti dal cliente, il profit split che corrisponde a ciascun livello, i prezzi, i limiti operativi e tutte le regole che possono far chiudere il conto. Le simulazioni le faro io dopo: tu leggi soltanto.
+
+REGOLE (OBBLIGATORIE)
+1. SOLA LETTURA. Non fare login, non cliccare "Access", "Buy", "Checkout", "Start", "Register"; non compilare form, non aprire la chat; non inserire email, password o dati personali; non acquistare niente. Se una pagina chiede login, annota "richiede login" e passa oltre.
+2. Non inventare. Per ogni dato scrivi URL + citazione letterale breve. Se non lo trovi scrivi NON TROVATO. Se due pagine dicono cose diverse, riportale entrambe con URL e data (se c'e) e segna CONTRADDIZIONE.
+3. Date: per ogni pagina scrivi la data di ultimo aggiornamento se visibile (T&C, FAQ, footer, articoli help). Il sito puo essere cambiato dalla mia ultima lettura (12/12/2026): segnala cosa e nuovo rispetto a questi punti gia noti: split FAQ "50/60/70/80% per drawdown 10/8/7/6%", T&C 6.2 split fisso 50%, drawdown totale statico sul saldo iniziale, nessun limite giornaliero (FAQ) ma T&C 5.3 parla di "Calendar Day", EA di terzi e copy trading ammessi, commissioni e swap a zero.
+4. Lavora in lettura e scrivi i file man mano; se il browser si blocca, riparti dall'ultima pagina salvata.
+
+PAGINE DA LEGGERE (tutte, in ordine)
+A. Sito principale ifunds.io: home, Pricing / Instant funding (TUTTA la tabella dei piani), Trading (e sotto-voci), Symbols (https://ifunds.io/symbols), Leaderboard, Affiliates, Promotions, Payouts, About Us, Support, FAQ, Terms and Conditions, Privacy, Risk disclosure, qualsiasi altra voce del menu e del footer (compreso il blog/news se esiste).
+B. Centro assistenza help.ifunds.io: ELENCO di tutte le categorie e di TUTTI gli articoli, poi lettura integrale di ognuno (in particolare: instant-funding-faqs, account-opening-faqs, account-scaling-faqs, promotions-faqs, payout/withdrawal, trading rules, platform/MT5, forbidden practices, VPS/EA/copy trading, account closure). Salva l'elenco completo (titolo, URL, data) in ARTICOLI_HELP.csv.
+C. La tabella di confronto con altre societa che compare nella home (iFunds / FundedNext / FTMO: Funded stage, Max daily loss, Minimum trading days, Funding up to, Multiple IPs, 3rd Party EAs, Copy Trading, News Trading): copia la tabella ESATTA con i valori e segna se ogni riga e confermata da una FAQ/T&C o e solo marketing.
+
+DATI DA ESTRARRE (tabelle in CSV + sintesi)
+1. PIANI: per ogni piano (Intern, Starter, Ambitious, Pro, Expert, Master, Dubai, London, New York e qualsiasi altro): saldo iniziale, prezzo, valuta, se il prezzo e unico o dipende dal drawdown scelto, se esiste sconto/promo e fino a quando.
+2. DRAWDOWN E SPLIT: la tabella completa "Maximum Drawdown scelto -> profit split" (10%->50%, 8%->60%, 7%->70%, 6%->80% o quella attuale), e per OGNI piano quali livelli di drawdown sono selezionabili. Se il livello si sceglie all'acquisto o si puo cambiare dopo. Se il prezzo cambia con il livello. Importi del drawdown in dollari per ogni taglia.
+3. CALCOLO DEL DRAWDOWN: statico dal saldo iniziale o trailing; equity (flottante incluso) o saldo; come si ricalcola dopo prelievi, bonus, cashback, scaling; "Disqualification Equity Level"; il significato esatto della clausola T&C 5.3 sul "Calendar Day" (riportala per intero) e di 5.3.1; ora di cambio del giorno (fuso).
+4. PAYOUT: split applicato, minimo, frequenza, ritardi, "10% compensation", metodi, commissioni, KYC, fattura, limite massimo per richiesta o per mese, regola del miglior giorno o di consistenza, profitto minimo per giorni, cosa succede al drawdown dopo un prelievo (si resetta? si rialza il livello?).
+5. SCALING: regole esatte (a quali piani, costo, se cambia il numero di conto, se cambia il drawdown e lo split).
+6. REGOLE DI TRADING: EA (propri e di terzi), copy trading, VPS, indirizzi IP multipli, hedging, news trading, weekend e overnight, tick scalping / durata minima dei trade, numero massimo di operazioni o richieste al giorno, lotto massimo per simbolo, posizioni aperte massime, leva, margine, slippage/latenza dichiarati, "forbidden practices" (elenco completo), gap trading, uso di dati lenti, account sharing, quante volte una violazione e tollerata.
+7. SIMBOLI: dalla pagina Symbols: elenco simboli per categoria, margine (%), spread tipici, commissioni, swap, orari di sessione, lotto minimo/massimo e se Bitcoin/cripto, indici, petrolio, azioni, oro sono disponibili. Servono in particolare: XAUUSD, XAGUSD, USOIL, UKOIL, US30, US100/NAS100, US500, GER40, JP225, EURUSD, GBPUSD, USDJPY, BTCUSD, TSLA, AAPL.
+8. PIATTAFORMA E BROKER: MT5? server, nome del broker/liquidity provider, tipo di conto (demo/live/simulato), fuso del server, quotazioni, se il conto e esplicitamente "demo" o "simulato".
+9. SOCIETA: ragione sociale, paese, numero di registrazione, indirizzi, contatti ufficiali (email, form, Discord/Telegram), legge e foro, T&C data.
+10. REPUTAZIONE (solo se visibile senza login): numero e punteggio Trustpilot, 10 recensioni piu recenti (data, stelle, riassunto di una riga), con attenzione ai temi payout, chiusure per drawdown, slippage. Nessuna opinione tua: solo cio che c'e.
+
+OUTPUT
+- Crea sul Desktop la cartella IFUNDS_PIANI_<AAAA-MM-GG> con: LETTURA.md (sintesi per sezione 1-10, ogni dato con URL e citazione, NON TROVATO dove manca, sezione CONTRADDIZIONI e sezione NOVITA rispetto al 12/12), PIANI.csv, DRAWDOWN_SPLIT.csv, REGOLE.csv (regola, valore, URL, citazione), SIMBOLI.csv, ARTICOLI_HELP.csv, CONFRONTO_HOME.csv, e una cartella pagine\ con il testo integrale di ogni pagina letta (un .txt per pagina).
+- Comprimi tutto in Desktop\IFUNDS_PIANI_<AAAA-MM-GG>.zip e scrivimi il percorso completo. Non incollare in chat il contenuto dei file.
+- Alla fine scrivi in chat SOLO: numero di pagine e articoli letti, quanti dati NON TROVATI, elenco delle contraddizioni (una riga ciascuna) e le novita rispetto al 12/12.
