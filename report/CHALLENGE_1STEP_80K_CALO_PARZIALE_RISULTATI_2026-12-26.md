@@ -12,7 +12,7 @@ Nel periodo: Nasdaq -33%, Dow -21,6% (04/01-30/09), Tesla -65%, oro laterale, US
 | DowCla PROP + ScalpTommy MEDIO + JackTsla MEDIO + ArtùTsla PROP (0,9 / 0) | 99 | 30/39, 173 | 24/39, 203 | 1/39, 0, 38 |
 | DowCla PROP + ScalpTommy MEDIO + JackTsla MEDIO (0,9 / 0,9) | 109 | 34/39, 193 | 26/39, 283 | 2/39, 0, 37 |
 | DowCla PROP + ScalpTommy ALTO + JackTsla PROP (1,3 / 0,9) | 93 | 39/39, 173 | 32/39, 207 | 2/39, 0, 37 |
-Solo EA nostri (Zoe + Artu): nessuna partenza arriva a +10% nel calo (0/39; 26 non finite per Zoe 1,3% + Artu 0,9% anche senza slippage... 13 non finite nel caso migliore, 0 fallite), l'oro laterale non da' trend a Zoe (-843 su 15 mesi a 0,5% senza slippage).
+Solo EA nostri (Zoe + Artu), scenario stress C: 0 passate su 39; con Zoe 1,3% + Artu 0,9% 13 fallite e 26 non finite, con Zoe 1,3% + Artu 0,5% 10 fallite. L'oro laterale non da' trend a Zoe (-843 su 15 mesi a 0,5% senza slippage, -2.972 con lo stress).
 
 ## Le migliori nel calo (0 fallite in A, B, C; ordine: partenze completate in C, poi giorni)
 Ammesse 5.271 su 121.473; con completate >= 90% in C solo 4, >= 75% 472. La migliore: ScalpTommy ALTO + YenZoe MEDIO + JackTsla PROP + ArtùTsla ALTO + Zoe 0,5% + Artu 0,5%: completate 95% (B) e 92% (C), mediana 108 giorni (B) e 133 (C), giorno peggiore 2,60%, DD chiuso massimo 11,4% dal picco della finestra (le partenze non fallite hanno comunque rispettato il 10% dalla loro partenza). Quasi tutte le prime contengono YenZoe (USDJPY in rialzo nel 2022), ScalpTommy ALTO e Tesla ALTO. Senza oro UBS: stesse combinazioni. **Le combinazioni con Emily/Stefy sono ammesse in 32 casi su 5.271 e completano in media il 2% delle partenze: nel 2022 l'oro laterale le uccide.**
