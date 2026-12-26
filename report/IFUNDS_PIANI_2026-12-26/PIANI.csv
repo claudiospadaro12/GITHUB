@@ -1,0 +1,6 @@
+piano,taglia_capitale,quota_partecipazione_usd,profit_split_default,max_drawdown_default,max_daily_loss,tipo_drawdown,time_limit,min_trading_days,leva_default,note,url
+Pro,25000,1600,50%,10%,NO,Static/Initial Balance,nessun limite,NO,1:100,colonne mappate per sequenza di testo,https://ifunds.io/instant-funding
+Expert,50000,3000,50%,10%,NO,Static/Initial Balance,nessun limite,NO,1:100,colonne mappate per sequenza di testo,https://ifunds.io/instant-funding
+Master,85000,5000,50%,10%,NO,Static/Initial Balance,nessun limite,NO,1:100,colonne mappate per sequenza di testo,https://ifunds.io/instant-funding
+Guru (tab),NON TROVATO,"8500 / 15000 / 30000 (non associati)",NON TROVATO,NON TROVATO,NON TROVATO,NON TROVATO,NON TROVATO,NON TROVATO,NON TROVATO,valori visibili nel tab Guru senza taglia,https://ifunds.io/instant-funding
+Beginner (tab),NON TROVATO,"250 / 400 / 700 / 500 (non associati)",NON TROVATO,NON TROVATO,NON TROVATO,NON TROVATO,NON TROVATO,NON TROVATO,NON TROVATO,valori visibili nel tab Beginner senza taglia,https://ifunds.io/instant-funding

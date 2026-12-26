@@ -1,0 +1,42 @@
+COMANDO 2 PER CLAUDE DESKTOP - COMPLETARE LA LETTURA DI iFUNDS (parte mancante)
+
+CONTESTO
+La tua prima lettura (IFUNDS_PIANI_2026-12-26) era PARZIALE: hai dichiarato di non aver letto About Us, Support, Leaderboard, Affiliates, Privacy, Risk Disclosure, Trustpilot, la pagina Scaling, Trading, Platform/MT5, gli articoli help oltre le FAQ di trading, la tabella FX Minors, e la combinazione piano x drawdown. Completa SOLO quello che manca. Non ripetere cio che hai gia letto.
+
+REGOLE (OBBLIGATORIE, come prima)
+1. SOLA LETTURA. Nessun login, nessun clic su Access / Buy / Start now / Register / Checkout, nessun form, nessuna chat, nessun dato personale. Puoi usare i selettori della pagina Pricing (tab Beginner/Advanced/Guru, slider del drawdown, selettore di taglia) SOLO per LEGGERE i valori che mostrano; non premere mai i pulsanti di acquisto.
+2. Non inventare: ogni dato con URL + citazione breve; NON TROVATO se manca; CONTRADDIZIONE se due fonti divergono (riporta entrambe).
+3. Se il browser si blocca, riparti dall'ultima pagina salvata.
+
+DATI GIA NOTI (non rileggerli, usali per controllare)
+Piani letti: Pro 25k $1.600, Expert 50k $3.000, Master 85k $5.000 (default split 50%, DD 10%, DD statico dal saldo iniziale, nessun daily loss, nessun minimo di giorni, leva 1:100). Tab Beginner: $250 / $400 / $700 (e $500?) probabilmente Intern 2,5k / Starter 5k / Ambitious 10k; tab Guru: $8.500 / $15.000 / $30.000 (taglie non associate, probabilmente Dubai / London / New York). FAQ: DD scelto in registrazione fra 6 e 10% senza costi extra, split 10%->50, 8%->60, 7%->70, 6%->80; T&C 6.2 dice 50% fisso. Simboli con suffisso "m" (US30m, NAS100m...). Pagina payouts: da $50, 24 ore. T&C 5.3 "Calendar Day" UTC+0.
+
+COSA DEVI LEGGERE ADESSO (in quest'ordine di priorita)
+
+PRIORITA 1 - PREZZI, TAGLIE, DRAWDOWN, SPLIT (la tabella piu importante)
+a) Pagina https://ifunds.io/instant-funding: per OGNI tab (Beginner, Advanced, Guru) e per OGNI piano: nome, taglia (saldo iniziale), prezzo, e per OGNI posizione dello slider del drawdown (6%, 7%, 8%, 9% se esiste, 10%): split, "Maximum Overall Loss" in dollari, prezzo (cambia o no?), leva, drawdown type, evaluation, time limit, minimum trading days. Salva la tabella COMPLETA piano x drawdown in PIANI_x_DD.csv (una riga per piano e per livello). Se lo slider non e leggibile senza interazione, scrivilo e fai uno screenshot testuale (descrizione) di cio che vedi.
+b) Il tab/piano con il piu grande: taglia massima reale e prezzo. Esiste un limite alla somma dei conti per persona? "Funding up to $500k" = per conto o per trader? Quanti conti contemporanei si possono avere? (cerca "multiple accounts", "maximum accounts", "number of accounts", "same person").
+c) Eventuali promozioni/sconti sul prezzo con scadenza: testo esatto e data.
+
+PRIORITA 2 - SCALING E PAYOUT (regole che cambiano la simulazione)
+d) https://help.ifunds.io/article/account-scaling-faqs: testo INTEGRALE (condizioni: profitto minimo, a quale piano si sale, costo, se il numero di conto cambia, se il drawdown e lo split cambiano, se il profitto gia maturato resta, se si puo scalare piu volte). Anche la clausola T&C 15.1.16 "Scaling Plan" e ogni altra clausola che nomina lo Scaling.
+e) Tutti gli articoli di help sui payout e prelievi (cerca nell'elenco "withdraw", "payout", "profit split", "reward"): dopo un prelievo il saldo e il drawdown come si ricalcolano? Il livello di disqualifica resta fisso sul saldo iniziale? C'e un massimo per prelievo o per mese? Si puo prelevare con posizioni aperte? Il prelievo minimo e 50 dollari di profitto o di split?
+f) https://help.ifunds.io/article/promotions-faqs (cashback e bonus): testo integrale, e come entrano nel calcolo del drawdown ("recalculated based on total money in").
+g) https://help.ifunds.io/article/account-opening-faqs e ogni altro articolo di apertura conto: tempi di attivazione, nome del server MT5, tipo di conto (hedging/netting), valuta, quanti conti per piano.
+
+PRIORITA 3 - REGOLE DI TRADING NON ANCORA TROVATE
+h) Cerca nelle FAQ e T&C e riporta il testo esatto, oppure NON TROVATO, su: VPS, weekend/overnight, tick scalping o durata minima dei trade, massimo numero di ordini/richieste al giorno, lotto massimo per simbolo e posizioni aperte massime, hedging, orari delle sessioni e festivi (chiusura anticipata), slippage/latenza, stop loss obbligatorio o no, uso di stop/limit pendenti, regola del profitto minimo per giorno.
+i) T&C: data di ultima modifica / versione, clausole 5.6-5.17 per intero, clausola 6 (Rewards) per intero, 11 (chiusura conto) per intero. Dimmi se la 5.3 "during any Calendar Day" e preceduta/seguita da una frase che chiarisca se e limite giornaliero o totale.
+
+PRIORITA 4 - SIMBOLI E PIATTAFORMA
+j) https://ifunds.io/symbols: la tabella FX Minors e FX Exotics completa, e tutti i simboli di Spot Indices, Futures Indices, Energies, Metals e Cryptocurrencies con contract size, margine, commissione, orari se presenti. Conferma i nomi esatti con il suffisso (es. XAUUSD o XAUUSDm, USOILm, BTCUSD, US30m, NAS100m). Azioni (TSLA, AAPL): conferma se ESISTONO o no.
+k) Pagine Trading e Platform/MT5: server, broker o liquidity provider dichiarato, quote, tipo di conto, fuso del server.
+
+PRIORITA 5 - SOCIETA E REPUTAZIONE
+l) About Us, Support (contatti, orari), Leaderboard (https://ifunds.io/top-traders: cosa mostra e se c'e un limite di profitto o regola per entrarvi), Affiliates, Privacy, Risk Disclosure (giurisdizione, avvertenze, se dichiara che il conto e simulato).
+m) Trustpilot (https://www.trustpilot.com/review/ifunds.io): punteggio, numero recensioni, ultime 10 recensioni (data, stelle, una riga), con attenzione a payout, chiusure per drawdown, slippage. Solo quello che e visibile.
+
+OUTPUT
+- Cartella sul Desktop IFUNDS_PIANI_2_<AAAA-MM-GG>: LETTURA2.md (sezioni come sopra, ogni dato con URL e citazione, NON TROVATO dove manca, CONTRADDIZIONI), PIANI_x_DD.csv, SCALING.md (testo integrale dell'articolo), PAYOUT_REGOLE.md, SIMBOLI_COMPLETI.csv, REGOLE_NUOVE.csv, ARTICOLI_HELP_COMPLETI.csv, e pagine\ con il testo integrale di ogni pagina letta.
+- Comprimi in Desktop\IFUNDS_PIANI_2_<AAAA-MM-GG>.zip e scrivimi il percorso completo. Non incollare i file in chat.
+- In chat alla fine SOLO: numero di pagine e articoli letti, elenco di cio che resta NON TROVATO, contraddizioni nuove (una riga ciascuna).

@@ -1,0 +1,37 @@
+categoria,simbolo,contract_size,margine,commissione,note,url
+FX Majors,EURUSD,100000,1%,$0,,https://ifunds.io/symbols
+FX Majors,GBPUSD,100000,1%,$0,,https://ifunds.io/symbols
+FX Majors,USDJPY,100000,1%,$0,,https://ifunds.io/symbols
+FX Majors,AUDUSD,100000,1%,$0,,https://ifunds.io/symbols
+FX Majors,USDCAD,100000,1%,$0,,https://ifunds.io/symbols
+FX Majors,USDCHF,100000,1%,$0,,https://ifunds.io/symbols
+FX Majors,NZDUSD,100000,1%,$0,,https://ifunds.io/symbols
+Metals,XAUUSD,100oz,0.5%,$0,,https://ifunds.io/symbols
+Metals,XAGUSD,5000oz,1%,$0,,https://ifunds.io/symbols
+Spot Indices,US30m (Dow Jones 30),1,1%,$0,,https://ifunds.io/symbols
+Spot Indices,NAS100m (NASDAQ100),1,1%,$0,,https://ifunds.io/symbols
+Spot Indices,GER30m (Germany DAX 30),1,1%,$0,,https://ifunds.io/symbols
+Spot Indices,SP500m (S&P500),1,1%,$0,,https://ifunds.io/symbols
+Spot Indices,UK100m (FTSE UK 100),1,1%,$0,,https://ifunds.io/symbols
+Spot Indices,FRA40m (CAC 40),1,1%,$0,,https://ifunds.io/symbols
+Spot Indices,AU200m (ASX 200),1,1%,$0,,https://ifunds.io/symbols
+Spot Indices,CHINA50m (FTSE China A50),1,1%,$0,,https://ifunds.io/symbols
+Spot Indices,ESP35M (Spain ESP35),1,1%,$0,,https://ifunds.io/symbols
+Spot Indices,EU50M (Euro Stoxx 50),1,1%,$0,,https://ifunds.io/symbols
+Spot Indices,JPN225m (Japan Nikkei 225),100,1%,$0,,https://ifunds.io/symbols
+Spot Indices,SMIm (Swiss Market Index),1,1%,$0,,https://ifunds.io/symbols
+Futures Indices,Dow Jones 30,5,1%,$0,,https://ifunds.io/symbols
+Futures Indices,NASDAQ100,20,1%,$0,,https://ifunds.io/symbols
+Futures Indices,Germany DAX 30,25,1%,$0,,https://ifunds.io/symbols
+Futures Indices,S&P500,50,1%,$0,,https://ifunds.io/symbols
+Futures Indices,FTSE UK 100,10,1%,$0,,https://ifunds.io/symbols
+Energies,USOIL Spot,1000 barrels,1%,$0,,https://ifunds.io/symbols
+Energies,UKOIL Spot,1000 barrels,1%,$0,,https://ifunds.io/symbols
+Energies,USOIL Futures,1000 barrels,1%,$0,,https://ifunds.io/symbols
+Energies,UKOIL Futures,1000 barrels,1%,$0,,https://ifunds.io/symbols
+Cryptocurrencies,ETHUSD,1,10%,$0,,https://ifunds.io/symbols
+Cryptocurrencies,BTCUSD,1,10%,$0,,https://ifunds.io/symbols
+Cryptocurrencies,LTCUSD,1,10%,$0,,https://ifunds.io/symbols
+Cryptocurrencies,RPLUSD,1,n/d,$0,lettura troncata,https://ifunds.io/symbols
+FX Minors,NON LETTO,,,,estrazione troncata,https://ifunds.io/symbols
+Stocks,TSLA / AAPL,NON TROVATO,NON TROVATO,NON TROVATO,nessuna categoria azioni nelle schede lette,https://ifunds.io/symbols
