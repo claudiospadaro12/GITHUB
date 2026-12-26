@@ -24,3 +24,12 @@ Partenze settimanali dal 04/10/2021 al 27/06/2022 (39), orizzonte fino al 30/12/
 
 ## Limiti dichiarati prima
 Finestra di 15 mesi (non 25), orizzonte minimo 6 mesi, un solo mercato in calo (2022), LoryDaq su storico importato con spread fisso e lotto non scalato (R106), il Dow del 2022 scende meno dell'episodio Nasdaq, nessun ribasso del Dow come il Covid 2020. Nessun consiglio su taglie.
+
+## ADDENDUM 1 (26/12, scritto prima di eseguire): PROVA PARZIALE senza gambe sul Nasdaq
+L'export del Nasdaq non e ancora arrivato (il PC e occupato con la R115). Si esegue SUBITO la parte che non ne ha bisogno: tutte le combinazioni con le sole gambe Dow (DowCla, DowMax, ScalpTommy), YenZoe, Emily, Stefy, JackTsla, ArtùTsla piu Zoe/Artu (max 6 EA, PROP/MEDIO/ALTO fino a 4 gambe, PROP/MEDIO fino a 6), partenze settimanali 04/10/2021-27/06/2022 (39), orizzonte fino al 30/12/2022, scenari A (senza slippage), B (media), C (stress). Prezzi M1 2021-2022 di US30F_T, USDJPY, TSLAD_T e oro FTMO gia in mano. Ammessa = 0 fallite in G, GAP, senza Guardian, in B e C. Confronto con la finestra in rialzo: le combinazioni "senza LoryDaq" equivalenti alle tre robuste (stessi profili, LoryDaq tolto) nelle due finestre. Previsioni:
+- P8: almeno una combinazione ammessa in B e C nel calo: 75%.
+- P9: fra le ammesse in B e C nel calo, la mediana migliore dei giorni e almeno 1,3 volte quella del rialzo per la stessa combinazione: 65%.
+- P10: i tre equivalenti senza LoryDaq hanno almeno una fallita nel calo in C: 45%.
+- P11: le combinazioni con Emily/Stefy hanno piu non finite delle combinazioni senza oro UBS nel calo: 60%.
+- P12: ScalpTommy ALTO e piu penalizzato nel calo (meno ammessa) di ScalpTommy MEDIO: 50%.
+Limiti: il Nasdaq (LoryDaq, NasLory) resta fuori finche non arriva l'export; finestra di 15 mesi, orizzonte minimo 6 mesi.
