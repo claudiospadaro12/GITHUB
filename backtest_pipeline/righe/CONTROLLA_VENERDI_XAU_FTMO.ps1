@@ -1,4 +1,4 @@
-# MARCATORE_CONTROLLA_VENERDI_XAU_FTMO_v1
+# MARCATORE_CONTROLLA_VENERDI_XAU_FTMO_v2
 # SOLA LETTURA (salvo copiare e compilare lo script ABTG_SpecSimbolo in MQL5\Scripts\ABTG). Legge dal terminale FTMO del VPS le SESSIONI di XAUUSD (o del simbolo scelto) e dice se il venerdi e tornato normale: serve a sapere quando rilanciare R115, R43 e ogni decisioni su orari del venerdi su FTMO. Non tocca ordini, posizioni, EA e non chiude il terminale.
 $ErrorActionPreference='Continue'
 $DATI=$env:FTMO_DATI; if(-not $DATI){ $DATI=Join-Path $env:APPDATA 'MetaQuotes\Terminal\59EF0F89033F6F9CFF5584BD0E143756' }
@@ -26,11 +26,14 @@ if($serve){
   Write-Host 'Script installato e compilato (0 errori).' -ForegroundColor Green }
 $SYM=$env:SPEC_SIMBOLO; if(-not $SYM){ $SYM='XAUUSD' }
 $rep=Join-Path $DATI ('MQL5\Files\ABTG_SPEC_' + $SYM + '.txt')
+$cand=Get-ChildItem -LiteralPath (Join-Path $DATI 'MQL5\Files') -Filter 'ABTG_SPEC_*.txt' -ErrorAction SilentlyContinue | Where-Object { ((Get-Date)-$_.LastWriteTime).TotalMinutes -lt 30 } | Sort-Object LastWriteTime -Descending | Select-Object -First 1
+if($cand -and -not (Test-Path -LiteralPath $rep -PathType Leaf)){ $rep=$cand.FullName; $SYM=($cand.BaseName -replace '^ABTG_SPEC_','') }
+elseif($cand -and ((Get-Date)-(Get-Item -LiteralPath $rep).LastWriteTime).TotalMinutes -ge 30){ $rep=$cand.FullName; $SYM=($cand.BaseName -replace '^ABTG_SPEC_','') }
 $fresco=$false; if(Test-Path -LiteralPath $rep){ $fresco=(((Get-Date)-(Get-Item -LiteralPath $rep).LastWriteTime).TotalMinutes -lt 30) }
 if(-not $fresco){
   Write-Host ''
   Write-Host 'ORA FAI QUESTO (20 secondi, lo script non tocca niente; il terminale FTMO resta aperto, non si tocca):' -ForegroundColor Cyan
-  Write-Host (' 1) In MT5 FTMO: Navigatore -> Script -> tasto destro Aggiorna -> trascina ABTG\ABTG_SpecSimbolo su un grafico qualsiasi (Input: simbolo ' + $SYM + ').') -ForegroundColor Cyan
+  Write-Host (' 1) In MT5 FTMO: Navigatore -> Script -> tasto destro Aggiorna -> trascina ABTG\ABTG_SpecSimbolo su un grafico qualsiasi (Input: simbolo ' + $SYM + ' - NELLA FINESTRA degli Input il simbolo di default e JP225.cash: cambialo!).') -ForegroundColor Cyan
   Write-Host ' 2) Compare un avviso "fatto". Poi RILANCIA QUESTA STESSA RIGA: stampa le sessioni e dice se il venerdi e normale.' -ForegroundColor Cyan
   return }
 Dire ('SESSIONI ' + $SYM + ' (terminale FTMO del VPS)  ' + (Get-Date).ToString('yyyy-MM-dd HH:mm')) Cyan
