@@ -5,7 +5,7 @@ def num(x): return float(x.replace(' ','').replace('\xa0','').replace('%',''))
 row=re.compile(r'<td>(\d{4}\.\d\d\.\d\d \d\d:\d\d:\d\d)</td><td>\d+</td><td>[A-Za-z0-9_.]+</td><td>(buy|sell)</td><td>(in|out)</td><td>([\d.]+)</td><td>[\d.]+</td><td>\d+</td><td>(-?[\d. ]+)</td><td>(-?[\d. ]+)</td><td>(-?[\d. ]+)</td>')
 rows=[]
 for _,r in J.iterrows():
-    h=glob.glob(B+'UBSR115_%s_*/*/report/*.htm'%r.job)[0]
+    h=glob.glob(B+'UBSR115_%s_*/report/*.htm'%r.job)[0]
     t=open(h,'rb').read().decode('utf-16'); s=re.sub(r'<[^>]+>','|',t); s=re.sub(r'[\s|]*\|[\s|]*','|',s)
     g=lambda k: re.search(re.escape(k)+r'[^|]*\|([^|]*)\|',s).group(1)
     ddraw=g('Equità Drawdown Massima'); dd_usd=num(ddraw.split('(')[0]); dd_pct=num(ddraw.split('(')[1].rstrip(')'))
