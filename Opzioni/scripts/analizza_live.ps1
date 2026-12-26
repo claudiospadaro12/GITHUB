@@ -67,14 +67,18 @@ foreach($v in $lista){
   Write-Host ''; Write-Host ('=== ' + $v.Name + ' | ' + [Math]::Round($v.Length/1MB) + ' MB | durata ' + (Tc $dur) + ' ===') -ForegroundColor Cyan
 
   # fotogrammi: uno ogni $Passo secondi, qualita alta (testi e numeri delle option chain). frame_0000 = 0 s, frame_NNNN = NNNN x Passo secondi.
+  $okFr=Join-Path $dFr '_OK.txt'; $frOk=$false
   $pf=$null; $nFrPrima=@(Get-ChildItem -LiteralPath $dFr -Filter 'frame_*.jpg' -ErrorAction SilentlyContinue).Count
   if($NoFoto){ Write-Host 'Fotogrammi: saltati (-NoFoto).' -ForegroundColor Yellow }
-  elseif($nFrPrima -gt 0 -and -not $Forza){ Write-Host ('Fotogrammi: gia presenti (' + $nFrPrima + '), salto (usa -Forza per rifarli).') -ForegroundColor Yellow }
+  elseif($nFrPrima -gt 0 -and (Test-Path -LiteralPath $okFr) -and -not $Forza){ Write-Host ('Fotogrammi: gia presenti (' + $nFrPrima + '), salto (usa -Forza per rifarli).') -ForegroundColor Yellow; $frOk=$true }
   else {
     Get-ChildItem -LiteralPath $dFr -Filter 'frame_*.jpg' -ErrorAction SilentlyContinue | Remove-Item -Force -ErrorAction SilentlyContinue
+    Remove-Item -LiteralPath $okFr -Force -ErrorAction SilentlyContinue
+    Remove-Item -LiteralPath (Join-Path $base '_COMPLETATO.txt') -Force -ErrorAction SilentlyContinue
     $fps=(1.0/$Passo).ToString('0.####',$Inv)
     $a='-y -loglevel error -i "' + $v.FullName + '" -vf "fps=' + $fps + ':round=up" -q:v 2 -start_number 0 "' + (Join-Path $dFr 'frame_%04d.jpg') + '"'
     $pf=Start-Process -FilePath $ff -ArgumentList $a -NoNewWindow -PassThru
+    $null=$pf.Handle   # senza questa riga Windows PowerShell 5.1 non restituisce ExitCode
     Write-Host ('Fotogrammi: estrazione avviata in background (fps=' + $fps + ') in ' + $dFr) -ForegroundColor Green }
 
   # audio WAV 16 kHz mono + trascrizione
@@ -93,14 +97,16 @@ foreach($v in $lista){
       else { Write-Host 'Trascrizione saltata: manca Python / faster-whisper (comandi sopra). Rilancia dopo averli installati.' -ForegroundColor Yellow } } }
 
   # attendo i fotogrammi
-  if($pf){ Write-Host 'Attendo la fine dei fotogrammi...' -ForegroundColor Yellow; $pf.WaitForExit() }
+  if($pf){ Write-Host 'Attendo la fine dei fotogrammi...' -ForegroundColor Yellow; $pf.WaitForExit()
+    if($pf.ExitCode -eq 0){ Set-Content -LiteralPath $okFr -Value 'ok' -Encoding UTF8; $frOk=$true }
+    else { Write-Host 'Fotogrammi: ffmpeg ha segnalato un errore, questo video resta INCOMPLETO.' -ForegroundColor Red } }
   $nFr=@(Get-ChildItem -LiteralPath $dFr -Filter 'frame_*.jpg' -ErrorAction SilentlyContinue).Count
   $fileTr=Join-Path $dTr 'trascrizione.txt'
 
   # scheda informativa + marcatore di completamento
   $info=@('Video: ' + $v.FullName,'Durata: ' + (Tc $dur),'Fotogrammi: ' + $nFr + ' in ' + $dFr + ' (uno ogni ' + $Passo + ' s: frame_NNNN = secondo NNNN x ' + $Passo + '; frame_0000 = 00:00:00)','Trascrizione: ' + $(if($trOk){ $fileTr }else{ 'NON presente' }),'Elaborata il ' + (Get-Date).ToString('yyyy-MM-dd HH:mm'))
   Set-Content -LiteralPath (Join-Path $base 'INFO.txt') -Value $info -Encoding UTF8
-  $completo=(($NoFoto -or $nFr -gt 0) -and ($NoTesto -or $trOk))
+  $completo=(($NoFoto -or ($frOk -and $nFr -gt 0)) -and ($NoTesto -or $trOk))
   if($completo){ Set-Content -LiteralPath (Join-Path $base '_COMPLETATO.txt') -Value ((Get-Date).ToString('yyyy-MM-dd HH:mm')) -Encoding UTF8 }
   $riep.Add('  ' + $nome + ' | durata ' + (Tc $dur) + ' | fotogrammi ' + $nFr + ' | trascrizione: ' + $(if($trOk){ $fileTr }else{ 'no' }) + $(if($completo){ '' }else{ ' | INCOMPLETA' }))
 }
