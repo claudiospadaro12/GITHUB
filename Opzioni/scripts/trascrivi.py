@@ -56,13 +56,14 @@ if len(audio) < 16000:
     print('ERRORE: audio vuoto o troppo corto')
     sys.exit(1)
 
-# 'hotwords' vale per tutta la registrazione; 'initial_prompt' (con condition_on_previous_text=False) solo per i primi 30 secondi.
-termini = ('Live di opzioni. Call, put, in the money, at the money, out of the money, ITM, ATM, OTM, strike, '
-           'sottostante, premio, scadenza, DTE, delta, gamma, theta, vega, volatilita implicita, VIX, '
-           'vertical, spread, iron condor, butterfly, straddle, strangle, calendar, covered call, break even.')
+prompt = ('Live di trading in opzioni, in italiano. Termini: opzioni, call, put, strike, scadenza, DTE, premio, '
+          'delta, gamma, theta, vega, volatilita implicita, IV, IV Rank, VIX, SPX, SPY, QQQ, 0DTE, '
+          'credit spread, debit spread, vertical, iron condor, iron butterfly, butterfly, straddle, strangle, '
+          'calendar, diagonal, covered call, cash secured put, wheel, rolling, assegnazione, margine, '
+          'open interest, bid, ask, mid, limit order, stop loss, break even, probabilita di profitto, massima perdita.')
 t0 = time.time()
 it, info = model.transcribe(audio, language=lingua, vad_filter=True, beam_size=5,
-                            condition_on_previous_text=False, hotwords=termini)
+                            condition_on_previous_text=False, initial_prompt=prompt)
 segs = []
 ultimo = 0
 for s in it:
