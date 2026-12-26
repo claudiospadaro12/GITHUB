@@ -1,0 +1,82 @@
+=== P1/P4: numero di (combinazione x k) ammesse robuste per modalita
+ S0  rialzo   71115 | calo   12493 | rialzo+calo   12429 | ... con EA nostro da zero   12429
+ T   rialzo   64485 | calo    9283 | rialzo+calo    9228 | ... con EA nostro da zero    9228
+ C   rialzo   72963 | calo   12620 | rialzo+calo   12570 | ... con EA nostro da zero   12570
+ TC  rialzo   63196 | calo    9283 | rialzo+calo    9228 | ... con EA nostro da zero    9228
+ P1: TC/S0 sul rialzo = 0.89 (previsto <=0.70)
+ P4: TC/S0 sul calo = 0.74 (previsto <0.50)
+ iFunds DD  6% rialzo   46486 | calo    4059 | rialzo+calo    4058
+ iFunds DD  7% rialzo   55086 | calo    5637 | rialzo+calo    5637
+ iFunds DD  8% rialzo   62626 | calo    7418 | rialzo+calo    7417
+ iFunds DD 10% rialzo   76372 | calo   11087 | rialzo+calo   11086
+ P7: calo iFunds (6/8/10) 4059,7418,11087 contro 1 Step TC 9283
+
+=== P2: effetto sul payout mediano (rialzo B) sulle ammesse-rialzo S0, media su k: S0-T e S0-C
+  perdita media di incasso (punti % del conto): solo trailing 0.13, solo consistency 1.57, entrambe 1.72 (n=71115)
+
+=== P3: giorni per passare la Challenge (rialzo B), rapporto TC/S0 mediano per k
+  k=0.50 combinazioni con passaggio definito  22506 | giorni S0 mediano 240 TC 240 | rapporto mediano 1.00 | quota con quasi-bloccate (stuck TC>0 in B) 0.000
+  k=0.75 combinazioni con passaggio definito  23587 | giorni S0 mediano 183 TC 183 | rapporto mediano 1.00 | quota con quasi-bloccate (stuck TC>0 in B) 0.000
+  k=1.00 combinazioni con passaggio definito  23742 | giorni S0 mediano 141 TC 141 | rapporto mediano 1.00 | quota con quasi-bloccate (stuck TC>0 in B) 0.000
+  k=1.50 combinazioni con passaggio definito  23797 | giorni S0 mediano 96 TC 95 | rapporto mediano 1.00 | quota con quasi-bloccate (stuck TC>0 in B) 0.009
+  k=2.00 combinazioni con passaggio definito  23798 | giorni S0 mediano 70 TC 67 | rapporto mediano 1.00 | quota con quasi-bloccate (stuck TC>0 in B) 0.104
+  k=3.00 combinazioni con passaggio definito  23457 | giorni S0 mediano 42 TC 43 | rapporto mediano 1.05 | quota con quasi-bloccate (stuck TC>0 in B) 0.450
+
+=== combinazione-scheletro k=1 ( DowCla:MEDIO+DowMax:PROP+Tommy:ALTO+YenZoe:MEDIO|0.0|0.9 )
+  rally B | 1 Step TC: viol 0% funded 100% incasso med 22.3% medio 21.4% passa gg 98.0 ritardo 0.0 | S0: viol 0% incasso 22.9% | T 0%/22.9% | C 0%/22.3% | 2 Step: viol 0% incasso 15.7% | iFunds6: viol 0% incasso 29.8% iFunds10: 0% 18.6%
+  rally C | 1 Step TC: viol 0% funded 100% incasso med 17.2% medio 17.0% passa gg 109.0 ritardo 0.0 | S0: viol 0% incasso 19.9% | T 0%/19.9% | C 0%/17.2% | 2 Step: viol 0% incasso 12.7% | iFunds6: viol 0% incasso 26.4% iFunds10: 0% 16.5%
+  bear B | 1 Step TC: viol 0% funded 100% incasso med 0.0% medio 0.9% passa gg 180.0 ritardo 0.0 | S0: viol 0% incasso 4.0% | T 0%/4.0% | C 0%/0.0% | 2 Step: viol 0% incasso 0.2% | iFunds6: viol 0% incasso 13.4% iFunds10: 0% 8.4%
+  bear C | 1 Step TC: viol 0% funded 67% incasso med 0.0% medio 0.0% passa gg 178.0 ritardo 0.0 | S0: viol 0% incasso 0.0% | T 0%/0.0% | C 0%/0.0% | 2 Step: viol 0% incasso 0.0% | iFunds6: viol 0% incasso 8.1% iFunds10: 0% 5.1%
+
+=== migliori ammesse robuste (rialzo+calo), ordine per incasso mediano rialzo B
+ 1 Step TC: 9228 ammesse; migliori 6:
+   k=2.00 DowCla:ALTO+DowMax:PROP+Tommy:MEDIO+YenZoe:MEDIO|0.0|0.5       rialzo: viol B 0% C 0% incasso B 34.9% C 27.9% funded 100% passa gg 52 | calo viol 0%/33% incasso 10.4/3.2
+   k=2.00 DowCla:ALTO+DowMax:PROP+Tommy:MEDIO+YenZoe:PROP|0.0|0.5        rialzo: viol B 0% C 0% incasso B 34.2% C 28.8% funded 100% passa gg 58 | calo viol 0%/0% incasso 3.4/0.0
+   k=2.00 DowCla:ALTO+DowMax:PROP+Tommy:MEDIO+YenZoe:ALTO|0.0|0.5        rialzo: viol B 0% C 0% incasso B 33.5% C 23.3% funded 100% passa gg 63 | calo viol 33%/33% incasso 17.0/0.0
+   k=2.00 DowCla:ALTO+Tommy:MEDIO+YenZoe:MEDIO|0.0|0.5                   rialzo: viol B 0% C 0% incasso B 33.4% C 27.4% funded 100% passa gg 52 | calo viol 0%/33% incasso 10.5/3.1
+   k=2.00 DowCla:ALTO+Tommy:MEDIO+YenZoe:PROP|0.0|0.5                    rialzo: viol B 0% C 0% incasso B 32.8% C 28.6% funded 100% passa gg 77 | calo viol 0%/0% incasso 3.2/0.0
+   k=2.00 DowCla:ALTO+DowMax:ALTO+Tommy:MEDIO+YenZoe:ALTO|0.0|0.5        rialzo: viol B 8% C 8% incasso B 32.7% C 18.9% funded 92% passa gg 52 | calo viol 33%/33% incasso 20.4/7.3
+   con EA nostro da zero: 9228; migliori 3:
+   k=2.00 DowCla:ALTO+DowMax:PROP+Tommy:MEDIO+YenZoe:MEDIO|0.0|0.5       incasso B 34.9% C 27.9% calo 10.4/3.2 viol rialzo 0/0 calo 0/33
+   k=2.00 DowCla:ALTO+DowMax:PROP+Tommy:MEDIO+YenZoe:PROP|0.0|0.5        incasso B 34.2% C 28.8% calo 3.4/0.0 viol rialzo 0/0 calo 0/0
+   k=2.00 DowCla:ALTO+DowMax:PROP+Tommy:MEDIO+YenZoe:ALTO|0.0|0.5        incasso B 33.5% C 23.3% calo 17.0/0.0 viol rialzo 0/0 calo 33/33
+ 1 Step S0: 12429 ammesse; migliori 6:
+   k=2.00 DowCla:ALTO+DowMax:ALTO+Tommy:MEDIO|0.9|0.0                    rialzo: viol B 8% C 8% incasso B 47.0% C 41.5% funded 92% passa gg 54 | calo viol 33%/33% incasso 0.0/0.0
+   k=2.00 DowCla:ALTO+DowMax:PROP+Tommy:MEDIO|0.9|0.0                    rialzo: viol B 0% C 0% incasso B 44.8% C 39.5% funded 100% passa gg 52 | calo viol 17%/33% incasso 0.0/0.0
+   k=2.00 DowCla:ALTO+DowMax:ALTO+Tommy:MEDIO+YenZoe:PROP|0.5|0.5        rialzo: viol B 8% C 8% incasso B 44.6% C 38.7% funded 92% passa gg 49 | calo viol 0%/33% incasso 8.4/0.7
+   k=2.00 DowCla:MEDIO+DowMax:PROP+Tommy:MEDIO+YenZoe:PROP|0.9|0.0       rialzo: viol B 0% C 0% incasso B 44.1% C 36.7% funded 100% passa gg 52 | calo viol 0%/33% incasso 4.5/0.0
+   k=2.00 DowCla:ALTO+Tommy:MEDIO+YenZoe:PROP|0.5|0.5                    rialzo: viol B 0% C 0% incasso B 44.1% C 36.6% funded 100% passa gg 52 | calo viol 0%/17% incasso 6.6/0.2
+   k=2.00 DowCla:MEDIO+DowMax:ALTO+Tommy:MEDIO+YenZoe:PROP|0.5|0.5       rialzo: viol B 8% C 8% incasso B 43.8% C 38.3% funded 92% passa gg 50 | calo viol 17%/17% incasso 7.6/0.5
+   con EA nostro da zero: 12429; migliori 3:
+   k=2.00 DowCla:ALTO+DowMax:ALTO+Tommy:MEDIO|0.9|0.0                    incasso B 47.0% C 41.5% calo 0.0/0.0 viol rialzo 8/8 calo 33/33
+   k=2.00 DowCla:ALTO+DowMax:PROP+Tommy:MEDIO|0.9|0.0                    incasso B 44.8% C 39.5% calo 0.0/0.0 viol rialzo 0/0 calo 17/33
+   k=2.00 DowCla:ALTO+DowMax:ALTO+Tommy:MEDIO+YenZoe:PROP|0.5|0.5        incasso B 44.6% C 38.7% calo 8.4/0.7 viol rialzo 8/8 calo 0/33
+ iFunds DD 6% (split 80%): 4058 ammesse; migliori 3:
+   k=1.00 DowCla:MEDIO+DowMax:PROP+Tommy:ALTO+YenZoe:MEDIO|0.0|0.9       rialzo incasso B 29.8% C 26.4% | calo 13.4/8.1 viol rialzo 0/0 calo 0/0
+   k=1.00 DowCla:MEDIO+Tommy:ALTO+YenZoe:MEDIO|0.0|0.9                   rialzo incasso B 29.3% C 25.9% | calo 13.7/8.3 viol rialzo 0/0 calo 0/0
+   k=1.00 DowCla:ALTO+Tommy:ALTO+YenZoe:MEDIO|0.0|0.5                    rialzo incasso B 29.2% C 26.1% | calo 13.6/8.7 viol rialzo 0/0 calo 0/0
+ iFunds DD 8% (split 60%): 7417 ammesse; migliori 3:
+   k=1.50 DowCla:PROP+Tommy:ALTO+YenZoe:MEDIO|0.0|0.9                    rialzo incasso B 30.7% C 26.1% | calo 15.5/9.7 viol rialzo 0/0 calo 0/0
+   k=1.50 DowCla:PROP+Tommy:ALTO+YenZoe:PROP|0.0|0.5                     rialzo incasso B 28.5% C 25.2% | calo 13.9/9.3 viol rialzo 0/0 calo 0/0
+   k=2.00 DowCla:PROP+DowMax:PROP+Tommy:MEDIO+YenZoe:PROP|0.0|0.5        rialzo incasso B 27.0% C 24.0% | calo 11.2/6.9 viol rialzo 0/0 calo 0/0
+ iFunds DD 10% (split 50%): 11086 ammesse; migliori 3:
+   k=2.00 DowCla:PROP+Tommy:ALTO+YenZoe:MEDIO|0.0|0.9                    rialzo incasso B 34.1% C 29.0% | calo 17.2/10.7 viol rialzo 0/0 calo 0/0
+   k=1.50 DowCla:ALTO+DowMax:PROP+Tommy:ALTO+YenZoe:PROP|0.5|0.0         rialzo incasso B 29.5% C 27.1% | calo 9.8/5.8 viol rialzo 0/0 calo 0/0
+   k=1.50 DowCla:MEDIO+Tommy:ALTO+YenZoe:PROP|0.5|0.5                    rialzo incasso B 29.4% C 26.5% | calo 10.0/5.6 viol rialzo 0/0 calo 0/0
+
+=== dettaglio tempi 1 Step TC sulle prime ammesse robuste e sullo scheletro (rialzo B)
+   k=2.00 DowCla:ALTO+DowMax:PROP+Tommy:MEDIO+YenZoe:MEDIO|0.0|0.5       passa gg 52.0 primo prelievo gg 150.0 quasi-bloccate B 0% C 0%
+   k=2.00 DowCla:ALTO+DowMax:PROP+Tommy:MEDIO+YenZoe:PROP|0.0|0.5        passa gg 58.0 primo prelievo gg 150.0 quasi-bloccate B 0% C 0%
+   k=2.00 DowCla:ALTO+DowMax:PROP+Tommy:MEDIO+YenZoe:ALTO|0.0|0.5        passa gg 63.0 primo prelievo gg 182.0 quasi-bloccate B 0% C 0%
+   k=2.00 DowCla:ALTO+Tommy:MEDIO+YenZoe:MEDIO|0.0|0.5                   passa gg 52.0 primo prelievo gg 150.0 quasi-bloccate B 0% C 0%
+   k=2.00 DowCla:ALTO+Tommy:MEDIO+YenZoe:PROP|0.0|0.5                    passa gg 77.0 primo prelievo gg 150.0 quasi-bloccate B 0% C 0%
+   k=2.00 DowCla:ALTO+DowMax:ALTO+Tommy:MEDIO+YenZoe:ALTO|0.0|0.5        passa gg 52.0 primo prelievo gg 182.0 quasi-bloccate B 0% C 0%
+   scheletro k=1: passa gg 98.0 primo prelievo gg 179.0
+
+=== effetto della consistency sul rischio di restare bloccati (quota di partenze con obiettivo raggiunto ma non passato entro 365 giorni, rialzo B, mediana e 90 percentile fra le ammesse)
+   k=0.50 ammesse  20503 mediana 0.000 p90 0.000
+   k=0.75 ammesse  17634 mediana 0.000 p90 0.000
+   k=1.00 ammesse  14232 mediana 0.000 p90 0.000
+   k=1.50 ammesse   7784 mediana 0.000 p90 0.000
+   k=2.00 ammesse   2745 mediana 0.000 p90 0.000
+   k=3.00 ammesse    298 mediana 0.000 p90 0.000
