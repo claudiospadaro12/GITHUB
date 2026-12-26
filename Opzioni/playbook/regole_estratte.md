@@ -1,0 +1,19 @@
+# Regole estratte dalle live (playbook)
+
+Si aggiorna dopo ogni live analizzata: qui restano solo le **regole ricorrenti** (viste in piu live o ripetute dal trader) e quelle che hanno dato risultati. Le regole viste una volta sola vanno nella sezione "Da verificare".
+
+## Regole consolidate
+_(vuoto: nessuna live ancora analizzata)_
+
+## Da verificare (viste una sola volta)
+_(vuoto)_
+
+## Formato di una regola
+- **Nome:** ...
+- **Sottostante / contesto:** ...
+- **Struttura:** (tipo, strike, DTE, delta)
+- **Ingresso:** ...
+- **Gestione / aggiustamenti:** ...
+- **Uscita (target / stop):** ...
+- **Rischio per operazione:** ...
+- **Fonti:** live, minuto, fotogramma

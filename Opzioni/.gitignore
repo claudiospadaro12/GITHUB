@@ -1,0 +1,8 @@
+# Video, fotogrammi e audio sono pesanti: restano solo sul PC, non su GitHub
+video_input/*
+!video_input/.gitkeep
+output_analisi/*/frames/
+output_analisi/*/trascrizione/*.wav
+*.mp4
+*.mkv
+*.mov
