@@ -1,0 +1,19 @@
+COMANDO 3 PER CLAUDE DESKTOP - ULTIMI PUNTI iFUNDS (breve, 6 pagine al massimo)
+
+CONTESTO
+Le due letture precedenti sono salvate. Mancano solo i punti qui sotto. Il browser si e fermato l'ultima volta: lavora UNA pagina alla volta, salva il testo su file subito dopo ogni pagina, e se una pagina non risponde entro un minuto passa alla successiva (scrivi NON LETTO + motivo). Non rileggere nulla gia letto.
+
+REGOLE
+SOLA LETTURA: nessun login, nessun clic su Access / Buy / Start now / Register / Checkout, nessun form, nessuna chat, nessun dato personale. Ogni dato con URL + citazione breve; NON TROVATO se manca; CONTRADDIZIONE se due fonti divergono.
+
+PAGINE (in quest'ordine; stop quando le hai fatte tutte o dopo 3 pagine consecutive che non rispondono)
+1. help.ifunds.io, categoria "Pagamenti"/Payments/Withdrawals: apri e leggi per intero TUTTI gli articoli sui prelievi e sul profit split. Mi servono le risposte esatte a: (a) dopo un prelievo il saldo scende e il livello di disqualifica resta fisso sul saldo INIZIALE oppure si ricalcola? (b) si puo prelevare con posizioni aperte? (c) il minimo di $50 e di profitto totale o di split? (d) c'e un massimo per prelievo, per giorno o per mese? (e) lo split del conto e quello del drawdown scelto (50/60/70/80%)?
+2. help.ifunds.io, categoria "Getting started"/Inizio e "Trading rules"/Regole di trading (qualsiasi nome): leggi TUTTI gli articoli e rispondi: VPS ammesso? trading nel weekend e overnight ammesso? limiti di lotto o di numero di posizioni? limite al numero di ordini/richieste al giorno? stop loss obbligatorio? swap e commissioni? orari e chiusure dei mercati? quali sono le "forbidden practices" in lista completa?
+3. https://ifunds.io/instant-funding (Pricing): SOLO se riesci a leggere i valori senza premere pulsanti di acquisto: per ogni piano e per il livello DD 6%, 7%, 8%, 10% scrivi split e prezzo (se il prezzo cambia con il DD) e la "Maximum Overall Loss" in dollari. Salva in PIANI_x_DD.csv (piano, taglia, DD, split, prezzo, perdita massima in $). Se i valori non cambiano senza interazione, scrivi "non leggibile senza interazione".
+4. https://ifunds.io/trading e https://ifunds.io/platform (o Platform/MT5 nel menu): server, broker/liquidity provider dichiarato, fuso del server, tipo di conto, valuta.
+5. https://ifunds.io/symbols: solo le categorie Metals, Spot Indices, Futures Indices, Energies, Cryptocurrencies, FX Minors, con nome ESATTO del simbolo (suffisso "m"?), lotto minimo e massimo, contract size, margine, orari se presenti.
+6. https://ifunds.io/terms-and-conditions: data di ultima modifica / versione; testo integrale della clausola 5.3 con la frase che precede e che segue; testo integrale della clausola 6 (Rewards) e della 15.1.16 (Scaling Plan).
+
+OUTPUT
+- Cartella Desktop\IFUNDS_PIANI_3_<AAAA-MM-GG> con LETTURA3.md (ogni dato con URL e citazione, NON TROVATO / NON LETTO), PIANI_x_DD.csv, SIMBOLI_COMPLETI.csv, PAYOUT_REGOLE.md, REGOLE_TRADING.md; comprimi in Desktop\IFUNDS_PIANI_3_<AAAA-MM-GG>.zip e scrivimi il percorso completo. Non incollare i file in chat.
+- In chat alla fine SOLO: pagine e articoli letti, cosa resta NON LETTO, contraddizioni nuove (una riga ciascuna).
