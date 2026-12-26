@@ -37,7 +37,7 @@ Sigle: Lory = LoryDaq, Nas = NasLory, Tommy = ScalpTommy, Yen = YenZoe, Jack/Art
 - **Le combinazioni senza oro UBS e basate su Nasdaq, Dow, USDJPY e Tesla sono le piu stabili:** da 85 giorni (senza slippage) a 95 (media) e 110 (stress); la differenza tra scenari e di 10-25 giorni e il giorno peggiore non cambia.
 - Il giorno peggiore flottante sale con lo slippage solo nelle gambe d'oro (da 1,48% a 2,22%); resta sotto il 3% in tutte le ammesse, e il Guardian a 2,8% continua a non scattare nelle ammesse.
 - Le combinazioni con ScalpTommy ALTO e Tesla restano rapide (66 -> 68 -> 79 giorni) ma hanno un DD chiuso massimo del 5-7% (limite totale 10%).
-- Mediane per numero di EA (fascia <= 2,0%, slippage medio): da 179 giorni a 3-4 EA a 150-190 con piu EA; con lo slippage il guadagno di aggiungere EA e molto piu piccolo che senza slippage (la tabella e nel file dati).
+- Mediane per numero di EA (tutte le ammesse con giorno peggiore <= 2,0%, slippage medio): 3 EA 186 giorni, 4 EA 179, 5 EA 179, 6 EA 191, 7 EA 194, 8 EA 180. Con lo slippage aggiungere EA non accorcia piu la mediana (senza slippage scendeva da 164 a 86 giorni): conta quali gambe, non quante.
 
 ## Limiti
 - Slippage oro misurato su 8 fill in 5 episodi; Tesla e USDJPY assunti. Slippage costante in prezzo: nel 2025-26 l'oro costa molto di piu del 2013-22, ma questa finestra e solo 2024-26.
