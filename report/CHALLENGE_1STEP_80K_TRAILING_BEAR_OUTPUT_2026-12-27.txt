@@ -1,0 +1,53 @@
+finestra bear partenze 39 varianti 227656
+ammesse (0 fallite in A,B,C): S(statico, G+GAP+NOG) 13300 | TC (G,GAP,NOG) 11746 | rapporto 0.88
+ S   media completate A/B/C 0.852/0.324/0.110 | media fallite 0.38/11.14/25.14 | varianti con 0 fallite in A,B,C 32348
+ T   media completate A/B/C 0.824/0.279/0.087 | media fallite 1.60/18.12/29.62 | varianti con 0 fallite in A,B,C 25704
+ C   media completate A/B/C 0.848/0.301/0.092 | media fallite 0.38/11.18/25.17 | varianti con 0 fallite in A,B,C 32348
+ TC  media completate A/B/C 0.820/0.256/0.072 | media fallite 1.65/18.60/29.94 | varianti con 0 fallite in A,B,C 25665
+quasi-bloccate (obiettivo raggiunto ma non passato) medie TC A/B/C: 0.12 0.41 0.30 su 39 partenze
+Su varianti con 0 fallite statiche in C (32348): completate S 0.283 -> T 0.269, C 0.232, TC 0.220; fallite TC media 3.44
+  effetto trailing da solo 0.015 ; consistency da sola 0.051 (punti di quota completata, media)
+
+=== combinazioni di riferimento: passate/non finite/fallite su 39 (S statico -> TC), mediana giorni
+ R1 Lory P+DowCla P+DowMax M+Tommy A 1,3/0,9          A S 36/ 0/ 3 med 150.5 | TC 24/ 0/15 med 127.5 p90 170.2 stuck 0 | T 24/ 0/15 C 36/ 0/ 3
+ R1 Lory P+DowCla P+DowMax M+Tommy A 1,3/0,9          B S 31/ 5/ 3 med 250.0 | TC 15/ 2/22 med 145.0 p90 210.8 stuck 0 | T 15/ 2/22 C 31/ 5/ 3
+ R1 Lory P+DowCla P+DowMax M+Tommy A 1,3/0,9          C S  1/22/16 med 114.0 | TC  1/10/28 med 114.0 p90 114.0 stuck 0 | T  1/10/28 C  1/22/16
+ R2 Lory P+DowCla P+Tommy A+Jack P 1,3/0,9            A S 39/ 0/ 0 med 144.0 | TC 39/ 0/ 0 med 144.0 p90 207.2 stuck 0 | T 39/ 0/ 0 C 39/ 0/ 0
+ R2 Lory P+DowCla P+Tommy A+Jack P 1,3/0,9            B S 35/ 4/ 0 med 184.0 | TC 35/ 4/ 0 med 184.0 p90 295.2 stuck 0 | T 35/ 4/ 0 C 35/ 4/ 0
+ R2 Lory P+DowCla P+Tommy A+Jack P 1,3/0,9            C S  3/31/ 5 med 261.0 | TC  1/ 4/34 med 114.0 p90 114.0 stuck 0 | T  1/ 4/34 C  3/31/ 5
+ R3 Lory P+DowCla P+Tommy M+Jack M+Artu P 0,9/0       A S 33/ 6/ 0 med 163.0 | TC 33/ 6/ 0 med 163.0 p90 204.0 stuck 0 | T 33/ 6/ 0 C 33/ 6/ 0
+ R3 Lory P+DowCla P+Tommy M+Jack M+Artu P 0,9/0       B S 27/12/ 0 med 197.0 | TC 27/12/ 0 med 197.0 p90 244.4 stuck 0 | T 27/12/ 0 C 27/12/ 0
+ R3 Lory P+DowCla P+Tommy M+Jack M+Artu P 0,9/0       C S  1/38/ 0 med 179.0 | TC  1/38/ 0 med 179.0 p90 179.0 stuck 0 | T  1/38/ 0 C  1/38/ 0
+ R4 Lory P+DowCla P+Tommy M+Jack M 0,9/0,9            A S 39/ 0/ 0 med 171.0 | TC 39/ 0/ 0 med 171.0 p90 205.6 stuck 0 | T 39/ 0/ 0 C 39/ 0/ 0
+ R4 Lory P+DowCla P+Tommy M+Jack M 0,9/0,9            B S 31/ 8/ 0 med 222.0 | TC 31/ 8/ 0 med 222.0 p90 305.0 stuck 0 | T 31/ 8/ 0 C 31/ 8/ 0
+ R4 Lory P+DowCla P+Tommy M+Jack M 0,9/0,9            C S  1/38/ 0 med 261.0 | TC  1/38/ 0 med 261.0 p90 261.0 stuck 0 | T  1/38/ 0 C  1/38/ 0
+ Migliore 27/12 Lory P+Tommy A+Yen P+Jack M 0/0,9     A S 39/ 0/ 0 med  93.0 | TC 39/ 0/ 0 med  93.0 p90 137.0 stuck 0 | T 39/ 0/ 0 C 39/ 0/ 0
+ Migliore 27/12 Lory P+Tommy A+Yen P+Jack M 0/0,9     B S 39/ 0/ 0 med 114.0 | TC 39/ 0/ 0 med 114.0 p90 158.40000000000003 stuck 0 | T 39/ 0/ 0 C 39/ 0/ 0
+ Migliore 27/12 Lory P+Tommy A+Yen P+Jack M 0/0,9     C S 38/ 1/ 0 med 159.0 | TC 38/ 1/ 0 med 159.0 p90 212.3 stuck 0 | T 38/ 1/ 0 C 38/ 1/ 0
+
+=== ammesse in TC con giorno peggiore <= 2.5%, DD chiuso <= 99%: 6983 (in S con lo stesso cap: 7473)
+  Lory:PROP+Tommy:ALTO+YenZoe:PROP+Jack:MEDIO|0.0|0.9                            EA 5 completate C 97% B 100% giorni C 159.0 (p90 212.3) B 114.0 | quasi-bloccate C 0 | giorno peggiore 2.42% DD 9.1%
+  Lory:PROP+Tommy:ALTO+YenZoe:MEDIO+Jack:PROP|0.0|0.9                            EA 5 completate C 97% B 100% giorni C 169.5 (p90 243.1) B 122.0 | quasi-bloccate C 0 | giorno peggiore 2.47% DD 9.1%
+  Lory:PROP+Nas:PROP+Tommy:ALTO+Jack:MEDIO|0.0|0.9                               EA 5 completate C 95% B 100% giorni C 136.0 (p90 200.8) B 116.0 | quasi-bloccate C 0 | giorno peggiore 2.35% DD 8.4%
+  Lory:PROP+Nas:PROP+Tommy:ALTO+Jack:MEDIO|0.0|0.5                               EA 5 completate C 92% B 100% giorni C 135.5 (p90 201.5) B 116.0 | quasi-bloccate C 0 | giorno peggiore 2.26% DD 8.7%
+  Lory:PROP+Tommy:ALTO+Jack:MEDIO|0.0|0.9                                        EA 4 completate C 92% B 100% giorni C 148.0 (p90 205.5) B 131.0 | quasi-bloccate C 0 | giorno peggiore 2.26% DD 8.6%
+  Lory:PROP+Tommy:ALTO+Jack:MEDIO+Artu:PROP|0.0|0.9                              EA 5 completate C 92% B 100% giorni C 151.0 (p90 205.0) B 123.0 | quasi-bloccate C 0 | giorno peggiore 2.26% DD 8.6%
+  Lory:PROP+Tommy:ALTO+YenZoe:MEDIO+Artu:PROP|0.0|0.9                            EA 5 completate C 92% B 100% giorni C 171.0 (p90 263.0) B 124.0 | quasi-bloccate C 0 | giorno peggiore 2.40% DD 8.7%
+  Nas:MEDIO+Tommy:ALTO+YenZoe:MEDIO+Jack:PROP|0.0|0.5                            EA 5 completate C 90% B 100% giorni C 129.0 (p90 230.6) B 88.0 | quasi-bloccate C 0 | giorno peggiore 2.47% DD 8.2%
+  riferimento statico (stesso cap): migliori 97% (159.0 gg), 97% (164.5 gg), 97% (169.5 gg)
+
+=== ammesse in TC con giorno peggiore <= 2.0%, DD chiuso <= 5.0%: 881 (in S con lo stesso cap: 881)
+  Nas:MEDIO+Tommy:PROP+Jack:MEDIO+Artu:MEDIO|0.0|0.9                             EA 5 completate C 69% B 92% giorni C 194.0 (p90 268.8) B 144.5 | quasi-bloccate C 0 | giorno peggiore 1.93% DD 4.8%
+  Nas:PROP+Tommy:MEDIO+Jack:MEDIO+Artu:MEDIO|0.0|0.9                             EA 5 completate C 67% B 85% giorni C 164.5 (p90 229.0) B 149.0 | quasi-bloccate C 0 | giorno peggiore 1.78% DD 4.7%
+  Nas:MEDIO+Tommy:PROP+Jack:MEDIO+Artu:MEDIO|0.0|0.5                             EA 5 completate C 67% B 85% giorni C 175.5 (p90 262.5) B 145.0 | quasi-bloccate C 0 | giorno peggiore 1.93% DD 5.0%
+  Tommy:PROP+YenZoe:PROP+Jack:MEDIO+Artu:PROP|0.0|0.5                            EA 5 completate C 67% B 74% giorni C 191.5 (p90 263.0) B 170.0 | quasi-bloccate C 0 | giorno peggiore 1.84% DD 4.8%
+  Nas:PROP+Tommy:MEDIO+Jack:MEDIO+Artu:PROP|0.0|0.5                              EA 5 completate C 64% B 82% giorni C 178.0 (p90 235.6) B 153.5 | quasi-bloccate C 0 | giorno peggiore 1.61% DD 4.6%
+  Nas:PROP+Tommy:MEDIO+Jack:MEDIO+Artu:PROP|0.0|0.9                              EA 5 completate C 64% B 85% giorni C 194.0 (p90 253.20000000000005) B 163.0 | quasi-bloccate C 0 | giorno peggiore 1.78% DD 4.1%
+  Nas:PROP+Tommy:MEDIO+Jack:MEDIO|0.0|0.5                                        EA 4 completate C 64% B 82% giorni C 199.0 (p90 265.6) B 162.0 | quasi-bloccate C 0 | giorno peggiore 1.61% DD 4.4%
+  Nas:PROP+Tommy:MEDIO+Jack:MEDIO|0.0|0.9                                        EA 4 completate C 64% B 85% giorni C 199.0 (p90 272.6) B 165.0 | quasi-bloccate C 0 | giorno peggiore 1.78% DD 4.4%
+  riferimento statico (stesso cap): migliori 74% (130.0 gg), 74% (131.0 gg), 72% (140.5 gg)
+
+=== effetto dei set Nasdaq nelle ammesse TC con giorno peggiore <= 2,5%
+  con LoryDaq    ammesse  1853 | completate C mediana 0% massimo 97%
+  con NasLory    ammesse  2768 | completate C mediana 0% massimo 95%
+  senza Nasdaq   ammesse  2799 | completate C mediana 0% massimo 87%
