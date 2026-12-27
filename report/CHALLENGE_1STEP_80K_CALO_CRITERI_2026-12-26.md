@@ -40,3 +40,21 @@ Gambe: LoryDaq = R106 (LD20 per il 2021 e LD22 per il 2022, set MEDIO_F; PROP = 
 Combinazioni: tutte quelle con <= 4 gambe fra 10 (LoryDaq, NasLory, DowCla, DowMax, ScalpTommy, Emily, YenZoe, Stefy, Jack, Artu) PROP/MEDIO/ALTO x 11 combinazioni Zoe/Artu, piu le 4 'piu robuste' del rialzo e le loro sostituzioni (LoryDaq -> NasLory / YenZoe; LoryDaq + NasLory insieme). Ordinamento come prima: 0 fallite in A, B, C; poi quota di completate in C; poi giorni mediani.
 Previsioni: P13 le 4 'piu robuste' con LoryDaq completano in C almeno quanto i loro equivalenti senza Nasdaq: 50%. P14 sostituire LoryDaq con NasLory migliora la quota completata in C: 60%. P15 la migliore del calo contiene almeno una gamba Nasdaq: 55%. P16 ingressi dentro la barra M1 (G0) >= 90% per LoryDaq e NasLory: 60%. P17 almeno una delle 4 'piu robuste' resta a 0 fallite in A, B e C nel calo: 45%.
 Limiti: Nasdaq con spread fisso 1,80 e set in punti non scalato al prezzo (2021-22 prezzi 10.000-16.000: i lotti reali risultano piu alti del 2024-26, DD piu alti); LoryDaq da R106 (2021-22 dentro l'IS di Wim); le gambe Nasdaq del 2022 sono nel regime in cui R106 le ha trovate positive (PF 1,40-1,43): il calo e la prova sulla DIREZIONE dell'indice, non sull'edge. Nessun consiglio su taglie.
+
+## ADDENDUM 3 (27/12/2026, scritto PRIMA di eseguire): perdita massima TRAILING e Consistency 50% del 1 Step vero
+
+**Perche:** nei test del 26-27/12 la perdita massima era assunta STATICA (B0 meno 10%) e la Consistency non c'era. Regole ufficiali lette il 26/12: perdita massima = limite trailing a fine giornata (il piu alto saldo di fine giorno meno 10% di B0, solo in salita), giornaliero 3%, Consistency 50% (il giorno migliore <= 50% del profitto totale per PASSARE; se non vale si continua a operare).
+
+**Simulatore:** `c1t_sim.c` (nuovo, stessa logica di `c1s_sim1.c`: scenari G esatto / GAP / NOG, Guardian giornaliero 2,8%, Guardian totale = 0,5% sopra il limite) con due interruttori: trail (limite = max(B0, saldo piu alto di fine giorno) - 10% B0, non limitato a B0; ipotesi dichiarata: il tetto del limite non e verificato) e cons (passa solo se E >= +10% e giorno migliore <= 50% del profitto totale; altrimenti si continua fino a fine dati). Quattro modalita in G: S (statica senza consistency = controllo che deve riprodurre i risultati del 27/12), T, C, TC; in TC anche GAP e NOG. Stessi dati: serie `bear2_<A,B,C>` (39 partenze settimanali 04/10/2021-27/06/2022, orizzonte fino al 30/12/2022, 227.656 varianti) e, per il rialzo, `legs_<A,B,C>` (57 partenze, 26/09/2024-31/10/2026, 464.090 varianti). Nessuna soglia cambiata.
+
+**Ammessa (come prima):** 0 fallite in A, B, C e in G, GAP, NOG con la modalita TC; nel rialzo anche tutte le partenze passate. Classifica: quota completate in C poi giorni mediani. Metrica nuova: "quasi-bloccate" = obiettivo +10% raggiunto ma non passato per la consistency.
+
+**Previsioni (probabilita che si verifichino):**
+- P18: le ammesse del calo in TC sono meno del 70% di quelle in S (13.300): 60%.
+- P19: la mediana dei giorni per passare della migliore combinazione (Lory PROP + Tommy ALTO + YenZoe PROP + Jack MEDIO, Artu 0,9) sale di almeno il 10%: 70%.
+- P20: almeno una delle 4 combinazioni "robuste" del rialzo (R1-R4) ha piu fallite in B in TC che in S: 55%.
+- P21: la migliore combinazione resta con 0 fallite e >= 90% completate in C in TC: 40%.
+- P22: l'effetto della consistency sulla quota completata e piu grande di quello del trailing: 65%.
+- P23: nel rialzo, la "prima per regola" e la "piu prudente" del 26/12 restano con 0 fallite e tutte le partenze passate in B e C in TC: 45%.
+
+**Limiti dichiarati:** 39 e 57 partenze sovrapposte, una sola finestra in calo (15 mesi), tetto del limite trailing e Best Day non verificati sul conto reale, flottante dell'oro 2021-22 poco affidabile, set Nasdaq in punti non scalati al prezzo.
