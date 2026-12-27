@@ -1,0 +1,49 @@
+finestra rally partenze 57 varianti 464090
+ammesse: 1 Step TC 161171 | 2 Step 177078 | rapporto 2S/1S 1.10 | in entrambe 107639 | solo 1S 53532 | solo 2S 69439
+ 2S modo G: media completate A/B/C 0.996/0.986/0.694 | fase1 passata 0.999/0.996/0.839 | fallite 0.06/0.31/6.05
+ 1S TC     : media completate A/B/C 0.997/0.987/0.784 | fallite 0.18/0.71/9.24
+
+=== combinazioni di riferimento (su 57 partenze): passate/non finite/fallite, mediana giorni (p90). 1S = TC; 2S = modo G, fase 1 passata in X
+ R1 Lory P+DowCla P+DowMax M+Tommy A 1,3/0,9        A 1S 57/ 0/ 0 med  67.0 | 2S 57/ 0/ 0 med 102.0 p90 132.6 (fase1 passata 57, med 67.0)
+ R1 Lory P+DowCla P+DowMax M+Tommy A 1,3/0,9        B 1S 57/ 0/ 0 med  72.0 | 2S 57/ 0/ 0 med 113.0 p90 137.4 (fase1 passata 57, med 72.0)
+ R1 Lory P+DowCla P+DowMax M+Tommy A 1,3/0,9        C 1S 57/ 0/ 0 med  82.0 | 2S 57/ 0/ 0 med 128.0 p90 162.8 (fase1 passata 57, med 82.0)
+ R2 Lory P+DowCla P+Tommy A+Jack P 1,3/0,9          A 1S 57/ 0/ 0 med  67.0 | 2S 57/ 0/ 0 med 102.0 p90 126.0 (fase1 passata 57, med 67.0)
+ R2 Lory P+DowCla P+Tommy A+Jack P 1,3/0,9          B 1S 57/ 0/ 0 med  72.0 | 2S 57/ 0/ 0 med 109.0 p90 136.2 (fase1 passata 57, med 72.0)
+ R2 Lory P+DowCla P+Tommy A+Jack P 1,3/0,9          C 1S 57/ 0/ 0 med  85.0 | 2S 57/ 0/ 0 med 131.0 p90 155.8 (fase1 passata 57, med 85.0)
+ R3 Lory P+DowCla P+Tommy M+Jack M+Artu P 0,9/0     A 1S 57/ 0/ 0 med  79.0 | 2S 57/ 0/ 0 med 127.0 p90 174.79999999999998 (fase1 passata 57, med 79.0)
+ R3 Lory P+DowCla P+Tommy M+Jack M+Artu P 0,9/0     B 1S 57/ 0/ 0 med  81.0 | 2S 57/ 0/ 0 med 134.0 p90 184.8 (fase1 passata 57, med 81.0)
+ R3 Lory P+DowCla P+Tommy M+Jack M+Artu P 0,9/0     C 1S 57/ 0/ 0 med  88.0 | 2S 57/ 0/ 0 med 157.0 p90 217.0 (fase1 passata 57, med 88.0)
+ R4 Lory P+DowCla P+Tommy M+Jack M 0,9/0,9          A 1S 57/ 0/ 0 med  79.0 | 2S 57/ 0/ 0 med 128.0 p90 148.4 (fase1 passata 57, med 79.0)
+ R4 Lory P+DowCla P+Tommy M+Jack M 0,9/0,9          B 1S 57/ 0/ 0 med  86.0 | 2S 57/ 0/ 0 med 138.0 p90 166.79999999999998 (fase1 passata 57, med 86.0)
+ R4 Lory P+DowCla P+Tommy M+Jack M 0,9/0,9          C 1S 57/ 0/ 0 med  93.0 | 2S 57/ 0/ 0 med 162.0 p90 203.0 (fase1 passata 57, med 93.0)
+ Migliore 1S Lory P+Tommy A+Yen P+Jack M 0/0,9      A 1S 57/ 0/ 0 med  86.0 | 2S 57/ 0/ 0 med 138.0 p90 187.8 (fase1 passata 57, med 86.0)
+ Migliore 1S Lory P+Tommy A+Yen P+Jack M 0/0,9      B 1S 57/ 0/ 0 med  87.0 | 2S 57/ 0/ 0 med 158.0 p90 198.4 (fase1 passata 57, med 87.0)
+ Migliore 1S Lory P+Tommy A+Yen P+Jack M 0/0,9      C 1S 57/ 0/ 0 med  95.0 | 2S 57/ 0/ 0 med 180.0 p90 219.0 (fase1 passata 57, med 95.0)
+
+=== cap giorno peggiore <= 2.5%, DD chiuso <= 99%: ammesse 2S 56033 | 1S 87564
+  2S Lory:MEDIO+Nas:PROP+DowCla:PROP+Tommy:ALTO|0.9|0.9                             EA 6 completate C 100% B 100% giorni C 110.0 (p90 174.79999999999998) B 99.0 | fase1 med 75.0 | gs med 0.0 | giorno peggiore 2.50% DD 5.5%
+  2S Lory:PROP+Tommy:ALTO+Jack:MEDIO+Artu:MEDIO|1.3|0.9                             EA 6 completate C 100% B 100% giorni C 113.0 (p90 153.2) B 103.0 | fase1 med 75.0 | gs med 0.0 | giorno peggiore 2.43% DD 7.5%
+  2S Lory:PROP+DowCla:MEDIO+DowMax:PROP+Tommy:MEDIO+Jack:MEDIO+Artu:MEDIO|1.3|0.9   EA 8 completate C 100% B 100% giorni C 113.0 (p90 155.0) B 99.0 | fase1 med 71.0 | gs med 0.0 | giorno peggiore 2.48% DD 6.2%
+  2S Lory:PROP+DowCla:MEDIO+DowMax:MEDIO+Tommy:MEDIO+Jack:MEDIO+Artu:MEDIO|1.3|0.9  EA 8 completate C 100% B 100% giorni C 113.0 (p90 155.0) B 99.0 | fase1 med 71.0 | gs med 0.0 | giorno peggiore 2.48% DD 6.2%
+  2S Lory:PROP+DowCla:MEDIO+Tommy:ALTO+Artu:MEDIO|1.3|0.9                           EA 6 completate C 100% B 100% giorni C 113.0 (p90 149.8) B 100.0 | fase1 med 71.0 | gs med 0.0 | giorno peggiore 2.39% DD 7.6%
+  2S Lory:MEDIO+Nas:PROP+DowCla:PROP+Tommy:ALTO|0.9|0.0                             EA 5 completate C 100% B 100% giorni C 113.0 (p90 182.4) B 103.0 | fase1 med 75.0 | gs med 0.0 | giorno peggiore 2.50% DD 5.1%
+  2S DowCla:MEDIO+Tommy:ALTO+Jack:PROP+Artu:MEDIO|1.3|0.9                           EA 6 completate C 100% B 100% giorni C 114.0 (p90 149.4) B 100.0 | fase1 med 75.0 | gs med 0.0 | giorno peggiore 2.42% DD 7.8%
+  2S Lory:MEDIO+DowCla:PROP+DowMax:MEDIO+Tommy:ALTO|1.3|0.9                         EA 6 completate C 100% B 100% giorni C 114.0 (p90 142.0) B 102.0 | fase1 med 72.0 | gs med 0.0 | giorno peggiore 2.45% DD 5.3%
+  1S Lory:PROP+DowCla:MEDIO+DowMax:MEDIO+Tommy:MEDIO+Jack:PROP+Artu:MEDIO|1.3|0.5   EA 8 completate C 100% giorni C 68.0 (p90 121.8) giorno peggiore 2.28% DD 6.5%
+  1S Lory:PROP+DowCla:MEDIO+DowMax:MEDIO+Tommy:MEDIO+Jack:PROP+Artu:MEDIO|1.3|0.9   EA 8 completate C 100% giorni C 68.0 (p90 118.6) giorno peggiore 2.28% DD 6.5%
+  1S Lory:PROP+DowCla:MEDIO+Tommy:MEDIO+YenZoe:PROP+Jack:MEDIO+Artu:MEDIO|1.3|0.0   EA 7 completate C 100% giorni C 68.0 (p90 122.0) giorno peggiore 2.48% DD 6.2%
+  combinazioni ammesse in ENTRAMBE: 55975 | rapporto mediano giorni 2S/1S (C) 1.62 (quartili 1.52-1.73)
+
+=== cap giorno peggiore <= 2.0%, DD chiuso <= 5.0%: ammesse 2S 7775 | 1S 13350
+  2S Lory:PROP+DowCla:PROP+DowMax:MEDIO+Tommy:ALTO|1.3|0.9                          EA 6 completate C 100% B 100% giorni C 128.0 (p90 162.8) B 113.0 | fase1 med 82.0 | gs med 0.0 | giorno peggiore 1.96% DD 4.9%
+  2S Lory:PROP+DowCla:PROP+Tommy:ALTO+Jack:PROP|1.3|0.0                             EA 5 completate C 100% B 100% giorni C 131.0 (p90 155.0) B 113.0 | fase1 med 86.0 | gs med 0.0 | giorno peggiore 1.91% DD 4.9%
+  2S Lory:PROP+DowCla:PROP+Tommy:ALTO+Jack:PROP|1.3|0.9                             EA 6 completate C 100% B 100% giorni C 131.0 (p90 155.8) B 109.0 | fase1 med 85.0 | gs med 0.0 | giorno peggiore 1.91% DD 4.9%
+  2S Lory:PROP+DowCla:PROP+Tommy:ALTO+Jack:PROP|1.3|0.5                             EA 6 completate C 100% B 100% giorni C 134.0 (p90 155.8) B 109.0 | fase1 med 86.0 | gs med 0.0 | giorno peggiore 1.91% DD 4.9%
+  2S Lory:PROP+DowCla:PROP+DowMax:PROP+Tommy:ALTO|1.3|0.9                           EA 6 completate C 100% B 100% giorni C 134.0 (p90 161.0) B 113.0 | fase1 med 86.0 | gs med 0.0 | giorno peggiore 1.77% DD 4.9%
+  2S Lory:PROP+DowCla:PROP+Tommy:ALTO+Artu:PROP|0.9|0.9                             EA 6 completate C 100% B 100% giorni C 134.0 (p90 164.2) B 121.0 | fase1 med 86.0 | gs med 0.0 | giorno peggiore 1.70% DD 4.9%
+  2S Lory:PROP+DowCla:PROP+DowMax:PROP+Tommy:ALTO|1.3|0.5                           EA 6 completate C 100% B 100% giorni C 135.0 (p90 164.4) B 116.0 | fase1 med 87.0 | gs med 0.0 | giorno peggiore 1.77% DD 4.9%
+  2S Lory:PROP+DowCla:PROP+DowMax:MEDIO+Tommy:ALTO|1.3|0.5                          EA 6 completate C 100% B 100% giorni C 135.0 (p90 162.8) B 116.0 | fase1 med 86.0 | gs med 0.0 | giorno peggiore 1.96% DD 4.9%
+  1S Lory:PROP+DowCla:PROP+DowMax:MEDIO+Tommy:ALTO|1.3|0.9                          EA 6 completate C 100% giorni C 82.0 (p90 116.4) giorno peggiore 1.96% DD 4.9%
+  1S Lory:PROP+DowCla:PROP+DowMax:PROP+Tommy:MEDIO+Jack:MEDIO+Artu:PROP|0.9|0.9     EA 8 completate C 100% giorni C 85.0 (p90 121.4) giorno peggiore 1.99% DD 3.8%
+  1S Lory:PROP+DowCla:PROP+DowMax:MEDIO+Tommy:MEDIO+Jack:PROP+Artu:PROP|1.3|0.9     EA 8 completate C 100% giorni C 85.0 (p90 122.2) giorno peggiore 1.94% DD 4.5%
+  combinazioni ammesse in ENTRAMBE: 7775 | rapporto mediano giorni 2S/1S (C) 1.61 (quartili 1.54-1.70)
