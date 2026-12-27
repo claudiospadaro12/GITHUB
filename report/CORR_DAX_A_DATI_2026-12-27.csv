@@ -1,0 +1,67 @@
+finestra;per;gamba;n;rho;ic90_lo;ic90_hi
+A 2020-26;giornaliera;GoldenCla;1566;0.007;-0.035;0.048
+A 2020-26;giornaliera;GoldenMax;1566;0.008;-0.034;0.049
+A 2020-26;giornaliera;GoldenTommy;1566;-0.065;-0.106;-0.023
+A 2020-26;giornaliera;GoldenLory;1566;-0.006;-0.047;0.036
+A 2020-26;giornaliera;GoldenNiky;1566;0.026;-0.016;0.068
+A 2020-26;giornaliera;GoldenEmily;1566;-0.001;-0.043;0.04
+A 2020-26;giornaliera;ArtùGolden;1566;-0.008;-0.049;0.034
+A 2020-26;giornaliera;ZoeGoldie;1566;0.01;-0.032;0.051
+A 2020-26;giornaliera;StefyGold;1566;-0.028;-0.069;0.014
+A 2020-26;giornaliera;GoldHarbor;1566;-0.006;-0.048;0.035
+A 2020-26;giornaliera;MaxGold;1566;0.033;-0.008;0.075
+A 2020-26;giornaliera;ClauOro;1566;0.026;-0.015;0.068
+A 2020-26;giornaliera;YenZoe;1566;0.004;-0.037;0.046
+A 2020-26;giornaliera;DowCla;1566;-0.046;-0.088;-0.005
+A 2020-26;giornaliera;SOMMA gambe;1566;-0.016;-0.057;0.026
+A 2020-26;settimanale;GoldenCla;314;-0.007;-0.1;0.086
+A 2020-26;settimanale;GoldenMax;314;-0.005;-0.098;0.088
+A 2020-26;settimanale;GoldenTommy;314;0.057;-0.036;0.149
+A 2020-26;settimanale;GoldenLory;314;0.056;-0.037;0.149
+A 2020-26;settimanale;GoldenNiky;314;0.052;-0.041;0.145
+A 2020-26;settimanale;GoldenEmily;314;0.05;-0.043;0.142
+A 2020-26;settimanale;ArtùGolden;314;-0.03;-0.123;0.063
+A 2020-26;settimanale;ZoeGoldie;314;0.07;-0.024;0.162
+A 2020-26;settimanale;StefyGold;314;0.092;-0.001;0.183
+A 2020-26;settimanale;GoldHarbor;314;-0.048;-0.141;0.045
+A 2020-26;settimanale;MaxGold;314;0.098;0.005;0.189
+A 2020-26;settimanale;ClauOro;314;0.012;-0.081;0.105
+A 2020-26;settimanale;YenZoe;314;-0.057;-0.149;0.036
+A 2020-26;settimanale;DowCla;314;0.03;-0.064;0.122
+A 2020-26;settimanale;SOMMA gambe;314;0.048;-0.045;0.14
+A 2020-26;mensile;GoldenCla;72;-0.124;-0.312;0.073
+A 2020-26;mensile;GoldenMax;72;0.072;-0.126;0.263
+A 2020-26;mensile;GoldenTommy;72;0.122;-0.075;0.31
+A 2020-26;mensile;GoldenLory;72;0.121;-0.076;0.31
+A 2020-26;mensile;GoldenNiky;72;-0.038;-0.232;0.158
+A 2020-26;mensile;GoldenEmily;72;0.104;-0.093;0.293
+A 2020-26;mensile;ArtùGolden;72;-0.039;-0.233;0.158
+A 2020-26;mensile;ZoeGoldie;72;0.058;-0.139;0.251
+A 2020-26;mensile;StefyGold;72;0.232;0.038;0.409
+A 2020-26;mensile;GoldHarbor;72;-0.055;-0.248;0.142
+A 2020-26;mensile;MaxGold;72;0.213;0.018;0.392
+A 2020-26;mensile;ClauOro;72;-0.142;-0.329;0.055
+A 2020-26;mensile;YenZoe;72;0.015;-0.181;0.21
+A 2020-26;mensile;DowCla;72;-0.074;-0.265;0.124
+A 2020-26;mensile;SOMMA gambe;72;0.071;-0.126;0.263
+B 2025;giornaliera;YenZoe;261;-0.063;-0.164;0.039
+B 2025;giornaliera;DowCla;261;-0.007;-0.109;0.095
+B 2025;giornaliera;NasLory;261;-0.138;-0.237;-0.036
+B 2025;giornaliera;StefyGold;261;-0.116;-0.216;-0.014
+B 2025;giornaliera;GoldenEmily;261;-0.088;-0.188;0.015
+B 2025;giornaliera;ScalpTommy;261;0.037;-0.065;0.138
+B 2025;giornaliera;SOMMA gambe;261;-0.129;-0.228;-0.028
+B 2025;settimanale;YenZoe;53;-0.281;-0.479;-0.056
+B 2025;settimanale;DowCla;53;0.177;-0.053;0.39
+B 2025;settimanale;NasLory;53;-0.342;-0.529;-0.123
+B 2025;settimanale;StefyGold;53;0.037;-0.194;0.263
+B 2025;settimanale;GoldenEmily;53;0.127;-0.104;0.346
+B 2025;settimanale;ScalpTommy;53;0.013;-0.216;0.241
+B 2025;settimanale;SOMMA gambe;53;-0.163;-0.377;0.068
+B 2025;mensile;YenZoe;12;-0.387;-0.743;0.14
+B 2025;mensile;DowCla;12;0.03;-0.476;0.522
+B 2025;mensile;NasLory;12;0.007;-0.494;0.504
+B 2025;mensile;StefyGold;12;0.387;-0.139;0.743
+B 2025;mensile;GoldenEmily;12;0.303;-0.232;0.697
+B 2025;mensile;ScalpTommy;12;0.528;0.039;0.813
+B 2025;mensile;SOMMA gambe;12;0.638;0.204;0.863
