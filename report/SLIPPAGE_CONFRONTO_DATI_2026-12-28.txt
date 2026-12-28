@@ -1,0 +1,74 @@
+CONFRONTO SLIPPAGE  FTMO (A)  contro  REALE BCM (B)
+deal letti A 106, B 869; ingressi stop A 23, B 391; uscite SL A 25, B 165; uscite TP A 18, B 126
+
+INGRESSI SU ORDINE STOP  (adv = peggio del prezzo richiesto; bps = punti base del prezzo)
+simbolo      conto  n  media_bps  mediana_bps  IC90 mediana (bps)   mediana adv  n_con_tick  mediana ritardo ms  spread_mediano
+TSLA         FTMO    1      0.79        0.79   (    nan,     nan)       0.030          1             140           0.380
+TSLA         REALE  0
+   >> TSLA: NON DECIDIBILE (servono >= 8 ingressi stop per conto: A 1, B 0)
+US100.cash   FTMO    5      0.47        0.31   (   0.08,    1.32)       0.820          5             146           1.450
+US100.cash   REALE  0
+   >> US100.cash: NON DECIDIBILE (servono >= 8 ingressi stop per conto: A 5, B 0)
+US30.cash    FTMO    4     -0.06       -0.04   (  -0.46,    0.30)      -0.220          4             134           2.480
+US30.cash    REALE  0
+   >> US30.cash: NON DECIDIBILE (servono >= 8 ingressi stop per conto: A 4, B 0)
+USDJPY       FTMO    2      0.99        0.99   (    nan,     nan)       0.016          2             436           0.035
+USDJPY       REALE   1      0.00        0.00   (    nan,     nan)       0.000          1             168           0.008
+   >> USDJPY: NON DECIDIBILE (servono >= 8 ingressi stop per conto: A 2, B 1)
+XAUUSD       FTMO   11      4.22        1.84   (   0.84,    6.38)       0.670         11            1108           0.740
+XAUUSD       REALE  390      0.80        0.42   (   0.38,    0.44)       0.170        371             174           0.220
+   >> XAUUSD: FTMO PEGGIORE (differenza mediana 1.42 bps, IC90 0.47..5.92, rapporto 4.4)
+
+USCITE SU STOP LOSS (bps; n)
+  AUDJPY       FTMO   n= 1 media 0.00 mediana 0.00 max 0.00 bps
+  CADJPY       FTMO   n= 1 media 0.71 mediana 0.71 max 0.71 bps
+  D30EUR       REALE  n= 8 media 0.21 mediana 0.10 max 0.67 bps
+  EURCAD       REALE  n= 1 media 0.19 mediana 0.19 max 0.19 bps
+  GBPCAD       REALE  n= 1 media 0.21 mediana 0.21 max 0.21 bps
+  GBPUSD       REALE  n= 2 media 0.23 mediana 0.23 max 0.31 bps
+  NASUSD       REALE  n= 1 media 0.15 mediana 0.15 max 0.15 bps
+  TSLA         FTMO   n= 2 media 1.14 mediana 1.14 max 2.02 bps
+  U30USD       REALE  n= 1 media 0.24 mediana 0.24 max 0.24 bps
+  US100.cash   FTMO   n= 3 media 0.32 mediana -0.11 max 1.24 bps
+  US30.cash    FTMO   n= 7 media 0.23 mediana 0.23 max 0.35 bps
+  USDJPY       FTMO   n= 1 media 0.12 mediana 0.12 max 0.12 bps
+  USDJPY       REALE  n= 1 media 0.25 mediana 0.25 max 0.25 bps
+  XAUUSD       FTMO   n=10 media 0.87 mediana 0.41 max 3.65 bps
+  XAUUSD       REALE  n=150 media 0.56 mediana 0.43 max 3.15 bps
+
+COMMISSIONE mediana per lotto (valuta conto)
+  AUDCAD       FTMO -   REALE 1.231
+  AUDCHF       FTMO 2.300   REALE 1.210
+  AUDJPY       FTMO 2.305   REALE -
+  AUDNZD       FTMO 2.311   REALE -
+  AUDUSD       FTMO 2.305   REALE -
+  CADCHF       FTMO 2.310   REALE 1.280
+  CADJPY       FTMO 2.307   REALE -
+  CHFJPY       FTMO 2.300   REALE -
+  D30EUR       FTMO -   REALE 0.000
+  EURCAD       FTMO -   REALE 2.000
+  EURCHF       FTMO 2.304   REALE 2.000
+  EURJPY       FTMO 2.301   REALE -
+  EURUSD       FTMO 2.304   REALE -
+  GBPCAD       FTMO -   REALE 2.390
+  GBPCHF       FTMO 2.309   REALE -
+  GBPJPY       FTMO 2.301   REALE 2.400
+  GBPUSD       FTMO 2.305   REALE 2.394
+  NASUSD       FTMO -   REALE 0.000
+  NZDCAD       FTMO -   REALE 1.000
+  NZDUSD       FTMO -   REALE 1.000
+  TSLA         FTMO 0.007   REALE -
+  U30USD       FTMO -   REALE 0.000
+  US100.cash   FTMO 0.000   REALE -
+  US30.cash    FTMO 0.000   REALE -
+  USDJPY       FTMO 2.322   REALE 1.857
+  XAUUSD       FTMO 2.375   REALE 2.000
+
+EVENTI APPAIATI (stesso simbolo e verso, fill entro 120 s in UTC): slippage in bps A contro B
+  XAUUSD   2026.12.21 16:31:28  FTMO adv 0.590 (1.63 bps) | REALE adv 0.170 (0.47 bps)  dt 0 s
+  XAUUSD   2026.12.21 16:31:28  FTMO adv 0.160 (0.44 bps) | REALE adv 3.710 (10.26 bps)  dt 1 s
+  XAUUSD   2026.12.23 17:18:01  FTMO adv 0.880 (2.47 bps) | REALE adv 1.230 (3.45 bps)  dt 0 s
+  XAUUSD   2026.12.23 17:18:01  FTMO adv 0.470 (1.32 bps) | REALE adv 1.230 (3.45 bps)  dt 0 s
+  XAUUSD   2026.12.23 17:20:37  FTMO adv 0.300 (0.84 bps) | REALE adv 0.210 (0.59 bps)  dt 0 s
+  USDJPY   2026.12.28 03:44:51  FTMO adv 0.003 (0.18 bps) | REALE adv 0.000 (0.00 bps)  dt 4 s
+  coppie 6, differenza media FTMO-REALE -1.89 bps (>= 5 coppie: lettura valida)
