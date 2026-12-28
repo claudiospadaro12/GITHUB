@@ -19,4 +19,11 @@ Riga di sola lettura: `report/RIGA_CONTROLLA_SPEC_GER40.txt` (ps1 `backtest_pipe
 - P5 spread in sessione <= tester + 1 punto: 55%.
 
 ## Esito
-Da compilare quando arriva `FTMO_SPEC_GER40.cash_<data>.txt`.
+Letto `FTMO_SPEC_GER40.cash_20261228_0919.txt` (copia in `report/`), ora server 10:19 di lunedi.
+- **S1 PASSA:** contratto 1,00, tick_size 0,01, tick_value 0,01 EUR = 1 EUR per punto-indice per lotto (come D30EUR_T). Lotti dei set DaxA FTMO invariati.
+- **S2 PASSA:** sessione lun-gio 01:05-23:50, ven 01:05-22:50 (ora server): la finestra 09:00-10:30 server e dentro. Il venerdi chiude alle 22:50, dopo il FridayEnd 21:30.
+- **S3 PASSA:** volume 0,01 / 0,01 / 1000; stops_level 0, freeze 0; esecuzione a mercato (execution 2), filling FOK+IOC.
+- **S4 NON LETTO:** bid/ask 0 anche alle 10:19 server, dentro la sessione (probabile simbolo appena selezionato, senza tick): rilanciare lo script a simbolo gia in Market Watch, in sessione.
+- Swap in punti: long -519,08 / short -52,38 (con point 0,01 = -5,19 / -0,52 EUR per lotto per notte, triplo il venerdi): conta solo per le 7 operazioni su 622 che dormono la notte nei dati a 1 minuto. Commissione non letta. `point` 0,01 = quello atteso del clone D30EUR_T (da confermare sul tester: l'hard SL 37500 vale 375 punti-indice solo se i punti coincidono).
+- **Importo di una perdita (da R122, dati del tester, chiuso a 80.000):** giorno peggiore PROP -0,59% (-472 EUR), MEDIO -1,22% (-976), ALTO -2,05% (-1.640). Con l'equity del 28/12 a 72.371 (371 sopra 72.000) anche il giorno peggiore del PROP supera il cuscinetto: fatto, non consiglio.
+- Previsioni: P1 giusta, P2 sbagliata (40% previsto e invece apre prima), P3 giusta, P4 giusta, P5 non valutabile: 3 giuste, 1 sbagliata, 1 non valutabile.

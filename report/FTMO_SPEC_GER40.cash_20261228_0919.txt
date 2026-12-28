@@ -1,0 +1,33 @@
+﻿SPECIFICHE GER40.cash  2026-12-28 09:19
+ABTG_SpecSimbolo 2026.12.28 09:19  ora server 2026.12.28 10:19
+conto: 510359516  FTMO-Server  valuta EUR
+simbolo: GER40.cash  |  German 40 Index, Spot CFD  |  percorso Cash CFD\GER40.cash
+valuta base/profitto/margine: EUR / EUR / EUR
+bid/ask: 0.00 / 0.00  spread (punti) 0
+digits 2  point 0.01000000  tick_size 0.01000000  tick_value 0.010000  contratto 1.00
+volume min/step/max: 0.01 / 0.01 / 1000.00  limite totale 0.00
+stops_level 0  freeze_level 0  trade_mode 4  execution 2  filling_mask 3  expiry_mask 15
+swap: modo punti  long -519.0800  short -52.3800  giorno triplo (0=dom) 5
+OrderCalcProfit non disponibile (mercato chiuso o prezzo 0)
+SESSIONI DI TRADING (ora server):
+  dom: chiuso
+  lun: 01:05-23:50
+  mar: 01:05-23:50
+  mer: 01:05-23:50
+  gio: 01:05-23:50
+  ven: 01:05-22:50
+  sab: chiuso
+SESSIONI DI QUOTAZIONE (venerdi): 01:05-22:50
+
+=== CONFRONTO CON I SET DaxA / R122 (D30EUR_T, BCM) ===
+  contratto 1.00   point 0.01   tick_size 0.01000000   stops_level 0   volume min/step/max 0.01 / 0.01 / 1000   valore di 1 punto-prezzo per 1 lotto 
+  Riferimento tester BCM D30EUR_T: 1 lotto = circa 1 EUR per punto-indice, lotto minimo 0,1. Il lotto vero dei set e circa 1,22-1,25 x StartLots (R122): MEDIO 3,2 = circa 4 lotti.
+  Se il valore di 1 punto per 1 lotto qui sotto e circa 1 EUR i lotti dei set DaxA FTMO sono quelli provati; se e 10 (o 0,1) NON caricare e dimmelo: errore gia visto con DowCla e JP225.
+  PREZZO NON LETTO (mercato chiuso): spread e margine non letti. Rilancia lo script durante la sessione del DAX (09:00-17:30 ora italiana almeno).
+  sessione lun (ora server FTMO = ora italiana + 1): 01:05-23:50
+  sessione mar (ora server FTMO = ora italiana + 1): 01:05-23:50
+  sessione mer (ora server FTMO = ora italiana + 1): 01:05-23:50
+  sessione gio (ora server FTMO = ora italiana + 1): 01:05-23:50
+  sessione ven (ora server FTMO = ora italiana + 1): 01:05-22:50
+  Il set DaxA FTMO ha le finestre ORIGINALI 09:00-10:30 server = 08:00-09:30 italiane (R121-R122): se la sessione apre alle 09:00 italiane (10:00 server) il primo ora e mezza va perso e il test non vale.
+  La commissione non si legge da script: confermala su un trade chiuso. Il giudizio lo faccio io da questo file: allegalo.
