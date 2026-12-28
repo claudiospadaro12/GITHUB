@@ -1,4 +1,4 @@
-# MARCATORE_INSTALLA_FESTIVI_GUARD_v8
+# MARCATORE_INSTALLA_FESTIVI_GUARD_v9
 # Installa (SHA256 verificati) ABTG_FestiviGuard (EA che chiude posizioni e cancella ordini pendenti nei giorni di festivita) e il suo calendario nel terminale MT5 FTMO e COMPILA l'EA. NON chiude il terminale, NON tocca ordini/posizioni/conto, NON attacca nessun EA.
 $ErrorActionPreference='Continue'
 $CONTO='510359516'
@@ -33,9 +33,9 @@ Write-Host ('Uso: ' + $INST + '   (dati: ' + $DATI + ')') -ForegroundColor Cyan
 if(-not (Test-Path -LiteralPath $MEE)){ Write-Host ('MI FERMO: non trovo ' + $MEE) -ForegroundColor Red; return }
 if(@(Get-Process -Name metaeditor64 -ErrorAction SilentlyContinue | Where-Object { $_.Path -and $_.Path.StartsWith($INST + '\',[StringComparison]::OrdinalIgnoreCase) }).Count -gt 0){ Write-Host 'MI FERMO: chiudi MetaEditor di questo terminale (il terminale MT5 e i tuoi ordini restano com e).' -ForegroundColor Red; return }
 [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
-$PIN='21dfb8f66e3e6f5bb296182f133bced5e01cc154'
+$PIN='cd2f14a7d23a9e9183844cd0d075c118cacd57ec'
 $LISTA=@(
-  @('mql5/Experts/ABTG_FestiviGuard.mq5','MQL5\Experts\FTMO_COMBO','ABTG_FestiviGuard.mq5','CBF094F8E9C3443E5AC98C758D491D9B451200D1824CA3EA630CDC408CA22C7B'),
+  @('mql5/Experts/ABTG_FestiviGuard.mq5','MQL5\Experts\FTMO_COMBO','ABTG_FestiviGuard.mq5','27A1B4B553FA479AFEBABAB5C81F8AF6A765D3A78C45E96AD90CBA801BDD7E20'),
   @('mql5/Files/abtg_festivi_calendario.csv','COMMON','abtg_festivi_calendario.csv','9B724E9928FEA484E7C2534A6572F8694068B16E8C068132FA0AA1C602F753B4')
 )
 $W=Join-Path $env:TEMP 'ftmo_combo_install'; New-Item -ItemType Directory -Force -Path $W | Out-Null
@@ -59,6 +59,7 @@ Write-Host ''
 if($tutti){ Write-Host 'ABTG_FestiviGuard COMPILA e il calendario e in Common\Files. Passi a mano (nessun EA e stato toccato):' -ForegroundColor Green
   Write-Host ' 1) Navigatore -> Expert Advisors -> Aggiorna: ABTG_FestiviGuard e in Expert Advisors\FTMO_COMBO.' -ForegroundColor Cyan
   Write-Host ' 2) Aprilo su UN grafico qualsiasi NUOVO (es. EURUSD M1), con trading algoritmico attivo. PRIMA PROVA: negli Input metti InpSoloLog = true (scrive nel giornale cosa chiuderebbe senza chiudere nulla).' -ForegroundColor Cyan
+  Write-Host ' 2b) v1.09: InpMagicTutti di DEFAULT ora include anche 998011-998013 (DaxZoe, DAX/GER40.cash, ambito TUTTI come YenZoe: 24/12, 31/12 e giovedi prima del Venerdi Santo). Se FestiviGuard e GIA attaccato aggiungi a mano a InpMagicTutti ,998011-998013 oppure riattaccalo.' -ForegroundColor Cyan
   Write-Host ' 3) v1.08: InpMagicOro di DEFAULT ora include anche 997011-997013 (LoryDaq), oltre a 996011-996013 (DowMax), oltre a 993011-993013, 993021-993023, 994011-994013, 995011-995013, 995021-995023 e 995031-995033. ATTENZIONE: se ABTG_FestiviGuard e GIA attaccato a un grafico, tiene i VECCHI Input: aprilo (F7 ...) e aggiungi a InpMagicOro ,997011-997013 (e, se mancano ,996011-996013 e, se mancano, ,993011-993013,993021-993023,994011-994013,995011-995013,995021-995023,995031-995033; togli quelli gia presenti; poi OK), oppure toglilo e riattaccalo (il guardiano non apre ordini e non ha posizioni sue). Per i magic di ZoeNikkey 986011-986013 NON c e una regola misurata: decidiamo se serve.' -ForegroundColor Cyan
   Write-Host ' 4) Sul grafico compare la scritta con il prossimo giorno festivo (24/12/2026 alle 19:00 ora server). Nel giornale Esperti cerca FESTIVI: avviato e FESTIVI: N giorni nel calendario.' -ForegroundColor Cyan
 } else { Write-Host 'L EA NON COMPILA: allega il log qui sotto.' -ForegroundColor Red }
