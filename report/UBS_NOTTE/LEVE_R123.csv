@@ -1,0 +1,21 @@
+leva;parametro;delta;controllo;valore
+L01;ST1_countback;-20%;12.0;10
+L02;ST1_countback;+20%;12.0;14
+L03;ST1_MinDist_to_HL;-20%;3650.0;2920
+L04;ST1_MinDist_to_HL;+20%;3650.0;4380
+L05;ST1_UpDiff;-20%;700.0;560
+L06;ST1_UpDiff;+20%;700.0;840
+L07;ST1_DownDiff;-20%;1000.0;800
+L08;ST1_DownDiff;+20%;1000.0;1200
+L09;Exit_stop;-20%;25000.0;20000.0
+L10;Exit_stop;+20%;25000.0;30000.0
+L11;Exit_limit;-20%;20000.0;16000.0
+L12;Exit_limit;+20%;20000.0;24000.0
+L13;Exit_TrailSL_size;-20%;8000.0;6400.0
+L14;Exit_TrailSL_size;+20%;8000.0;9600.0
+L15;Exit_TrailSL_Start;-20%;1000.0;800
+L16;Exit_TrailSL_Start;+20%;1000.0;1200
+L17;Exit_TrailTP_size;-20%;15000.0;12000.0
+L18;Exit_TrailTP_size;+20%;15000.0;18000.0
+L19;FineFinestra;fine finestra -30 min;;Em30
+L20;FineFinestra;fine finestra +30 min;;Ep30
