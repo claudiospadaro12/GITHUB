@@ -1,5 +1,5 @@
 //+------------------------------------------------------------------+
-//| ABTG_SlippageExport v1.00  (21/12/2026)                          |
+//| ABTG_SlippageExport v1.01  (28/12/2026)                          |
 //| SOLA LETTURA. Esporta in MQL5\Files\ABTG_SLIPPAGE_<conto>.csv    |
 //| ogni deal degli ultimi N giorni con l'ordine che lo ha generato  |
 //| (prezzo richiesto, tipo, SL/TP, orari in millisecondi) e, per gli|
@@ -11,12 +11,12 @@
 //| Non apre, modifica o chiude ordini.                              |
 //+------------------------------------------------------------------+
 #property copyright "ABTG"
-#property version   "1.00"
+#property version   "1.01"
 #property strict
 #property script_show_inputs
 
 input int    InpGiorni      = 120;        // storico da leggere (giorni)
-input string InpTickSimboli = "XAUUSD";   // simboli per cui leggere i tick intorno al fill ("" = nessuno)
+input string InpTickSimboli = "XAUUSD,USDJPY,US30.cash,US100.cash,TSLA,U30USD,NASUSD";   // simboli per cui leggere i tick intorno al fill ("" = nessuno); i nomi assenti sul conto sono ignorati
 input int    InpMaxTick     = 600;        // massimo di ingressi con lettura tick
 input int    InpPrimaMs     = 5000;       // finestra tick prima del fill (ms)
 input int    InpDopoMs      = 500;        // finestra tick dopo il fill (ms)
