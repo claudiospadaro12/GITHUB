@@ -1,0 +1,15 @@
+COMPITO (SOLA LETTURA): capire come iFunds (ifunds.io, help.ifunds.io, area clienti pubblica, Discord/Telegram pubblici, Trustpilot, Reddit) gestisce ESECUZIONE e SLIPPAGE SULL'ORO. Serve a decidere se ha senso misurarlo con un conto vero. NON registrarti, NON pagare, NON aprire conti, NON inserire password o dati personali, NON cliccare acquisto. Se una pagina chiede login, fermati su quella e scrivi NON TROVATO (richiede login). Niente interpretazioni: per ogni dato scrivi URL, data della pagina se visibile e la CITAZIONE esatta tra virgolette; dove non trovi scrivi NON TROVATO.
+
+CHE COSA CERCARE
+1. Broker / liquidity provider / societa che esegue gli ordini; nome del SERVER MT5 (es. nome mostrato nelle istruzioni di accesso, nella pagina di download MT5, nelle FAQ); piattaforma (MT5 si/no, versione).
+2. Tipo di esecuzione (market, instant, prezzi simulati, copia del feed di un broker reale). Frasi su "simulated", "demo environment", "prices may differ", "our execution", "at our discretion".
+3. Simbolo dell'oro (nome esatto, es. XAUUSD o con suffisso), contratto, lotto minimo/massimo/passo, spread tipico o massimo, commissione per lotto, swap, leva, stops level, orari di sessione, pausa giornaliera.
+4. QUALSIASI frase su slippage, requote, latenza, "execution speed", rifiuti di ordini, spread allargati durante le news, stop non rispettati, gap.
+5. Clausole dei T&C collegate (data dei T&C): 3.1.3-3.4 conto simulato, 5.10 software/EA, 5.11 gap trading (ultimo testo completo), regole su news trading, posizioni nel weekend, lotti massimi, "abnormal trading", cosa succede ai profitti se il prezzo era "errato".
+6. Esiste una DEMO o prova gratuita con le stesse condizioni del conto vero? Dove si richiede (solo descrivere, non richiederla).
+7. Recensioni e post pubblici (Trustpilot, Reddit r/Forex e simili, Discord/Telegram pubblici di iFunds): tutte quelle che parlano di slippage, spread, esecuzione, stop non eseguiti, ordini rifiutati, oro. Per ognuna: data, piano/taglia se detta, citazione breve, URL. Segna separatamente le positive e le negative; conta quante recensioni hai letto sul totale (es. "ho letto 20 su 60"). Se Trustpilot e bloccato dall'anti-bot scrivilo.
+8. Confronto onesto: cosa NON si puo sapere senza un conto vero (non indovinare).
+
+CONSEGNA
+- Crea la cartella Desktop\ABTG_UBS_OPTIMIZER\IFUNDS_SLIPPAGE_<data> con IFUNDS_SLIPPAGE_LETTURA.md (punti 1-8, citazioni e URL, NON TROVATO dove manca, elenco delle pagine lette e di quelle non raggiunte) e IFUNDS_SLIPPAGE_RECENSIONI.csv (data;fonte;taglia_piano;sentimento;citazione;url).
+- Comprimi tutto in Desktop\ABTG_RISULTATI\IFUNDS_SLIPPAGE_<data>.zip (< 25 MB) e scrivi in fondo alla risposta, in grassetto, il percorso completo.
