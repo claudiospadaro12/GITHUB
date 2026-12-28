@@ -1,0 +1,14 @@
+{
+  "NOTA": "Valori null = rifiuta tutto. Li imposta solo Claudio, non l'assistente.",
+  "conto_ammesso": 50503635,
+  "solo_demo": true,
+  "magic": 999100,
+  "simboli_ammessi": [],
+  "lotto_max_per_ordine": null,
+  "lotti_max_aperti_totali": null,
+  "perdita_max_per_operazione": null,
+  "perdita_max_giornaliera": null,
+  "ordini_max_al_giorno": null,
+  "scadenza_proposta_secondi": null,
+  "stop_loss_obbligatorio": true
+}

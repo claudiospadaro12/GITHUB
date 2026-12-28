@@ -1,0 +1,5 @@
+.env
+STOP
+logs/*
+!logs/.gitkeep
+diario/*.csv
