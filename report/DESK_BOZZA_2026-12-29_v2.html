@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOME DESK - bozza grafica (dati di esempio)</title>
+<style>
+:root{--bg:#0d1117;--p:#151b23;--p2:#1b232d;--ln:#283240;--tx:#e6edf3;--mu:#8b98a5;--up:#3fb68b;--dn:#e5534b;--ac:#d9a441;--bl:#58a6ff}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--tx);font:13px/1.35 system-ui,Segoe UI,Roboto,sans-serif}
+header{display:flex;align-items:center;gap:14px;padding:8px 14px;border-bottom:1px solid var(--ln);background:var(--p);flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:.08em;font-size:15px}.brand small{color:var(--mu);font-weight:400;letter-spacing:0;margin-left:6px}
+.pill{padding:3px 9px;border-radius:99px;font-size:11px;font-weight:600;border:1px solid}
+.pill.sim{color:var(--up);border-color:var(--up);background:#3fb68b1a}.pill.real{color:var(--mu);border-color:var(--ln)}
+.clock{color:var(--mu)}.clock b{color:var(--tx);font-variant-numeric:tabular-nums}
+.sp{flex:1}button{font:inherit;color:var(--tx);background:var(--p2);border:1px solid var(--ln);border-radius:6px;padding:4px 10px;cursor:pointer}
+button:hover{border-color:var(--bl)}button.stop{background:#e5534b22;border-color:var(--dn);color:#ff9a93;font-weight:700}
+button.ok{border-color:var(--up);color:#7fe0b8}button.no{border-color:var(--dn);color:#ff9a93}
+.warn{background:#d9a4411f;border-bottom:1px solid #d9a44155;color:#f0cf86;padding:5px 14px;font-size:12px}
+.grid{display:grid;grid-template-columns:250px minmax(520px,1fr) 340px;gap:10px;padding:10px}
+.card{background:var(--p);border:1px solid var(--ln);border-radius:8px;padding:10px;min-width:0}
+.card h3{margin:0 0 8px;font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--mu);font-weight:600;display:flex;justify-content:space-between;align-items:center}
+.tabs{display:flex;gap:4px;margin-bottom:8px}.tabs button{flex:1;padding:5px 2px;font-size:12px}.tabs button.on{background:var(--bl);color:#08131f;border-color:var(--bl);font-weight:700}
+table{width:100%;border-collapse:collapse}td,th{padding:4px 5px;text-align:right;font-variant-numeric:tabular-nums}th{color:var(--mu);font-weight:500;font-size:11px;border-bottom:1px solid var(--ln)}
+td:first-child,th:first-child{text-align:left}tr.row{cursor:pointer}tr.row:hover{background:var(--p2)}tr.row.sel{background:#58a6ff22;outline:1px solid #58a6ff66}
+.up{color:var(--up)}.dn{color:var(--dn)}.mu{color:var(--mu)}
+.chip{display:inline-block;padding:1px 6px;border-radius:4px;font-size:10px;font-weight:700;border:1px solid var(--ln);color:var(--mu)}
+.chip.rad{color:var(--ac);border-color:var(--ac)}.chip.ord{color:var(--bl);border-color:var(--bl)}.chip.rif{color:#ff9a93;border-color:var(--dn)}.chip.dec{color:#b392f0;border-color:#b392f0}
+.ctl{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:6px}.ctl input[type=range]{flex:1;min-width:120px}select{font:inherit;background:var(--p2);color:var(--tx);border:1px solid var(--ln);border-radius:6px;padding:3px}
+.two{display:flex;gap:16px;margin-top:6px;font-size:12px;flex-wrap:wrap}.two div{background:var(--p2);border-radius:6px;padding:4px 8px}
+svg text{fill:var(--mu);font-size:10px}.tt{position:fixed;pointer-events:none;background:#000d;border:1px solid var(--ln);border-radius:6px;padding:5px 8px;font-size:11px;display:none;z-index:9}
+.role{display:flex;gap:8px;align-items:flex-start;padding:5px 0;border-bottom:1px solid var(--ln)}.role:last-child{border:0}
+.role .tag{min-width:62px;font-size:10px;font-weight:700;border-radius:4px;padding:2px 5px;text-align:center}.ai{background:#b392f022;color:#c9b3f7}.cod{background:#58a6ff22;color:#9fcbff}
+.role p{margin:0;color:var(--mu);font-size:12px}.role b{color:var(--tx);font-size:12px}
+.tg{height:250px;overflow:auto;display:flex;flex-direction:column;gap:6px;padding:6px;background:#0a0e13;border-radius:6px}
+.msg{max-width:92%;padding:6px 8px;border-radius:8px;font-size:12px;background:var(--p2)}.msg.me{align-self:flex-end;background:#1f4d78}.msg small{display:block;color:var(--mu);font-size:10px}
+.prop{border:1px solid var(--ac);background:#d9a4411a}.prop .bt{display:flex;gap:6px;margin-top:6px}
+.bar{height:8px;background:var(--p2);border-radius:4px;overflow:hidden;margin:3px 0 7px}.bar i{display:block;height:100%;background:var(--up)}
+.bottom{display:grid;grid-template-columns:1fr 1.2fr 1.3fr 1.2fr;gap:10px;padding:0 10px 14px}
+.log{max-height:170px;overflow:auto;font-size:12px}.log div{padding:3px 0;border-bottom:1px solid var(--ln)}
+.note{font-size:12px;color:var(--mu)}.kv{display:grid;grid-template-columns:1fr auto;gap:2px 8px;font-size:12px}
+.leg{display:flex;gap:10px;flex-wrap:wrap;font-size:11px;color:var(--mu);margin-top:4px}.leg i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+canvas{width:100%;display:block;border-radius:6px;background:#0a0e13;cursor:grab}
+nav.sec{display:flex;gap:4px;padding:6px 14px;background:var(--p);border-bottom:1px solid var(--ln);flex-wrap:wrap}
+nav.sec button{padding:6px 14px;font-weight:600}nav.sec button.on{background:var(--bl);color:#08131f;border-color:var(--bl)}
+.pg{padding:10px;display:grid;gap:10px}.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.big{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums}.chip.g{color:#7fe0b8;border-color:var(--up)}.chip.y{color:#f0cf86;border-color:var(--ac)}.chip.r{color:#ff9a93;border-color:var(--dn)}.chip.b{color:#9fcbff;border-color:var(--bl)}
+td.l,th.l{text-align:left}
+@media(max-width:1100px){.g2,.g3{grid-template-columns:1fr}}
+@media(max-width:1100px){.grid,.bottom{grid-template-columns:1fr}}
+</style></head><body>
+<header>
+ <div class="brand">NOME DESK <small>da scegliere</small></div>
+ <span class="pill sim">SIMULAZIONE · nessun ordine reale</span><span class="pill real" title="Si sblocca solo per decisione tua, dopo i test">REALE · bloccato</span>
+ <span class="sp"></span>
+ <span class="clock">Italia <b id="cIT">--:--</b></span><span class="clock">New York <b id="cNY">--:--</b></span>
+ <button class="stop" onclick="stopAll()">STOP TOTALE</button>
+</header>
+<nav class="sec" id="secnav"></nav>
+<div class="warn">BOZZA GRAFICA con dati INVENTATI: prezzi, segnali, risultati e limiti sono solo un esempio per vedere il layout. Non e' un sistema di trading e non contiene nessuna prova di vantaggio.</div>
+
+<div id="sec_mk">
+<div class="grid">
+ <div>
+  <div class="card"><h3>Mercati</h3>
+   <div class="tabs" id="tabs"></div>
+   <table><thead><tr><th>Titolo</th><th>Prezzo</th><th>Gap</th><th></th></tr></thead><tbody id="list"></tbody></table>
+   <div class="note" style="margin-top:6px">Radar (<span class="chip rad">RAD</span> o setup A/B con voto): il codice segnala solo cio che supera le soglie. Non e' un consiglio.</div>
+  </div>
+  <div class="card" style="margin-top:10px"><h3>Chi fa cosa</h3>
+   <div class="role"><span class="tag ai">AI</span><div><b>Analista</b><p>Briefing prima dell'apertura: perche' un titolo e' in gap, con fonti.</p></div></div>
+   <div class="role"><span class="tag cod">CODICE</span><div><b>Tecnico</b><p>Prezzi al minuto, calcola i segnali delle strategie.</p></div></div>
+   <div class="role"><span class="tag ai">AI</span><div><b>Gestore</b><p>Si/no a ogni segnale, motivo in una frase.</p></div></div>
+   <div class="role"><span class="tag cod">CODICE</span><div><b>Risk manager</b><p>Limiti, spread, massimo per titolo. L'AI non puo' scavalcarlo.</p></div></div>
+  </div>
+ </div>
+
+ <div>
+  <div class="card" id="mainCard"><h3><span id="mTitle">-</span><span id="mSub" class="mu"></span></h3>
+   <div id="chartBox"><svg id="chart" width="100%" viewBox="0 0 760 300" preserveAspectRatio="none" style="height:300px"></svg></div>
+   <div id="optBox" style="display:none"></div>
+   <div class="two" id="two"></div>
+   <div class="ctl">
+    <button id="play" onclick="togglePlay()">▶ Riproduci</button>
+    <select id="spd" onchange="setSpd()"><option value="60">60x</option><option value="300" selected>300x</option><option value="900">900x</option></select>
+    <select id="day" onchange="setDay()"></select>
+    <input type="range" id="sl" min="0" max="77" value="0" oninput="seek(this.value)">
+    <span class="mu" id="barN">barra 0/78</span>
+   </div>
+  </div>
+  <div class="card" style="margin-top:10px"><h3>Vista 3D della giornata <span class="mu" style="text-transform:none;letter-spacing:0">trascina per ruotare</span></h3>
+   <canvas id="c3" width="900" height="300"></canvas><div class="leg" id="leg3"></div>
+  </div>
+ </div>
+
+ <div>
+  <div class="card"><h3>Telegram <span class="mu" style="text-transform:none;letter-spacing:0">bot di esempio</span></h3>
+   <div class="tg" id="tg"></div>
+   <div class="ctl"><input id="cmd" placeholder="/stato  /stop  /riproponi" style="flex:1;background:var(--p2);border:1px solid var(--ln);border-radius:6px;color:var(--tx);padding:5px" onkeydown="if(event.key==='Enter')sendCmd()"><button onclick="sendCmd()">Invia</button></div>
+  </div>
+  <div class="card" style="margin-top:10px"><h3>La gabbia (limiti) <span class="chip">ESEMPIO</span></h3>
+   <div class="kv"><span>Perdita del giorno</span><span id="g1" class="mu">0,0% / limite da decidere</span></div><div class="bar"><i id="b1" style="width:2%"></i></div>
+   <div class="kv"><span>Perdita della settimana</span><span class="mu">0,0% / limite da decidere</span></div><div class="bar"><i style="width:1%"></i></div>
+   <div class="kv"><span>Massimo per un titolo</span><span class="mu">20% (esempio)</span></div><div class="bar"><i id="b3" style="width:0%"></i></div>
+   <div class="kv"><span>Rischio massimo di un'opzione</span><span class="mu">noto prima (perdita max)</span></div>
+   <div class="note" style="margin-top:6px">I numeri veri li decidi tu e li scrivi nel contratto. Il codice rifiuta tutto se manca un limite.</div>
+  </div>
+ </div>
+</div>
+
+<div class="bottom">
+ <div class="card"><h3>Posizioni</h3><table><thead><tr><th>Titolo</th><th>Qta</th><th>P/L</th></tr></thead><tbody id="pos"><tr><td colspan="3" class="mu">nessuna</td></tr></tbody></table></div>
+ <div class="card"><h3>Registro <span class="mu" style="text-transform:none;letter-spacing:0">decisioni · rifiuti · ordini</span></h3><div class="log" id="log"></div></div>
+ <div class="card"><h3>Pagella <span class="chip">ESEMPIO</span></h3>
+  <svg id="eq" width="100%" viewBox="0 0 400 110" preserveAspectRatio="none" style="height:110px"></svg>
+  <div class="leg"><span><i style="background:#58a6ff"></i>Desk</span><span><i style="background:#9aa7b4"></i>Benchmark (compra e tieni)</span></div>
+  <div class="kv" style="margin-top:6px"><span>Operazioni chiuse</span><span id="nOp">0</span><span>Win rate · Profit factor</span><span class="mu">n/d finche' N &lt; 30</span><span>Prove fatte (contatore)</span><span>0</span></div>
+  <div class="note">Sotto 30 operazioni la pagella dice "non significativo": nessun verdetto.</div>
+ </div>
+ <div class="card"><h3>Quaderno <span class="mu" style="text-transform:none;letter-spacing:0">nota al se stesso di domani</span></h3>
+  <div class="note" id="quad">Domani: controllare i titoli in gap sotto -4% e leggere la notizia prima di qualsiasi proposta. Non dimenticare: il limite di perdita del giorno e' una regola, non una tesi.</div>
+ </div>
+</div>
+</div>
+<div id="sec_tr" style="display:none"></div>
+<div class="tt" id="tt"></div>
+
+<script>
+// ---------- dati di esempio (generati, NON reali) ----------
+function rng(s){return function(){s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const U={
+ az:[["NVDA",182,.012],["MSFT",430,.007],["AMD",152,.014],["TSLA",345,.016],["AAPL",236,.007],["AMZN",218,.009],["META",590,.010],["NFLX",880,.011]],
+ mp:[["ORO",2680,.005],["ARGENTO",31.4,.009],["PETROLIO WTI",71.2,.010],["BRENT",75.1,.009],["GAS NAT.",3.1,.018],["RAME",4.3,.008],["PLATINO",985,.008],["CAFFE'",3.4,.013]],
+ cr:[["BTC",96000,.012],["ETH",3400,.016],["SOL",190,.022],["XRP",2.3,.020],["BNB",690,.012],["DOGE",.33,.025],["ADA",.95,.021],["LINK",22,.020]],
+ ta:[["EURUSD",1.07,.0018],["GBPUSD",1.27,.0022],["USDJPY",151,.0020],["XAUUSD",2680,.005],["NAS100",21000,.008],["US30",43500,.006],["GER40",20300,.006],["USOIL",71.2,.010]],
+ op:[["SPY",600,.006],["QQQ",520,.008],["NVDA",182,.012],["TSLA",345,.016],["AAPL",236,.007],["AMD",152,.014],["IWM",225,.009],["GLD",248,.005]]};
+const NAMES={ta:"Trading",az:"Azioni USA",mp:"Commodities",op:"Opzioni",cr:"Crypto"};
+const setupOf=(i)=>{const m=(i+day)%3;return m===2?null:(m===0?"A":"B")},gradeOf=(i)=>["A","B","C"][(i*2+day)%3],isRad=(i,d)=>U0==="ta"?setupOf(i)!==null:Math.abs(d.gap)>=2.2;
+const dp=v=>v<1.5?5:v<10?4:v<100?3:2;
+const COL=["#58a6ff","#d9a441","#b392f0","#39c5cf","#ff8fb1","#f0883e","#9aa7b4","#c8e068"];
+const NB=78,ND=4;let D={};
+for(const k in U){D[k]=U[k].map((r,i)=>{const R=rng(1000+i*77+k.length*13),days=[];let last=r[1];
+ for(let d=0;d<ND;d++){const gap=(R()-.5)*r[2]*5,bars=[];let p=last*(1+gap);const open=p;
+  for(let b=0;b<NB;b++){const o=p,dr=(R()-.5)*r[2]*.28,c=o*(1+dr),h=Math.max(o,c)*(1+R()*r[2]*.07),l=Math.min(o,c)*(1-R()*r[2]*.07);bars.push({o,h,l,c,v:Math.round(40+R()*100*(b<8||b>70?2:1))});p=c}
+  days.push({gap:gap*100,open,bars});last=p}
+ return{name:r[0],base:r[1],days}})}
+// ---------- stato ----------
+let U0="az",sel=2,day=3,t=0,playing=false,spd=300,yaw=-.55,pitch=.55,prop=null,propId=0,stopped=false,nOp=0;
+const $=id=>document.getElementById(id),fmt=(x,d=2)=>x.toLocaleString("it-IT",{minimumFractionDigits:d,maximumFractionDigits:d});
+const dig=n=>n>=100?2:n>=10?2:3;
+function pad(n){return String(n).padStart(2,"0")}
+function clocks(){const m=570+Math.floor(t)*5; // 09:30 NY
+ $("cNY").textContent=pad(Math.floor(m/60))+":"+pad(m%60);const mi=m+360;$("cIT").textContent=pad(Math.floor(mi/60)%24)+":"+pad(mi%60)}
+function logAdd(type,txt){const c={DECISIONE:"dec",RIFIUTO:"rif",ORDINE:"ord",RADAR:"rad",MESSAGGIO:""}[type];
+ const m=570+Math.floor(t)*5,e=document.createElement("div");e.innerHTML=`<span class="mu">${pad(Math.floor(m/60))}:${pad(m%60)}</span> <span class="chip ${c}">${type}</span> ${txt}`;$("log").prepend(e)}
+function tgAdd(txt,me,html){const m=document.createElement("div");m.className="msg"+(me?" me":"");m.innerHTML=(html||txt)+`<small>${$("cIT").textContent}</small>`;$("tg").appendChild(m);$("tg").scrollTop=1e9;return m}
+// ---------- elenco ----------
+function drawTabs(){$("tabs").innerHTML="";for(const k in NAMES){const b=document.createElement("button");b.textContent=NAMES[k];if(k===U0)b.className="on";b.onclick=()=>{U0=k;sel=0;prop=null;resetT();draw()};$("tabs").appendChild(b)}}
+function spark(o,w,h){const a=o.slice(0,Math.max(2,Math.floor(t)+1)),mn=Math.min(...a),mx=Math.max(...a),p=a.map((v,i)=>[i/(NB-1)*w,h-(v-mn)/(mx-mn||1)*h]);
+ return`<svg width="${w}" height="${h}" style="vertical-align:middle"><polyline fill="none" stroke="${a[a.length-1]>=a[0]?"#3fb68b":"#e5534b"}" stroke-width="1.5" points="${p.map(x=>x.join(",")).join(" ")}"/></svg>`}
+function drawList(){const tb=$("list");tb.innerHTML="";D[U0].forEach((s,i)=>{const d=s.days[day],bi=Math.min(NB-1,Math.floor(t)),px=d.bars[bi].c,r=document.createElement("tr");r.className="row"+(i===sel?" sel":"");
+ const rad=isRad(i,d);r.innerHTML=`<td>${s.name}${rad?(U0==="ta"?` <span class="chip rad">${setupOf(i)}·${gradeOf(i)}</span>`:' <span class="chip rad">RAD</span>'):""}</td><td>${fmt(px,dp(px))}</td><td class="${d.gap>=0?"up":"dn"}">${d.gap>=0?"+":""}${fmt(d.gap,1)}%</td><td>${spark(d.bars.map(b=>b.c),46,16)}</td>`;
+ r.onclick=()=>{sel=i;draw()};tb.appendChild(r)})}
+// ---------- candele ----------
+function drawChart(){const s=D[U0][sel],d=s.days[day],bi=Math.min(NB-1,Math.floor(t)),bars=d.bars,W=760,H=300,pl=44,pr=8,pt=8,pb=58,pw=W-pl-pr,ph=H-pt-pb;
+ let mn=Math.min(...bars.map(b=>b.l)),mx=Math.max(...bars.map(b=>b.h));const pd=(mx-mn)*.05;mn-=pd;mx+=pd;const y=v=>pt+(mx-v)/(mx-mn)*ph,cw=pw/NB;
+ let g="";for(let i=0;i<=4;i++){const v=mn+(mx-mn)*i/4;g+=`<line x1="${pl}" x2="${W-pr}" y1="${y(v)}" y2="${y(v)}" stroke="#283240" stroke-width="1"/><text x="${pl-4}" y="${y(v)+3}" text-anchor="end">${fmt(v,(mx-mn)<.05?5:(mx-mn)<.5?4:(mx-mn)<8?2:0)}</text>`}
+ const vmx=Math.max(...bars.map(b=>b.v));
+ for(let i=0;i<=bi;i++){const b=bars[i],x=pl+i*cw+cw/2,up=b.c>=b.o,col=up?"#3fb68b":"#e5534b",bh=Math.max(1,Math.abs(y(b.o)-y(b.c)));
+  g+=`<g data-i="${i}"><line x1="${x}" x2="${x}" y1="${y(b.h)}" y2="${y(b.l)}" stroke="${col}"/><rect x="${x-cw*.32}" y="${Math.min(y(b.o),y(b.c))}" width="${cw*.64}" height="${bh}" fill="${up?"#0d1117":col}" stroke="${col}"/><rect x="${x-cw*.3}" y="${H-pb+14+ (1-b.v/vmx)*34}" width="${cw*.6}" height="${b.v/vmx*34}" fill="${col}" opacity=".55"/><rect x="${x-cw/2}" y="0" width="${cw}" height="${H}" fill="transparent"/></g>`}
+ const o=bars[0].o;g+=`<line x1="${pl}" x2="${W-pr}" y1="${y(o)}" y2="${y(o)}" stroke="#d9a441" stroke-dasharray="4 3" opacity=".7"/><text x="${W-pr}" y="${y(o)-3}" text-anchor="end" style="fill:#d9a441">${U0==="cr"?"inizio finestra":"apertura"}</text>`;
+ g+=`<text x="${pl}" y="${H-2}">${U0==="cr"?"inizio finestra":U0==="ta"?"inizio giornata":"09:30 NY"}</text><text x="${W-pr}" y="${H-2}" text-anchor="end">${U0==="cr"?"fine finestra":U0==="ta"?"fine giornata":"16:00 NY"}</text><text x="${pl}" y="${H-pb+10}">volumi</text>`;
+ $("chart").innerHTML=g;$("chart").querySelectorAll("g[data-i]").forEach(el=>{el.onmousemove=e=>{const b=bars[+el.dataset.i],m=570+el.dataset.i*5;
+  const tt=$("tt");tt.style.display="block";tt.style.left=e.clientX+12+"px";tt.style.top=e.clientY+12+"px";tt.innerHTML=`<b>${pad(Math.floor(m/60))}:${pad(m%60)} NY</b><br>apertura ${fmt(b.o,dp(b.o))} · massimo ${fmt(b.h,dp(b.h))}<br>minimo ${fmt(b.l,dp(b.l))} · chiusura ${fmt(b.c,dp(b.c))}<br>volume ${b.v}`};el.onmouseleave=()=>$("tt").style.display="none"});
+ const px=bars[bi].c,fx=1.07,eur=px/fx*(U0==="mp"?1:1)+0;
+ $("mTitle").textContent=s.name+" · 5 minuti";$("mSub").textContent=" giorno simulato "+(day+2)+" nov 2026 · gap apertura "+(d.gap>=0?"+":"")+fmt(d.gap,1)+"%";
+ const lab=U0==="ta"?["Prezzo di mercato (segnale)","Prezzo del conto demo (esecuzione)"]:U0==="cr"?["Prezzo spot (segnale)","Prezzo CFD del broker, con mantenimento (esecuzione)"]:U0==="mp"?["Prezzo futures (segnale)","Prezzo CFD del broker (esecuzione)"]:U0==="op"?["Prezzo del sottostante (segnale)","Premio dell'opzione (esecuzione)"]:["Prezzo New York in dollari (segnale)","Prezzo di acquisto in euro (esecuzione)"];
+ $("two").innerHTML=`<div>${lab[0]}: <b>${fmt(px,dp(px))}</b></div><div>${lab[1]}: <b>${U0==="op"?fmt(px*0.021)+" €":fmt(eur)+" €"}</b></div><div>Differenza di prezzo da controllare: <b class="mu">spread/cambio</b></div>${U0==="cr"?'<div>Crypto 24 ore su 24, niente apertura. Mantenimento CFD circa 30% annuo (valore FTMO): solo operativita nella giornata</div>':""}`}
+// ---------- opzioni: payoff ----------
+function drawOpt(){const s=D.op[sel],d=s.days[day],bi=Math.min(NB-1,Math.floor(t)),S=d.bars[bi].c,K1=Math.round(S*.97/5)*5,K2=K1-Math.round(S*.04/5)*5,cr=S*0.0065;
+ // bull put spread: vendi put K1, compra put K2, incasso cr
+ const W=760,H=240,pl=44,pr=10,pt=10,pb=22,lo=S*.88,hi=S*1.08,pay=x=>cr-Math.max(0,K1-x)+Math.max(0,K2-x),mx=cr,mn=cr-(K1-K2);
+ const X=x=>pl+(x-lo)/(hi-lo)*(W-pl-pr),Y=v=>pt+(mx*1.3-v)/(mx*1.3-mn*1.15)*(H-pt-pb);let p="";for(let x=lo;x<=hi;x+=(hi-lo)/160)p+=`${X(x)},${Y(pay(x))} `;
+ const mxL=(K1-K2-cr);$("optBox").innerHTML=`<div class="note">Esempio di struttura a rischio definito (spread sulle put): la perdita massima e' nota PRIMA di entrare. Strutture senza perdita massima nota: il risk manager le rifiuta.</div>
+ <svg width="100%" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" style="height:240px"><line x1="${pl}" x2="${W-pr}" y1="${Y(0)}" y2="${Y(0)}" stroke="#283240"/><polyline fill="none" stroke="#58a6ff" stroke-width="2" points="${p}"/>
+ <line x1="${X(S)}" x2="${X(S)}" y1="${pt}" y2="${H-pb}" stroke="#d9a441" stroke-dasharray="4 3"/><text x="${X(S)+4}" y="${pt+10}" style="fill:#d9a441">sottostante ${fmt(S,0)}</text>
+ <text x="${X(K2)}" y="${H-6}" text-anchor="middle">${K2}</text><text x="${X(K1)}" y="${H-6}" text-anchor="middle">${K1}</text><text x="${pl+4}" y="${Y(mn)-4}" style="fill:#ff9a93">perdita max ${fmt(mxL*100,0)} $ per contratto</text><text x="${W-pr}" y="${Y(mx)-4}" text-anchor="end" style="fill:#7fe0b8">guadagno max ${fmt(cr*100,0)} $</text></svg>
+ <table style="margin-top:6px"><thead><tr><th>Strike</th><th>Tipo</th><th>Bid</th><th>Ask</th><th>Delta</th><th>Scad.</th></tr></thead><tbody>
+ <tr><td>${K1}</td><td>put venduta</td><td>${fmt(cr*1.9)}</td><td>${fmt(cr*2)}</td><td>-0,28</td><td>35 gg</td></tr><tr><td>${K2}</td><td>put comprata</td><td>${fmt(cr*.9)}</td><td>${fmt(cr*1)}</td><td>-0,14</td><td>35 gg</td></tr></tbody></table>`}
+// ---------- 3D ----------
+let drag=null;const cv=$("c3"),cx=cv.getContext("2d");
+function proj(x,yv,z,W,H){const ca=Math.cos(yaw),sa=Math.sin(yaw),xr=x*ca+z*sa,zr=-x*sa+z*ca,cp=Math.cos(pitch),sp=Math.sin(pitch),yr=yv*cp-zr*sp,zz=yv*sp+zr*cp,f=3.2/(3.2+zz*.9);return[W/2+xr*f*W*.34,H*.62-yr*f*H*.34,zz]}
+function draw3(){const W=cv.width,H=cv.height;cx.clearRect(0,0,W,H);const arr=D[U0],n=arr.length,bi=Math.min(NB-1,Math.floor(t)),ser=arr.map(s=>{const b=s.days[day].bars,o=b[0].o;return b.map(k=>(k.c/o-1)*100)});
+ const sc=Math.max(1,...ser.flatMap(a=>a.slice(0,bi+1).map(Math.abs)));const vy=v=>v/sc*.9;
+ cx.strokeStyle="#283240";cx.lineWidth=1;for(let i=0;i<=n;i++){const z=-1+2*i/(n),a=proj(-1,0,z,W,H),b=proj(1,0,z,W,H);cx.beginPath();cx.moveTo(a[0],a[1]);cx.lineTo(b[0],b[1]);cx.stroke()}
+ for(let i=0;i<=8;i++){const x=-1+i/4,a=proj(x,0,-1,W,H),b=proj(x,0,1,W,H);cx.beginPath();cx.moveTo(a[0],a[1]);cx.lineTo(b[0],b[1]);cx.stroke()}
+ const order=ser.map((_,i)=>i).sort((a,b)=>{const za=proj(0,0,-1+2*(a+.5)/n,W,H)[2],zb=proj(0,0,-1+2*(b+.5)/n,W,H)[2];return zb-za});
+ const lab=[];order.forEach(i=>{const z=-1+2*(i+.5)/n,col=COL[i%8],pts=ser[i].slice(0,bi+1).map((v,k)=>proj(-1+2*k/(NB-1),vy(v),z,W,H)),base=k=>proj(-1+2*k/(NB-1),0,z,W,H);
+  cx.beginPath();pts.forEach((p,k)=>k?cx.lineTo(p[0],p[1]):cx.moveTo(p[0],p[1]));for(let k=pts.length-1;k>=0;k--){const b=base(k);cx.lineTo(b[0],b[1])}cx.closePath();cx.fillStyle=col+"33";cx.fill();
+  cx.beginPath();pts.forEach((p,k)=>k?cx.lineTo(p[0],p[1]):cx.moveTo(p[0],p[1]));cx.strokeStyle=col;cx.lineWidth=i===sel?3:1.6;cx.stroke();
+  const lp=pts[pts.length-1];lab.push([lp[0]+6,lp[1],arr[i].name+" "+(ser[i][bi]>=0?"+":"")+fmt(ser[i][bi],1)+"%",col])});
+ cx.font="11px system-ui";lab.forEach(l=>{cx.fillStyle=l[3];cx.fillText(l[2],l[0],l[1]+3)});
+ $("leg3").innerHTML=arr.map((s,i)=>`<span><i style="background:${COL[i%8]}"></i>${s.name}</span>`).join("")+`<span>altezza = variazione % dall'apertura · profondita = titolo · asse lungo = ora</span>`}
+cv.onmousedown=e=>{drag=[e.clientX,e.clientY,yaw,pitch];cv.style.cursor="grabbing"};window.onmouseup=()=>{drag=null;cv.style.cursor="grab"};
+window.onmousemove=e=>{if(!drag)return;yaw=drag[2]+(e.clientX-drag[0])*.008;pitch=Math.max(.1,Math.min(1.3,drag[3]+(e.clientY-drag[1])*.006));draw3()};
+// ---------- replay / proposta ----------
+function resetT(){t=0;playing=false;$("play").textContent="▶ Riproduci";$("sl").value=0;prop=null}
+function togglePlay(){if(stopped)return;playing=!playing;$("play").textContent=playing?"❚❚ Pausa":"▶ Riproduci"}
+function setSpd(){spd=+$("spd").value}function setDay(){day=+$("day").value;resetT();draw()}
+function seek(v){t=+v;checkEvents();draw()}
+function checkEvents(){const s=D[U0][sel],d=s.days[day];
+ if(t>=1&&!document.querySelector("[data-brief]")){const m=tgAdd("","",`<b>Briefing analista</b><br>${s.name}: gap ${d.gap>=0?"+":""}${fmt(d.gap,1)}%. ${U0==="ta"?"Scansione oraria: "+(setupOf(sel)?"setup "+setupOf(sel)+" presente, voto "+gradeOf(sel)+". Notizie FOMC/BCE da controllare.":"nessun setup su questo simbolo."):"Notizia (esempio): ${U0==="cr"?"novita' di mercato nelle ultime ore":"comunicato dell'azienda prima dell'apertura"}. Fonte: (link di esempio). Tesi: "+(Math.abs(d.gap)>=2.2?"possibile esagerazione":"movimento nella norma")+"."}`);m.setAttribute("data-brief",1);logAdd("RADAR",s.name+" in gap "+fmt(d.gap,1)+"%")}
+ if(t>=9&&!prop&&!stopped&&isRad(sel,d)){propId++;const long=U0==="ta"?d.bars[9].c>d.bars[0].o:d.gap<0,qty=U0==="op"?"1 contratto (spread a rischio definito)":Math.max(1,Math.round(1500/d.bars[9].c))+" pezzi";
+  const m=tgAdd("","",`<b>Proposta #${propId} · SIMULATA</b><br>${U0==="ta"?"SETUP "+setupOf(sel)+" · voto "+gradeOf(sel)+" · ":""}${long?"COMPRA":"VENDI"} ${s.name}, ${U0==="ta"?"lotto da decidere con il rischio del contratto":qty}.<br>Stop e tetto dal risk manager (esempio). Gestore: "${U0==="ta"?"setup presente e voto sufficiente (esempio)":long?"rimbalzo atteso dopo gap":"gap in eccesso"}".<div class="mu" id="tm${propId}">Scade tra ${U0==="ta"?15:10} min (simulati)</div><div class="bt"><button class="ok" onclick="decide(${propId},1)">Approva</button><button class="no" onclick="decide(${propId},0)">Rifiuta</button></div>`);
+  m.classList.add("prop");prop={id:propId,t0:t,el:m,name:s.name,long};logAdd("DECISIONE","Gestore propone: "+(long?"compra ":"vendi ")+s.name)}
+ if(prop&&!prop.done&&t-prop.t0>=(U0==="ta"?3:2)){prop.done=1;prop.el.querySelector(".bt").innerHTML=`<button onclick="repropose()">Riproponi</button>`;prop.el.querySelector(".mu").textContent="Scaduta: il segnale potrebbe non essere piu' valido";logAdd("RIFIUTO","Proposta #"+prop.id+" scaduta senza risposta")}}
+function decide(id,ok){if(!prop||prop.id!==id||prop.done)return;prop.done=1;prop.el.querySelector(".bt").innerHTML=ok?"<b class='up'>Approvata (simulazione)</b>":"<b class='dn'>Rifiutata</b>";
+ if(ok){nOp++;$("nOp").textContent=nOp;$("pos").innerHTML=`<tr><td>${prop.name}</td><td>${prop.long?"+":"-"}1 lotto</td><td class="mu">${fmt((Math.random()-.5)*40)} €</td></tr>`;logAdd("ORDINE","Ordine simulato "+(prop.long?"compra ":"vendi ")+prop.name);$("b3").style.width="14%";$("g1").textContent="0,3% / limite da decidere";$("b1").style.width="6%"}else logAdd("RIFIUTO","Rifiutata da te la proposta #"+id)}
+function repropose(){if(!prop)return;const p=prop;prop=null;tgAdd("Riproponi "+p.name,1);tgAdd("Il codice ricontrolla prezzo e limiti: il segnale vale ancora (esempio).");logAdd("MESSAGGIO","Riproposta richiesta su "+p.name);checkEvents();draw()}
+function sendCmd(){const v=$("cmd").value.trim();if(!v)return;$("cmd").value="";tgAdd(v,1);const r={"/stato":"Modalita' SIMULAZIONE. Posizioni: "+nOp+". Limiti: rispettati (esempio).","/stop":"Tutto fermo. Nessun nuovo ordine fino a /riprendi.","/riproponi":"Nessuna proposta scaduta da riproporre."}[v.split(" ")[0]]||"Comando non riconosciuto (in questa bozza: /stato /stop /riproponi).";if(v.startsWith("/stop"))stopAll();else tgAdd(r)}
+function stopAll(){stopped=true;playing=false;$("play").textContent="STOP attivo";tgAdd("STOP TOTALE attivo. Nessun ordine puo' partire.");logAdd("MESSAGGIO","STOP TOTALE")}
+// ---------- pagella ----------
+function drawEq(){const R=rng(5),a=[0],b=[0];for(let i=1;i<40;i++){a.push(a[i-1]+(R()-.52)*.4);b.push(b[i-1]+(R()-.46)*.3)}const all=a.concat(b),mn=Math.min(...all),mx=Math.max(...all),X=i=>i/39*390+5,Y=v=>100-(v-mn)/(mx-mn)*90,line=(s,c)=>`<polyline fill="none" stroke="${c}" stroke-width="2" points="${s.map((v,i)=>X(i)+","+Y(v)).join(" ")}"/>`;
+ $("eq").innerHTML=`<line x1="0" x2="400" y1="${Y(0)}" y2="${Y(0)}" stroke="#283240"/>`+line(b,"#9aa7b4")+line(a,"#58a6ff")+`<text x="395" y="${Y(a[39])-4}" text-anchor="end" style="fill:#58a6ff">Desk</text><text x="395" y="${Y(b[39])+12}" text-anchor="end" style="fill:#9aa7b4">benchmark</text>`}
+
+// ---------- sezioni ----------
+let SEC="az";const SECS=[["ta","Trading"],["az","Azioni"],["op","Opzioni"],["cr","Crypto"],["mp","Commodities"],["tr","Flotta e test"]];
+function resetDesk(){$("tg").innerHTML="";$("log").innerHTML="";$("pos").innerHTML='<tr><td colspan="3" class="mu">nessuna</td></tr>';propId=0;nOp=0;$("nOp").textContent=0;resetT();t=14;clocks();tgAdd("","",`<b>Desk collegato</b> (esempio). Sezione: ${NAMES[U0]}. Modalita': SIMULAZIONE.`);logAdd("MESSAGGIO","Sezione "+NAMES[U0]+" (bozza)");checkEvents()}
+function drawNav(){const n=$("secnav");n.innerHTML="";SECS.forEach(([k,l])=>{const b=document.createElement("button");b.textContent=l;if(k===SEC)b.className="on";b.onclick=()=>{SEC=k;if(k!=="tr"){U0=k;sel=0;resetDesk()}draw()};n.appendChild(b)})}
+function buildTrading(){const bar=(v,lo,hi)=>Math.max(2,Math.min(100,(v-lo)/(hi-lo)*100)).toFixed(0);
+ const ea=[["GoldenZoe","oro H4","nostro da zero","g"],["GoldenArtu","oro H1","nostro da zero","g"],["ClauBigben","GBPUSD H4","nostro da zero","g"],["GoldichiClau","oro H1","nostro da zero","g"],["GoldenEmily","oro H1","set nostri su motore di terzi","b"],["StefyGold","oro H1","set nostri su motore di terzi","b"],["YenZoe","USDJPY D1","set nostri su motore di terzi","b"],["DowCla","US30 M15","set nostri su motore di terzi","b"],["ScalpTommy","US30 H1","set nostri su motore di terzi","b"],["NasLory","US100 H1","set nostri su motore di terzi","b"],["LoryDaq","US100 H1","categoria B","y"],["JackTsla / ArtùTsla","TSLA H4 / H1","set nostri su motore di terzi","b"],["DowMax","US30 D1","caricato, stato da controllare","y"],["DaxZoe","DAX M15","FUORI dalla flotta (decisione 29/12)","r"]];
+ const rg=[["Castagna-like: ORB / prima e ultima mezz'ora","chiusa","0 candidate","r"],["Gap fade indici USA","chiusa","0/32 celle","r"],["Midas (Mida) scalping oro","chiusa","0 candidate, 112 prove","r"],["Point Break D1","chiusa","0/8","r"],["Easy Trend","chiusa","0 candidate","r"],["Famiglia ORB Master DAX/USA","chiusa","nessun candidato","r"],["USOILMAX (petrolio WTI)","candidata debole","P19, P24, P35","y"],["AppleLory (AAPP07)","categoria B","PF 1,34 vs 2,28 dichiarato","y"],["GoldenArtu / Zoe","in flotta","regge i regimi (Artu)","g"]];
+ const sc=[["EURUSD","A","B"],["GBPUSD","B","C"],["USDJPY","—","—"],["XAUUSD","A","A"],["NAS100","B","B"],["US30","—","—"],["GER40","B","C"],["USOIL","A","C"]];
+ $("sec_tr").innerHTML=`<div class="pg">
+ <div class="g3">
+  <div class="card"><h3>Challenge FTMO 80k <span class="chip">ULTIMO DATO NOTO</span></h3><div class="big">72.371 €</div><div class="mu">saldo al 28/12 (da collegare in tempo reale)</div>
+   <div class="kv" style="margin-top:6px"><span>Limite FTMO (perdita massima)</span><span>72.000</span><span>Soglia del Guardian</span><span>72.400</span></div><div class="bar"><i style="width:${bar(72371,72000,80000)}%;background:var(--ac)"></i></div><div class="note">Cuscinetto dal limite: circa 371 €. Il Guardian chiude tutto sotto la sua soglia.</div></div>
+  <div class="card"><h3>Conto reale BCM <span class="chip">ULTIMO DATO NOTO</span></h3><div class="big">1.209 €</div><div class="mu">al 21/12, piu 2.500 € di credito non prelevabile</div><div class="note" style="margin-top:6px">Flotta di 15 set sull'oro e indici con lotti minimi. Perdite grosse di ottobre-novembre: un sistema martingala e operazioni manuali, non la flotta.</div></div>
+  <div class="card"><h3>Conto demo del Trading AI <span class="chip">DEMO</span></h3><div class="big">n/d</div><div class="mu">da collegare</div><div class="note" style="margin-top:6px">Gira sul server: scansione oraria, proposta su Telegram, tu approvi. Nessun ordine parte senza il tuo si.</div></div>
+ </div>
+ <div class="g2">
+  <div class="card"><h3>Trading AI: scansione oraria <span class="chip">ESEMPIO</span></h3>
+   <table><thead><tr><th class="l">Simbolo</th><th>Setup A (Supertrend H1)</th><th>Setup B (rimbalzo EMA200)</th></tr></thead><tbody>${sc.map(r=>`<tr><td class="l">${r[0]}</td><td>${r[1]==="—"?'<span class="mu">—</span>':`<span class="chip y">voto ${r[1]}</span>`}</td><td>${r[2]==="—"?'<span class="mu">—</span>':`<span class="chip y">voto ${r[2]}</span>`}</td></tr>`).join("")}</tbody></table>
+   <div class="note" style="margin-top:6px">24 simboli. Conferma entro 15 minuti su Telegram. Post News: FOMC e BCE. I voti qui sono di esempio; le regole esatte dei due setup sono nel progetto Trading AI, non copiate qui. Nessuna delle strategie provate finora ha dimostrato un vantaggio.</div>
+   <div class="kv" style="margin-top:8px"><span>Limiti oggi</span><span class="chip r">solo istruzioni scritte</span></div><div class="note">1% a operazione, 2 stop al giorno: oggi sono scritti per l'AI, non sono codice. Da portare in codice (rifiuta tutto se manca un limite).</div></div>
+  <div class="card"><h3>Flotta EA <span class="mu" style="text-transform:none;letter-spacing:0">stato dalle note, non letto dal conto</span></h3>
+   <table><thead><tr><th class="l">EA</th><th class="l">Mercato</th><th class="l">Tipo</th></tr></thead><tbody>${ea.map(r=>`<tr><td class="l">${r[0]}</td><td class="l mu">${r[1]}</td><td class="l"><span class="chip ${r[3]}">${r[2]}</span></td></tr>`).join("")}</tbody></table></div>
+ </div>
+ <div class="g2">
+  <div class="card"><h3>Protezioni</h3><div class="kv"><span>Guardian (limite giornaliero 4,7% e totale)</span><span class="chip g">attivo, riattivato il 28/12</span><span>FestiviGuard (chiusure prima dei festivi)</span><span class="chip g">attivo, mai provato su una chiusura reale</span><span>Chiusura del venerdi</span><span class="chip g">in ogni set</span><span>Filtro notizie</span><span class="chip r">spento (misurato neutro o costoso)</span><span>Slippage reale sull'oro</span><span class="chip y">1,57 $/oncia, campione piccolo</span></div></div>
+  <div class="card"><h3>Registro delle strategie <span class="mu" style="text-transform:none;letter-spacing:0">verdetti dalle note</span></h3>
+   <table><thead><tr><th class="l">Strategia</th><th class="l">Esito</th><th class="l">Dettaglio</th></tr></thead><tbody>${rg.map(r=>`<tr><td class="l">${r[0]}</td><td class="l"><span class="chip ${r[3]}">${r[1]}</span></td><td class="l mu">${r[2]}</td></tr>`).join("")}</tbody></table></div>
+ </div></div>`}
+// ---------- avvio ----------
+function draw(){drawNav();$("tabs").style.display="none";const isT=SEC==="tr";$("sec_mk").style.display=isT?"none":"";$("sec_tr").style.display=isT?"":"none";if(isT){if(!$("sec_tr").innerHTML)buildTrading();return}drawTabs();drawList();const isO=U0==="op";$("chartBox").style.display=isO?"none":"";$("optBox").style.display=isO?"":"none";if(isO){drawOpt();const s=D.op[sel];$("mTitle").textContent="Opzioni su "+s.name;$("mSub").textContent=" giorno simulato "+(day+2)+" nov 2026";$("two").innerHTML=`<div>Regola: solo strutture con perdita massima nota</div><div>Scadenza 35 giorni · nessuna posizione in vendita scoperta</div>`}else drawChart();draw3();clocks();$("sl").value=t;$("barN").textContent="barra "+Math.floor(t)+"/78"}
+$("day").innerHTML=[0,1,2,3].map(i=>`<option value="${i}"${i===3?" selected":""}>${i+2} nov 2026 (esempio)</option>`).join("");
+U0="ta";SEC="ta";sel=3;clocks();tgAdd("","",`<b>Desk collegato</b> (esempio). Modalita': SIMULAZIONE. Qui arriveranno briefing, proposte d'ordine e avvisi.`);logAdd("MESSAGGIO","Sistema pronto (bozza)");drawEq();resetT();t=14;checkEvents();draw();
+setInterval(()=>{if(!playing)return;t+=spd*.1/300;if(t>=NB-1){t=NB-1;playing=false;$("play").textContent="▶ Riproduci"}checkEvents();draw()},100);
+</script></body></html>
