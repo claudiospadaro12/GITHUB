@@ -1,0 +1,112 @@
+
+=== CODA 11 - I CANALI CHE ENTRANO IN QUESTA MACCHINA ===
+  ora locale : 2027-01-02 03:34:09
+
+=== 1. ATTIVITA' PIANIFICATE ===
+  --- ABTG Backup VPS
+      stato        : Ready
+      ultima corsa : 11/30/1999 00:00:00
+      ultimo esito : 267011   (0 = bene)
+      prossima     : 01/03/2027 05:30:30
+      esegue       : powershell.exe
+      argomenti    : -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "C:\ABTG_BACKUP_VPS\BACKUP_VPS.ps1" -Silenzioso
+  --- ABTG Buy and Hold Ascolto
+      stato        : Running
+      ultima corsa : 12/31/2026 15:50:50
+      ultimo esito : 267009   (0 = bene)
+      prossima     : 
+      esegue       : powershell.exe
+      argomenti    : -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File "C:\ABTG_BUYHOLD\BUYHOLD_ASCOLTO.ps1"
+  --- ABTG Buy and Hold Telegram
+      stato        : Ready
+      ultima corsa : 01/02/2027 03:30:30
+      ultimo esito : 0   (0 = bene)
+      prossima     : 01/02/2027 04:00:00
+      esegue       : powershell.exe
+      argomenti    : -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "C:\ABTG_BUYHOLD\BUYHOLD_TELEGRAM.ps1"
+  --- ABTG Conti Avvisi
+      stato        : Ready
+      ultima corsa : 01/02/2027 03:30:30
+      ultimo esito : 0   (0 = bene)
+      prossima     : 01/02/2027 03:35:35
+      esegue       : powershell.exe
+      argomenti    : -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File "C:\ABTG_SYNC\avvisi_conti.ps1"
+  --- ABTG Conti Sync
+      stato        : Ready
+      ultima corsa : 01/02/2027 03:32:32
+      ultimo esito : 0   (0 = bene)
+      prossima     : 01/02/2027 03:37:37
+      esegue       : powershell.exe
+      argomenti    : -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File "C:\ABTG_SYNC\sync_conti.ps1"
+  --- ABTG_AggiornaNews
+      stato        : Ready
+      ultima corsa : 01/01/2027 06:20:20
+      ultimo esito : 1   (0 = bene)
+      prossima     : 01/02/2027 06:20:20
+      esegue       : powershell.exe
+      argomenti    : -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File C:\ABTG\aggiorna_news.ps1
+  --- ABTG_Diario_Sync
+      stato        : Ready
+      ultima corsa : 01/02/2027 03:33:33
+      ultimo esito : 0   (0 = bene)
+      prossima     : 01/02/2027 03:34:34
+      esegue       : wscript.exe
+      argomenti    : "C:\ABTG_DIARIO_SYNC\lancia_nascosto.vbs"
+  --- ABTG_PubblicaTrades
+      stato        : Ready
+      ultima corsa : 01/01/2027 22:45:45
+      ultimo esito : 0   (0 = bene)
+      prossima     : 01/04/2027 22:45:45
+      esegue       : powershell.exe
+      argomenti    : -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File C:\ABTG\pubblica_trades.ps1 -Branch lavoro
+  --- ABTG_Runner
+      stato        : Running
+      ultima corsa : 01/02/2027 03:30:30
+      ultimo esito : 267009   (0 = bene)
+      prossima     : 01/03/2027 03:30:30
+      esegue       : powershell
+      argomenti    : -NoProfile -ExecutionPolicy Bypass -File C:\ABTG\runner_abtg.ps1
+  --- ABTG_ScaricaPagella
+      stato        : Ready
+      ultima corsa : 01/01/2027 23:15:15
+      ultimo esito : 0   (0 = bene)
+      prossima     : 01/02/2027 23:15:15
+      esegue       : powershell.exe
+      argomenti    : -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File C:\ABTG\scarica_pagella.ps1 -Branch lavoro
+  --- ReportMercatoGiornaliero
+      stato        : Ready
+      ultima corsa : 01/01/2027 07:00:00
+      ultimo esito : 0   (0 = bene)
+      prossima     : 01/04/2027 06:00:00
+      esegue       : powershell.exe
+      argomenti    : -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "C:\report_scheduler\trigger_report.ps1"
+  --- ReportSettimanaleTrading
+      stato        : Ready
+      ultima corsa : 12/26/2026 09:00:00
+      ultimo esito : 0   (0 = bene)
+      prossima     : 01/02/2027 08:00:00
+      esegue       : powershell.exe
+      argomenti    : -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "C:\report_scheduler\trigger_weekly.ps1"
+
+  ATTESA MA NON TROVATA: ABTG_Pagella
+  ATTIVITA' NUOVA, non nell'elenco di casa: ABTG Backup VPS
+  ATTIVITA' NUOVA, non nell'elenco di casa: ABTG Buy and Hold Ascolto
+  ATTIVITA' NUOVA, non nell'elenco di casa: ABTG Buy and Hold Telegram
+  ATTIVITA' NUOVA, non nell'elenco di casa: ABTG Conti Avvisi
+  ATTIVITA' NUOVA, non nell'elenco di casa: ABTG Conti Sync
+  ATTIVITA' NUOVA, non nell'elenco di casa: ABTG_Diario_Sync
+  ATTIVITA' NUOVA, non nell'elenco di casa: ABTG_PubblicaTrades
+  ATTIVITA' NUOVA, non nell'elenco di casa: ABTG_ScaricaPagella
+
+=== 2. IL RUNNER INSTALLATO - impronta, data, marcatore ===
+  file      : C:\ABTG\runner_abtg.ps1
+  byte      : 48620
+  modificato: 2026-09-12 08:45:35
+  SHA-256   : 21AC667285B49D631510AC9E84AF290299EEAA53270D7FE4CE389E7088006631
+  marcatore v3 presente: True
+
+  >>> QUESTA IMPRONTA VA CONFRONTATA CON QUELLA DI IERI.
+      Se cambia senza un pacchetto firmato, qualcuno ha cambiato il
+      codice che gira da solo alle 03:30. Questa riga e' la prova.
+
+=== FINE CODA 11 ===
